@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5052-1927-677002
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5052-1927-677002
+  content_url: https://files.diariodarepublica.pt/1s/1927/10/22600/19771977.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:25:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8b14bae981f59768e6fd1ea33f528b03b2624504d96d5f51d3733e30b370d342
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:25:12Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5052
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/22600/19771977.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/22600/19771977.pdf)
+
+Tendo o decreto n.º 14:192, de 12 de Agosto de 1927, que concede assistência aos funcionários públicos tuberculosos, preceitundo no n,º 1.º do artigo 5.º que sorá descontada uma cota mensal nos vencimentos de todo o funcionalismo público em efectividade de serviço ou aposentado, e tendo-se consignado na portaria n.º 5:030, de 9 de Setembro seguinte, publicada no Diário do Govêrno n.º 200, 1.º série, de 10 do mesmo niês, que naquela designação se compreendem os operários em serviço em oficinas fixas do Estado:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, declara" quo na designação do funcianalismo público, para o dito efeito, se compreendem: também os adventícios das alfândegas que desempenham serviços com carácter de permanência, ficando, consequentemento excluídos aqueles que eventualmento são chamados a prestar serviço quer nas alfândegas do continento quer nas insulares.
+
+Paços do Govôrno da República, 11 do Outubro de 1927, O Ministro das Finanças, João José Sinel da Cordes.
+
+Cine x au Di DU ie DD DODOELOSO-SD OCS

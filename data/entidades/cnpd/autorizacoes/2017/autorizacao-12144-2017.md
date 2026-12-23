@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:111919
 title: Autorização da CNPD n.º 12144/2017
 short_title: null
-summary: António Maria Moura Tavares de Sampaio Soares — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Maria Moura Tavares de Sampaio Soares'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 17783/ 2017 1
 Autorização n.º 12144/ 2017
-António Maria Moura Tavares de Sampaio Soares notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Estudo Clínico sem Intervenção, denominado Ileus Management
 International - IMAGINE .
 A investigação é multicêntrica, decorrendo, em Portugal, nos centros de investigação identificados na notificação.
@@ -94,7 +94,7 @@ O fundamento de legitimidade é o consentimento do titular.
 Proc. n.º 17783/ 2017 2
 A informação tratada é recolhida de forma lícita, para finalidade determinada, explícita e legitima e não é excessiva – cf. alíneas a), b) e c) do n.º 1 do artigo 5.º da LPD.
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – António Maria Moura Tavares de Sampaio Soares
+Responsável – [nome]
 Finalidade – Estudo Clínico sem Intervenção, denominado Ileus Management
 International - IMAGINE
 Categoria de dados pessoais tratados – Código do participante; idade/data de nascimento; género; dados antropométricos; dados da história clínica; dados de meios complementares de diagnóstico; medicação prévia concomitante; eventos adversos

@@ -105,7 +105,7 @@ Nota curricular
 
 Nome: José Miguel Lopes Santos Caetano
 
-Data de nascimento: 15 de agosto de 1975
+Data de nascimento: [data]
 
 2 - Formação académica/profissional:
 

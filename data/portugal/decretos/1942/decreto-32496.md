@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32496-1942-341594
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32496-1942-341594
+  content_url: https://files.diariodarepublica.pt/1s/1942/12/28700/15251525.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:44:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f7eefe5404ace7a1fa14743fa1a2ffc1805b1587232175f95258b3340e076d31
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:56Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32496
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/28700/15251525.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/28700/15251525.pdf)
+
+Convindo estabelecer as normas gerais relativas ao contrato de médicos e veterinários para o serviço das tropas e de especializações clínicas nos hospitais, a efectuar nos termos do § 1.º do artigo 28.º e § único do artiga 30.º do decreto-lei n.º 28:401, de 31 de Dezembro de 1937;
+
+Usando da faculdade. conferida pelo n.º 8.º do artigo .109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os contratos de médicos e veterinários para serviço militar só poderão realizar-se depois de autorisados pelo Ministro da Guerra e nas condições por êle determinadas em despacho.
+
+Art. 2.º Os médicos e veterinários contratados prestarão serviço apenas durante a falta, ausência ou impedimento dos oficiais médicos ou veterinários do quadro permanente ou do quadro especial de oficiais milicianos médicos ou veterinários.
+
+Art. 3.º Estes contratos vigoram no «no económico em que forem firmados, considerando-se prorrogada a suu validade se não forem rescindidos no prazo previsto por qualquer das partes. O Ministro da Guerra reserva-so porém o direito de determinar a sua rescisão quando o julgue necessário ou conveniente ao serviço.
+
+Art. 4.º O provimento de médicos e veterinários para serviço nas unidades ou estabelecimentos militares feito nos termos do presente diploma dependerá, em regra, de concurso documental. O contrato de médicos e veterinários para especializações clínicas nos hospitais é sempre precedido de concurso documental, com ou sem provas públicas, como fôr determinado. As condições particulares do concurso, as provas a que deverão satisfazer os concorrentes e as formalidades técnicas e administrativas a que devem obedecer estes contratos vonstarão de instruções do Ministro da Guerra.
+
+Art. 5.º Ficam revogados os decretos n.º 10:161, de 3 de Outubro de 1924, e 14:879, de 13 de Janeiro de 1938.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêmo da República, 12 de Dezembro de 1942: — António Óscar DE Fragoso CARMONA — Anmio de Olimeira Salazar.

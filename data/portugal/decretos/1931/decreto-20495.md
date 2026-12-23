@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20495-1931-505867
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20495-1931-505867
+  content_url: https://files.diariodarepublica.pt/1s/1931/11/26100/24912492.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:47:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 802a1d8ba7bb2c8d8bb01400e1d9c1ab5c7a4db8fea8127dea8f9b6f4fc40dda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:47:22Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20495
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26100/24912492.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26100/24912492.pdf)
+
+Tendo sido, por despacho de Conselho de Ministros de 6 de Junho de 1930, com publicação no Diário do Govêrno n.º 138, de 18 do mesmo mês e ano, atribuido - O carácter de urgência, nos termos e para os efeitos do decreto n.º 17:508, de 22 de Outubro de 1929, à expropriação por utilidade pública requerida pela Câmara Municipal de Santa Comba Dão, distrito de Viseu;
+
+Fixando-se no processo respectivo, de harmonia com o disposto no § 1.º do artigo 2.º do citado decreto, o prazo dentro do qual os trabalhos devem ter o seu início e têrmo;
+
+Considerando que. à comissão administrativa da Camara Municipal de Santa Comba Dão, na sua qualidade de expropriante, não é possível a conclusão desta obra, por motivos estranhos à sua vontade e que estão devimente comprovados ;
+
+Considerando que, ocorrendo circunstâncias atendíveis, é de prorrogar, nos-termos do $& 2.º.do artigo 7.º do decreto n.º 17:508, o prazo de doze meses fixado; | |
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórga do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Prosidente do Ministério:
+
+Hei por bem decretar que o prazo fixado no processo . “ de expropriação requerida pela comissão administrativa da Câmara Municipal de Santa Comba Dão, distrito de Viseu, para conclusão das obras respectivas, ao abrigo do decreto n.º 17:508, de 22 de Outubro de 1929, seja prorrogado até o dia 31 de Janeiro de 1932.
+
+O Presidente do Ministério assim o tenha entendido e faça executar. Paço do Govêrno da República, 6 de No-vembro de 1931. — AnTÓNIO ÓscAR DE Fragoso CaRr-MONA — Domingos Augusto Alves da Costa Oliveira.

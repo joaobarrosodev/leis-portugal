@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 624/2002 (2.ª série)
 
-Edital n.º 624/2002 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 28 de Fevereiro de 2002, é dada sem efeito a suspensão de Fernanda Lopes, publicada no Diário da República, 2.ª série, n.º 15, de 18 de Janeiro de 2002, edital n.º 91/2002, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 624/2002 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 28 de Fevereiro de 2002, é dada sem efeito a suspensão de [nome], publicada no Diário da República, 2.ª série, n.º 15, de 18 de Janeiro de 2002, edital n.º 91/2002, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 1 de Março de 2002. - O Bastonário, José Miguel Júdice.

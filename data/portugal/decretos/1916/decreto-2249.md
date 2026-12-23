@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2249-1916-612232
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2249-1916-612232
+  content_url: https://files.diariodarepublica.pt/1s/1916/03/04000/02110212.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:10:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: de6430f63e6bee4a52eca5b57e8b52d3692e2def8bc6c86842a1af7276f0dc80
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:10:07Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2249
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/04000/02110212.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/04000/02110212.pdf)
+
+Havendo o Sindicato Agrícola da Covilhã oferecido ao Govêrno, para instalação dum pôsto agrário, uma parte das quintas do Forno e da Fonte, no sítio da Ponte Mártir-in-Colo, freguesia de Santa Maria da Covilhã, que para êsse fim tomou de arrendamento ;
+
+Atendendo ao disposto nos artigos 63.º e 136.º da lei n.º 26, de 9 de Julho de 1913;
+
+Tendo em vista o preceituado na organização dos postos agrários, aprovada pelo decreto n.º 977, de 26 de Outubro de 1914;
+
+Considerando que muito convêm estabelecer na 15.º Secção Agrícola um pôsto de horticultura, por não haver ainda nenhum destinado a êste fim na Circunscrição Agri-' cola do Centro; .
+
+Verificando-se que no desenvolvimento do orçamento da despesa do Ministério do Fomento, para o corrente exercício, está inscrita a verba de 20.000 para salários, materiais, publicações e outras despesas dos postos de demonstração, a que se referea o rtigo 5.º do citado decreto n.º 977, de 26 de Outubro de 1914;
+
+Tomando em consideração o parecer da Direcção dos . Serviços Agricolas do Centro; e
+
+Sob proposta do Ministro do Fomento:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É criado um pôsto agrário na freguesia de " Santa Maria da Covilhã, na parte das quintas do Forno e da Fonte, sitas na Ponte Mártir-in-Colo, tomada de arrendamento e cedida ao Govêrno para êsse fim pelo Sindicato Agrícola da Covilha.
+
+Art. 2.º O pôsto agrário a que se refere o artigo anterior denominar-se há: Pôsto Agrário da Covilhã, é será destinado a horticultura, podendo ter tambêm um pequeno viveiro de árvores frutíferas.
+
+O Ministro do Fomento assim o tenha entendido e faça executar. Paços do Govêrno da República, 2 de Março de 1916. — Bernardino Machado — António Maria da ilva, mem rm
+
+Caminhos de Ferro do Estado

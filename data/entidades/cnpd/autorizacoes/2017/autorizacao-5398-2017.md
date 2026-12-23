@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:105291
 title: Autorização da CNPD n.º 5398/2017
 short_title: null
-summary: paula maria cordeiro dores rodrigues peixe — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: paula maria cordeiro dores rodrigues peixe'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processon. 15764/2015 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 5398 12017 1. Pedido
-Paula Maria Cordeiro Dores Rodrigues Peixe notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção intitulado 'Estudo Colangite Esclerosante Primária: a resposta imunológica do intestino é diferente?".
 Os participantes no estudo serão 20 doentes com Colangite Esclerosante Primária (CEP) e
 Doença Inflamatória Intestinal (DII) e um grupo de controlo composto por 20 doentes com DIl (Doença de Crohn ou Colite Ulcerosa). A responsável declarou que os participantes serão identificados por um código criado especialmente para este estudo.
@@ -113,7 +113,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento Paula Maria Cordeiro Dores Rodrigues Peixe;
+Responsável pelo tratamento [nome];
 Finalidade: estudo clínico sem intervenção intitulado 'Estudo Colangite Esclerosante Primária:
 a resposta imunológica do intestino é diferente?";
 Categoria de Dados pessoais tratados: código de participante; idade; género; dados clínicos sobre a patologia; dados da história clínica; dados de exame complementares de diagnóstico (análises laboratoriais sobre amostras - biópsias e sangue- recolhidos no âmbito do acompanhamento habitual da doença);

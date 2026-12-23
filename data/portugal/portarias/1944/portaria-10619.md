@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10619-1944-273055
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10619-1944-273055
+  content_url: https://files.diariodarepublica.pt/1s/1944/03/05100/03060306.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:21:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd8d67e8d306a66d5e94aea20dfbed6a95d6d75706b6a678fffeb5971982270e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:21:41Z'
+  checked_at: '2026-12-23T14:48:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10619
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/03/05100/03060306.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/03/05100/03060306.pdf)
+
+Tendo em atenção o disposto no artigo 3.º do decreto-Jei n.º 33:274, de 24 de Novembro de 1943;
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, o seguinte:
+
+1) É criado, anexo ao Institato Nacional de Estatística e nos termos do decreto-lei n.º 33:274, de 24 de Novembro de 1943, o Centro de Estudos Demográficos.
+
+2) Ao Centro de Estudos Demográficos compete o estudo dos problemas da população, e nomeadamente os relativos à demografia, à higiene e à vida social e económica. .
+
+3) São aplicáveis ao Centro de Estudos Demográficos os preceitos consignados nos n.º 2) a 10) da portaria n.º 10:600, de 14 de Fevereiro: de 1944, que criou o Centro de Estudos Económicos.
+
+Ministério das Finanças, 11 de Março de 1944, — O Ministro das Finanças, João Pinto da Costa Leite.

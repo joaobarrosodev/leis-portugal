@@ -277,7 +277,7 @@ Dados pessoais:
 
 Nome: Rui António da Cruz de Vasconcellos Guimarães
 
-Data de nascimento: 30 de setembro de 1956
+Data de nascimento: [data]
 
 Naturalidade: Lisboa
 

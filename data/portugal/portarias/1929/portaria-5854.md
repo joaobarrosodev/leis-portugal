@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5854-1929-356491
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5854-1929-356491
+  content_url: https://files.diariodarepublica.pt/1s/1929/01/01200/01100110.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec36537f3f9a31a58293444ebf74cd820441d226ff395c3ad6af8626707127d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:11Z'
+  checked_at: '2026-12-23T14:48:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5854
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01200/01100110.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01200/01100110.pdf)
+
+Manda o Govêrno da. República Portuguesa). polo Ministro da Justiçae des.:Cultos, nos termos: dos arti: gos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, que à corporação encarregada do culto católico na freguesia de Alvito (8: Martinho), concelho de Barcelos, distrito de Braga, sejam entregues, em uso. e administração, a igreja paroquial, com o seu adro; e dependências, móveis, paramentos e alfaias, e a residêrcia: paroquial com o passal anexo, bens ostes opartunamente arrolados por efeito da lei de 20 de Abril de 1911, cuja entrega será feita, mediante inventário, pelas entidades a. quem está actualmente confiada a sua guarda ou administração, con intervenção. do administrador do concelho. i
+
+A corporação cultual declarará, no competente auto de entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça o dos Caltos um duplicado do referido auto de entrega, no prazo de três mêses:.
+
+Esta entrega caducará caso se dê a hipótese prevista no artigo 18.º do decreto n.º 11:887, ou se deixarem de ser cumpridas as obrigações aqui consignadas, nos prazos marcados, que começam a decorrer desde a publicação dêste diploma.'
+
+Paços do Govêrno da República, 11 de Janeiro. de 1929.— O Ministro da Justiça o dos Cultos, Mário de Figueiredo. .

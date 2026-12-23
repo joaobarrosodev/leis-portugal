@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7694-1933-328060
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7694-1933-328060
+  content_url: https://files.diariodarepublica.pt/1s/1933/10/23300/17431743.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:58:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: deb081051076cd3671b2e15f219a078d13eb90df60e6be391cd158b707ae2cc1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:58:53Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7694
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/23300/17431743.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/23300/17431743.pdf)
+
+Considerando que os maquinistas e electricistas nos teatros. e os operadores nos cinemas devem ser considerados no número dos auxiliares contratados pelas respectivas emprêsas;
+
+Considerando mais que nos encargos da exploração devem ser incluídos os destinados a assegurar a remuneração daqueles auxiliares;
+
+Considerando que a resolução do assunto se não compadece com a demora da publicação do regulamento geral dos espectáculos ;
+
+Tendo em atenção o que foi superiormente representado:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, incluir no número dos auxiliares contratados das emprêsas teatrais e cinematográficas os maquinistas e electricistas chefes e operadores de cinema, ficando os contratos entre êles e as respectivas emprêsas sujeitos a aprovação e registo na Inspecção Geral dos Espectáculos.
+
+Ministério do Interior, 23 de Setembro de 1938. — O Ministro do Interior, Antonino Raúl da Mata Gomes Pereira.

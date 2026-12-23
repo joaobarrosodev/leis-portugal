@@ -178,7 +178,7 @@ Orientou ou coorientou 6 Teses de Doutoramento e 43 Dissertações de Mestrado e
 
 Autor ou coautor de 231 publicações científicas internacionais (7 capítulos de livros de circulação internacional, 37 artigos de revisão, comentários e editoriais e 187 artigos originais em revistas internacionais indexadas com revisão por pares); h-index (Scopus): 41
 
-Marta Alexandra Silva Soares (natural de Matosinhos, nascida a 22 de setembro de 1971)
+Marta Alexandra Silva Soares (natural de Matosinhos, nascida a [data])
 
 Licenciada em Medicina pela Faculdade de Medicina da Universidade do Porto (1995)
 
@@ -212,7 +212,7 @@ Investigadora principal e co-investigadora em diversos ensaios clínicos de fase
 
 Coautora de várias publicações científicas nacionais e internacionais, em revistas nacionais e internacionais indexadas com revisão por pares.
 
-Inês Ribeiro Pereira Miranda Rodrigues Souto e Castro, nascida em 6 de novembro de 1980.
+Inês Ribeiro Pereira Miranda Rodrigues Souto e Castro, nascida em [data].
 
 Atividade profissional:
 
@@ -272,7 +272,7 @@ Experiência Profissional
 
 2003-2005 - Vogal Executivo do Conselho de Administração do Hospital Padre Américo - Vale do Sousa, S. A.
 
-Maria Fernanda Silva Soares, nascida a 6 de outubro de 1960, Porto.
+Maria Fernanda Silva Soares, nascida a [data], Porto.
 
 Habilitações Académicas:
 

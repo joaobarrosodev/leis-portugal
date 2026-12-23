@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30049-1939-192792
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30049-1939-192792
+  content_url: https://files.diariodarepublica.pt/1s/1939/11/26500/11971198.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:40:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 13c0d1a2ed4a84d5ca422dd91f83013ba2749f46263469285da5a3ff854c34b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:40:30Z'
+  checked_at: '2026-12-23T14:48:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30049
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/26500/11971198.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/26500/11971198.pdf)
+
+Sendo necessário o urgento facilitar à Junta do Exportação dos Cereais das Colónias, criada pelo decretolei n.º 28:889, do 5 do Agosto do 1438, a execução das atribuições quo polo mesmo diploma lhe competem ;
+
+Tendo om vista o disposto no artigo 28.º do Acto Colonial e por motivo de urgência; .
+
+Usando da faculdade confurida pelo n.º 4.º do 8 1.º do artigo 10.º da Carta Orgânica do Império Colonial Portuguôs, o do harmonia com o § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promuigo o seguinto:
+
+Artigo 1.º O Ministro das Colónias é autorizado a mandar entregar à Junta do Exportação dos Corcais das Colónias, por adiantamento, as importâncias quo, até 20:000.000$, lho forem sendo precisas para pagamento de empréstimos já contraidos o para 0 dosenvolvimonto da sua actividade.
+
+Art. 2.º As importâncias a adiantar serão fixadas em despacho pelo Ministro das Colónias, sob proposta fundamentada da Junta, e entregues por operações do tesou-: - Faria pela colónia que o mesmo despacho determinar.
+
+Art. 3.º Os adiantamentos a que êste decreto se refere não vencem juro.
+
+Art. 4.º O produto da venda de cereais que a Junta realizar depois do primeiro adiantamento é destinado ao reembôlso dos adiantamentos feitos,-e até que êsse reem-bôlso se complete, e será entregue, também por operações de tesouraria, à colónia que, nos termos do artigo 2.º, tiver efectuado os adiantamentos correspondentes.
+
+8 1.º Os reembolsos mencionados no corpo dêste artigo podem efectuar-se na metrópole, a favor da colónia respectiva, por intermédio da 2.º Repartição da Dirceção Geral do Fazenda das Colónias, em face de guias discriminativas passadas pela Junta.
+
+§ 2.º Os membros da Junta são pessoalmento responsáveis pela falta de cumprimento do que neste artigo se determina.
+
+Art. 5.º Os adiantamentos e os reembolsos a que se referem os artigos 2.º é 4.º serão escriturados sob a rubrica de «Adiantamento à Junta de Exportação dos Cereais das Colónias» e com "referência ao número e data , do presente decreto.
+
+Publique-se e cumpra-se como nôle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 13 de Novembro de 1939. — Axróxio Uscar DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — Francisco José Vieira Machado.
+
+ego —
+
+As Repartição

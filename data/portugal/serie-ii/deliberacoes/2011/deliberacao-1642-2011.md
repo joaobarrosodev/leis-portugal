@@ -130,7 +130,7 @@ Nota curricular
 
 1 - Dados Pessoais
 
-Isabel de Jesus Tome Soares, portadora do Cartão de Cidadão n.º 09905771, nascida a 2 de Setembro de 1971, no Distrito da Guarda.
+Isabel de Jesus Tome Soares, portadora do Cartão de Cidadão n.º [número], nascida a [data], no Distrito da Guarda.
 
 2 - Formação Académica e Profissional
 

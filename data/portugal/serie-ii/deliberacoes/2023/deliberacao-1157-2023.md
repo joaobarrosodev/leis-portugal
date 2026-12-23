@@ -112,7 +112,7 @@ Nome - Catarina Isabel de Oliveira Moura Rosa
 
 Naturalidade - Tomar
 
-Data de nascimento - 01 de junho de 1973.
+Data de nascimento - [data].
 
 2 - Habilitações académicas
 

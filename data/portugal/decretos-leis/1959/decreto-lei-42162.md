@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42162-1959-590297
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42162-1959-590297
+  content_url: https://files.diariodarepublica.pt/1s/1959/02/04400/02220224.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bb8ac4a73800fce001ec08fdba69e28f7ec54f56cfbf7b1631525025b5f897ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:08Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42162
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/04400/02220224.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/04400/02220224.pdf)
+
+Com a transferência do Instituto de Altos Estudos Militares para as suas novas instalações, em Pedrouços, torna-se absolutamente necessário remodelar o seu quadro de pessoal, por forma que o mesmo possa corresponder às exigências dos serviços das suas vastas dependências.
+
+Por isso:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O pessoal do Instituto de Altos Estudos Militares é o constante do quadro 1 anexo.
+
+Art. 2.º Os vencimentos do pessoal civil contratado constam do quadro anexo 1.
+
+Art. 3.º Estes quadros substituem os anexos aos Decretos-Leis . n.º” 39 169, de 15 de Abril de 1953, e 40 126, de 13 de Abril de 1955. |
+
+Art. 4.º Além do pessoal civil contratado constante do quadro orgânico, o Instituto disporá ainda de pessoal civil assalariado auxiliar e de serventia, para os serviços das diversas instalações e da messe.
+
+Este quadro, variável com a população do Instituto e as conveniências do serviço, e os salários do seu pessoal serão fixados por despacho do Ministro do Exército, com o acordo do Ministro das Finanças.
+
+Art. 5.º O pessoal civil a que se refere o artigo anterior que prestava serviço no Instituto ou na messe.em 31 de Dezembro de 1958 ingressa no novo quadro,
+
+— Designação

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28309-1937-435995
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28309-1937-435995
+  content_url: https://files.diariodarepublica.pt/1s/1937/12/29700/14951495.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:36:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1d8295f1d1aacde7ad43ce9e02b4de4a0ae19fff736f28449136ac9b6e9313b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:36:11Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28309
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/29700/14951495.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/29700/14951495.pdf)
+
+Para efeitos de aplicação das taxas telegráficas internacionais e de certas regras de serviço pertence o Arquipélago da Madeira ao «regime extra-europeu».
+
+Forma a Madeira com o continente e os Açõres um todo na organização política e administrativa de Portugal, em virtude do que o serviço de correios e telecomunicações se rege pelos mesmos regulamentos da Administração Geral dos C. T. T. .
+
+Esta razão e outras óbvias considerações determinaram o competente estudo para a passagem daquele Arquipélago ao regime europeu, regime êste em que se compreende já, aliás, o Arquipélago dos Açõres.
+
+A mudança do regime implica a redução das taxas telegráficas terminais da Administração Geral dos C. T. T. de 15 centimos ouro para 9, ou seja uma imediata deminuição das suas receitas correspondente ao total de cêrca de 150.000$.
+
+Prevendo-se porém que essa deminuição seja brevemente compensada pelo consequente aumento de telegramas em resultado do abaixamento dus taxas;
+
+Usando da faculdade. conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Fica a Administração Geral dos C. T. T. autorizada a declarar, na conformidade e para os efeitos do artigo 25.º do regulamento telegráfico anexo à Convenção Internacional das Telecomunicações, que o Arquipélago da Madeira deve ser compreendido no «regime europeu» a partir do 1.º de Janeiro de 1938.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Dezembro de 1987. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Joaquim José de Andrade e Silva Abranches.

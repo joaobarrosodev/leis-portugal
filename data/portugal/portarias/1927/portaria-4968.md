@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4968-1927-691201
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4968-1927-691201
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/16300/15141515.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d6fa1a60e5236d390cada33d21683fdf7113f4c5bbf54de4a974275dd6c0ece5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:19Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4968
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16300/15141515.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16300/15141515.pdf)
+
+A corporação encarregada de promover e sustentar o culto católico na freguesia de Macicira da Maia, conce-“1 DE AGOSTO DE 1927 lho do Vila do Conde, pediu, nos termos e para os fins dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, a entrega em uso e administração de vários bens destinados a 8sse culto.
+
+Ouvida a Comissão Jurisdicional dos Bens Cultuais, foi de parecer favorável ao pedido.
+
+Assim;
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que à referida corporacio sejam cedidos em uso e administração, nos termos, para os fins e efeitos dos artigos 10.º e 11.º do decreto n.º 11:887, os bens segnintes:
+
+A igreja paroquial de Macieira da Maia e sen adro, casa da tulha e terreno adjacente, e os paramentos, alfaias o objectos do culto, que consta estarem arrolados oficialmente; a capela de Nossa Senhora do Vilarinho, imagens, alfaias e paramentos também arrolados.
+
+A ocntroga dêsses bens será feita pela Junta de F'reguesia com a assistência do administrador do concelho de Vila do Conde e um delegado da Comissão Jurisdicional dos Bens Cultuais, observando-se rigorosamento O disposto na portaria n.º 1:244, de 4 de Março do 1918, devendo a cessionária tomar o encargo das despesas do reparação, conservação e seguro dos bons cedidos.
+
+Esta cedência caducará desde que se dêem quaisquer das hipóteses do § 2.º do artigo 11.º e artigo 13.º do citado decreto n.º 11:887.
+
+Paços do Govêrno da República, 27 de Julho de 1927. — 0 Ministro da Justiça e dos Cultos, Manuel Iodrigues

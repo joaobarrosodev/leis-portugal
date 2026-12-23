@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12350-1926-159137
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12350-1926-159137
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/21000/13551356.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:54:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 807cc84522ce2ca8b0eab118fbdc40ceb3fb8b454190928129fd816dc9c4d6cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,112 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:54:04Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12350
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/21000/13551356.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/21000/13551356.pdf)
+
+Tondo em vista o disposto no decreto com fôrça de “Jei n.º 12:147, de 19 de Agosto findo:
+
+Em nome da Nação o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Aítigo 1.º O quadro dos professores agregados das escolas industriais, de artes e ofícios e de arte aplicada, a que"se refere a alínea a) de artigo 4.º do decreto com fôrça de lei :n:;” 12:147, do 19 de Agosto findo, é o seguinte:
+
+3 professores para à disciplina de desenho geral;
+
+2 professores para a disciplina, de desenho qrna-
+
+" mentál; . o no
+
+2 professores para a disciplina de desenho mecáhico; o :
+
+1 professor para a disciplina de desenho de cons-
+
+“tração; 0 Ra
+
+2 professores para a disciplina de língua pátria.
+
+2 professores para a disciplina de aritmética e geometria; |
+
+1 professor para a disciplina de princípios de física e noções de tecnologia; ' E
+
+1 professor para a disciplina de geografia e história; -
+
+1 professor para a disciplina: de língua francesa.
+
+Art. 2.º O quadro dos professores agregados das escolas preparatórias, a que se refere a alínea b) do artigo 4.º do decreto com força de lei n.º 12:147, de 19 de
+
+Agosto findo, é o seguinte:
+
+3 professores para a disciplina de desenho geral;
+
+3 professores para a disciplina de língua pátria;
+
+8 professores para a disciplina de aritmética, geo- metria e elementos de álgebra;
+
+2 professores para a disciplina de língua francesa;
+
+2 professores para a disciplina de língua inglesa;
+
+2 professores para a disciplina de princípios de física e química e noções de tecnologia;
+
+2 professores para a disciplina de elementos de sciências naturais;
+
+1 professor para a disciplina de' geografia geral, elementos de história universal e história pá-
+
+. tria;
+
+2 professores para a disciplina de noções de comér-
+
+“cio, estrituração e contabilidade comercial.
+
+Art. :3.º O quadro dos professores agregados das escolas 'o áulas comerciais, a que se refere a alinea c) do artigo 4.º do decreto com fôrça dg lei n.º 12:147, de 19 de Agosto findo, é o seguinte:
+
+2 professores para a disciplina de língua pátria;
+
+2 professores para a disciplina de língua francesa;
+
+. 2 professores para a disciplina de língua inglesa;
+
+2 professores para a disciplina de aritmética comercial'e geometria elementar;
+
+1 professor 'para a disciplina de elementos de direito comercial e de: economia política; ,
+
+Iurnessa NacrosaL DA Lisos
+
+2. professores para a disciplina de geografia comercial, vias de comunicação e transporte. História pátria geral; e
+
+2 professores para a disciplina. de noções gerais de
+
+“comércio. Escrituração e contabilidade comercial; .
+
+2 professores para 'a disciplina de elementos de ft.
+
+sica e química e história natural. Noções de tecnologia e mercadorias.
+
+Art. 4.º É fixado em 6005 anuais, acrescidos das respectivas melhorias, o veneimento dos professores agregados. o
+
+» Art. 5.º Os professores agregados são obrigados ao mesmo número de horas semanais a que são obrigados os professores efectivos que contam menos de dez anos de serviço. A
+
+S único. Além do sew serviço obrigatório poderão os professores agregados reger em turmas desdobradas até mais doze horas de serviço semanal, percebendo a gratificação que cabe aos efectivos por idêntico serviço.
+
+Art. 6.º Fica revogada à legislação em contrário. Determina-se portanto a todas as autoridades a quem -o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é - guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 17 de Setembro de 1926. — António Oscar de Fragoso Carmona — Manuel Rodrigues Júnior — Jodo José Sinel de Cordes — Jaime Afreixo — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo “Jorge— Felisberto Alves Pedrosa,
+
+NENISTERIO DA AGRICULTURA -
+
+Bôlsa Agricola

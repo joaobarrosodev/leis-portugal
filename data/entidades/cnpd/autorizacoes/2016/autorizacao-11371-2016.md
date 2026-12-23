@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:97461
 title: Autorização da CNPD n.º 11371/2016
 short_title: null
-summary: Suzane Moura Ribeiro — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Suzane Moura Ribeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 11371 12016
 I. Pedido
-Suzane Moura Ribeiro notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção intitulado iAvaliação da Resistência Primária do Helicobacter Pylori aos
 Antibióticos".
 Trata-se de estudo não interventivo que tem como objetivos principais avaliar a prevalência de infeção por Helicobacter Pylori em doentes submetidos a endoscopia digestiva alta e a resistência primária à antibioterapia das estirpes isoladas através de fragmentos de biópsia gástrica, no Centro Hospitalar de Setúbal, E.P.E. - Hospital de
@@ -140,7 +140,7 @@ Cabe ao Investigador assegurar a confidencialidade dos dados pessoais e da infor
 Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.° 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Suzane Moura Ribeiro;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo clínico sem intervenção intitulado "Avaliação da Resistência Primária do Helicobacter Pylori aos Antibióticos";
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

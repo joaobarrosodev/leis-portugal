@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54272
 title: Autorização da CNPD n.º 3919/2013
 short_title: null
-summary: Joana Filipa Estêvão Marques — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joana Filipa Estêvão Marques'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 3919
 /2013
 I. Do Pedido
-Joana Filipa Estevão Marques notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação do ileus do pós-operatório em cirurgia colo-retal.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação do ileus do pós-operatório em cirurgia colo-retal.
 Serão incluídos no estudo 140 doentes submetidos a cirurgia eletiva do cólon e/ou do terço proximal do reto, com idades compreendidas entre os dezoito e os oitenta anos, seguidos na prática clínica no Serviço de Cirurgia do Hospital de Santo António dos
 Capuchos - Centro Hospitalar de Lisboa Central, EPE.
 A participação no estudo consiste na recolha de informação demográfica, dados sobre a cirurgia, anestesia, de dados médicos do processo clínico e da evolução médica nos quatro dias subsequentes à cirurgia.
@@ -109,7 +109,7 @@ II.
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Joana Filipa Estevão Marques
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação do ileus do pós-operatório em cirurgia colo-retal.
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (idade, sexo), história clínica, pré-operatório, intra-operatório, pós-operatório, técnica de analgesia, complicações, reinternamentos, total de dias de internamento e evolução clínica.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

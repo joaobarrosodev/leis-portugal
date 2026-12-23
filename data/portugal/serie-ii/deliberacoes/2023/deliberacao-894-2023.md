@@ -111,7 +111,7 @@ I - Dados pessoais
 
 Nome: Isabel de Jesus Costa dos Reis
 
-Data de nascimento: 18.08.1969
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

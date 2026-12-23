@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9645-1940-195403
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9645-1940-195403
+  content_url: https://files.diariodarepublica.pt/1s/1940/09/21000/10361036.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:17:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f5c728e5a3f3ef7bf005858b6077306664f958f30614c7037ca1e7ebd1c7c1a5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:17:51Z'
+  checked_at: '2026-12-23T14:49:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9645
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/09/21000/10361036.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/09/21000/10361036.pdf)
+
+Considerando que o decreto com fórça delein." 21:154, de 22 de Abril de 1932, impunha determinadas restrições ao comércio cambial e à livre circulação de capitais porque se tornava necessário impedir ou reprimir o agravamento cambial na colónia de Moçambique;
+
+Considerando que a percentagem do valor fiscal de exportação fixada pelo artigo 14.º daquele decreto baixou a 50 por cento em virtude da portaria n.º 3, de 11 de Agosto de 1939, mas que presentemente se impõe o restabelecimento da percentagem referida no mesmo artigo:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 9.º da Carta Orgânica do Império Colonial Português e do artigo único do decreto-lei n.º 29:456, de 18 de Fevereiro de 1939, que a percentagem do valor fiscal de exportação a que se reforo o artigo 14.º dô decreto com fórça de lei n.º 21:154, de 22 de Abril de 1932, seja novamente elevada a 75 por cento, nos precisos termos do dito artigo 14.º, desde 1 de Outubro do corrente ano.
+
+Para ser publicada no «Boletim Oficial» da colónia de Moçambique.
+
+Ministério das Colónias, 9 de Setembro de 1940. — O Ministro das Colónias, Francisco José Vieira Machado. ECC IPRT TS DI DA TE

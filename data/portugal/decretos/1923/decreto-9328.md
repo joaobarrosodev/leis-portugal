@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9328-1923-374999
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9328-1923-374999
+  content_url: https://files.diariodarepublica.pt/1s/1923/12/27600/15051505.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:41:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd645e690e500fd1ee2e0f73c1d7d6a29163223168a000dd6d99cf41aa330807
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:41:19Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9328
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/27600/15051505.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/27600/15051505.pdf)
+
+Tendo em atenção o que foi exposto ao Govêrno s6bro a inferioridade de vencimentos dos aspirantes das diversas classes da armada com o curso findo em relação aos sargentos e praças de graduação inferior ;
+
+Considerando que o decreto n.º 9:240, de 14 de Novembro último, que fixa as percentagens a aplicar 208 oficiais do exército e da armada para efeitos da lei n.º 1:452, de 20 de Julho do corrente ano, não se refere a aspirantes da armada, mas sendo de justiça que não sejam esquecidos :
+
+Hei por bem, usando das autorizações conferidas ao Govêrno pelos artigos 43.º da lei n.º 1:355, 9.º da lei n.º 1:356, e pelo § 4.º do artigo 6.º da lei n.º 1:452, e sob proposta do Ministro da Marinha, decretar o seguinte: ,
+
+Artigo 1.º Desde 1 de Julho do corrente ano, as melhorias de vencimentos dos aspirantes das diversas claspercentagens constantes da tabela seguinte:
+
+Aspirantes de marinha com o curso findo 104,15 Aspirantes de 1.º classe engenheiros maquinistas e da administração naval, desembarcados. . ....c..c.. 69 Aspirantes de 1.º classe engenheiros maquinistas e da administração naval, embarcados ......ccc.c.c.. 64,95 Art. 2.º Fica revogada à legislação em contrário.
+
+O Presidente do Ministério e Ministro interino das Finanças e o Ministro da Márinha assim o tenham entendido e façam executar. Paços do Govêrno da República, 27 de Dezembro de 1923. —MaAnvEL TEIXEIRA GO-MEs— Álvaro Xavier de Castro -— Fernando Augusto Pereira da Silva. RsNa

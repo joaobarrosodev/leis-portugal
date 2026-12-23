@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5267
 title: Autorização da CNPD n.º 746/2006
 short_title: null
-summary: MANUEL DOS SANTOS ROSADO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL DOS SANTOS ROSADO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 2252/05
-AUTORIZAÇÃO N° 746/2006 1. Manuel dos Santos Rosado veio notificar o tratamento de videovigilância a realizar no seu estabelecimento.
+AUTORIZAÇÃO N° 746/2006 1. [nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento.
 O requerente informa que não existe Comissão de Trabalhadores.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n°. 1 al. c) da Lei 67/98, de 26 de
@@ -98,7 +98,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores (cf. artigo 20.° do Código do Trabalho)().
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Manuel dos Santos Rosado 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, um aviso que informe as pessoas sobre a recolha de som e imagem.

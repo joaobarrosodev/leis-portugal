@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25158-1935-379341
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25158-1935-379341
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/06500/04030403.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dc084181929def0ed6ac12be8605bbb64d5007f20c0b73cf815a7ac079eeb879
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:42Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25158
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06500/04030403.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06500/04030403.pdf)
+
+Demonstrando a experiência de alguns anos que 0 regime seguido na colónia de Macau da concessão, por arrematação, do exclusivo do jôgo do fantan não tem defendido, em certos casos, eficazmente, os interêsses do Estado;
+
+Convindo, por isso, alterar temporariamente 8sse regime, de forma a habilitar o Govêrno a conhecer, o mais aproximadamente possível, qual o rendimento dêsse exclusivo, a fim de servir de base a uma futura praça, se assim se julgar conveniente;
+
+Atendendo ao que foi exposto pelo govêrno da colónia de Macau;
+
+Considerando a urgência de providenciar sôbre o assunto;
+
+Visto o disposto no artigo 28.º do Acto Colonial; Usando da faculdade conferida pelo n.º 4.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, e nos termos do § 2.º do mesmo artigo, o Ministro das Colónias decrota e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o govêrno da colónia de Macau a estabelecer, pelo prazo de um ano, o regime do licenças para casas exploradoras exclusivamente do jôgo de fantan.
+
+Art. 2.º O govêrno da colónia publicará os diplomas que forem necessários à boa execução do determinado no artigo 1.º
+
+Art. 3.º O Ministro das Colônias poderá reduzir ou ampliar o prazo fixado no artigo 1.º, conforme as conveniências nacionais o indicarem.
+
+Pablique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Macau.
+
+Paços do Govêrno da República, 21 de Março de 1935. — Axróxio Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Armindo Rodrigues Mon-

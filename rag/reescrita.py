@@ -39,7 +39,7 @@ def reescrever(pergunta: str) -> str:
     if not llm_disponivel():
         return pergunta
     try:
-        escrita = provedores.escrever(instrucoes(), pergunta, max_tokens=400, esforco="low")
+        escrita = provedores.escrever(instrucoes(), pergunta, max_tokens=2000, esforco="low")
     except provedores.ErroIA:
         return pergunta
     texto = " ".join(escrita.texto.split())

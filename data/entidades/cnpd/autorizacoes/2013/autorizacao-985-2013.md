@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51231
 title: Autorização da CNPD n.º 985/2013
 short_title: null
-summary: Cristina Maria Rubianes Vieira — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cristina Maria Rubianes Vieira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.9: 13122/2012 1 K
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 985 12013 1. Do Pedido
-Cristina Maria Rubianes Vieira, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação do "Desenvolvimento de um grupo de bebés pré-termo no período de 3 a 18 meses de idade e seus determinantes".
 O estudo tem por objetivo a adaptação e validação do Inventário Batelle
 Developmental - 2.° Ed. - Versão espanhol para uma amostra de bebés portugueses nascidos a termo e sem risco biológico ou perturbações do desenvolvimento diagnosticadas, assim como a realização de um estudo exploratório longitudinal para aplicação do inventário e recolha objetiva e detalhada sobre o desenvolvimento das crianças participantes.
@@ -118,7 +118,7 @@ Proc. N.9: 13122/2012 | 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Cristina Maria Rubianes Vieira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação do "Desenvolvimento de um grupo de bebés pré-termo no período de 3 a 18 meses de idade e seus determinantes".
 Categoria de Dados pessoais tratados:
 - do bebé: código de participante, dados sociodemográficos (data de nascimento e sexo), dados antropométricos (peso e altura), n.° de semanas de gestação, tipo de parto, indice de Apgar, ordem de nascimento (na gravidez gemelar), complicações na gravidez e no parto, principal prestador de cuidados, onde é que passa a maior parte do tempo, n.º de horas de sono, tipo de alimentação, gravação em vídeo da aplicação do inventário Batelle Developmental em quatro momentos de avaliação (aos três, seis, doze e dezoito meses) e cálculo do indice de risco clínico para bebés;

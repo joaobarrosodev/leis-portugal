@@ -115,7 +115,7 @@ Nota curricular
 
 Dados Pessoais:
 
-Jonas David Marinho Batista, nascido a 15 de novembro de 1981, natural de Mogadouro, Bragança.
+Jonas David Marinho Batista, nascido a [data], natural de Mogadouro, Bragança.
 
 Habilitações Académicas:
 

@@ -114,7 +114,7 @@ A presente deliberação produz efeitos a 01/04/2024.
 
 ## ANEXO — Sinopses curriculares
 
-Kerstin Hoffmeister, nascida em Braga em 19 de setembro de 1969, reside no Porto.
+Kerstin Hoffmeister, nascida em Braga em [data], reside no Porto.
 
 Licenciatura em Psicologia/ramificação Psicologia da Saúde pela Faculdade de Psicologia e Ciências da Educação da Universidade do Porto (1993).
 
@@ -134,7 +134,7 @@ Responsável da Equipa Técnica Especializada de Tratamento de Sta. Maria da Fei
 
 Coordenação Regional da Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências da ARS Norte, I. P. (2018 a 2024).
 
-Joaquim Manuel da Costa da Fonseca, nasceu em Lisboa a 25 de abril de 1967.
+Joaquim Manuel da Costa da Fonseca, nasceu em Lisboa a [data].
 
 Licenciado em Psicologia, concluiu em 2023 o Curso de Especialização em Administração Hospitalar na Escola Nacional de Saúde Pública, em 2013 o Programa Avançado de Gestão em Saúde da CATÓLICA - LISBON School of business & Economics - Universidade Católica Portuguesa, em 2005 concluiu o Seminário de Alta de Direção do INA e em 2006 a componente curricular do Mestrado em Comportamentos Desviantes e Ciências Criminais da Faculdade de Medicina da Universidade de Lisboa. Em 2002 foi Bolseiro do Grupo Pompidou do Conselho da Europa, no Swedish Council for Information on Alcohol and Other Drugs (CAN). Em 1999 frequentou o V Curso do Programa de Formação Permanente de Prevenção das Toxicodependências do Serviço de Prevenção e Tratamento da Toxicodependência (SPTT).
 
@@ -150,7 +150,7 @@ Entre 2006 e maio de 2012 assumiu as funções de Responsável do Núcleo de Apo
 
 Em janeiro de 2013 foi designado para as funções de chefe da Equipa Multidisciplinar da Coordenação Regional da Intervenção nos Comportamentos Aditivos e nas Dependências (CRICAD) da ARSLVT, I. P., função que desempenhou até ser nomeado para o cargo de Coordenador Regional da DICAD - Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências (DICAD), cargo que desempenhou até 31 de março de 2024.
 
-João Manuel Garcia Góis, nascido a 13 de outubro de 1961.
+João Manuel Garcia Góis, nascido a [data].
 
 Habilitações académicas - licenciatura em Direito, Universidade Moderna;
 

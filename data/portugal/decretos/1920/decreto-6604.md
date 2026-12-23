@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6604-1920-631041
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6604-1920-631041
+  content_url: https://files.diariodarepublica.pt/1s/1920/05/09500/06550655.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:28:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b40d49a8555218781bb7d3bf5757334e8bf08517fb6506530283f12cdf517ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:28:54Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6604
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/09500/06550655.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/09500/06550655.pdf)
+
+Tendo o decreto com fôrça de lei n.º 5:572, de 10 de Maio de 1919, equiparado os vencimentos de director geral da Direcção Geral Militar, respectivos chefes de repartição, dactilógrafos e contínuo aos dos funcionários civis de igual categoria das outras Direcções Gerais do Ministério das Colónias, e não tendo mencionado os of- . ciais do exército metropolitano ou dos quadros coloniais que desempenham os cargos de chefe de secção e arquivista;
+
+. Considerando que os serviços desempenhados pelos citados oficiais não devem ser considerados de menor importância que o prestado pelos funcionários civis de categoria equivalente nas restantes Direcções Gerais;
+
+Convindo portanto esclarecer o referido decreto com fôrça de lei, fazendo desaparecer qualquer dúvida que se suscite sôbre o espírito igualitário que o citado diploma tem em vista:
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar:
+
+Artigo 1.º Os oficiais do exército metropolitano ou dos quadros coloniais desempenhando funções de chefe de secção das Repartições da Direcção Geral Militar do Ministério das Colônias podem, em analogia com o disposto no artigo 140.º e seu & único do decreto n.º 5:572, de 10 de Maio de 1919, conjugado com o artigo 221.º 6 tabela E anexa ao mesmo decreto, optar pelos vencimentos civis estabelecidos na referida tabela e alterados pelo mapa anexo ao decreto n.º 6:364, de 20 de Janeiro último. .
+
+Art. 2.º O oficial que desempenhar o cargo de arquivista pode optar pelos vencimentos de arquivista da Direcção Geral do Fomento determinados no referido mapa, com todas as suas regalias.
+
+Art. 3.º A diferença de vencimentos será abonada aos referidos oficiais reforçando-se a respectiva verba por anulação, de harmonia com o artigo 4.º da lei de 29 de Abril de 1913.
+
+O Ministro das Colônias assim o tenha entendido e faça executar. Paços do Govêrno da República, 7 de Maio de 1920. — AxtÓnIO José DE ALMEIDA — Fernando Pais Teles de Utra Machado.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42926
 title: Autorização da CNPD n.º 2664/2012
 short_title: null
-summary: ZHIQIAN ZHANG — Videovigilância - Avª D. Nuno Álvares Pereira - Tomar
+summary: '[nome] — Videovigilância - Avª D. Nuno Álvares Pereira - Tomar'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ZHIQIAN ZHANG'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 6355/10
 AUTORIZAÇÃO N° 266 4/2012
-Zhiqian Zhang veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Av. D. Nuno Álvares Pereira, n.º 19 - Esq. em Tomar.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]. em Tomar.
 Pretende-se colocar 8 câmaras que abrangem as seguintes áreas: balcão de atendimento, entrada e corredores de exposição de produtos.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n°. 1 al. c) da Lei 67/98, de 26 de
@@ -101,7 +101,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho ().
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.° 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Zhigian Zhang 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in huip://www.cnpd.pt/bin/ legis/juris/decisões/sindicaro.pdf

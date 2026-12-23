@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26756-1936-360757
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26756-1936-360757
+  content_url: https://files.diariodarepublica.pt/1s/1936/07/15800/07690769.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:20:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2e61301616fae827994339bd4357707ed116a32ec3e636973f3d642c0cdcc7c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:20:45Z'
+  checked_at: '2026-12-23T14:48:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26756
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/15800/07690769.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/15800/07690769.pdf)
+
+Sendo necessário reforçar algumas das dotações da Direcção das Obras Públicas da Horta para o actual ano económico ;
+
+Com fundamento no disposto no artigo 2.º do decreto-“lei n.º 24:914, de 10 de Janeiro de 1935, precedendo proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decrota e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministório das Finanças, a favor do das Obras Públicas e Comunicações, um crédito especial do 9.500$.
+
+Desta importância 9.000$ reforçarão as dotações do capítulo 2.º do orçamento do segundo dos roferidos Ministórios pela forma abaixo indicada:
+
+Direcção das Gbras Públicas da Horta
+
+Artigo 26.º — Outras despesas com o pessoal:
+
+2) Ajudas de eusto. . . ..cccllcls 2.000$00 Artigo 28.º — Material de consumo corrente:
+
+1) Impressos . clic 2.000$00 Artigo 30,º — Despesas de comunicações :
+
+2) Transportes ..... PPP PPA 5.000$00
+
+9.000$00 Os 5008 restantes serão inscritos no mesmo capítulo, onde constituirão a classe «Diversos encargos» e o artigo 30.-A «Encargos das instalações — Rendas de casas».
+
+Art. 2.º Nos referidos orçamento é capítulo é reduzida da quantia de 9.500$ a dotação do n.º 3) do artigo 16.º
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto-lei n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do CGovêrno da República, 8 de Julho de 1936. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.
+
+ECC DD KODAK

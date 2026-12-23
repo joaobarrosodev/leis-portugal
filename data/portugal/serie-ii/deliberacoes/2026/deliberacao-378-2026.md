@@ -145,7 +145,7 @@ Síntese Curricular
 
 Dados pessoais
 
-Nome: José Tomás Veiga Soares de Albergaria Data de nascimento: 23 de abril de 1975 Nacionalidade: portuguesa
+Nome: José Tomás Veiga Soares de Albergaria Data de nascimento: [data] Nacionalidade: portuguesa
 
 Habilitações académicas
 

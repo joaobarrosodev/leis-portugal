@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17066-1959-587244
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17066-1959-587244
+  content_url: https://files.diariodarepublica.pt/1s/1959/03/05700/02590259.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:59:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1171fe7d317128fbb002ee91837454845c8cbdcda8572234e16e285e688fb985
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:59:15Z'
+  checked_at: '2026-12-23T14:49:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17066
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/05700/02590259.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/05700/02590259.pdf)
+
+Nos termos dos artigos 1.º e 3.º do Decreto-Lei n.º 38 405, de 25 de Agosto de 1951, e dada a evolução da conjuntura económica internacional:
+
+Manda o Governo da República Portuguesa, pelo Ministro das Finanças e Secretário de Estado do Comércio, o seguinte:
+
+1.º É revogada a alínea b) da Portaria n.º 13,666, publicada no Diário do Governo n.º 182, 1.º série, de 6 de Setembro de 1951.
+
+2.º É revogada a Portaria n.º 14 920, publicada no Diário do Governo n.º 123, 1.º série, de 7 de Junho de 1954, e restabelecida a taxa de 6 por cento ad valorem a que se refere a alínea c) da Portaria n.º 13 666, mas apenas para as pranchas da 1.º classe de qualidade até à 5.º classe de qualidade, inclusive, ficando isentas as qualidades inferiores.
+
+3.º A presente portaria entra imediatamente em vigor. Ministérios das Finanças e da Economia, 13 de Março de 1959. — O Ministro das Finanças, António Manuel Pinto Barbosa. — O Secretário de Estado do Comércio, José Gonçalo da Cunha Sottomagor Correia de Oliveira.

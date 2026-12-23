@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:72319
 title: Autorização da CNPD n.º 11920/2014
 short_title: null
-summary: Maria José Lisboa Brites de Azeredo — Estudo intitulado "A notícia como elemento educaivo junto de jovens. O que
-  podem propor as comunidades juvenis, a escola e a família e os media noticiosos no âmbito da literacia cívico-mediática?".
+summary: '[nome] — Estudo intitulado "A notícia como elemento educaivo junto de jovens. O que podem propor as comunidades
+  juvenis, a escola e a família e os media noticiosos no âmbito da literacia cívico-mediática?".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria José Lisboa Brites de Azeredo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 11920 12014
 I. Pedido
-Maria José Lisboa Brites de Azeredo notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "A Notícia como Elemento Educativo Junto de Jovens. O que podem propor as comunidades juvenis, a escola e a família e os media noticiosos no âmbito da literacia cívico-mediática?"
 Trata-se de estudo inserido em investigação pós-doutoramento financiada pela
 Fundação para a Ciência e a Tecnologia, no Centro de Estudos de comunicação e
@@ -122,7 +122,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legitimas (cfr. alínea b) do mesmo artigo).
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria José Lisboa Brites de Azeredo;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "A Notícia como Elemento Educativo Junto de Jovens. O que podem propor as comunidades juvenis, a escola e a família e os media noticiosos no âmbito da literacia cívico-mediática?";
 Categoria de Dados pessoais tratados: código de participante; voz; idade; profissão;
 escolaridade; imagem.
@@ -140,7 +140,7 @@ Proses N.t: 8272/2014 a
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Prazo de conservação dos dados: A chave da codificação deve ser destruída um mês após o fim do estudo.
-Lisboa, 16 de dezembro de 2014
+[nome], 16 de dezembro de 2014
 FlIe
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

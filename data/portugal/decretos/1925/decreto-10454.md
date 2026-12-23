@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10454-1925-436409
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10454-1925-436409
+  content_url: https://files.diariodarepublica.pt/1s/1925/01/01000/00490049.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:37:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 565a1b05a3b33fc2b1a8cb52b02b229d7e0dd3ec9a091ad1877c41f55339bc07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:37:28Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10454
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01000/00490049.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01000/00490049.pdf)
+
+Sob proposta do Ministro das Finanças, com fandameúto no artigo 19.º do decreto n.º 10:228, de 27 de Outubro de 1924:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, deeretar o seguinte:
+
+E aberto-no Ministério das Finanças, 6 a sen favor, um crédito especial da quantia de 92.868$66, devendo esta importância ser inscrita na proposta orçamental déste Ministério para o corrente ano económico de 1924--1925, com à seguinte discriminação :
+
+Capitulo 11.º0— Artigo 45.º-A— Tribunal Superior e Tribunais da 2.º instância do Contencioso das Contribuições e Impostos : '
+
+Vencimentos e diuturnidades dos respectivos juízes .
+
+de direito. . cc ccicc rs 12.868$66
+
+Capítulo 11.º — Artigo 48.º-A — Tribunal Superior e Tribunais da 2º instáâscia do Contencioso das Contribuições e Impostos :
+
+Para despesas de instalação, expediente e impressos 80.000$00
+
+Total cc... 92.868$66 eretas Êste crédito foi registado na Direcção Geral da Con. tabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, é examinado o visado pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério, o Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 14 de Janeiro de 1925. — ManuzL Teixeira Go-MES — José Domingues dog Santos — Pedro Augusto Pereira de Castro — Manuel Gregório Pestana Júnior — Helder Armando dos Santos Ribeiro — João de Barros — Plinio Octávio de Sant'Ana e Silva — Carlos Eugénio de Vasconcelos — António Joaguim de Sousa Júnior — João de Deus Ramos — Ezequiel de Campos.

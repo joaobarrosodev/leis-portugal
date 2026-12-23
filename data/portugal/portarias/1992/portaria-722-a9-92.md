@@ -142,9 +142,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade da Cavaleira» e «Courela da Ribeirinha», sitos na freguesia de Santo Estêvão, município de Estremoz, com uma área de 463,9575 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Manuel João Pirra Xarepe, como entidade equiparada a pessoa colectiva com o n.º 804327513 e sede na Rua de Manuel Ferreira de Andrade, 7, 3.º, Lisboa, a zona de caça turística da Herdade da Cavaleira e outra (processo n.º 1154 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], como entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade da Cavaleira e outra (processo n.º 1154 da Direcção-Geral das Florestas).
 
-3.º Manuel João Pirra Xarepe, como entidade gestora da zona de caça turística concebida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concebida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

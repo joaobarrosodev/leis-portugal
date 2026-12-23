@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5309-1919-205011
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5309-1919-205011
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06200/04650465.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 265c8373d729ad0a4cf97df0677c7a0f93c2596283fd653f75e3ef4d5dc202d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:18Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5309
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06200/04650465.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06200/04650465.pdf)
+
+Pela extrema deficiência dos vencimentos que percebem tanto o prefeito dos expostos, do sexo masculino, como as enfermeiras é suas praticantes da Misericórdia de Lisboa, não só so torna dificil conservar nestes melindrosos serviços o pessoal respectivo, como tambêm preencher as vagas resultantes da saída dos que, não podendo manter-se com a reduzida paga que lhes é dada, se despedem do serviço daquele estabelecimento.
+
+Assim, pois, e sendo indispensável prover de remédio: a uma tam crítica situação, o Govêrno da República Portuguesa há por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É elevado a 205 mensais o vencimento do prefeito dos expostos do sexo masculino da Misericórdia de Lisboa, sem prejuízo da residência e comedorias, que já competem ao serventuário daquele lugar.
+
+Art. 2.º São equiparados os vencimentos das enfermeiras e respectivas praticantes 'da mesma Misericórdia aos das empregadas de igual categoria dos hospitais ci-“vis de Lisboa.
+
+Art. 3.º Fica revogada aMegistação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e à execução do presente decreto com força de lei pertencer, o cumpram c façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam pnblicar. Paços do Govêrno da República, 13 de Março de 1919. — João po Canto E CasTRO SILVA ANTUNES — José Relvas — Francisco Manuel Couceiro da Costa — António de Paiva Gomes — Antônio Maria de Freitas Soares — Tito Augusto de Morais— José Carlos da Maia — Júlio do Patrocinio Martins — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes.

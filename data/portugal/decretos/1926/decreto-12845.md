@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12845-1926-142900
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12845-1926-142900
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/28300/22172217.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 87e119a6a8442fc33b4e9aaf6928aef865c2ed914fd8651e53e4b4d5cd44f40a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:40Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12845
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28300/22172217.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28300/22172217.pdf)
+
+Considerando que se torna necessário proceder urgentemente à renovação da instalação eléctrica do Ministério das Colônias, e sendo insuficiente para ocorrer a tal en-. cargo o saldo da verba descrita no capítulo 4.º, artigo 53.º, do orçamento do referido Ministério, para o corrente ano económico, sob a rubrica de «Despesas eventuais»:
+
+O Govêrno da República portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º E aherto no Ministério das Finanças, a favor do das Colônias, um erédito especial da quantia 'de 22.300$ destinado a rofórçar a verba déserita no capítulo 4.º, artigo 53.º, da despesa ordinária do orçamento do segundo dos referidos Ministérios em vigor no corrente ano econômico de 1926-1927, sob a rubrica de " «Despesas eventuais». - .
+
+Art. 2.º Fica revogada a lcgislação em contrário.
+
+“Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém. .
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, em 16 de Dezembro de 1926. — António Ós-CAR DE FRAGOSO CARMONA — José Pibéiro Castanho — Munuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto -Valdês de Passos e Sousa — Jaime Afreixo— António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João -Belo — José Alfredo Mendes de Magulhães — Felisberto Alves Pe- drosa.
+
+ED ATESTADO

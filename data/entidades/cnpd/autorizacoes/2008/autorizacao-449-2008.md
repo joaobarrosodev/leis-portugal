@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1564
 title: Autorização da CNPD n.º 449/2008
 short_title: null
-summary: Fernando Manuel Monteiro Figueira — Videovigilância - Escritórios
+summary: '[nome] — Videovigilância - Escritórios'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fernando Manuel Monteiro Figueira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 531/2007
 AUTORIZAÇÃO N.° 449 /2008
 I - Pedido 1.
-Fernando Manuel Monteiro Figueira, consultor em engenharia, vem notificar o tratamento de videovigilância a realizar nas suas instalações, sitas na Rua das Olarias, 51 B, ATL 5, em Lisboa.
+[nome], consultor em engenharia, vem notificar o tratamento de videovigilância a realizar nas suas instalações, sitas na [morada]
 2. O responsável pelo tratamento pretende colocar 4 câmaras fixas que captam e gravam imagens, nas varandas, no hall da entrada e no interior da sala.
 3. Solicitado ao responsável pelo tratamento se as câmaras a instalar nas varandas abrangem a via pública, o mesmo limitou-se a declarar que as câmaras instaladas nas varandas estão localizadas nas traseiras do prédio, onde em princípio ninguém pode circular, excepto se tiver intenção de aceder indevidamente pelo exterior a esse espaço, através das janelas grandes que dão acesso à sala. Referiu, ainda, que a câmara n.º 3, colocada na sala visiona pelo lado interior o acesso através das janelas, caso as câmaras exteriores sejam danificadas/vandalizadas por um intruso antes de penetrar na sala.
 II - Análise 4.
@@ -125,7 +125,7 @@ DE PROTECÇAO DE DADOS pois só o responsável aí trabalha e além do mais o si
 CNPD que, face à finalidade declarada, o projecto de Autorização deve ser alterado, permitindo a pretendida recolha de imagens, uma vez que, por um lado, as câmaras recolhem apenas imagens do interior das varandas, não captando, conforme agora alega, a via pública ou zonas limitrotes, e por outro lado, apenas trabalha no local o responsável pelo tratamento, não existindo trabalhadores a laborar naquele local.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 8.° n.º 2 e 28.°, n.º 1, alínea a), da Lei n.º 67/98) -devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Fernando Manuel Monteiro Figueira.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal.
 Uma vez detectada a prática de infracção penal, a entidade responsavel pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:108266882:por
 title: Resolução n.º 100/2017
 short_title: null
-summary: Cede ao Município de Santa Cruz das Flores os bens que integram a herança de António Morais de Sousa, declarada vaga
-  para o Estado.
+summary: Cede ao Município de Santa Cruz das Flores os bens que integram a herança de [nome], declarada vaga para o Estado.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

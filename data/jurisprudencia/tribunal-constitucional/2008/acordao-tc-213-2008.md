@@ -191,7 +191,7 @@ O Ministério Público concluiu do seguinte modo as suas contra-alegações:
 
 “Não é inconstitucional a interpretação normativa dos artigos 125.º, 126.º, n.º 3 e 374.º, nº 2, todos do Código de Processo Penal, no sentido de poderem ser valorados como prova documentos referentes a dados pessoais, solicitados pela autoridade judiciária, ao abrigo do disposto nos artigos 135.º e 182.º, nº 1, do mesmo diploma legal.
 
-A assistente Elisabete Peralta não apresentou contra-alegações.
+A assistente [nome] não apresentou contra-alegações.
 
 *
 

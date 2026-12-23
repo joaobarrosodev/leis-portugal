@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:57345
 title: Autorização da CNPD n.º 6801/2013
 short_title: null
-summary: Esmeralda Ferreira Martins Pina — Finalidade Estudos clinicos observacionais (não intervent) Formulário de Notificação
-  Geral Processo Notificação Geral - criado electrónicamente pelos formulários…
+summary: '[nome] — Finalidade Estudos clinicos observacionais (não intervent) Formulário de Notificação Geral Processo Notificação
+  Geral - criado electrónicamente pelos formulários…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Esmeralda Ferreira Martins Pina'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.° 6YOl
 /2013
 I. Do Pedido
-Esmeralda Ferreira Martins Pina, no âmbito do Mestrado em Segurança do Doente, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da segurança do doente e boas práticas do consentimento esclarecido na realização dos exames de tomografia computorizada.
+[nome], no âmbito do Mestrado em Segurança do Doente, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da segurança do doente e boas práticas do consentimento esclarecido na realização dos exames de tomografia computorizada.
 Serão incluídos no estudo aproximadamente sessenta doentes adultos, que se desloquem ao Centro Hospitalar de Lisboa Central, EPE para realizar uma TAC com aplicação de contraste e que não possuam nenhuma patologia que os impeça de compreender a informação prestada. O estudo prevê ainda a colaboração de setenta e cinco médicos e sessenta e três técnicos de radiologia.
 A participação no estudo consiste na resposta a questionários, na realização de uma entrevista e na observação do procedimento de TAC para analisar a comunicação entre os profissionais de saúde e os utentes.
 O profissional de saúde assistente e a investigadora no estudo, solicitarão o consentimento informado, cuja declaração será conservada em local de acesso reservado pela investigadora.
@@ -108,7 +108,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Esmeralda Ferreira Martins Pina
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação da segurança do doente e boas práticas do consentimento esclarecido na realização dos exames de tomografia computorizada.
 Categoria de Dados pessoais tratados:
 Rua de São Bento, 148-3° • 1200-821 LISBOA

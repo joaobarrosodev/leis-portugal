@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:81147
 title: Autorização da CNPD n.º 8200/2015
 short_title: null
-summary: Maria Teresa Machado Vilaça — Estudo intitulado "Concepções de professores e professoras sobre a utilização de dispositivos
-  pedagógicos de Educação em Sexualidade produzidos com a telenovela Gabriela de 2012".
+summary: '[nome] — Estudo intitulado "Concepções de professores e professoras sobre a utilização de dispositivos pedagógicos
+  de Educação em Sexualidade produzidos com a telenovela Gabriela de 2012".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Teresa Machado Vilaça'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 8200 12015
 I. Pedido
-Maria Teresa Machado Vilaça notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de estudo intitulado
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de estudo intitulado
 Concepções de professores e professoras sobre a utilização de dispositivos pedagógicos de Educação em Sexualidade produzidos com a telenovela Gabriela de 2012".
 A participação no estudo consistirá na realização de uma entrevista semi-estruturada, com duração de aproximadamente 60 minutos, a 20 professores do ensino secundário e dos 2.° e 3.° ciclos do ensino básico do Distrito de Braga que participem na Oficina de Formação sobre Educação em Sexualidade, que decorrerá no Instituto de
 Educação da Universidade do Minho.
@@ -119,7 +119,7 @@ As gravações deverão ser guardadas de modo a que seja garantida a segurança 
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.
 ° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Teresa Machado Vilaça;
+Responsável pelo tratamento: [nome];
 Finalidade: gravação sonora de entrevistas;
 Categoria de Dados pessoais tratados: voz;
 Entidades a quem podem ser comunicados: Não há.

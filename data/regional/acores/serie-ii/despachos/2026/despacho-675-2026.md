@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1079638873:por
 title: Despacho n.º 675/2026
 short_title: null
-summary: Nomeação. (Renato de Melo Pires)
+summary: Nomeação. ([nome])
 jurisdiction: regional
 territory: acores
 document_type: despacho
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -91,11 +92,11 @@ Verificando-se a vacatura do lugar de Inspetor Regional das Atividades Culturais
 
 Importa, pois, que a escolha recaia em personalidade que, pelo seu perfil curricular, demonstre possuir a competência técnica, aptidão, experiência profissional e formação adequadas à plena prossecução das competências e ao exercício das funções que correspondem àquele cargo.
 
-A formação, as reconhecidas capacidades técnicas e de chefia, bem como a respetiva experiência e relevante atividade profissional desenvolvida pelo Licenciado Renato de Melo Pires permitem-nos concluir pelo seu adequado perfil e pela posse dos requisitos estabelecidos na lei para o exercício do cargo de Inspetor Regional das Atividades Culturais.
+A formação, as reconhecidas capacidades técnicas e de chefia, bem como a respetiva experiência e relevante atividade profissional desenvolvida pelo Licenciado [nome] permitem-nos concluir pelo seu adequado perfil e pela posse dos requisitos estabelecidos na lei para o exercício do cargo de Inspetor Regional das Atividades Culturais.
 
 Assim, ao abrigo disposto no n.º 1 do artigo 18.º da Lei n.º 2/2004, de 15 de janeiro, que aprova o Estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, na sua redação atual, bem como nos termos do estatuído no n.º 1 do artigo 1.º, no n.º 1 do artigo 2.º e no n.º 1 do artigo 3.º do Decreto Legislativo Regional n.º 2/2005/A, de 29 de maio, que aprova o Estatuto do pessoal dirigente dos serviços e organismos da administração regional, na sua redação atual, determino o seguinte:
 
-1 - Nomear, em regime de comissão de serviço e pelo período de duração do mandato da Secretária Regional da Educação, Cultura e Educação, o Licenciado Renato de Melo Pires, para exercer o cargo de Inspetor Regional das Atividades Culturais, cargo de direção superior de 2.º grau, previsto no n.º 13 do artigo 18.º do Decreto Regulamentar Regional n.º 3/2024/A, de 11 de abril, que aprova a orgânica do XIV Governo Regional.
+1 - Nomear, em regime de comissão de serviço e pelo período de duração do mandato da Secretária Regional da Educação, Cultura e Educação, o Licenciado [nome], para exercer o cargo de Inspetor Regional das Atividades Culturais, cargo de direção superior de 2.º grau, previsto no n.º 13 do artigo 18.º do Decreto Regulamentar Regional n.º 3/2024/A, de 11 de abril, que aprova a orgânica do XIV Governo Regional.
 
 2 - O nomeado mantém o seu lugar de origem e os direitos a ele inerentes, auferindo a remuneração mensal fixada na lei para os cargos de direção superior de 2.º grau, acrescida dos abonos e despesas de representação correspondentes ao cargo.
 

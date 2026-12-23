@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15601-1928-589925
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15601-1928-589925
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/14000/13891389.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:35:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cace7a23c579ed8954b18888bc08cf8aae907542e437ecdf5c8603e79c72ec75
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:35:00Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15601
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14000/13891389.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14000/13891389.pdf)
+
+Considerando que uma biblioteca erudita como a Biblioteca, Nacional de Lisboa não pode deixar de ser considerada um estabelecimento de ensino público; .
+
+Considerando que a Biblioteca Nacional é a mais importante e a mais frequentada de: todas as bibliotecas portuguesas ;
+
+Atendendo a que a suspensão do serviço de leitura nocturna causa graves prejuízos aos estudiosos que não podem durante o dia frequentar a Biblioteca;
+
+Usando da faculdade que me contere o n.º 2.º do ar-: tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro da Instrnção Pública e tondo ouvido o Conselho de Ministros, nos termos do § 1.º do artigo 14.º do decreto com força de lei n.º 15:179, de 15 do Março de 1928:
+
+Ifei por bem decretar o seguinte:
+
+Artigo 1.º É antorizado o serviço de leitura nocturna na Biblioteca Nacional de Lisboa.
+
+Art. 2.º O director da referida Bibhoteca determinará quais os funcionários que devem executar Esse trabalho durante as horas que forem absolutamento indispensáveis, e quo não poderão ir além de quatro em cada dia útil.
+
+Art. 3.º As remunerações para o pessoal incumbido do serviço de leitura nocturna serão as seguintes por cada sessão de quatro horas, durante o ano económico - de 1927-1928, nos termos do & 5.º do artigo 6.º do decreto n.º 13:872, de 1 de Julho de 1927:
+
+1 Ohefe. ...cccc. cc... à 25800 bFiéis. ..c.cccccc cc... a 5800 1 Porteiro. . cc cc cc cc... à 15800 3 Serventes +. ....ccccc. cc. .- a 11800 Art. 4.º A estas remunerações será- aplicado o disposto no 8 7.º do artigo 1.º do decreto n.º 15:466, do 14 de Maio de 1928.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça de lei pertencer o cumpram é façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros das Finanças e da Instrução Pública assim o tenham entendido e façam executar. Paços do Govêrno da República, 16 de Junho de 1928. —- ANTÓNIO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Duarte Pacheco.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:90536
 title: Autorização da CNPD n.º 4485/2016
 short_title: null
-summary: Neuza Mafalda Domingues Mendes — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Neuza Mafalda Domingues Mendes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 4485 12016
 I. Pedido
-Neuza Mafalda Domingues Mendes notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Hemoglobina A1c, frutosamina e albumina glicada na diabetes gestacional: marcadores de controlo metabólico e desfechos materno-fetaisi
 Trata-se de um estudo observacional prospetivo cujo objetivo consiste em;
 a) Avaliar a associação entre a HgA1c, a Frutosamina e a Albumina glicada como indicadores do controle metabólico na DG e desfechos perinatais adversos;
@@ -125,7 +125,7 @@ O acesso aos dados identificados dos participantes deve ser feito no estrito cum
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a), e 30.º da LPDP, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Neuza Mafalda Domingues Mendes;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Hemoglobina A1c, frutosamina e albumina glicada na diabetes gestacional: marcadores de controlo metabólico e desfechos materno-fetais";
 Categoria de Dados pessoais tratados: n.º do participante no estudo, idade da mulher;
 - etnia leucodérmica melanodérmica outras - paridade; - antecedentes de diabetes gestacional em gravidez anterior (se multípara); - história de doenças prévias médicas e/ou cirúrgicas; - história familiar de diabetes; - altura (em cm); - peso antes de engravidar (em Kg); - índice de massa corporal antes de

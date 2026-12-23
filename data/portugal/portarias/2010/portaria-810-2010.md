@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:343602:por
 title: Portaria n.º 810/2010
 short_title: null
-summary: Concessiona a zona de caça turística da Herdade de Santo Cristo, por um período de 12 anos, a Manuel Maria Salgado
-  Goes, constituída pelo prédio rústico denominado Herdade de Santo Cristo, sito na freguesia de Cabeço de Vide, município
-  de Fronteira (processo n.º 5570-AFN)
+summary: Concessiona a zona de caça turística da Herdade de Santo Cristo, por um período de 12 anos, a [nome], constituída
+  pelo prédio rústico denominado Herdade de Santo Cristo, sito na freguesia de Cabeço de Vide, município de Fronteira (processo
+  n.º 5570-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -115,7 +115,7 @@ Cumpridos os preceitos legais e com fundamento no disposto na alínea a) do arti
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística da Herdade de Santo Cristo (processo n.º 5570-AFN), por um período de 12 anos, renovável automaticamente por iguais períodos, a Manuel Maria Salgado Goes, com o número de identificação fiscal 120352435 e sede na Rua de Vaz Monteiro, 5, 7400-281 Ponte de Sor, constituída pelo prédio rústico denominado Herdade de Santo Cristo, sito na freguesia de Cabeço de Vide, município de Fronteira, com a área de 540 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Herdade de Santo Cristo (processo n.º 5570-AFN), por um período de 12 anos, renovável automaticamente por iguais períodos, a [nome], com o número de identificação fiscal [número] e sede na [morada], constituída pelo prédio rústico denominado Herdade de Santo Cristo, sito na freguesia de Cabeço de Vide, município de Fronteira, com a área de 540 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Efeitos da sinalização
 

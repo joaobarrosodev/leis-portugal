@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6062-1929-355501
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6062-1929-355501
+  content_url: https://files.diariodarepublica.pt/1s/1929/04/07900/08160816.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:25:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb47a2ef300562765c3c45972970174bdac3ba1403457abce67459a9a78e3cb4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:25:41Z'
+  checked_at: '2026-12-23T14:48:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6062
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/04/07900/08160816.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/04/07900/08160816.pdf)
+
+Considerando que, por averiguaçõos procedidas” em 1927, como consta do processo organizado pelo Ministério da lustrução Pública, a Associação dos Professores do Portugal se revelara lesiva dos interêsses da ordem social, do ensino c até do professorado, não só porque funcionava clandestinamente, sem sedo definitiva, sem estatutos aprovados, mas também porque mantinha relações com organismos estrangeiros congéneres do carácter sindical revolucionário, dos quais era aderente, como. se provou pelos documentos apreendidos pela polícia de informações do Ministério do Interior;
+
+Considerando que, por decreto do 27 de Janeiro de 1928, publicado no Diário do Govêrno n.º 28, de 4 de Fevereiro do mesmo ano, fui dissolvida a colectividade designada União do Professorado Primário Oficial, por so ter verificado quo dentro dêste organismo cxistiam elementos federados na Associação dôs Professores do Portugal;
+
+Considerando que com esta Associação, como agora so verifica, também tinha as mais estreitas afinidades, em igualdade de objectivo e de meios, a Liga de Acção Educativa;
+
+Considerando que, se a Associação dos Professores de Portugal foi encerrada, a Liga de Acção Educativa não podo nem devo subsistir:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que seja anulada a portavia n.º 5:842 e fiquo sem efeito a aprovação dos cstatutos da associação denominada Ligá de Acção Educativa. o
+
+Paços do Govêrno da República, 8 de Abril de 1929.— O Ministro da Instrução Pública, Gustavo Cordeiro Ramos. , .
+
+eme matem
+
+. Repartição Pedagógica

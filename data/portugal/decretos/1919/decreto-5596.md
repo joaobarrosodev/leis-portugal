@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5596-1919-271413
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5596-1919-271413
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09803/08900890.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:34:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f505d8ec39cf0c3934ce8fbf9c88068775870a4330e5e6d00c1958b901aac6be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:34:36Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5596
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09803/08900890.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09803/08900890.pdf)
+
+Considerando que o decreto n.º 4:774, de 5 de Setembro de 1918, criou na Escola Normal Primária de Lisboa um curso prático de psicologia experimental, cuja importância é manifesta, sem que a mesma criação tenha sido feita nas Escolas Normais do Pórto e de Coim-
+
+Considerando que se torna indispensável, para a regularidade do ensino, prover o curso de Trabalhos Manuais e Modelação, para o que aliás há verba inscrita no Ordouto Geral do Estado em vigor (capítulo 8.º, artigo els
+
+Em nome da Nação, o Govêrno da Repúblies Portaguesa decreta, e eu promulgo, para valer como lei, o Seguinte :
+
+Artigo 1.º É criado, tanto na Escola Normal Primária do Pôrto como na de Coimbra, um curso prático de Psicologia: Experimental..
+
+Art. 2.º O corso prático de Psicologia Experimental das Escolas Normais Primárias figurará no quadro das disciplinas respectivas com a designação de «Psicologia Experimental».
+
+Art. 3.º O Govêrno contratará nas mesmas co ndi- . ções em que foram contratados os demais professores das Escolas Normais Primárias os professores necossários para a regência das disciplinas que ainda não tenham professor efectivo ou contratado.
+
+§ 1.º O Govêrno poderá autorizar, sem dependência de novo contrato, a permuta de professores das várias disciplinas, quer dentro da mesma Escola, quer de uma para outra Escola.
+
+§ 2.º O Govôrno poderá, quando rescindido qualquer contrato e não havêndo professor em condições de ser efectivo, contratar professor que substitua aquele cujo contrato foi rescindido.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram 6 façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 10 de Maio de 1919. — João Do Canto E CasTRO SILVA ANTUNES — Domingos Leite Pereira — Antônio Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista — Vitor José de Deus de. Macedo Pinto — Xavier da Silva Jánior — Júlio do Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães.

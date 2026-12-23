@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11713-1926-153729
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11713-1926-153729
+  content_url: https://files.diariodarepublica.pt/1s/1926/06/12400/05670568.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:48:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b5d47c8e2c602d8ce89d4c3e3a3faf44bb1e8b03a392891022d714fa1d68d7de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:48:07Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11713
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/12400/05670568.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/12400/05670568.pdf)
+
+A lei n.º 1:681, de 16 de Julho de 1924, fixon em dezasseis juizes o quadro da Relação de Lisboa, em catorzc o da relação do Pôrto e em dez o da Relação de Coimbra.
+
+E fora de dúvida que esta composição melhorou o serviço, estabelecendo uma relação mais equilibrada entre o número do juizes c o movimento do processos.
+
+Mas o problema da administração do justiça nos tribunais de 2.º instância não ficou resolvido. A desproporção centre o número do juízes o o número de causas reduziu-sc, mas não se eliminou. E, so é certo que não 568:
+
+pode estabelecer-se uma organização por via da qual os magistrados de 2.º instância fiquem tendo nas três Relações perfeita igualdade de serviço, é fácil, entretanto, melhorar considerâvelmente a situação actual.
+
+A aglomeração de processos nas Relações de Lisboa e Pórto é de tal forma pesada que os juízes mal podem, sem preterição dos prazos judiciais, fazer o estudo das causas com a atenção, o cuidado e à tranquilidade que um bom julgamento demanda. Pelo contrário, na Relação de Coimbra o serviço actual -dos juízes não é ainda * o máximo que pode exigir-se à actividade conscienciosa de um bom magistrado. .Não andaremos muito longe da verdade se computarmos o serviço normal de um juiz da Relação de Coimbra em metade do serviço de um juiz da Relação de Lisboa e em dois terços do serviço de um. juiz da Relação do Pôrto.
+
+Os altos interêsses da boa administração da justiça exigem que estas desigualdades se corrijam; e a correcção pode fazer-se sem sacrifício apreciável da comodidade dos povos.
+
+Nestas circunstâncias o Govêrno da República decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Ficam pertencendo ao distrito judicial da Relação de Coimbra as comarcas de Aveiro, Albergaria, Oliveira de Frades, Vouzela, S. Pedro do Sul e Castro Daire do distrito judicial da Relação do Pôrto, e as comarcas de Abrantes, Mação, Castelo de Vide, Nisa, Portalegre, Ponte de Sor e Tórres Novas do distrito judicial da Relação de Lisboa.
+
+Art. 2.º A alteração estabelecida no artigo anterior terá aplicação imediata em relação aos processos que ainda não tenham subido à Relação. Os processos que já tenham sido remetidos ao tribunal superior continuarão os seus termos perante a Relação a que estão afectos.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Paços do Govêrno da República, 12 de Junho de 1926. — José Mendes Cabeçadas Júnior — Manuel Rodrigues Júnior — Manuel de Oliveira Gomes da Costa — Jaime Afreixo — Joaquim Mendes dos Remédios — António Óscar Fragoso Carmona— Felisberto Alves Pedrosa.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1383-1915-285553
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1383-1915-285553
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/04600/02290229.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a05b7fb19e4280d3dbc0ea1ded44f9dbbd95feca96ea07f2241631e7030b5f5a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:06Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1383
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04600/02290229.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04600/02290229.pdf)
+
+Tendo o decreto n.º 1:35, de 24 de Fevereiro último, fixado o dia 6 de Junho próximo para a eleição geral de Deputados ao Congresso e de Senadores: hoi por bem determinar que os governadores das províncias ultramarinas, logo que recebam comunicação do citado decreto, mandem proceder às eleições de Deputados e do Senadores nas respectivas províncias nas épocas e prazos que forem compatíveis com as distâncias e meios de comunicação, e procedendo à revisão do recenseamento político nos termos do mesmo decreto, mas ficando os referidos governadores com a faculdade de alterar os prazos da revisão dos mesmos recenscamentos, no intuito de se poderem realizar as eleições com a possível brevidade.
+
+O Ministro das Colónias assim o tenha entendido e faça exccutar. Dado nos Paços do Govêrno da República, e publicado em 9 de Março de 1915. — Manuel de Arriaga — Teófilo José da Trindade.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1496-1915-286293
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1496-1915-286293
+  content_url: https://files.diariodarepublica.pt/1s/1915/04/07100/03620362.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:47:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7ace43010572f59f360426d70c7d54c644d1557ee4d9f9dcdec17a5acc82772f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:47:23Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1496
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/04/07100/03620362.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/04/07100/03620362.pdf)
+
+Atendendo às reclamações que foram presentes ao Govêrno, com referência a algumas das sobretaxas estabea
+
+—— DDD lecidas pelo decreto n.º 1:459, de 30 de Março último, e à conveniência dg conciliar, quanto possível, as van-'tagens de ordem económica no tocante à exportação com a necessidade de assegurar o abastecimento de géneros alimentícios no país: hei por bem, sob proposta do Ministro das Finanças, de conformidade com o parecer do Conselho de Ministros e usando da faculdade concedida ao Govêrno pela lei n.º 275, de 8 de Agosto próximo findo, decretar o seguinte:
+
+Artigo 1.º E permitida a exportação, do continente da República, de 400 toneladas de feijão frade miúdo e de 50 toneladas de feijão preto, mediante o pagamento do respectivo direito de saída e da sobretaxa de 900(5) por quilograma. ,
+
+§ único. À exportação de que se trata será regulada por meio de rateio efectuado pelas Associações Comerriais de Lisboa e Porto.
+
+Art. 2.º Fica suspensa a cobrança da sobretaxa de 801 por quilograma, fixada peló decreto n.º 1:459, de 30 de Março último, para o peixe em conserva de azeite, até que as reclamações apresentadas ao Govêrno sôbre êste assunto sejam convenientemente resolvidas.
+
+Art. 3.º As sobretaxas aos direitos de exportação, estabelecidas no já citado decreto n.º 1:459, de 30 de Março, não são aplicáveis no despacho dos géneros exportados para as províncias ultramarinas, nem aos destinados a mantimentos de embarcações. , -
+
+§ único. Serão liquidados sem o pagamento das mencionadas sobretaxas quaisquer despachos de géneros nas condições dêste artigo, que se tenham efectuado nas alfândegas por meio de depósito .das respectivas imposições.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, c publicado em 12 de Abril de 1915. — Manuel de Arriaga — Joaquim Pereira Pimenta de Custro— Pedro: Gomes Teixeira — Guilherme Alves Moreira— José Jerónimo Rodrigues Monteiro — José Joaquim Javier de Brito — Teófilo José da Trindade — José Nunes da Ponte — José Maria Teixeira Guimarães — Mauuel Goulart de Medeiros.
+
+TA Aa O NARA AGNES A AA SAO A A camera
+
+«IMPRENSÁ PACIONAL DE LISBOA

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:74888
 title: Autorização da CNPD n.º 2267/2015
 short_title: null
-summary: CRISTIANO OLIVEIRA - GINECOLOGIA OBSTETRICIA E MEDICINA DA REPRODUÇÃO — Gestão de processos clínicos e prescrição
-  eletrónica de medicamentos.
+summary: '[nome] - GINECOLOGIA OBSTETRICIA E MEDICINA DA REPRODUÇÃO — Gestão de processos clínicos e prescrição eletrónica
+  de medicamentos.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CRISTIANO OLIVEIRA - GINECOLOGIA OBSTETRICIA E MEDICINA DA REPRODUÇÃO'
+- 'Entidade: [nome] - GINECOLOGIA OBSTETRICIA E MEDICINA DA REPRODUÇÃO'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 2267 2015
 I - O Pedido
-Cristiano Oliveira - Ginecologia, Obstetrícia e Medicina da Reprodução notificou à
+[nome] - Ginecologia, Obstetrícia e Medicina da Reprodução notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Declarou tratar os seguintes dados pessoais: número de processo, nome, sexo, data de nascimento, filiação, morada, contactos telefónicos, estado civil, número de filhos, habilitações literárias, número de documento de identificação, NIF, número de cartão de utente, subsistema de saúde, dados de seguros de saúde, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MDC, terapêutica), dados sobre medicamentos prescritos, número da Ordem dos Médicos do prescritor, código do local de prescrição, dados da receita, notas de avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico, imagem, dados de marcação de atos clínicos, dados de faturação.
 Os dados são recolhidos de forma direta, presencialmente e por impresso.
@@ -134,7 +134,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n° 67/98, de 26 de outubro, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Cristiano Oliveira - Ginecologia, Obstetricia e Medicina da Reprodução
+Responsável: [nome] - Ginecologia, Obstetricia e Medicina da Reprodução
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: número de processo, nome, sexo, data de nascimento, filiação, morada, contactos telefónicos, estado civil (facultativo), número de filhos, habilitações literárias (facultativo), número de documento de identificação, NIF, número de cartão de utente, subsistema de saúde, dados de seguros de saúde, dados clínicos, dados sobre medicamentos prescritos, número da Ordem dos Medicos do prescritor, código do local de prescrição, dados da receita, notas de avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico, imagem, dados de marcação de atos clínicos, dados de faturação e os demais enunciados no artigo 7° da Portaria n° 198/2011, de 18 de maio
 Comunicação de dados: ACSS, I.P., subsistemas de saúde e ARS

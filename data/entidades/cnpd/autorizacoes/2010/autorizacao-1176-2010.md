@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22162
 title: Autorização da CNPD n.º 1176/2010
 short_title: null
-summary: JOSÉ ANTÓNIO GOMES MONTEIRO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ ANTÓNIO GOMES MONTEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 7142/08
 AUTORIZAÇÃO N° 1176 /2010
-José António Gomes Monteiro veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua dos Pescadores, 47, em Carvoeiro.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 3 câmaras que abrangem o balcão de atendimento, a entrada da loja e as zonas de exposição de produtos.
 Através da deliberação n° 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -103,7 +103,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (?).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.° 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José António Gomes Monteiro 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -(2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -130,7 +130,7 @@ Dias úteis das 10 às 13h 3 duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Ana Roque, Carlos Lobo, Helena Delgado António, Vasco Almeida (Relator),
+Ana Roque, Carlos Lobo, Helena Delgado [nome], Vasco Almeida (Relator),
 Luís Barroso, Luís Paiva de Andrade
 Seus Salies
 Luís Lingnau da Silveira (Presidente).

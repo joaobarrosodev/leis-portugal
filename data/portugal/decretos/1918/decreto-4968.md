@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4968-1918-181785
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4968-1918-181785
+  content_url: https://files.diariodarepublica.pt/1s/1918/11/24900/19401940.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 208e7a00618adfcc3c7898726cf2759075168f94bf93b50a2c59948dfb29ce89
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:38Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4968
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/24900/19401940.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/24900/19401940.pdf)
+
+Sendo urgente proceder-se à constinção do edifício para a Escola Industrial o Comercial de Brotero, em Coimbra, bem come à transferencia do mesmo estabelecimento de ônsino para a casa onde actualmente fnnciona a Direcção das Obras Públicas do respectivo distrito: hei por bem, sob proposta dos Secretários de Estado das Finanças o do: Comércio, usando das autorizações que me conferem o 8 3.º do artigo 38.º-da Constituição Política da República Portuguesa e as leis n.º 377, de 2 dé Setembro de 1915, e 491, de 12 do Março de 1916, decretar, para valer como lei, o seguinte :
+
+Artigo 1.º É aberta na Secretaria de Estado das Finanças, a favor da do Comércio, um crédito especial do '50.000$, para ecorrer às despesas a efectuar no corrento ano económico com a construção do cdifício para a Escola Industrial e Comercial de Brotero, em oimbra, e à transterência do mesmo estabelecimento de ensino o suas dependências para a casa onde funciona a Direcção das Qbras Públicas do respectivo distrito.
+
+§ único. Êsto crédito será inscrito no orçamento do actual ano económico da segunda das referidas Secretarias de Estado, sendo:
+
+40.000$ no capítulo 2.º é artigo 23.º, sob a rubrica «Construção do Edifício para a Escola Industrial e Comereiul (do Brotero», e :'10:000$ no capitulo 6.º, constituindo o artigo 81.º-A, sob a rubrica «Lransferência-o Jostulação da. Escola Industrial c Comercial. do Brotero». .
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as antoridades, a quem o conhecimento c a execução do presente decreto com fôrça de lei pertencer, o cumpram e-façam cumprir € guardar tam inteiramente como nele se contêm.
+
+Os Secretários de todas as Repartições o façam publicar. Paços do Govêrno da República, 23 de Outubro de 1918. — Smósio Pais — António .Bernardino Jer-Feira — Jórge “Couceiro -da “Costa — João Tamagnini- de Sousa Barbosa — Álvaro César de Mendonça — João do Canto e Castro Silva Antunes — António Caetano de Abreu Freire Egas Moniz — Jodo' Alberto Pereira de Azevedo Neves — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhães — Henvique Forbes de “Bessa — Eduardo Fernandes de Oliveira — José Jodo Pinto da Cruz Azevedo.
+
+CTIS DSI OSSEC

@@ -118,7 +118,7 @@ I - Identificação
 
 Nome: José Miguel Ferreira Marques
 
-Data de Nascimento: 12 de dezembro de 1975
+Data de Nascimento: [data]
 
 Naturalidade: Alvalade, Lisboa
 

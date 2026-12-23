@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:64865
 title: Autorização da CNPD n.º 4591/2014
 short_title: null
-summary: Valdir Rosa — Tratamento de dados pessoais. Estudo sobre integração das tecnologias educacionais móveis (TEM).
+summary: '[nome] — Tratamento de dados pessoais. Estudo sobre integração das tecnologias educacionais móveis (TEM).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Valdir Rosa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N3: 2407/2014| 1 /
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° Y59| 12014 1. Do Pedido
-Valdir Rosa, no âmbito da sua tese de doutoramento, notificou um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre integração das tecnologias educacionais móveis (TEM) no ensino das ciências da natureza na educação básica.
+[nome], no âmbito da sua tese de doutoramento, notificou um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre integração das tecnologias educacionais móveis (TEM) no ensino das ciências da natureza na educação básica.
 O estudo dirigido aos professores utilizadores do Computador Magalhães para desenvolvimento de aulas direcionadas ao Estudo do Meio.
 Os participantes serão professores do 1.° ciclo do Ensino Básico das escolas indicadas em anexo, todas da Região Norte (Braga, Vila Nova de Famalicão, Vila
 Verde, Esposende e Bragança).
@@ -103,7 +103,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 O fundamento de legitimidade é o consentimento dos titulares dos dados.
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7.°, da alínea a) do n°1 do art. 28.° e do n.° 1 do art. 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Valdir Rosa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre integração das tecnologias educacionais móveis (TEM) no ensino das ciências da natureza na educação básica.
 Categoria de Dados pessoais tratados: Código do participante, dados sociodemográficos e respostas das entrevistas.
 Entidades a quem podem ser comunicados: Não há.

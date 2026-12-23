@@ -105,7 +105,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Damião Elói Garrido de Castro, nascido a 22 de Agosto de 1961.
+Damião Elói Garrido de Castro, nascido a [data].
 
 Licenciado em Gestão de Empresas pelo ISLA - Instituto Superior de Línguas e Administração e bacharel em Contabilidade e Administração pelo ISCAP - Instituto Superior de Contabilidade e Administração do Porto.
 

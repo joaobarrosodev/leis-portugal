@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27602-1937-418636
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27602-1937-418636
+  content_url: https://files.diariodarepublica.pt/1s/1937/03/07200/02860286.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:18:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98e621e9eb2bc26e8b0d44ab2191b87c1d981a2ec94cb670f6b7aa49974c364e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:18:51Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27602
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/07200/02860286.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/07200/02860286.pdf)
+
+Considerando que pelo & único do artigo 1.º do deereto-lei n.º 20:618, de 4 de Dezembro de 1931, foi mandada reservar para a construção de casas para o pessoal das linhas férreas do Estado a quantia de 7:500.000$ do empréstimo de 100:000.000$ para melhoramentos nas referidas linhas autorizado pelo citado diploma;
+
+Considerando que de conta da citada verba foram dospendidas as seguintes quantias: ,
+
+Ano económico de 1933-1934 . +... cc. T19.874$29 Ano económico de 1934-1935 . . .,. cc... 3:655.261$90 Ano econômico do 1936. . .. cc... 2:490.485$90
+
+6:205.6225809 634.377$91 7:500.000$00 Considerando que importa inscrever no actual orçamento o saldo existente, a fim de ter a devida aplicação ;
+
+Com fundamonto no artigo 2.º do decreto n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo; .
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º No capítulo 3.º 6 n.º 3) do artigo 48.º do orçamento do Ministério das Obras Públicas e Comanicações em vigor para o corrento ano económico é inscrita a quantia de 634.377$91, onde constituirá a alinea ); sob a rubrica «Construção do casas para pessoal dos Caminhos de Ferro do Estado, nos termos dos decretos n.º 20:618, do 4 de Dezembro de 1931, e 22:776, de 29 de Junho de 1933».
+
+Art. 2.º No orçamento das receitas do Estado é inscrita igual importância no capítulo 9.º, artigo 235.º-A, sob a rubrica «Produto de empréstimos» e sub-rubrica «Obras e melhoramentos nas linhas férreas do Estado»,
+
+Publique-se e- cumpra-se como: nêle se contém,
+
+"Paços do Govêrno da República, 29 de Março de 1937. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Betiencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.
+
+TODOS CREDO DTD OK

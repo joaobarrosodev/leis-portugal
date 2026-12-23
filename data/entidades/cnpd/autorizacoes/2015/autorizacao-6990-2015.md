@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:79794
 title: Autorização da CNPD n.º 6990/2015
 short_title: null
-summary: Mario Martins Oliveira — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Mario Martins Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 695C12015
 I. Pedido
-Mário Martins Oliveira notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Projeto Carelink Express - Impacto na Qualidade de Vida, Satisfação e Custos no
 Seguimento de Portadores de Pacemaker®.
 O objetivo do estudo consiste em avaliar e identificar as implicações da utilização do sistema CareLink Express na prática clínica - sistema de monitorização remota do dispositivo -, por comparação com o sistema convencional. Este sistema consiste numa estação com monitores que permitem a leitura e envio de informação de qualquer dispositivo cardiaco implantável da Medtronic. A informação é disponibilizada num website seguro, onde só pode ser consultada mediante password e pela equipa de especialistas que acompanha o doente.
@@ -131,7 +131,7 @@ Dias úteis das 10 às 13 h
 Processo N.º 4217/2014 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição acima estabelecida, consignando-se o seguinte:
-Responsável pelo tratamento: Mário Martins Oliveira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "Projeto Carelink Express - Impacto na Qualidade de Vida,
 Satisfação e Custos no Seguimento de Portadores de Pacemaker";
 Categoria de Dados pessoais tratados: código do doente; História Clínica; dadso clínicos sobre a patologia cardíaca; Terapêutica cardiovascular; dados de interrogação de dispositivo cardíaco eletrónico implantável; Questionário de qualidade vida;

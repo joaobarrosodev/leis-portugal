@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:660878:por
 title: Decreto do Presidente da República n.º 23/84
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Sebastião de Jesus Guerra
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 25 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos da alínea e) do n.º 1 do artigo 137.º da Constituição, o seguinte:
 
-A pena residual de 12 anos e 146 dias de prisão aplicada a Sebastião de Jesus Guerra no processo n.º 405/78 do Tribunal Judicial de Mirandela é reduzida, por indulto, em 1 ano de prisão.
+A pena residual de 12 anos e 146 dias de prisão aplicada a [nome] no processo n.º [número] do Tribunal Judicial de Mirandela é reduzida, por indulto, em 1 ano de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

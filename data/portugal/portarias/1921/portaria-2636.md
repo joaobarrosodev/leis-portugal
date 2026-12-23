@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2636-1921-361699
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2636-1921-361699
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03700/01730174.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:34:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3da1b85aeb7a8761b0800094cd98ab381bcfb38011e4dc17f38844d719a1b606
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:34:56Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2636
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03700/01730174.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03700/01730174.pdf)
+
+Com fundamento no artigo 2.º do decreto-lei n.º 5:788, ' de 10 de Maio de 1919, e ao abrigo do disposto no artigo 2.º do decreto-lei n.º 5:174, de 26 de Fevereiro do lia mesmo ano: manda o Gorvêrno da República Portaguesa, pelo Ministro do Trabalho: Ed
+
+1.º Que pela verba destinada, no artigo 38.º, capítulo 15.º, do orçamento da despesa extraordinária do Ministório do Trabalho, para o corrente ano económico, ao pagamento de subsídios e despesas de materiais e outras relativas à crise de trabalho sejam concedidos os seguintes subsídios :
+
+Junta da Freguesia de Silvares (concelho do Fundão):
+
+Para melhoramentos locais . +... .... 500800
+
+Junta da Freguesia de Barroca (concolho de Fun- | dão): |
+
+Para melhoramentos locais . . ...... 250800
+
+Junta da Freguesia de Lavacolhos (concelho de Fundão):
+
+Para melhoramentos locais . “ . s . .. 250500
+
+Junta da Freguesia de Bogas de Cima (concelho de
+
+Fundão):
+
+Para melhoramentos locais . +... .... 250800
+
+Junta da Freguesia de Bogas de Baixo (concelho de
+
+Fundão):
+
+Para melhoramentos locais . . ...... 250800
+
+Junta da Freguesia de Janeiro de Cima (concelho de
+
+Fundão):
+
+Para melhoramentos locais . . +... ... 250500
+
+Total +... .c.ic.. 1.7508400 2.º Que as referidas importâncias sejam processadas pela Repartição da Secretaria Geral do Ministério do -Trabalho, nos termos da portaria n.º 1:796, de 27 do referido mês de Maio.
+
+3.º Que sejam remetidos mensalmente à 11.º Reparticão da Direcção Geral da Contabilidade Pública os documentos comprovativos da aplicação das importâncias dos-mencionados subsídios. .
+
+Paços do Govêrno da República, 21 de Fevereiro de 1921. — O Ministro do Trabalho, José Domingues dos

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27415-1936-331630
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27415-1936-331630
+  content_url: https://files.diariodarepublica.pt/1s/1936/12/30500/17091709.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:35:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e42964e8f9dce75f0365093d8c165406b9f5c84069ff6a9ea0a251d1458b706c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:35:41Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27415
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30500/17091709.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30500/17091709.pdf)
+
+Com fundamento no disposto no artigo 3.º do deereto n.º 24:914, de 10 de Janeiro do 1935, e mediante propostas aprovadas pelo Ministro das Finanças;
+
+. Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Fica a 2.º Repartição da Direcção Geral da Contabilidade Pública autorizada a mandar satisfazer om conta da verba inscrita no n.º 1) do artigo 417.º, capítulo 22.º, do orçamento do Ministério das Finanças respeitante aó ano económico de 1936 as importâncias seguintes:
+
+Salários aos membros das comissões permanentes de avaliação do propriedade rústica do distrito de
+
+Setúbal referentes ao mês de Dezembro de 1935 448500 * Rendas devidas à Administração dos Portos do Douro e Leixões, nos termos do decreto n.º 23:217, de 9 de Novembro de 1933, pela ocupação do terreno e
+
+8alas da delegação aduaneira de Leixões desde 1 de Julho de 1934 a 31 de Dezembro de 1985 . .. 15.624$46
+
+16.072$46 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Dezembro de 1936,— AnTóNIO Óscar DE FraGoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Stlva Neves Duque.

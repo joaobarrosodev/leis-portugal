@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23060-1933-330448
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23060-1933-330448
+  content_url: https://files.diariodarepublica.pt/1s/1933/09/21900/16811681.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:34:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8c0cce8443846b2b75e7ca9b487ec5272fb5608cb50295d3846d4a0412795ad1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:34:01Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23060
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/09/21900/16811681.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/09/21900/16811681.pdf)
+
+Considerando que o decreto n.º 19:220, de 9 de Janeiro de 1931, não regulou a situação dos não indígenas o assimilados aos europeus residentes na metrópole, que não podem ser encorporados nas unidades do exército metropolitano ;
+
+Tornando-se necessário estabelecer a forma de os mesmos mancebos serem inspeccionados para 09 serviço militar oe o modo de pagar » taxa militar a que são obrigados;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º O§ único do artigo 20.º do decreto n.º 19:220, de 9 de Janeiro de 1981, passa a ser o § 1.º, e ao mesmo artigo são adicionados os parágrafos seguintes:
+
+8 2.º Os mancebos filhos de pai e mãi europeus e de pais não europeus são obrigados à prestação do serviço militar na colónia da sua naturalidade.
+
+§ 3.º Os mancebos de que trata o parágrafo anterior que residâm na metrópole e que até 31 de Dezembro, inclusive, de cada ano, completem dezanove anos de idade e que não possam regressar à colónia da sua naturalidade a fim de prestar a obrigação do serviço militar devem requerer ao Ministro das Colónias, no mês de Outubro do mesmo ano, para serem inspeccionados por uma junta de saúde da metrópole. Dos requerimentos deve constar o nome, sobrenome e apelido, profissão ou emprêgo, estado, data do nascimento, naturalidade, morada, filiação e residência dos pais.
+
+8 4.º Deferidas as pretensões serão os mancebos mandados apresentar à Junta de Saúde das Colónias, que sôbre êles tomará alguma das seguintes resoluções:
+
+Apurado :
+
+Definitivamente.
+
+Condicionalmente.
+
+Isento:
+
+Definitivamente.
+
+Temporàriamente.
+
+Os mancebos residentes fora da área do govêrno militar de Lisboa podem ser mandados apresentar às juntas militares de inspecção das regiões militares, depois de obtida a devida autorização do Ministério da Guerra.
+
+§ 5.º Os mancebos que forem apurados definitivamente deverão requerer anualmente ao governador da colónia da sua naturalidade adiamento de encorporação, fazendo acompanhar o requerimento de um cheque da importância da taxa militar que estiver estabelecida na referida colônia.
+
+8 6.º Os mancebos que não foram apurados definitivamente, ou que forem isentos, ficarão em tudo sujeitos às disposições do regulamento de recrutamento privativo da colónia da sua naturalidade, devendo o pagamento da taxa militar ser feito por meio de cheque.
+
+§ 7.º Os requerimentos, processos de inspecção e cheques de que se trata neste artigo serão entregues ao comandante do Depósito Militar Colonial, que lhes dará o devido destino.
+
+O artigo 24.º passa a ter a seguinte redacção :
+
+Os não indígenas que se ausentarem para a metrópole ou para outra colónia pagarão a taxa militar a que são obrigados: os primeiros na colônia da sua naturalidade, por intermédia pessoa ou por meio de cheque, os segundos na colónia da sua residência.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 26 de Setembro de 1933. — Anróxio Óscar DE Fragoso CARMONA — Armindo Rodrigues Monteiro.

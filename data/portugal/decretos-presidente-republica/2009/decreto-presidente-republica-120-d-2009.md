@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:416796:por
 title: Decreto do Presidente da República n.º 120-D/2009
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Joaquim Ascenção Leonardo
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Joaquim Ascenção Leonardo, de 62 anos de idade, no processo n.º 351/99.5GBOBR, da Secção Única do Tribunal Judicial de Oliveira do Bairro, é reduzida, por indulto, em 1 ano de prisão, por razões humanitárias e de ressocialização.
+A pena residual de prisão aplicada a [nome], de 62 anos de idade, no processo n.º [número], da Secção Única do Tribunal Judicial de Oliveira do Bairro, é reduzida, por indulto, em 1 ano de prisão, por razões humanitárias e de ressocialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

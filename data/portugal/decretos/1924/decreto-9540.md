@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9540-1924-651942
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9540-1924-651942
+  content_url: https://files.diariodarepublica.pt/1s/1924/03/06700/04360437.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:51:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3cc06150e104ae95920abc5e1f211e2e9ab06841559a73133a6d7e60a1a70ba0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:51:35Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9540
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/06700/04360437.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/06700/04360437.pdf)
+
+Considerando que o decreto n.º 7:839, de 11 de Novembro de 1921, na parte que concede o perdão aos desertores da armada, pelas disposições especiais do mesmo decreto, origina que os referidos desertores que ainda não tenham sido julgados pelos competentes Tribunais Militares ficam por êste facto coagidos a serem presentes ao Tribunal para o seu julgamento lugo que se apresentem, pois que só depois da respectiva condenação é que os citados Tribunais julgam da aplicação do perdão nos termos do citado decreto;
+
+Considerando que dessas eircunstâneias resulta terem os desertores da armada, que actualmente se encontram fora do continente da República e em especial em território estrangeiro, de ser repatriados, logo que se apresentem às respectivas autoridades militares ou consulares portuguesas, dentro do prazo estabelecido pelo referido decreto, a fim de aproveitar dos beneficios que o mesmo concede, o que ocasiona um dispêndio avultado para o Estado, com a repatriação dêsses desertores e em especial dos que se encontram actualmente residindo em paises estrangeiros; é
+
+Considerando, finalmente, ser óbvio adoptar uma disposição legal que, remediando os inconvenientes apontados, não prejudique sensivelmente os benefícios concedidos aos mesmos desertores e tenha principalmente em vista acautelar os legítimos interêsses do Estado:
+
+Hei por bem, sob proposta do Ministro da Marinha, e usando da faculdade concedida pelo artigo 1.º da lei n.º 1:545, de 7 de Ferereiro do ano corrente, decretar o seguinte:
+
+Artigo 1.º Continua em vigor o decreto n.º 7:839, de 11 de Novembro de 1921, que concede perdão aos desertores da armada nas condições abrangidas pelas disposições contidas no citado deereto, devendo porém o julgamento dos desertores que se encontram fora do continente da República e se apresentem às respectivas autoridades militares ou consulares das localidades em que residam ser feito oficiosamente pelos competentes Tribunais Militares, bem como o da aplicação do respectivo erdão.
+
+Ê Art. 2.º Os desertores da armada a quem pelos respectivos Tribunais tenha sido julgada a aplicação do perdão, nos termos do artigo 1.º, serão licenciados para a reserva, onde completarão o tempo de serviço a que são obrigados.
+
+Art. 3.º Fica revogada a legislação em contrário. Paços do Govêrno da República, 26 de Março de 1924. — ManueL: Teixeira Gomes — Femando Augusto Pereira da Silva.
+
+DOIDA
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21769
 title: Autorização da CNPD n.º 761/2010
 short_title: null
-summary: EMÍLIA TAVARES MARQUES — Tese de Doutoramento em Psicologia
+summary: '[nome] — Tese de Doutoramento em Psicologia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: EMÍLIA TAVARES MARQUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 602/2010
 AUTORIZAÇÃO N.° 76/ 12010
-Emília Tavares Marques, no âmbito da sua tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional dos factores de risco psicossociais e comportamentais que põe em risco a saúde de reclusos imputáveis e de doentes mentais inimputáveis internados em meio prisional.
+[nome], no âmbito da sua tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional dos factores de risco psicossociais e comportamentais que põe em risco a saúde de reclusos imputáveis e de doentes mentais inimputáveis internados em meio prisional.
 O estudo traduz-se na aplicação de um questionário e das tabelas CAQ, SF-8, EADS-21,
 BRIEF COPE e ESSS a reclusos do regime comum da Unidade Livre de Drogas da Clínica de
 Psiquiatria e Saúde Mental do Estabelecimento Prisional de Santa Cruz do Bispo e da Casa de
@@ -95,7 +95,7 @@ Assim, nos termos da alínea d) do n.º1 do artigo 28° da Lei 67/98, com as con
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Emília Tavares Marques
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional dos factores de risco psicossociais e comportamentais que põe em risco a saúde de reclusos imputáveis e de doentes mentais inimputáveis internados em meio prisional.
 Categoria de Dados pessoais tratados: idade, data de nascimento, nacionalidade, estado civil, local/freguesia/concelho de residência antes da detenção, com que vivia, escolaridade, trabalho/ocupação, dados jurídico penais (tipo de crime pelo qual cumpre pena ou medida de segurança, data de início do cumprimento da pena, situação jurídica, concessões), dados institucionais (trabalho/ocupação, visitas), comportamentos de risco, consumo de álcool, tabaco e estupefacientes, necessidade de cuidados de saúde na sequência desses comportamentos, familiares directos consumidores de substâncias, doenças, data, local e tipo de tratamento já efectuado, CAQ, SF-8, EADS-21, BRIEF COPE e ESSS.
 Entidades a quem podem ser comunicados: Não há.

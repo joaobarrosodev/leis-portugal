@@ -91,7 +91,7 @@ Notificados desse acórdão, vieram arguir a "nulidade processual da notificaç�
 
 2 - Por acórdão de 14 de Julho de 1993, a fls. 129 e ss., por não se ter como verificada a existência da nulidade que vinha arguida, foi indeferido o requerimento dos reclamantes.
 
-3- Notificado desta decisão, apresentou Joaquim Magalhães Pereira um requerimento, reportado ao processo de reclamação e dirigido ao relator, no qual assim, expressamente, se referia:
+3- Notificado desta decisão, apresentou [nome] um requerimento, reportado ao processo de reclamação e dirigido ao relator, no qual assim, expressamente, se referia:
 
 "Requeiro a V. Exª:
 
@@ -101,7 +101,7 @@ Os autos foram com vista ao Ministério Público que, depois de ponderar no sent
 
 4 - O processo foi levado a julgamento, decidindo-se, por acórdão de 27 de Outubro de 1993, a fls. 142 e ss., indeferir o pedido do requerente, na medida em que o patrocínio judiciário por ele exercido - em data anterior aquela a partir da qual foi suspensa a sua inscrição na Ordem dos Advogados - não é enquadrável no âmbito, nomeadamente, do artigo 482 do Decreto-Lei n° 387-B/87, de 29 de Dezembro.
 
-5 - Veio então o requerente Joaquim Magalhães Pereira arguir a "nulidade (inexistência) jurídica" daquele acórdão, alegando que o tribunal se pronunciou incompetentemente sobre um requerimento dirigido ao relator, privando-o assim de poder reclamar para a secção do despacho que ao relator cabia proferir.
+5 - Veio então o requerente [nome] arguir a "nulidade (inexistência) jurídica" daquele acórdão, alegando que o tribunal se pronunciou incompetentemente sobre um requerimento dirigido ao relator, privando-o assim de poder reclamar para a secção do despacho que ao relator cabia proferir.
 
 Os autos foram com vista ao Ministério Público que se pronunciou no sentido do liminar indeferimento da pretensão do requerente.
 

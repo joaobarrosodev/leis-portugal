@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:38911
 title: Autorização da CNPD n.º 12083/2011
 short_title: null
-summary: Ana Sofia Vilano Caetano — estudo observacional retrospectivo para analisar a descrição epidemiológica de casos de
-  tubercolose em doentes com infecção por VIH em Portugal entre 01.01.2006 e 31.12.2010…
+summary: '[nome] — estudo observacional retrospectivo para analisar a descrição epidemiológica de casos de tubercolose em
+  doentes com infecção por VIH em Portugal entre 01.01.2006 e 31.12.2010…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Sofia Vilano Caetano'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.º 11493/2011
 AUTORIZAÇÃONO / 208312011
 Do Pedido
-Ana Sofia Vilano Caetano notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospectivo para analisar a descrição epidemiológica de casos de tuberculose em doentes com infecção por VIH em Portugal entre 01/01/2006 e 31/12/2010.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospectivo para analisar a descrição epidemiológica de casos de tuberculose em doentes com infecção por VIH em Portugal entre 01/01/2006 e 31/12/2010.
 Serão incluídos no estudo doentes com diagnóstico de Infecção por VIH/SIDA e Tuberculose segundo a Classificação Internacional de Doenças CID9: 010 a 018, internados nos Serviços de Doenças Infecciosas dos hospitais participantes no estudo entre 1 de Janeiro de 2006 a 31 de Dezembro de 2010.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos pelo médico assistente num caderno de recolha de dados, em suporte electrónico.
@@ -102,7 +102,7 @@ m.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Ana Sofia Vilano Caetano
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional retrospectivo para analisar a descrição epidemiológica de casos de tuberculose em doentes com infecção por VIH em Portugal entre 01/01/2006 e 31/12/2010.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (sexo, idade, raça, emigração, país de origem e distrito de residência), orientação sexual, comportamentos e parceiros sexuais, comportamento de risco, vias de transmissão de Infecção de VIH, antecedentes patológicos dos doentes, dados semiológicos e resultados de exames complementares de diagnóstico referentes aos diagnósticos de Tuberculose e infecção VIH.
 Entidades a quem podem ser comunicados: Não há.

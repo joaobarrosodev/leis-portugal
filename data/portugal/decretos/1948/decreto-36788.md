@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36788-1948-152475
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36788-1948-152475
+  content_url: https://files.diariodarepublica.pt/1s/1948/03/05800/01820183.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:46:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dc6727fca427b9876f31b889aa69e24ab0536daa831485276f5a5e43c0de4a2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:46:27Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36788
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/05800/01820183.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/05800/01820183.pdf)
+
+Registando-se acentuada falta de moeda divisionária na colónia de S. Tomé e Príncipe;
+
+Atendendo ao solicitado pelo governo da mesma colónia;
+
+Tendo em vista o disposto no artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu & 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a emissão de moedas metálicas do valor facial de 58, 2550, 18 e 350, destinadas à colónia de S. Tomé e Principe.
+
+8 1.º O montante da emissão é de 900.000$, cunhando-se 100:000 moedas de 58, 120:000 de 2850, 60:000 de 18 e 80:000 de 850.
+
+§ 2.º As moedas de 53 e 2350 serio de prata e as de 18 e 850 de cupro-níquel. .
+
+Art. 2.º As moedas de prata serio serrilhadas e terão : de um lado, os distintivos aprovados para a Ordem do Império Colonial, com a legenda «República Portuguesa» e à era; do outro, as armas da colónia de S. Tomé e Príncipe, com a legenda «Colónia de 8. Tomé e Principe» e a designação do valor.
+
+Art. 8.º As moedas de cupro-níquel terão, no anverso, as armas da colónia de 8. Tomé e Principe, com a legenda «Colónia de S. Tomé e Príncipe» c a designação da era, e, no reverso, a legenda «República Portugnesa», com a designação do valor.
+
+Art. 4.º As moedas terão as seguintes características :
+
+pró Titulo Peso Valor mn - 7 ” rio de [poem | e, Escudos l|diagra- Legal — Gra- uu mas Por mus Por cento cento 5800 |25 850 9% +5 |7 [t7 2850 | 20 - 650% +5 | 85 | É7 1800 |26,8/619Cu-19% Ni-20062Z2n| [15] 8 [t15 850" | 228 | 619% Cu-19% Nº -20% Zn | E 1,5 | 4,5 | 15 Art. 5.º À medida que as moedas forem sendo recebidas, o governo da colónia de S. Tomé e Principe pô-las-á imediatamente à disposição do Banco Nacional Ultramarino, contra a entrega de notas do correspondente valor nominal ou comunicação de que a respectiva importância foi creditada ao mesmo governo.
+
+§ único. A data em que as novas moedas deverão entrar em circulação será fixada por meio de portaria no Boletim Oficial da colónia.
+
+Art. 6.º Na Repartição Central dos Serviços de Fazenda e Contabilidade da colónia de S. "Tomé e Príncipe será aberta uma conta de operações de tesouraria, sob a epigrafe «Cunhagem de moeda divisionária», pela qual serão satisfeitos todos os encargos resultantes do custo, fretes; despachos, seguro e despesas de amoedação, tendo como contrapartida as quantias recebidas do Banco Nacional Ultramarino nos termos do artigo antecedente.
+
+S 1.º Esta conta será encerrada logo que todas as despesas tenham sido liquidadas e pagas e o saldo apurado entrará nos cofres da colónia, a título de receita eventual.
+
+§ 2.º O Ministério das Colónias devera ser informado, com a necessária pormenorização e dentro de sessenta dias, do encerramento dessa conta e seus resultados.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da Colônia de S. Tomé e Principe.
+
+Paços do Governo da República, 11 de Março de 1948. — Axróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Teófilo Duarte.
+
+— — soe —
+
+Junta das Missões Geográficas e de Investigações

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305425:por
 title: Decreto do Presidente da República n.º 71/87
 short_title: null
-summary: Reduz, por indulto, em seis meses de prisão a pena residual de prisão aplicada a Eduardo Correia dos Santos no processo
-  n.º 81/83 do 2.º Juízo do Tribunal Judicial de Loures
+summary: Reduz, por indulto, em seis meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número]
+  do 2.º Juízo do Tribunal Judicial de Loures
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Eduardo Correia dos Santos, de 38 anos de idade, no processo n.º 81/83 do 2.º Juízo do Tribunal Judicial de Loures é reduzida, por indulto, em seis meses de prisão.
+A pena residual de prisão aplicada a [nome], de 38 anos de idade, no processo n.º [número] do 2.º Juízo do Tribunal Judicial de Loures é reduzida, por indulto, em seis meses de prisão.
 
 Assinado em 22 de Dezembro de 1987.
 

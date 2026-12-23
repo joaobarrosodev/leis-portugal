@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1578-1915-287428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1578-1915-287428
+  content_url: https://files.diariodarepublica.pt/1s/1915/05/09600/04550455.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:48:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1249867aef597b14d2549f95ed9097f583de242731269180f2445ce7ef3824e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:48:46Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1578
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/09600/04550455.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/09600/04550455.pdf)
+
+Usando da fatuldado que mo confere os n.º 3.º e 9.º do artigo 47.º da Constituição Política da República Portuguesa, e sob proposta do Presidente do Ministério « Ministro do Interior e dos Ministros das demais Repartições, hci por bem decretar o seguinte:
+
+Artigo 1.º Por terem sido publicados, em contravenção dos preceitos da Constituição Política da República, são declarados frritos c nulos os decretos n.º 1:352, 1:377, respectivamente, de 24 de I'evereiro, 2, 13, 15 o 23 do Março, o 9 e 14 de Abril último, e de 4 e 11 de Maio corrente.
+
+Art. 2.º São reintegrados nas suas funções os corpos administrativos dissolvidos por cioito do decreto n.º 1:488 de 9 de Abril próximo passado.
+
+Art. 3.º São declarados nulos, para todos os efeitos, os castigos disciplinares impostos pelo Govêrno transacto desde 20 de Janeiro último até 14 de Maio corrente, trancando-sc om todos os registos as respectivas notas.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Prosidento do Ministério o Ministro do Interior c os Ministros das demais Repartições assim 0 tonham entendido o façam executar. Dado nos Paços do Govêrno da República, e publicado em 24 de Maio de 1915. — Mauuei de Arriaga — José de Custro — Paulo José Fulcão — Tomé: José de Burros Queiros — Francisco José Fornandes Costa — Irancisco Teixeira de Queiroz — Manuel Juaquim Rodrigues Monteiro — José Jorge Pereira — Sebastido de Magalhães Lima.

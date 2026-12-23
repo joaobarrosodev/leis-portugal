@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:58814
 title: Autorização da CNPD n.º 8264/2013
 short_title: null
-summary: Raquel Cristina Soares Pedrosa — Estudo Observacional sobre a ocitocina e a disfunção empática em doentes com perturbação
-  da personalidade borderline…
+summary: '[nome] — Estudo Observacional sobre a ocitocina e a disfunção empática em doentes com perturbação da personalidade
+  borderline…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Raquel Cristina Soares Pedrosa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 8264/2013
 I. Do Pedido
-Raquel Cristina Soares Pedrosa notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a ocitocina e a disfunção empática em doentes com perturbação da personalidade borderline.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a ocitocina e a disfunção empática em doentes com perturbação da personalidade borderline.
 A amostra do estudo será constituída por quarenta doentes com a patologia em estudo, do sexo feminino, a receber acompanhamento médico na Clínica de
 Psiquiatria e Saúde Mental do Centro Hospitalar de São João e com idade compreendida entre os dezoito e os quarenta e cinco anos, bem como um grupo de controlo saudável, recrutado na Faculdade de Medicina da Universidade do Porto.
 A participação no estudo consiste na realização de três avaliações: à empatia, através de um teste neurofisiológico (ressonância magnética) e de um questionário; ao estilo de vinculação, mediante questionários; e aos níveis de ocitocina, que serão determinados durante a fase folicular.
@@ -120,7 +120,7 @@ Proc. N.º: 8183/2013 | 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Termos do tratamento:
-Responsável pelo tratamento: Raquel Cristina Soares Pedrosa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a ocitocina e a disfunção empática em doentes com perturbação da personalidade borderline.
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (mês e ano de nascimento, género e estado civil, escolaridade, profissão), história médica, consumo de tabaco/álcool/drogas ilícitas, medicação habitual, escala de vinculação do adulto, teste neurofisiológico (ressonância magnética), questionário para avaliação da empatia e avaliação dos níveis de ocitocina determinados durante a fase folicular.
 Entidades a quem podem ser comunicados: Não há.

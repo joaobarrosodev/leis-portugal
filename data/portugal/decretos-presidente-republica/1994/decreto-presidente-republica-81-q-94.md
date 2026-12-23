@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:478809:por
 title: Decreto do Presidente da República n.º 81-Q/94
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Maria do Rosário Gomes de Pina no processo n.º
-  230/90 do Tribunal de Círculo de Portimão
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] do Tribunal
+  de Círculo de Portimão
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Maria do Rosário Gomes de Pina, de 29 anos de idade, no processo n.º 230/90 do Tribunal de Círculo de Portimão é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 29 anos de idade, no processo n.º [número] do Tribunal de Círculo de Portimão é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1994.
 

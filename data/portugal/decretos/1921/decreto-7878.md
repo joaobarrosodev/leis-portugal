@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7878-1921-578938
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7878-1921-578938
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/24700/14601460.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:17:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d81e40b568102b21bca1063cf0b3e7fac6046929b5ed4e0c9057d28f8ca90383
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:17:32Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7878
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24700/14601460.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24700/14601460.pdf)
+
+Considerando que por circunstâncias várias não pôde ainda dar-se execução ao decreto n.º 3:919, de 28 de Fevereiro de 1918, na parte que se refere ao funcionamento da Escola Preparatória de Oficiais do Secretariado Militar;
+
+Considerando que por essas circunstâncias não foi possível ainda dar-se satisfação às justas aspirações das oficiais civis do Ministério da Guerra, que consistem no seu ingresso no quadro dos oficiais do secretariado militar ;
+
+Considerando por isso que é de toda a justiça dar uma reparação a êsses funcionários, que, por circunstâncias estranhas à sua vontade, têm sido preteridos no seu futuro;
+
+Considerando que todos êles fazem parte dum quadro integrado na organização militar, e que a sua maioria possui já as habilitações literárias necessárias para a sua promoção a oficial (curso'da Escola Central de Sargeatos ou da Escola Prática de Artilharia Naval, ou disciplinas equivalentes);
+
+Considerando ainda que entre os mesmos funcionários há alguns que estiveram em campanha como oficiais milicianos, outros como equiparados e que outros ainda desempenham de há muito cargos taxativamento atribuídos a oficiais do secretariado militar ;
+
+“Considerando mais que há presentemente 44 vagas de subalterno do secretariado militar, para as quais podem desde já ser promovidos os aludidos funcionários, medida esta que além de vantajosa para O serviço traz para o Estado uma sensível econoiia, pela extinção no orçamento do Ministério da Guerra da verba consignada aos mesmos funcionários :
+
+Hei por bem, sob proposta do Ministro da Guerra, ao abrigo do artigo 1.º da lei n.º 971, de 17 de Maio de 1920, decretar o seguinte:
+
+Artigo 1.º É dispensada 'a frequência da Escola Preparatória de Oficiais do Secretariado Militar aos oficiais civis da Secretaria da Guerra, que, ao abrigo do decroto n.º 3:919, de 28 de Fevereiro de 1918, requererem, dentro do prazo de 30 dias, a contar da data da publicação dêste diploma, à sua promoção a alferes para q quadro do secretariado militar, desde que à data do referido decreto n.º 3:919 não tivessem excedido o limite de idade para a promoção a oficial, e obtenham dos respectivos chefes informação favorável quanto à sua capacidade moral e profissional.
+
+Art. 2.º É conservada a equiparação que possuem actualmente aos oficiais civis da Secretaria da Guerra que forem promovidos a oficiais do secretariado militar, nos. termos do artigo anterior, contando-se-lhes a antiguidade do pôsto de alferes desde a data do decreto n.º 3:919, acima referido.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra o faça publicar. Paços do Govêruo da: República, 7 de Dezembro de 1921. — AxTónio José DE ALMEIDA— Jodo E. Pento de Jhugolhites.

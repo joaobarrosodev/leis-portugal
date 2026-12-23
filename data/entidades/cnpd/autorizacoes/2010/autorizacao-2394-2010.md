@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23251
 title: Autorização da CNPD n.º 2394/2010
 short_title: null
-summary: ANA FILIPE LUZ PEDROSA CARREJOLO — tese de doutoramento em maus-Tratos em idade pré-escolar
+summary: '[nome] — tese de doutoramento em maus-Tratos em idade pré-escolar'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA FILIPE LUZ PEDROSA CARREJOLO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo 10223/09
 AUTORIZAÇÃO N° 2394 /2010
 I RELATÓRIO
-ANA FILIPA LUZ PEDROSA CARREJOLO veio notificar um tratamento de dados pessoais respeitante à tese de doutoramento em "Maus-Tratos em idade pré-escolar: avaliação do impacto sobre o desempenho em tarefas cognitivas e neuropsicológicas", que está a preparar no âmbito da
+ANA FILIPA [nome] veio notificar um tratamento de dados pessoais respeitante à tese de doutoramento em "Maus-Tratos em idade pré-escolar: avaliação do impacto sobre o desempenho em tarefas cognitivas e neuropsicológicas", que está a preparar no âmbito da
 Faculdade de Psicologia e Ciências da Educação da Universidade de
 Coimbra;
 Esse estudo consiste em "...validar métodos de identificação de crianças vítimas de maus-tratos em idade pré-escolar e avaliar o impacto dos maus-tratos nas competências cognitivas e neuropsicológicas de crianças em idade pré-escolar". Pretende-se demonstrar "...que as crianças vítimas de maus-tratos durante os primeiros anos de vida, quando comparadas com crianças não vítimas de situações traumáticas, apresentam baixos níveis de desempenho intelectual (...), dificuldades em permanecer adequadamente atentas (...), défices na memória, baixo controlo inibitório e hipervigilância;
@@ -155,7 +155,7 @@ De todo o modo, tem sentido adoptar ainda outras duas, a saber:
 A destruição física dos questionários.
 III) DECISÃO
 A CNPD nos termos dos normativos combinados dos arts° 4°/nºs 1 e 3 al.a), 5°, 7/nº2, 28° e 30° da Lei nº67/98 de 26 de Outubro AUTORIZA o tratamento de dados declarado, nas seguintes condições:
-Responsável: Ana Filipa Luz Pedrosa Carrejolo;
+Responsável: [nome];
 Finalidade: Trabalho de investigação, destinado a tese de doutoramento, em ¿Maus-Tratos em idade pré-escolar: avaliação do impacto sobre o desempenho em tarefas cognitivas e neuropsicológicas";
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

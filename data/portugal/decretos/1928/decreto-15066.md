@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15066-1928-646928
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15066-1928-646928
+  content_url: https://files.diariodarepublica.pt/1s/1928/02/04500/03660367.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:42:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e44981dabd56ce8735117e7f12b20762b317c884296054de59975b6f69b17dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:42:07Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15066
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/04500/03660367.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/04500/03660367.pdf)
+
+Considerando o regulamento aprovado por decreto a 10:618, de 13 de Março de 1925;
+
+Considerando que alguns dos aparelhos existentes na Direcção da Marinha Mercante têm uma aplicação geral e interessam diversos serviços do Estado e de emprôsas privadas;
+
+Considerando que o processo de arrecadação de receitas e despesas com êsses aparelhos deve ser pôsto de, acórdo com o decreto n.º 14:908, de 18 do Janeiro dó 1928;
+
+Usando da faculdade que me confere o n.º 2.º do ar. tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º O conselho administrativo criado por decretos n.º 10:618, de 13 de Março de 1925, e 10:861, de 23 de Junho de 1925, passa a ter a denominação de Comissão Administrativa da Direcção da Marinha Mercante. '
+
+Art. 2.º O Lucigraph, o aparelho de reprodução de cópias a marion e outros maquinismos, em laboração na Direcção da Marinha Mercante, podem ser utilizados a favor doutros serviços do Estado e de entidades de carácter privado mediante requisição à Comissão Administrativa da Direcção da Marinha Mercante e pagamento: feito de acôrdo com as verbas a fixar em portaria do Ministério da Marinha,
+
+& único. Todas as receitas destinadas ao Estado são depositadas no Banco de Portugal nos termos do decreto n.º 14:908, de 18 de Janeiro de 1928. .
+
+Art. 8.º Ficam a cargo da Comissão Administrativa da Direcção da Marinha Mercante todas as despesas. com a conservação do material à sua responsabilidade, aquisição de papel, banhos e sobressalentes e outro matorial, indispensáveis para o regalar funcionamento dos maquinismos existentes e dos que sejam adquiridos em harmonia com o regulamento aprovado por decreto n.º 10:618, do 13 de Março do 1925,
+
+§ 1.º Deve também a mosma Comissão pagar todas. as despesas de expediente geral e outras necessárias aos serviços a seu cargo. .
+
+8 2.º Todas as despesas feitas pela Comissão A dministrativa da Direcção da Marinha Mercante, nos termos dêste diploma e do regulamento aprovado por decreto n.º 10:618, de 13 de Março de 1925, incluido as do pessoal chamado para o trabalho das máquinas, suas reparações e limpeza, saem da verba designada no artigo 36.º, capítulo 6.º, do desenvolvimento da despesa para o ano económico corrente, de acôrdo com o de: creto n.º 13:872, de 1 de Julho de 1927. .
+
+§ 3.º Em tudo o que diz respeito a responsabilidades legais, a Comissão Administrativa reger-se há pelas disposições vigentes sôbre contabilidade pública, nos termos da lei geral e consoante o teor do & único do artigo 4.º do regulamento aprovado por decreto n.º 10:618, de 13 de Março de 1925. '
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem 9 conhecimento e execução do presente decreto com força de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 15 de Fevereiro de 1928.— AxTÓNIO ÓSCAR DE Fragoso Carmona — José Vicente de Freitas—Manuel Rodrigues Júnior — Jodo José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — Antônio Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa — Artur Jovens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

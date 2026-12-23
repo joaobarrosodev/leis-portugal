@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/38-1913-591521
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/38-1913-591521
+  content_url: https://files.diariodarepublica.pt/1s/1913/08/19300/30813081.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:06:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d89c6373c500d46c33d8c2437ed83444a154f8866222fbc8dc818836d73f2bc5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:06:48Z'
+  checked_at: '2026-12-23T14:47:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 38
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/08/19300/30813081.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/08/19300/30813081.pdf)
+
+Sendo de grande conveniência para os efeitos fiscais que as licenças para furão, a que se refere o § 5.º do artigo 8.º da lei da caça, sejam uniformes: hei por bem determinar, em nome do Govêrno da República Portuguesa, que os impressos das referidas licencas sejam ignais ao modelo abaixo indicado e feitos exclusivamente pela Imprensa Naciodal de Lishoa, que os fornecerá às câmaras municipais ao preço de 31 por cada um.
+
+Dada nos Paços do Govêrno da República, e publicada em 19 de Agosto de 1913.==0 Ministro do Interior; Rodrigo José Rodrigues.
+
+Modêlo a que se refere a portaria supra
+
+REPÚBLICA PORTUGUESA
+
+Lugar do sêlo | ou carimbo da
+
+Câmara Municipal.
+
+Câmara Municipal do concelho de ...
+
+Licença para furão. — N.º ... concedida, nos termos do n.º 5.º do artigo 8.º da lei n.º 15, ao cidadão ... que apresentou a licença de caça n.º ..., passada por Esto município, em ... de ... de 19 ....
+
+Válida por doz: meses, que termina em (a) ... de... mil novecentos o ....
+
+Secretaria dos Paços do Concelho, em ... de «.. de
+
+O Presidente da Câmara, doc.
+
+Custo 1%, isento de emolumentos ou impostos.
+
+(10) Nata gor extenso.

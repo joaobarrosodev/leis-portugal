@@ -103,7 +103,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota Curricular
 
-Luís Renato Martins Figueiredo, nascido em 12/04/1986, na freguesia de Cedofeita, concelho do Porto. Portador da cédula profissional n.º 56901 da Ordem dos Médicos, inscrito no Colégio da Especialidade de Saúde Pública, com o nome clínico Luís Renato Figueiredo.
+Luís Renato Martins Figueiredo, nascido em [data], na freguesia de Cedofeita, concelho do Porto. Portador da cédula profissional n.º 56901 da Ordem dos Médicos, inscrito no Colégio da Especialidade de Saúde Pública, com o nome clínico Luís Renato Figueiredo.
 
 Mestre em Medicina, pela Faculdade de Medicina da Universidade do Porto em 2013, classificação final de 14 valores. Curso de Especialização em Saúde Pública, no Instituto de Saúde Pública da Universidade do Porto em 2017, classificação final de 16,9 valores. Grau de especialista em Saúde Pública em 2020, classificação final de 18,18 valores.
 
@@ -113,7 +113,7 @@ Docente assistente convidado da Faculdade de Medicina da Universidade do Porto d
 
 Nota Curricular
 
-Áurea Maria Figueiredo Jorge, nascida a 11 de novembro de 1964, Enfermeira Gestora do ACES Maia/Valongo e Membro da Ordem dos Enfermeiros N.º 24355.
+Áurea Maria Figueiredo Jorge, nascida a [data], Enfermeira Gestora do ACES Maia/Valongo e Membro da Ordem dos Enfermeiros N.º 24355.
 
 Habilitações académicas e profissionais:
 
@@ -175,7 +175,7 @@ Integrou o júri do concurso para recrutamento de enfermeiros - Aviso de abertur
 
 Nota Curricular
 
-José Luís Dine Falcão Sincer e Sepúlveda, nasceu a 26/10/1974, na freguesia de Vila do Conde, concelho de Vila do Conde.
+José Luís Dine Falcão Sincer e Sepúlveda, nasceu a [data], na freguesia de Vila do Conde, concelho de Vila do Conde.
 
 Bacharel em Enfermagem, desde 17 de julho de 1997, fez o curso de complemento de formação em Enfermagem, para obtenção do grau de licenciado em Enfermagem, concluído em 29 de julho de 2005. Em 16 de abril de 2013, obteve o grau de Mestre em Enfermagem Comunitária.
 

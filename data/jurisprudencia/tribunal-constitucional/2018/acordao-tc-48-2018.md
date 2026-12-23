@@ -87,7 +87,7 @@ Acordam, em conferência, na 2.ª Secção do Tribunal Constitucional:
 
 I. Relatório
 
-1. A., Lda., notificada da Decisão Sumária n.º 786/2017, que determinou o não conhecimento do recurso de constitucionalidade por si interposto ao abrigo do disposto no artigo 70.º, n.º 1, alínea b), da Lei n.º 28/82, de 15 de novembro (Lei do Tribunal Constitucional – LTC), em que é recorrido Júlio César Gonçalves Quaresma, vem reclamar para a conferência nos termos do artigo 78.º-A, n.º 3, da mesma Lei.
+1. A., Lda., notificada da Decisão Sumária n.º 786/2017, que determinou o não conhecimento do recurso de constitucionalidade por si interposto ao abrigo do disposto no artigo 70.º, n.º 1, alínea b), da Lei n.º 28/82, de 15 de novembro (Lei do Tribunal Constitucional – LTC), em que é recorrido [nome], vem reclamar para a conferência nos termos do artigo 78.º-A, n.º 3, da mesma Lei.
 
 A decisão reclamada concluiu pela impossibilidade de conhecimento do mérito do recurso com base nos seguintes fundamentos:
 
@@ -151,7 +151,7 @@ Do supra citado, extrai-se que:
 
 18) Tendo, portanto, na nossa modesta opinião, rigorosamente cumprido todos os requisitos e pressupostos impostos pela Lei do Tribunal Constitucional […].»
 
-3. Notificado o reclamado Júlio César Gonçalves Quaresma para, querendo, responder, este não se pronunciou.
+3. Notificado o reclamado [nome] para, querendo, responder, este não se pronunciou.
 
 Cumpre apreciar e decidir.
 

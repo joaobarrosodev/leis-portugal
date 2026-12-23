@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25137-1935-380289
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25137-1935-380289
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/06100/03890389.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:48:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 65355b4843f3c5d4314ff34e0851efeb3ca1b3f83edb691e3c6d7fd4e72112b4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:48:02Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25137
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06100/03890389.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06100/03890389.pdf)
+
+Tornando-se necessário estabelecer a graduação alcoólica mínima dos vinhos do Dão, procedendo de maneira a evitar os inconvenientes que resultariam para a economia da respectiva região, onde ainda se produzem bastantes vinhos com menos de 11 graus, da fixação de um limite único para toda ela;
+
+Convindo assegurar uma certa proporcionalidade entre os encargos dos sócios do Grémio dos Comerciantes de Vinhos da Região do Dão provenientes do pagamento de jóias e cotas e as vendas efectuadas ;
+
+Tendo em vista o disposto no artigo 157.º do regulamento promulgado pelo decreto n.º 24:642, de 10 de Novembro de 1934;
+
+Tomando em consideração o parecer da União Vinícola do Dão; . - Usando da faculdade conferida pelo n.º 8.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: .
+
+Artigo 1.º Nas freguesias que constituem sede de concelho da região vinícola do Dão e nas povoações da mesma região com uma população urbana superior a 1:500 habitantes não se poderá vender vinho a retalho com uma graduação alcoólica inferior a 11 graus centesimais.
+
+Art. 2.º Nas restantes localidades da referida região nas vendas de vinho a retalho é permitida uma toleráncia até ao mínimo de graduação alcoólica de 10 graus contesimais,
+
+Art. 3.º A graduação para os vinhos com marca de garantia do Dão não poderá ser inferior a 11 graus alcoólicos centesimais. .
+
+Art. 4.º Os sócios do Grémio dos Comerciantes de Vinhos da Região do Dão que forem comerciantes retalhistas pagarão nas sedes de concelho e povoações com mais de 1:500 habitantes a jóia de 208 e a cota mensal de 58, e nas restantes localidades a jóia de 108 e a cota mensal de 2850.
+
+Publique-se e cumpra-se como nêle se contém.
+
+. Pagos do Govêrno da República, 16 de Março de 1935.-- Antróxio Óscar DE FRAGOSO CARMONA — Sebastião Garcia Ramires.

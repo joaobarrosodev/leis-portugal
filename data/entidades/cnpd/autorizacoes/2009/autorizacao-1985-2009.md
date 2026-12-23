@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:15949
 title: Autorização da CNPD n.º 1985/2009
 short_title: null
-summary: RUBEN BAPTISTA RAMOS — estudo da prevalência da doença de Fabry em doentes com diagnóstico prévio de miocardiopatia
-  hipertrófica ( MCH )…
+summary: '[nome] — estudo da prevalência da doença de Fabry em doentes com diagnóstico prévio de miocardiopatia hipertrófica
+  ( MCH )…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RUBEN BAPTISTA RAMOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 3657/09
 AUTORIZAÇÃO N.°
 /2009
-Ruben Baptista Ramos, médico, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de Fabry em doentes com diagnóstico prévio de miocardiopatia hipertrófica (MCH).
+[nome], médico, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de Fabry em doentes com diagnóstico prévio de miocardiopatia hipertrófica (MCH).
 Serão incluídos no estudo os doentes, com menos de 55 anos, com Hipertrofia
 Ventricular Esquerda que consintam em participar no estudo. Os participantes serão recrutados nas consultas dos hospitais aderentes.
 Não há identificação nominal do titular, sendo aposto um código de doente. (iniciais). A chave desta codificação é apenas conhecida do médico.
@@ -99,7 +99,7 @@ Internet: http://www.cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: Ruben Baptista Ramos
+Responsável pelo tratamento: [nome]
 Finalidade: estudo da prevalência da doença de Fabry em doentes com diagnóstico prévio de miocardiopatia hipertrófica (MCH)
 Categoria de Dados pessoais tratados: Código do doente, iniciais do doente, sexo, idade, patologias existentes, relatório e cópia de eletrocardiograma transtoracico com
 Doppler e resultados laboratoriais.

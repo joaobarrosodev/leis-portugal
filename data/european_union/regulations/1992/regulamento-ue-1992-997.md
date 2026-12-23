@@ -1,0 +1,126 @@
+---
+schema_version: '1.0'
+id: eu:celex:31992R0997:por
+title: Regulamento (CEE) nº 997/92 da Comissão, de 22 de Abril de 1992
+short_title: null
+summary: Regulamento (CEE) nº 997/92 da Comissão, de 22 de Abril de 1992, que aprova medidas cautelares relativamente aos
+  pedidos de certificados MCT apresentados de 13 a 17 de Abril de 1992 no sector do leite e dos produtos lácteos relativamente
+  à Espanha
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1992/997
+official_date: null
+publication_date: '1992-04-23'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 105 de 23.4.1992
+  number: '105'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/c9819a3b-f152-4dbf-9631-dfb686b16831.0009.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31992R0997
+  eli: http://data.europa.eu/eli/reg/1992/997/oj
+  oj: oj:JOL_1992_105_R_0022_030
+  dre: null
+  dre_path: null
+  internal: eu:celex:31992R0997:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31992R0997
+  metadata_url: http://publications.europa.eu/resource/cellar/c9819a3b-f152-4dbf-9631-dfb686b16831.0009
+  content_url: http://publications.europa.eu/resource/cellar/c9819a3b-f152-4dbf-9631-dfb686b16831.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:39Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-15T10:01:43.268+02:00'
+integrity:
+  source_sha256: 0f04b138fe625224564fdadd5c967d1dbd21c6ba92ce1dc9a5297dc00b3efc98
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:39Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships: []
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:39Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) nº 997/92 da Comissão, de 22 de Abril de 1992
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/c9819a3b-f152-4dbf-9631-dfb686b16831.0009.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 997/92 DA COMISSÃO de 22 de Abril de 1992 que aprova medidas cautelares relativamente aos pedidos de certificados MCT apresentados de 13 a 17 de Abril de 1992 no sector do leite e dos produtos lácteos relativamente à Espanha
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Acto de Adesão de Espanha e de Portugal e, nomeadamente, o n.º 1 do seu artigo 85?,
+
+Considerando que o Regulamento (CEE) n.º 606/86 da Comissão (') que determina as regras de execução do mecanismo complementar às trocas comerciais dos produtos lácteos importados em Espanha, provenientes da Comunidade dos Dez e de Portugal, com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 705/ /92 (2), fixou, para 1992, os limiares indicativos para os produtos do sector do leite e dos produtos lácteos e previu o fraccionamento dos referidos limiares ;
+
+Considerando que os pedidos de certificados MCT apresentados na Comunidade dos Dez e em Portugal de 13 a 17 de Abril de 1992 para o leite em pequenas embalagens referem a quantidades superiores ao limite indicativo previsto para o mês de Abril de 1992 ;
+
+Considerando que o n.º 1 do artigo 85? do Acto de Adesão prevê que a Comissão pode tomar, de acordo com um procedimento de urgência, as medidas cautelares necessárias quando a situação tenha como resultado atingir ou exceder o limiar indicativo ; que, para o efeito, e conveniente, a título de medida cautelar, tendo em conta o nível dos pedidos, emitir certificados no limite de uma percentagem das quantidades solicitadas no que respeita ao leite e suspender, em seguida, qualquer nova emissão de certificados para o produto em causa,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+###### Artigo 1.º
+
+1 . Os pedidos de certificado MCT referidos no Regulamento (CEE) n.º 606/86, apresentados na Comunidade dos Dez e em Portugal de 13 a 17 de Abril de 1992 e comunicados à Comissão relativamente ao leite dos códigos NC ex 0401 e ex 0403, são aceites até ao limite de 59,63 % .
+
+2. A emissão de certificados MCT é provisoriamente suspensa para o produto acima referido para os pedidos apresentados a partir de 20 de Abril de 1992.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor em 23 de Abril de 1992.
+
+O presente regulamento e obrigatorio em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 22 de Abril de 1992.
+
+(') JO n.º L 58 de 1 . 3. 1986, p. 28.
+
+(2) JO n.º L 75 de 21 . 3. 1992, p. 29.
+
+Pela Comissão Ray MAC SHARRY Membro da Comissão

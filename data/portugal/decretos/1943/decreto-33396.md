@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33396-1943-254604
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33396-1943-254604
+  content_url: https://files.diariodarepublica.pt/1s/1943/12/27900/09900991.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:05:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cf78a4f4110cbf13da69413f484144841b3be9aaa904ebd84351cfe48f8e1f48
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:05:43Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33396
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/12/27900/09900991.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/12/27900/09900991.pdf)
+
+(Com fundamento nas disposições do S 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929,
+
+22? DE DEZEMBRO DE 1943 e nas do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É transferida a quantia de 2.000$ da verba de 93.200 inscrita no orçamento do Ministério da Marinha para o actual ano económico, no capítulo 4.º «Superintendência dos Serviços da Armada — Escola Nuval», artigo 69.º « Aquisições de utilização permanente», n.º |) «Móveis», alínea e) «Vário material», devendo a referida quantia reforçar a verba de 7.200$ inscrita, nos mesmos orçamento e capítulo, no artigo 70.º «Despesas de conservação e aproveitamento do material», n.º 3) «De móveis», alínea a) « Pequenas reparações de diverso material».
+
+Este decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Dezembro de 1943. — António Óscar DE Fragoso Carmona — Ántónio de Oliveira Saluzar — João Pinto da Costa - Leite — Manuel Ortins de Bettencourt.

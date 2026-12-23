@@ -137,7 +137,7 @@ Como reconhece o recorrente que, aliás, transcreve a parte relevante da fundame
 
 (...)
 
-O arguido foi condenado nos presentes autos por dois crimes de ameaça agravada, um crime de introdução em local vedado ao público, um crime de coação agravada e um crime de ofensa à integridade física simples, praticados em abril de 2013 contra Maria Ressurreição.
+O arguido foi condenado nos presentes autos por dois crimes de ameaça agravada, um crime de introdução em local vedado ao público, um crime de coação agravada e um crime de ofensa à integridade física simples, praticados em abril de 2013 contra [nome].
 
 Vendo a lista de crimes cometidos conclui-se que a situação foi muito grave, mas lendo os factos em que tais crimes se consubstanciaram o caso torna-se, ainda, mas impressivo.
 
@@ -145,11 +145,11 @@ Para além disso do CRC do arguido constava já, à data, um elenco imenso de co
 
 Finalmente, atendendo, depois, ao facto de o arguido, à data dos factos, ter 43 anos e a ofendida 79 anos, resulta que a gravidade da situação se avoluma consideravelmente.
 
-Ora, já em 2008 o arguido havia sido condenado em pena de prisão, com execução suspensa, por crime de ofensa à integridade física cometido em 5-5-2007 contra Maria da Ressurreição.
+Ora, já em 2008 o arguido havia sido condenado em pena de prisão, com execução suspensa, por crime de ofensa à integridade física cometido em 5-5-2007 contra [nome].
 
-Depois, em Abril de 2016, em pleno período de suspensão da execução da pena aplicada neste processo, e quando Maria Ressurreição teria já 82 anos, às 2h00 de um determinado dia o arguido foi para a estrada em frente à casa da ofendida e, enquanto batia com a enxada no alcatrão da estrada, dizia «Ó puta velha, vem cá para a rua que eu corto-te aos bocados e meto-te ali dentro do poço».
+Depois, em Abril de 2016, em pleno período de suspensão da execução da pena aplicada neste processo, e quando [nome] teria já 82 anos, às 2h00 de um determinado dia o arguido foi para a estrada em frente à casa da ofendida e, enquanto batia com a enxada no alcatrão da estrada, dizia «Ó puta velha, vem cá para a rua que eu corto-te aos bocados e meto-te ali dentro do poço».
 
-Maria Ressurreição sentiu vergonha, vexame, humilhação e medo e, por causa disso, fechava-se em casa sempre que percebia que o arguido estava próximo.
+[nome] sentiu vergonha, vexame, humilhação e medo e, por causa disso, fechava-se em casa sempre que percebia que o arguido estava próximo.
 
 Destes factos veio a resultar nova condenação do arguido em nova pena de prisão, com execução suspensa, em novembro de 2018.
 

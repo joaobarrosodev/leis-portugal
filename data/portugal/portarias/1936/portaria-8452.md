@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8452-1936-362117
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8452-1936-362117
+  content_url: https://files.diariodarepublica.pt/1s/1936/06/13000/06380638.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:35:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 39f22f3031b080ff39baa8a699d345af62673c605e4601506469fec824d6e5e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:35:45Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8452
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/06/13000/06380638.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/06/13000/06380638.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do n.º 8.º do artigo 13.º do regulamento do serviço de permutação de fundos por intermédio do correio, aprovado por decreto de 16 de Novembro de 1912, que seja elevado a 3.000$ o máximo do pagamento de vales do correio o telegráficos nas estações telégrafo-postais seguintes: Alpalhão, concelho de Nisa; Beirã, concelho de Marvão; Belver, concelho de Gavião; Cabeço de Vide, concelho de Fronteira; Cano, concelho de Sousel; Ervedal, concelho de Aviz; Gáfete, concelho de Crato; Galveias, concelho de Ponte de Sor; Montargil, concelho de Ponte de Sor; Santa Eulália, concelho de Elvas ; Santo António das Areias, concelho de Marvão; Vila Boim, concelho de Elvas, todas pertencentes ao distrito de Portalegre.
+
+Ministério das Obras Públicas e Comunicações, 4 de Junho de 1936. — O Ministro das Obras Públicas e Comunicações, Joaquim José de Andrade e Silva Abranches.

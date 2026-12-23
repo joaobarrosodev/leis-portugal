@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11212-1925-202634
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11212-1925-202634
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/24000/14101410.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:49:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 93c337c336eabeb9ca73ac298e4327df0c06ff8f6a5216feb05f89978a8da5e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:49:19Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11212
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24000/14101410.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24000/14101410.pdf)
+
+* Considerando que se acham nas diversas cadeias do . país alguns centos de condenados a degrêdo, aguardando o seu transporte para as colónias para cumprimento das penas que pelos tribunais lhes foram impostas ;
+
+Considerando que muito afecta o prestígio do Estado conservar os condenados em tal situação;
+
+Considerando que as despesas que as cadeias realizam com êste grande número de condenados representam um considerável encargo para o Estado;
+
+Considerando que já em circunstâncias perfeitamente | análogas às actuais o Poder Legislativo providenciou no sentido de remediar os graves inconvenientes que resultam de os condenados não seguirem ao destino que lhes foi atribuído pelos tribunais, como se reconhece pela lei n.º 1:576, de 7 do Abril de 1924:
+
+Hei por bem decretar, para valer como lei, o seguinto: Artigo 1.º 1 aberto no Ministério das Financas, a favor do Ministério da Justiça e dos Cultos, um crédito especial da quantia de 600.000$, dos quais 570.000 são destinados: a reforçar a verba consignada no capítulo 5.º, ertigo 19.º, com “aplicação a transporte do degredados e vadios, e 30.000$ para adicionar à dotação com destino a transporte do presos em caminhos de ferro, sob à mesma classificação orçamental da proposta orçamental para o actual áno económico.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham enten dido e façam executar. Paços do Govôrno da República, 6 de Novembro de 1925. — MANUEL TEIXEIRA GOMES — Domingos Leite Pereira — Augusto Casimiro Alves Mon-“teiro— António Alberto Tôrres Garcia — José Esteves da Conceição Mascarenhas — Fernando Augusto Pereira da Silva — Vasco Borges — Nuno Simões — Ernesto Maria Vieira da Rocha — João José da Conceição Camoesas— Francisco Alberto da Costa Cabral — Manuel Gaspar de Lemos.
+
+MINISTÉRIO DAS FINANÇAS S

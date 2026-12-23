@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49592
 title: Autorização da CNPD n.º 9464/2012
 short_title: null
-summary: 'Marta Alexandra da Costa Lourenço — Estudo observacional com o tema "representações na relaização de tarefas: sua
-  influência na aprendizagem".'
+summary: '[nome] — Estudo observacional com o tema "representações na relaização de tarefas: sua influência na aprendizagem".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marta Alexandra da Costa Lourenço'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO NO 9464 12012
 . Do Pedido
-Marta Alexandra da Costa Lourenço, no âmbito da sua Tese de Mestrado, notificou à
+[nome], no âmbito da sua Tese de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional com o tema "Representações na realização de tarefas: sua influência na aprendizagem".
 O estudo consiste na estimulação dos alunos de uma turma do 2.° ano de escolaridade do agrupamento de escolas do concelho de Viseu para a utilização de estratégias e representações matemáticas para a solução de problemas em pequenos grupos e sua discussão na turma.
 A participação no estudo consiste na observação das aulas pela investigadora, na gravação em formato áudio e vídeo das aulas, bem como na resposta a questionários pelos alunos.
@@ -117,7 +116,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7.°, da alínea a) do n°1 do art. 28.° e do n.° 1 do art. 30.° da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Marta Alexandra da Costa Lourenço
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional com o tema Representações na realização de tarefas: sua influência na aprendizagem".
 Categoria de Dados pessoais tratados: nome, idade, n.º de irmãos, profissão dos pais, relação com a escola, relação com a matemática (dificuldades, raciocínio, exercícios favoritos), comportamento, assiduidade, participação ativa, organização e método de trabalho, sentido crítico, grau de responsabilidade e autonomia, gravações em formato vídeo e áudio.
 Entidades a quem podem ser comunicados: Não há.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14507-1953-639717
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14507-1953-639717
+  content_url: https://files.diariodarepublica.pt/1s/1953/08/17900/11031103.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:49:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6d59aebb3bc251a81d403b0aa2aa66b0cbaee509314e1b72aeb18c52c6657b74
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:49:49Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14507
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/17900/11031103.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/17900/11031103.pdf)
+
+Considerando que se impõe a actualização das normas reguladoras das expropriações por utilidade pública no ultramar, de modo a satisfazerem' às necessidades da Administração e a simultâneamente permitirem a atribuição aos expropriados de uma justa indemnização ;
+
+Ouvidos os Governos ultramarinos e o Conselho Ultramarino: ' .
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do § 2.º do artigo 91.º da Carta Orgânica do Ultramar, que se publiquem nas províncias ultramarinas, para nelas terem execução, os artigos 1.º a 20.º da Lei n.º 2 030, de 22 de Junho de 1948, o Decreto n.º 37 758, de 22 de Fevereiro de 1950, e a Lei n.º 2 063, de 3 de Junho de 1953, com observância do seguinte:
+
+1.º No n.º 1.º do artigo 12.º da Lei n.º 2030 consi- , dera-se suprimida a expressão «quando comparticipadas pelo Estado». j é.º Os dois peritos que, nos termos do n.º 3 do artigo 14.º da Lei n.º 2 030 e do n.º 1.º do artigo 29.º do Decreto n.º 37 758, devem ser nomeados pelo juiz de entre os de uma lista publicada pelo Ministério da Justiça serão de livre escolha do juiz.
+
+3.º As referências contidas na Lei n.º 2030 e no Decreto n.º 37 758 a «Presidente do Conselho de Ministros», «Conselho de Ministros», «Ministro das Obras Públicas», «Ministro competente», consideram-se como feitas, respectivamente, a «governador», «governador, ouvida a Secção Permanente do Conselho do Governo» e as duas últimas a «governador». .
+
+4.º As referências a «presidente do Tribunal da Relação» considerar-se-ão como feitas ao juiz da comarca nas províncias ultramarinas que não forem sede de distrito judicial.
+
+5.º As expressões «Caixa Geral de Depósitos, Crédito e Previdência» e «Diário do Governo», consideram-se substituídas, respectivamente, por «estabelecimento que for competente para os depósitos» e «Boletim Oficial».
+
+Ministério do Ultramar, 19 de Agosto de 1953. — O Ministro do Ultramar, Manuel Maria Sarmento Rodrigues.
+
+Para ser publicada no Boletim Oficial de todas as províncias ultramarinas.— 37. M. Sarmento Rodrigues.
+
+MINISTÉRIO DAS CORPORAÇÕES E PREVIDÊNCIA
+
+SOCIAL.

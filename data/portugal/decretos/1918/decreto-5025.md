@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5025-1918-182802
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5025-1918-182802
+  content_url: https://files.diariodarepublica.pt/1s/1918/12/26100/20622062.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d70c84f7a1ae25a9aaad87fcdc95b7d0dbc67a2594dc37a6cb96dc8abf46a70
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:09Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5025
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/26100/20622062.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/26100/20622062.pdf)
+
+Não tendo o decreto n.º 4:501, de 22 de Junho de 1918, estabelecido no seu artigo 23.º qual o número de corneteros de cada uma das três classes que devem constituir o quadro dos corneteiros da armada;
+
+Sendo, pelas diversas situações, fora de Lisboa, em que estão muitos dos actuais corneteiros, impossível abrir entre êles um concurso para escolha dos a promover a primeiros e segundos corncteiros :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Fica revogado o artigo 23.º do decreto n.º 4:501 de 22 de Julho de 1918.
+
+Art. 2.º Os corneteiros actualmente existentes passam a constitur um quadro de dez primeiros corneteiros, catorze segundos corneteiros e trinta grumetes corneteiros.
+
+§ 1.º As promoções a realizar para a constituição do quadro a que se refere êste artigo serão referidas a 26 de Junho de 1918 e serão feitas por antiguidade, excluindo-se os corneteiros que estejam na 3.º classe de comportamento, os quais com os que faltarem, depois de preenchidos os quadros dos primeiros e segundos corneteiros, passarão a denominar-se grumetes corneteiros.
+
+8 2.º As vacaturas que de futuro se forem dando nos quadros dos primeiros e segundos corneteiros serão preenchidas pelos mais antigos de cada classe dos segundos corneteiros 'e dos grumetes-corneteiros, que não estejam na 3.º classe de comportamento, sendo cssas promoções referidas a 31 de Janeiro ou a 31 de Julho.
+
+Art. 2.º Íêste decreto entra imediatamente em vigor e rovoga a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Secretário de Estado da Marinha o faça publicar. Paços do Govêrno da República, 28 de Novembro de 1918. — Srpoxio Pars—João do Canto e Castro Silva Antunes.

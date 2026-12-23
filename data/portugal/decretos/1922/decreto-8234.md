@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8234-1922-174135
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8234-1922-174135
+  content_url: https://files.diariodarepublica.pt/1s/1922/07/13600/06770677.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:21:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e5608c696a9e6146b7351987a5ff942883bc77137cff5689470a3cfd2c0b224
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:21:30Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8234
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/13600/06770677.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/13600/06770677.pdf)
+
+Sob proposta do Ministro da Justiça o dos Cultos, é nos termos do artigo 104.º da lei do 20 de Abril de 1911: hei por bem decretar que à Junta da Freguesia de Beiriz, concelho de Póvoa de Varzim, distrito do Pôrto, sejam cedidos, a titulo definitivo, para instalação da sua sala de sossões é arquivo e dos serviços do beneficência a seu cargo, o antigo edifício da residência paroquial da mesma froguesia o uma casa anexa, é 0 passal, com & área de 6:00 metros quadrados, para à construção de escolas, mediante o preço cu indemnização, para os efeitos do citado artigo, de 4.000$, que serão pagos à Comissio Central de Execução da Lei da Soparação, por intormédio da comissão sua delegada no concelho da Póvoa de Varzim, logo após a publicação dêste decreto, que ficará sem efeito se a entidade cossionária não der aos bens cedidos a aplicação aqui consignada, 6 sem direito a qualquer indemnização.
+
+Paços do Governo da República, 7 do Julho de 1922. — ANTÓNIO José DE ALMEIDA — Jodo Cotanho de Meneses.

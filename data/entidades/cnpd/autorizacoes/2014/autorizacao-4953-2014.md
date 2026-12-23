@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:65229
 title: Autorização da CNPD n.º 4953/2014
 short_title: null
-summary: Micaela Oliveira — Gestão integrada do processo clínico, prescrição eletrónica de medicamentos e meios complementares
-  de diagnóstico e faturação.
+summary: '[nome] — Gestão integrada do processo clínico, prescrição eletrónica de medicamentos e meios complementares de diagnóstico
+  e faturação.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Micaela Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE PROTECÇAO DE DADOS
 Autorização n.° 4953
 /2014
 I - O Pedido
-Micaela Oliveira, médica, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão integrada do processo clínico, prescrição eletrónica de medicamentos e meios complementares de diagnóstico e faturação.
+[nome], médica, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão integrada do processo clínico, prescrição eletrónica de medicamentos e meios complementares de diagnóstico e faturação.
 Os dados pessoais registados são os seguintes: Nome completo, data de nascimento, morada, género, nacionalidade, estado civil, número SNS, subsistema de saúde, seguro de saúde, número de cartão de cidadão/BI ou passaporte, NIF, contacto telefónico, e-mail, profissão, habilitações literárias e formação, regime de comparticipação de medicamentos/isenção, história clínica, exame físico, diagnóstico, prognóstico, dados dos MCD, terapêutica, alergias, dados biométricos e vitais, medicamentos prescritos e receita, número da receita, data da prescrição, tipo de receita, notas, pareceres médicos, avaliação de enfermagem, atos médicos, marcações de consultas, dados de facturação.
 Para além dos dados administrativos e clínicos, é recolhida a fotografia do utente.
 São adotadas medidas de segurança física e lógica descritas no formulário de notificação.
@@ -139,7 +139,7 @@ Ao abrigo do n.º 4 do artigo 15° da LPD, porque há circulação da informaç�
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento, é a esta que cabe assegurar o resultado da efetiva segurança da informação e dos dados tratados., em cumprimento dos artigos 14.° e 15.° da LPD.
 3 - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n° 67/98, de 26 de outubro, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Micaela Oliveira
+Responsável: [nome]
 Finalidade: gestão integrada do processo clínico, prescrição eletrónica de medicamentos e meios complementares de diagnóstico e faturação
 Categorias de dados pessoais tratados: nome completo, data de nascimento, morada, género, estado civil, número SNS, subsistema de saúde, seguro de saúde, contacto telefónico, e-mail, profissão, habilitações literárias e formação, regime de comparticipação de medicamentos/isenção, história clínica, exame físico, diagnóstico, prognóstico, dados dos MCD, terapêutica, alergias, dados biométricos e vitais, medicamentos prescritos e receita, número da receita, data da prescrição, tipo de receita, notas, pareceres médicos, avaliação de enfermagem, atos médicos, marcações de consultas, dados de faturação
 Comunicação de dados: ACSS, no âmbito do Sistema de Conferência de Faturas de

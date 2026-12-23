@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5359-1919-204800
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5359-1919-204800
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/06900/05890589.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a31a009cc73935ae360a3c9aeb040ecc62f657c215aa05733a96059ee3ba26c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:12Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5359
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/06900/05890589.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/06900/05890589.pdf)
+
+Considerando que, nos tormos do artigo 2.º da lei n.º 786, do 24 do Agosto de 1917, só têm direito à reforma nas condições da mesma lei os oficiais inferiores e praças da armada a quem foram concedidas pensões pelo Govêrno Provisório da República;
+
+Considerando que, posteriormente à publicação da mencionada lei, o Govêrmo da República Portuguesa reconheceu a justiça do conceder igual pensão a dois oficinis inferiores da armada, pelos mesmos relevantes serviços prestados à causa da República em 1910 que originaram a coucessão de pensões pelo Govêrno Provisório, sendo, portanto, equitativo que a êsses oficiais inforiores sejam extensivas as regalias da lei n.º 786:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, c eu promulgo, para valer como lei, o seguinte: :
+
+“Artigo 2.º Aos oficiais inforiores e praças da armada a quem foram concedidas pensões pelo Govêmo da Re-: pública Portnguesa posteriormente à publicação da lei n.º 786, de 24 de Agosto de 1917, por serviços relevantes prestados por ocasião dá proclamação da República, em Outubro de 1910, são extensivas as disposições da citada lei n.º 786 o do decreto com fôrça de lei n.º 5:283, de 20 de Março de 1919.
+
+Art. 2.º Para efeitos do disposto no artigo 1.º do presento decreto serão revistos os processos de reforma dos oficiais inferiores ou praças, mencionados no mesmo artigo, que já tenham sido reformados.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro da Marinha o faça publicar. Paços do Govêrno da República, 2 de Março de 1919. — JoÃo po Caxto E CasTRO SiLVA ÂNTUNES -— Domingos Leite Pereira — Antônio Joaquim Granjo — .Imilcar da Silva Ramada Curto — Antônio Maria Baptista — Júlio do Patrovinio Martins —- João Lopes Soares — Leonardo Jusé Coimbra — Augusto Dias da Silva —--Jorge de Vasconcelus Nunes — Luis de Brito Guimardes.

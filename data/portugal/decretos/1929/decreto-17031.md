@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17031-1929-294753
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17031-1929-294753
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/14200/15281528.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:03:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 11caccd4b562e199656e2dead17e24d7176c5a870dbedc1a6ce358df9aca791f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:03:04Z'
+  checked_at: '2026-12-23T14:48:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17031
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/14200/15281528.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/14200/15281528.pdf)
+
+Considerando que pelo decreto n.º 15:898, de 25 de Agosto de 1928, foi suspenso o funcionamento da Estação Agrária da Beira Litoral c os seus serviços aumentados aos da Estação Agrária Nncional;
+
+Considerando que subsistem os motivos que doterminaram aquela suspensão ;
+
+Considerando ainda que ficou demasiado extensa a zona de influência da Estação Agrária Nacional, o que “prejudica o relacionamento dos diversos serviços ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 do Novembro de 1926, por forca do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro da Agricultura:
+
+Ilei por decrotar o seguinte:
+
+Artigo 1.º Emquanto durar a suspensão da Estação Agrária da Beira Litoral, os estabelecimentos depondentes da Direcção Geral do Fomento Agrícola, existentes ou que venham a existir nos distritos de Aveiro e Viseu, passam a ficar dependentes, à partir do 1 de Julho do ano corrente, da Estação Agrária do Além-Douro Litoral.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Agricultura assim o touha entendido e feçam executar. Paços do Govêrno da República, 21 de Junho de 1929. — AxtÓxIO OsCAR DE FRAGoso CARxoxA — Pedro de Castro Pinto Bravo. '

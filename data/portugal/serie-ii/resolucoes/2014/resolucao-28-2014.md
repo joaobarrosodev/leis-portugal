@@ -146,7 +146,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Carlos Alberto Coelho Gil, nascido a 29 de maio de 1958.
+Carlos Alberto Coelho Gil, nascido a [data].
 
 Formação Académica e Profissional: Licenciatura em Direito pela Faculdade de Direito de Lisboa. Curso de Administração Hospitalar pela Escola Nacional de Saúde Pública, Universidade Nova de Lisboa. CADAP - Curso de Alta Direção na Administração Pública, que decorreu de 06 de fevereiro a 07 de dezembro de 2006, com a duração de 330 horas, no Instituto Nacional de Administração. PADIS - Programa de Alta Direção de Instituições de Saúde, que decorreu de abril a junho de 2009, com a colaboração científica da Clínica Universitária de Navarra, na AESE - Associação de Estudos Superiores de Empresa (Escola de Direção e Negócios).
 

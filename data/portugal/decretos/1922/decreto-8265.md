@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8265-1922-174497
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8265-1922-174497
+  content_url: https://files.diariodarepublica.pt/1s/1922/07/14300/07440744.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:22:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e3845462c027251eb5e8c73e7f77d9b36cebe66a55a6484a3e48a760228a8c19
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:22:28Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8265
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/14300/07440744.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/14300/07440744.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no § único do artigo 3.º do decreto n.º 5:519, de 8 de Maio de 1919:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte: .
+
+É aberto no Ministério das Finanças, e a seu favor, um crédito especial da quantia de 20.000$, destinado a reforçar a verba de 15.000$ inscrita no capítuio 5.º, artigo 22.º, da proposta orçamental para o ano económico de 1921-1922, sob a rubrica «Subsídio à Junta Autónoma do Rio Lis», devendo na proposta orçamental da receita adicionar-se igual quantia à verba descrita para a Junta Autónoma das Obras do Rio Lis.
+
+Este cródito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinada e visado pelo Conselho Superior de Finanças, nos da alínea «) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham enten. dido e façam executar. Paços do Govêrno da República, 15 de Julho de 1922.— AxrôniO JOSÉ DE ALMEIDA — António Maria da Silva — João Catanho de Meneses — Albano Augusto de Portugal Durão — António Kavier Correia Barreto— Vitor Hugo de Azevedo Coutinho — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro.

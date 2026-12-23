@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6346-1929-293122
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6346-1929-293122
+  content_url: https://files.diariodarepublica.pt/1s/1929/08/19300/18881888.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:31:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1ba99aca11ed22d8ad90eec7ff4c28ece4387d67c1594b1483b71994fc201728
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:31:56Z'
+  checked_at: '2026-12-23T14:49:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6346
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19300/18881888.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/08/19300/18881888.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos dos artigos -10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, : que à corporação encarregada de promover « sustentar “0 euito católico na freguesia do Sobral, concelho de Mortágua, distrito de Viseu, sejam entregues, êm uso e administração, a igreja paroquial e todas as capelas públicas com as suas dependências, pertenças o objectos do culto, e-a residôocia paroquial com os respectivos quintais, bens óstes oportunamente arrolados pór efeito da lei de 20 de Abril de 1911, enja entrega será feita, mediante inventário pelas entidades a quem está actualmente confiada a suà guarda ou administração, com à intervenção do adiministrador do concelho,
+
+A corporação cultual declarará, no competente auto do entrega, que se responsabiliza pelas despesas anuais com a guarda, tonservação e reparação dos bens que recebe, ficindo obrigada a apresentar no Ministério da Justiça o “dos Cultos um duplicado do referido auto de entrega, no prazo de três meses. .
+
+“Esta entrega caducará caso se dê a hipóteso do artigo 13.º do decreto n.º 11:887, on se deixarem de ser: cumpridas as obrigações aqui consignadas, nos prazos marcados, que começam a decorrer desdo a publicação dêste diploma,
+
+Puços do Govêrno da República, 16 de Agosto de: 1929. — O Ministro da Justiça e dos Cultos, Luís Maria Lopes da Fonseca,

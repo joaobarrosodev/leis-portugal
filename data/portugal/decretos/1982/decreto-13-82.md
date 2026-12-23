@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:600920:por
 title: Decreto n.º 13/82
 short_title: null
-summary: Comuta a pena de 14 anos e 1 mês de prisão maior imposta a António Grandão Neves
+summary: Comuta a pena de 14 anos e 1 mês de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -87,7 +87,7 @@ de 26 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de 14 anos e 1 mês de prisão maior imposta a António Grandão Neves pelo Acórdão de 29 de Março de 1978 do 2.º Juízo do Tribunal de Oeiras (processo n.º 1700/73) para a pena de 11 anos e 1 mês de prisão maior.
+É comutada a pena de 14 anos e 1 mês de prisão maior imposta a [nome] pelo Acórdão de 29 de Março de 1978 do 2.º Juízo do Tribunal de Oeiras (processo n.º [número] para a pena de 11 anos e 1 mês de prisão maior.
 
 Assinado em 22 de Dezembro de 1981.
 

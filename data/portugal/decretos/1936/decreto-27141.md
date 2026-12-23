@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27141-1936-322687
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27141-1936-322687
+  content_url: https://files.diariodarepublica.pt/1s/1936/10/24900/13291329.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:26:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 13479f35ed0b93f004c461811af79e6d9482abeabb1da21b88a796e87f195ffe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:26:01Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27141
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/24900/13291329.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/24900/13291329.pdf)
+
+Usando da faculdade conferida pelos n.ºs 3.º e 4.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal da Liga de Acção Católica Feminina, de Ponta Delgada, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte: 2
+
+1 professora da escola . ...... 2.880$00 1 encarregada da escola . ...... 1.440$00 1 encarregada da escrita . .... 960300 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Outubro de 19386. António Óscar DE FRAGOSO CarMoNA — Antónto de Oliveira Salazar — Mário Pais de Sousa.
+
+, MINISTÉRIO DA MARINHA
+
+' 6.º Repartição da Direcção Geral
+
+. da Contabilidade Pública

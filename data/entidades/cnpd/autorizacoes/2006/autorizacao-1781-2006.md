@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4078
 title: Autorização da CNPD n.º 1781/2006
 short_title: null
-summary: ELISABETE MENEZES PIRES MARTINS — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ELISABETE MENEZES PIRES MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 2537/05
 AUTORIZAÇÃO N.º1781/2006 1.
-Elizabete Menezes Pires Martins veio notificar o tratamento de videovigilância a realizar nas suas instalações - Oficina de Serralharia e Mecânica Geral.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações - Oficina de Serralharia e Mecânica Geral.
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se colocar câmaras no interior da oficina, na área do torno mecânico, no parque das máquinas e no portão principal exterior.
 2.
@@ -124,7 +124,7 @@ DE PROTECÇAO DE DADOS 10. E, nos termos do artigo 20.º do Código do Trabalho,
 13. Face ao que antecede, entende a CNPD que se deve autorizar a recolha e o visionamento de imagens no interior das oficinas e na área do torno mecânico.
 14. Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.°, n.° 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
 A.
-Responsável pelo tratamento - Elizabete Menezes Pires Martins
+Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D.

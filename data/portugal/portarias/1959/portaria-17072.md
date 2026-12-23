@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17072-1959-586797
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17072-1959-586797
+  content_url: https://files.diariodarepublica.pt/1s/1959/03/06000/02740274.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:58:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 26db08c846a4837c815a5de06bb9fd98530a2e89c817bfc7b7f1bc87b38c3256
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:58:19Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17072
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/06000/02740274.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/03/06000/02740274.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do n.º u1I da base LXXXVII da Lei Orgânica do Ultramar, que seja tornada extensiva às províncias ultramarinas a Lei n.º 2078, de 11 de Julho de 1955, devendo o artigo 4.º da mesma lei ter a seguinte redacção para o ultramar:
+
+Art. 4.º Logo que o Ministro da Defesa Nacional, com a concordância do Ministro do Ultramar, proferir despacho mandando lavrar decreto para a constituição ou modificação de uma servidão militar, o departamento das forças armadas competente comunicará o conteúdo desse despacho à câmara municipal, comissão municipal ou autoridade administrativa a que pertencer a zona su-Jeita, a fim de se tomarem providências tendentes a prevenir maiores prejuízos dos particulares.
+
+§ único. À entidade mencionada dará publicidade ao referido despacho, para que os interessados possam, dentro do prazo de vinte dias, -apresentar o que houverem por conveniente.
+
+Ministério do Ultramar, 17 de Março de 1959. — O Ministro do Ultramar, Vasco Lopes Alves.
+
+Para ser publicada no Boletim Oficial de todas
+
+” províncias ultramarinas. — Vasco Lopes Alves.

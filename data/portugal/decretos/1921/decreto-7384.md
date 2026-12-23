@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7384-1921-362125
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7384-1921-362125
+  content_url: https://files.diariodarepublica.pt/1s/1921/03/04600/02640264.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:23:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 55735a3523f9a12ac26b8ea49698f0dc848938d2364f5e1ef71ce6105fc037f5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:23:45Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7384
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/04600/02640264.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/04600/02640264.pdf)
+
+Tornando-se necessário modificar algumas das disposições do decreto n.º 7:194, de 19 de Novembro de 1920, insorto na Ordem do Exército n.º 14, 1.º série, do mesmo ano: hei por bem, sob proposta do Ministro da Guerra, decretar o seguinte:
+
+Artigo 1.º Que o texto que precede o articulado do mesmo decreto tenha a seguinte redacção :
+
+" «Tendo a prática demonstrado a conveniência de difandir e aperfeiçoar o ensino da equitação da arma de cavalaria, criando um núcleo de oficiais instrutores da especialidade, aptos para transformar uma escola de recrutas em soldados hábeis e ousados, fazenda nascer neles o espírito do dever, da abnegação e do sacrificio e deservolvendo-lhes o vigor, a energia e audácia o a iniciativa, sendo ainda necessário estabelecer a indispensável unidade de instrução: hei por bem, sob proposta do Ministro da Guerra, aprovar e mandar pôr em execução a presente organização do curso de instrutores de equitação».
+
+Art. 2.º Que a seguir ao 8 4.º do artigo 6.º se acrescente novo artigo com o n.º 7.º:
+
+«Os cavalos distribuídos para ensino aos oficiais que freguentarem o curso, só depois de terminadas as provas do 2.º ano poderão sofrer novo destino».
+
+Art. 3.º Que sejam suprimidas as palavras:
+
+«Rédeas numa mão» no texto da prova de desbaste (1.2 prova) a seguir à palavra «bridãos.
+
+Paços do Govêrmno da República, 4 do Março de 1981 — AxtÓNIO José pE ALMEIDA — Álvaro Xavier de astro.
+
+2.º Direeção Geral

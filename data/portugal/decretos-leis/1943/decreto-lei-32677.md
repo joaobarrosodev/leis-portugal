@@ -40,7 +40,10 @@ legal_status_basis:
     detail: São revogadas todas as disposições ainda em vigor do Decreto n.º 7248, de 25 de Janeiro de 1921, o artigo 8.º
       do Decreto n.º 19968, de 29 de Junho de 1931, o Decreto-Lei n.º 32677 e o Decreto n.º 32678, ambos de 20 de Fevereiro
       de 1943, o Decreto-Lei n.º 46495, de 18 de Agosto de 1965, e o
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -59,13 +62,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32677-1943-594102
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32677-1943-594102
+  content_url: https://files.diariodarepublica.pt/1s/1943/02/04100/01290129.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 317d367146cad97337ab9610fb2ac72e9d7fe738ecb0f803fbf67157e994b6bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -94,18 +97,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:29Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32677
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/04100/01290129.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/04100/01290129.pdf)
+
+As avultadas quantias provenientes de contribuiçõos e impostos que certo número de contribuintes têm de pagar nas tesourarias da Fazenda Pública levaram, em alguns casos, a Direcção Geral competente a consentir no seu pagamento por meio de cheques bancários.
+
+Reconhecendo-se a vantagem do sistema, tanto para quem paga como para quem recebe;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os pagamentos nas tesourarias da Fazenda Pública, até ao relaxe, provenientes de contribuições, impostos ou de outra natureza, efectuar-se-ão em moeda corrente, por vales do correio, como está estabelecido no artigo 8.º do decreto n.º 19:968, de 29 de Junho do 1931, por cheque do Banco de Portugal ou da Caixa Geral de Depósitos, Crédito e Previdência, ou por cheque visado por qualquer dêstes estabelecimentos.
+
+§ 1.º Estes cheques serão passados ou endossados à ordem do tesoureiro da Fazenda Pública do concelho em que se tiverem de efectuar os pagamentos, devendo conter a sobrecarga a vermelho «Pagamento de dívidas ao Estado».
+
+§ 2.º A Caixa Geral de Depósitos, Crédito e Previdência e o Banco de Portugal ficarão obrigados a reservar para o fim indicado no parágrafo antecedente a provisão respeitante a cada cheque visado.
+
+Art. 2.º Fica o Govêrno autorizado, pelo Ministro das Finanças, a regulamentar as disposições do presente decreto-lei.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Fevereiro de 1943. — AnTÓNIO ÓscaAR DE FraGoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque,

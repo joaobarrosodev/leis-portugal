@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/215-1914-486122
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/215-1914-486122
+  content_url: https://files.diariodarepublica.pt/1s/1914/08/14700/07000700.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:52:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6313ede726ac87784afed48c76c3191b51c19de2875d0530d028ee9ebdda3708
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:52:22Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 215
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/14700/07000700.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/14700/07000700.pdf)
+
+Visto o disposto na primeira parte do artigo 76.º do decreto com fôrça de lei de 20 de Abril de 1911: manda o Governo da República Portuguesa, pelo Ministro da Justiça, que à Comissão Organizadora do Museu Regional de Aveiro sejam cedidas, a titulo de, depósito, as imegens, um quadro cm tela, uma eredência e uma casula de tela dourada, que estão na antiga Sé daquela cidade, mas a cargo da comissão administradora dos bens das igrejas no respectivo concelho, lavrando-se auto da entrega em duplicado, com intervénção dos representantes da Comissão Concelhia e da Administração do Museu, e remetendo-se à Comissão Central de execução da citada lei um dos exemplares do auto para ser devidamente averbado no arrolamento respectivo.
+
+Dada nos Paços do Govêrno da República, e publiesta em 20 do Agosto de 1914.==0 Ministro da Justiça, Eduardo Augusto de Sousa Monteiro.

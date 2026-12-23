@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7088
 title: Autorização da CNPD n.º 553/2005
 short_title: null
-summary: MARIA CECÍLIA FERREIRA GASPAR RAPOSO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA CECÍLIA FERREIRA GASPAR RAPOSO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 977/02
-AUTORIZAÇÃO N.° 553 12005 1. Maria Cecilie Ferreira Gaspar Magro veio notificar o tratamento de videovigilância instalado na sua farmácia.
+AUTORIZAÇÃO N.° 553 12005 1. [nome] veio notificar o tratamento de videovigilância instalado na sua farmácia.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º° 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.º n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 Efectivamente, justifica-se que sejam utilizados estes meios de prevenção nas farmácias, não só no âmbito da protecção de pessoas e bens mas para prevenir actos de violência em relação ao furto de certos medicamentos (v.g. psicotrópicos). Acresce, por outro lado, que o facto de as farmácias estarem abertas ao público durante a noite («farmácias de serviço») é um factor de risco que justifica a colocação destes meios de dissuasão.
@@ -94,7 +94,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS fundamentais('), bem como registar e documentar a eventual prática de infracções. O tratamento de som ou imagem e a finalidade delineada pelo responsável, porque assume objectivos primordialmente preventivos e dissuasores, não tem que situar-se, necessariamente, a montante de qualquer actividade delituosa" ou pressupor a existência de suspeitas concretas sobre a generalidade das pessoas em relação às quais são captadas as imagens.
 Nestas circunstâncias, e em termos gerais, não se afigura que devam prevalecer os direitos, liberdades e garantias dos titulares sobre o interesse do responsável.
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Cecilie Ferreira Gaspar Magro (Artigo 30° n.º1 a) Lei 67/98 de 26 de Outubro).
+1. Responsável pelo tratamento - [nome] (Artigo 30° n.º1 a) Lei 67/98 de 26 de Outubro).
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

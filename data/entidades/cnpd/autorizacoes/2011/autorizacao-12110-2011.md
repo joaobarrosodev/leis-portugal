@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38937
 title: Autorização da CNPD n.º 12110/2011
 short_title: null
-summary: Laboratório de Análises Clínicas Dr. Henrique Teixeira dos Santos — Prescrição Eletrónica
+summary: Laboratório de Análises Clínicas Dr. [nome] — Prescrição Eletrónica
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Laboratório de Análises Clínicas Dr. Henrique Teixeira dos Santos'
+- 'Entidade: Laboratório de Análises Clínicas Dr. [nome]'
 language: por
 version:
   kind: original
@@ -78,7 +78,7 @@ validation:
 Proc. n.º 14583/2011
 AUTORIZAÇÃO Nº 12110 / 2011
 I. Pedido de autorização
-O Laboratório de Análises Clínicas Dr. Henrique Teixeira dos Santos, Lda. notificou à
+O [nome], Lda. notificou à
 CNPD um tratamento de dados pessoais decorrente da gestão de informação associada à realização de exames complementares de diagnóstico e terapêutica, utilizando a aplicação myClinidata® da Maxdata Informática, Lda.
 No âmbito da prescrição de meios complementares de diagnóstico, há comunicação de dados para a ACSS, para verificação da comparticipação total ou parcial dos encargos pelo Serviço
 Nacional de Saúde.
@@ -116,7 +116,7 @@ Independentemente das medidas de segurança adoptadas pela entidade responsável
 III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados – cf. artigos 7.º n.º 2, e n.º4, 28.º n.º 1 al.
 a), 23.º n.º 1 al. b) e 30º da Lei n.º 67/98 – com as condições acima referidas. Termos do tratamento:
-1. Responsável: Laboratório de Análises Clínicas Dr. Henrique Teixeira dos Santos, Lda.
+1. Responsável: Laboratório de Análises Clínicas Dr. [nome], Lda.
 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, telefone, n.º de BI/Passaporte/Carta de Condução, NIF, n.º de utente, subsistema de saúde, seguro de saúde, regime de isenção, meios complementares de diagnóstico e terapêutica, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da requisição - número, data e código de requisição –, identificação da unidade de saúde e resultados dos exames. São ainda registados os dados de facturação.
 4. Entidades a quem podem ser transmitidos:
 - ACSS, para verificação da comparticipação total ou parcial dos encargos pelo Serviço

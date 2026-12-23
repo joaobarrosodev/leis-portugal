@@ -85,7 +85,7 @@ Relator: Conselheiro Luís Nunes de Almeida.
 
 I — Relatório
 
-O Tribunal de Círculo de Penafiel, em audiência que seguiu os termos do processo penal comum com intervenção de tribunal colectivo, condenou A., por acórdão de 22 de Março de 1990, como autor material de um crime de dano, previsto e punido pelos artigos 308.º, n.º 1, e 309.º, n.º 4, do Código Penal, na pena de quatro anos de prisão, e bem assim na de demissão. Condenou-o igualmente a pagar a indemnização de 321.944$00 ao ofendido Joaquim Pereira, pelo prejuízo sofrido.
+O Tribunal de Círculo de Penafiel, em audiência que seguiu os termos do processo penal comum com intervenção de tribunal colectivo, condenou A., por acórdão de 22 de Março de 1990, como autor material de um crime de dano, previsto e punido pelos artigos 308.º, n.º 1, e 309.º, n.º 4, do Código Penal, na pena de quatro anos de prisão, e bem assim na de demissão. Condenou-o igualmente a pagar a indemnização de 321.944$00 ao ofendido [nome], pelo prejuízo sofrido.
 
 O arguido recorreu para o Supremo Tribunal de Justiça, logo alegando, entre outras questões, ser inconstitucional a norma do artigo 432.º, alínea c), do Código de Processo Penal, que impunha que tal recurso fosse dirigido àquele tribunal, porquanto ao mesmo apenas é lícito conhecer de matéria de direito, apesar do disposto no artigo 410, n.º 2, do mesmo Código — daí resultando violado o disposto nos artigos 8.º, 16.º, n.º 2, e 32.º, n.º 1, da Constituição. Mas o Supremo Tribunal de Justiça, por acórdão de 14 de Novembro de 1990, considerou não se verificar aí qualquer inconstitucionalidade e manteve na íntegra o acórdão recorrido, excepto na parte em que era omisso quanto ao destino a dar ao que havia sido apreendido a fls. 11 dos autos.
 

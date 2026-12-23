@@ -165,7 +165,7 @@ Outras atividades: Coordenadora, em Portugal, do Gabinete HOPE (Federação dos 
 
 Autora e coautora de várias dezenas de publicações em capítulos de livros e artigos em revistas técnicas da especialidade.
 
-Francisco António Alvelos de Sousa Matoso, nascido a 15.03.1960, em Lisboa, solteiro e residente em Lisboa.
+Francisco António Alvelos de Sousa Matoso, nascido a [data], em Lisboa, solteiro e residente em Lisboa.
 
 Habilitações académicas e profissionais: É licenciado em Direito pela Faculdade Direito de Lisboa (1983) e possui Pós-Graduação em Administração Hospitalar pela Escola Nacional de Saúde Pública (1987).
 
@@ -191,7 +191,7 @@ Experiência profissional:
 
 Como membro da A.P.D.H. representa Portugal no Comité de Liaison Officers da Federação Europeia dos Hospitais (HOPE).
 
-António Manuel Ribeiro Nunes, nascido a 23.02.1954, em Montalvão, Nisa.
+António Manuel Ribeiro Nunes, nascido a [data], em Montalvão, Nisa.
 
 Habilitações académicas e profissionais: Licenciado em Economia pela Faculdade de Economia da Universidade de Coimbra; Pós-Graduação em Gestão para Alta Direção na Faculdade de Ciências Económicas e Empresariais da Universidade Católica Portuguesa de Lisboa; Formação específica em Gestão/ Management pela IMD de Lausanne - Suíça; Pós-Graduação em Administração Hospitalar pela Escola Nacional de Saúde Pública.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4763-1926-161351
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4763-1926-161351
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/26200/20462046.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 215f21bd3e5695011a84d6fa064836d56f8f0ff8f501a85ab36715cdd722588d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:30Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4763
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26200/20462046.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26200/20462046.pdf)
+
+Tornando-se necessário alterar as instruções para 0, funcionamento da cantina dos oficiais do Ministério da Guerra, a que se refere a portaria n.º 4:359, de 14 de Fevereiro de 1925:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, que os n.º 2.º e 3.º das referidas instrações passem a ter a seguinte redacção:
+
+N.º 2.º Os fornecimentos feitos pela cantina serão a pronto pagamento e a crédito mensal e feitos em requisições do modelo adoptado.
+
+Terão direito aos fornecimentos a crédito mensal os oficiais e funcionários que recebam os vencimentos pelos conselhos administrativos das 1.º e 2.º Direcções Gerais (Ministório da Guerra), 3.º e 4.º Direcções Gerais (estado maior do exército), Direcção da Arma de Infantaria, Direcção dos Serviços de Administração Militar, Agência Militar e outros estabelecimentos militares dependentes deste Ministério, quando autorizados pelo Ministro.
+
+Para que os oficiais e funcionários de que trata êste número se possam fornecer a crédito mensal, os conselhos administrativos daqueles estabelecimentos enviarão à cantina relações nominais dos oficiais e funcionários que por êles recebem, a fim de serem escriturados na conta corrente.
+
+Quando qualquer oficial ou funcionário deixe de receber os seus vencimentos por aqueles conselhos administrativos, será logo participado à cantina para esta providenciar.
+
+§ único. É concedido às viúvas de oficiais o fornecerem-se de géneros da cantina a pronto pagamento.
+
+N.º 3.º À cantina enviará aos conselhos administrativos, até o dia 25 de cada mês, uma relação dos débitos dos oficiais e funcionários a fim de os mesmos conselhos administrativos fazerem os respectivos descontos, que no dia 1 do mês imediato mandarão entregar à cantina.
+
+Paços do Govêrno da República, 19 de Novembro de 1926. O Ministro da Guerra, António Óscar de Fragoso Carmona.
+
+KATO OEICIOOOO CCD CD Ti MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

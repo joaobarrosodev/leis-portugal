@@ -126,7 +126,7 @@ Nota curricular
 
 Victor Manuel Borges Ramos
 
-Nasceu a 24 de junho de 1953 na freguesia de São Mamede - Évora.
+Nasceu a [data] na freguesia de São Mamede - Évora.
 
 Médico. Licenciado em 1976 pela Faculdade de Medicina de Lisboa. Fez o Internato de Policlínica no Hospital Distrital e no Centro de Saúde de Évora em 1977 e 1978. Prestou serviço médico na periferia em localidades rurais de Évora - Valverde e Torre de Coelheiros (1979 e 1980).
 

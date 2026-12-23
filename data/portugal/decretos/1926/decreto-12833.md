@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12833-1926-142908
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12833-1926-142908
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/28200/22052205.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff7f11251212601d21f46aedaeaac40bab8ca7a891c611c46bf8a5744b5c7a8c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:50Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12833
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28200/22052205.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28200/22052205.pdf)
+
+" Considerando que contra o pagamento das propinas de matrícula nos liceus fixadas pela tabela n.º III anexa ao decreto n.º 12:425, de 2 de Outubro próximo passado, se levantaram reclamações que até certo ponto é de justiça atender, e que por isso se torna necessário proceder a uma cuidadosa revisão da referida tabela;
+
+Considerando que por outro lado se impõe a cobrança imediata de propinas;
+
+Considerando que contra as disposições do artigo
+
+139.º do decreto. n.º 12:425, de 2 de Outubro próximo passado, foram dirigidas a êste Ministério reclamações que é de justiça atender, porquanto do deferimento delas não resulta prejuízo para O ensino:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Emquanto se não faça a revisão da tabela n.º III anexa ao decreto n.º 12:425, de 2 de Outubro de 1926, as secretarias dos liceus do continente e ilhas adjacentes procederão à cobrança das propinas dos alunos internos naqueles estabelecimentos em conformidade com as disposições legais vigentes anteriormente à publicação do referido decreto.
+
+§ único. No acto de pagamento da segunda prestação de propinas levar-se hão em conta as importâncias que pelos alunos tenham sido pagas em excesso por virtude da aplicação da tabela substituída.
+
+Art. 3.º Ficam revogados o § único do artigo 31.º e o artigo 139.º do decreto n.º 12:425, de 2 de Outubro de 1926, devendo os professores a quem aquelas disposições se reforem reassumir imediatamente as funções docontos nos liceus em que estavam colocados àquela ata. ,
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com Ífôrça
+
+Impressa NACIONAL DR LISBOS de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 10 de Dezembro de 1926. — António Ós-CAR DE FRAGoOSO CARMONA — José Ribeiro Castanho — Manuel Rodrigues Júnior —Jodo José Sinel de Cordes— Abilio Augusto Valdes de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — úlio César de Carvalho Teixeira-— João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

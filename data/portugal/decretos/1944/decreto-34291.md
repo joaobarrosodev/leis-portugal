@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34291-1944-568882
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34291-1944-568882
+  content_url: https://files.diariodarepublica.pt/1s/1944/12/28200/12911292.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:09:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f88107e4cf826d2108c4dc531415a3b91abe6b32badff230996e9dafacc2f01
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:09:35Z'
+  checked_at: '2026-12-23T14:48:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34291
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28200/12911292.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28200/12911292.pdf)
+
+Atendendo à falta de metais próprios para a cunhagem de moeda de 850 e 15 destinada à colónia de Mocambique dentro das características fisadas pelo decreto n.º 80:701, de 28 de Agosto de 1940, e considerando o que propôs o govêrno geral da mesma colónia;
+
+Tendo em vista o disposto nos artigos 11.º da Carta Orgânica do Império e 1.º do decreto n.º 21:154, de 23 Da ms eo o mama de Abril de 1932, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. As moedas do valor facial de 850 e 15 mandadas cunhar pelo decreto n.º 30.701, de 28 de Agosto de 1940, para a colónia de Moçambique, num total, respectivamente, de 2.500.600 e 2.000:000, serão serrilhadas e as suas características são alteradas pela forma seguinte:
+
+Diâmetros Título Pêso
+
+Yao em Legal .
+
+ega! | milímetros Legal Tolorância — Tolerância
+
+Gramas
+
+1300 26,8 |95 Cu-3 Zn-2 So | + 1% To 115% 850 228 |95Cu3Zn-2Sn| +1% 4 + 1,5% Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «a Boletim Oficial» da colónia de Moçambique.
+
+Paços do Govêrno da República, 21 de Dezembro de - 1944. — Axróxio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Marcelo José das Neves Alves , Caetano.

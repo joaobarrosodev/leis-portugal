@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27398-1936-331777
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27398-1936-331777
+  content_url: https://files.diariodarepublica.pt/1s/1936/12/30200/16981698.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:36:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4f2e4053fab3d708f5f72e3ecf8850ca34efafbec37089cc7f48fcd1424411ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:36:03Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27398
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30200/16981698.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30200/16981698.pdf)
+
+A igreja de Santo Amaro, de Beja, construção inicial da época pre-românica, é; no seu género, exemplar precioso entre nós e raríssimo em toda a parte; e, apesar de muito mutilada, o que nela subsiste da constração primitiva basta para tornar urgente a sua classificação como monumento nacional.
+
+Para mais, desde que se proceda às obras necessárias à sua melhor conservação e dignificação, é possível que se encontrem enterrados materiais que permitam, até certo ponto, a sua reintegração.
+
+Por isso:
+
+Considerando o parecer emitido pela Junta Nacional da Educação, nos termos do n.º 5.º do & 1.º do artigo 21.º do respectivo regimento, aprovado pelo decreto-lei n.º 26:611, de 19 de Maio de 1936;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É classificada como monumento nacional, nos termos do artigo 24.º do decreto n.º 20:985, de 7 de Março de 1932, a igreja de Santo Amaro, de Beja.
+
+Poblique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Dezembro de 1936. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antônio Faria Carneiro Pacheco.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8998-1923-316974
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8998-1923-316974
+  content_url: https://files.diariodarepublica.pt/1s/1923/07/15800/08160816.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2b49b53bc1b551a908f12213485cea51a0425411b25be1fe987f473df52f103c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:52Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8998
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/15800/08160816.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/15800/08160816.pdf)
+
+Tendo em vista a exposição apresentada pelo governador civil de Vila Real e a representação da Junta Escolar do mesmo concelho;
+
+Atendendo à que, para prover às necessidades do en-“sino primário na sede do distrito de Vila Real, muito convém a criação de uma escola central;
+
+Atendendo a que o fundo da escola particular chamada Escola Azevedo, ali existente, deve ser suficiente para, sem aumento de despesa para o Estado, fazer face às despesas resultantes da transformação desta escola em escola central, porquanto ela possui edifício próprio, que facilmente pode ser adaptado para o funcionamento da nova escola;
+
+Atendendo a que o pessoal docente da mesma escola é actualmente de dois professores e três professoras, possuindo duas delas e um dos professores diploma le- gal de habilitação ao magistério primário; e o professor e a professora que os não possuem se acham, pela sua | avançada idade, em situação de não poderem bem desempenhar-se dos seus cargos;
+
+Atendendo ainda a que é de justiça que sejam considerados para o provimento dos cargos de professores da nova escola central os professores que actualmente estão em exercício na Escola Azevedo, e que possuem habilitações legais:
+
+Hei por bem decretar, sob proposta do Ministro da Instrução Pública, o seguinte :
+
+Artigo 1.º Ficam pertença do Estado todos os haveres mobiliários e imobiliários da Escola Azevedo, de Vila Real.
+
+Art. 2.º E criada na sede do distrito de Vila Real uma escola central de instrução primária, que se denominará Escola Central de José António de Azevedo, é que será instalada no edifício da antiga Escola Azevedo, na qual se farão as necessárias ampliações e modifica-
+
+8.
+
+Art. 3.º Para o provimento dos lugares de profossores da referida Escola Central serão atendidos os actuais professores diplomados da Escola Azevedo, completando-se o quadro, caso seja preciso, com os das. outras escolas do ensino primário geral, dos- dois sexos, das duas freguesias de Vila Real, e com os das povoa- ões suburbanas.
+
+Art. 4.º Para o provimento do pessoal menor serão atendidos os actuais contínuos da Escola Azevedo.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Crovêrno da República, 23 de Julho de 1923. — António José DE ALMEIDA — João Jesé-da Conceição Camoesas.

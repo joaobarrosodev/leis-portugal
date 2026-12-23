@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493526:por
 title: Decreto do Presidente da República n.º 38/99
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a António Caetano Có
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a António Caetano Có, de 37 anos de idade, no processo n.º 79/96 do 3.º Juízo do Tribunal Judicial de Cascais é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 37 anos de idade, no processo n.º [número] do 3.º Juízo do Tribunal Judicial de Cascais é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

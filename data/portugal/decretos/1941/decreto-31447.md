@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31447-1941-358730
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31447-1941-358730
+  content_url: https://files.diariodarepublica.pt/1s/1941/08/18100/07050706.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59f99399bfed30e9cf4f4f8153563fac08be57b9ecbdfa641723169300e970f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:07Z'
+  checked_at: '2026-12-23T14:48:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31447
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/08/18100/07050706.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/08/18100/07050706.pdf)
+
+Considerando a necessidade de esclarecer dúvidas, aliás infundadas, que a prática tem mostrado existirem;
+
+Usando da faculdade conferida pelo n.º 4.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português e de harmonia com o § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo, nos termos do § 2.º do artigo 80.º da Constituição, o seguinte:
+
+Artigo 1.º Os governadores têm competência disciplinar sôbre todos os funcionários públicos que exercem a sua actividade na colónia do seu govêrno, qualquer que seja a forma do seu recrutamento, e sôbre o presidente e o vice-presidente dos organismos de coordenação económica que tenham a sua sede na colónia e, através dêstes, sôbre todos os funcionários dêstes organismos.
+
+Art. 2.º A portaria de nomeação ou de transferência dos funcionários, quer pertençam ao quadro comum, quer pertençam ao quadro privativo da colónia, deverá apenas indicar a vaga que permitiu a nomeação ou a transferência, sendo a colocação dentro da colónia da competência do governador.
+
+Publique-se e cumpra-se como mêle se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Govêrno da República, 6 de Agosto de 1941. — António DE OLIVEIRA SALAZAR — Francisco José Vieira Machado.
+
+—— Doca — —

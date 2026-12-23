@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 1373/2003 (2.ª série)
 
-Edital n.º 1373/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pela 4.ª Secção do Conselho Superior no processo disciplinar n.º 195/D/2001 e apensos, transitado em julgado, foi aplicada, à Dr.ª Eunice Elvira Alberto dos Santos Neto Foreid, que também usa Eunice Neto Foreid, titular da cédula profissional n.º 5581-L, a pena disciplinar de um mês de suspensão da inscrição, por violação do disposto nos artigos 76.º, n.os 1 e 3, 78.º, alíneas a) e d), 79.º, alínea a), e 89.º, todos do Estatuto da Ordem dos Advogados.
+Edital n.º 1373/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pela 4.ª Secção do Conselho Superior no processo disciplinar n.º [número] e apensos, transitado em julgado, foi aplicada, à Dr.ª [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de um mês de suspensão da inscrição, por violação do disposto nos artigos 76.º, n.os 1 e 3, 78.º, alíneas a) e d), 79.º, alínea a), e 89.º, todos do Estatuto da Ordem dos Advogados.
 
 O início da contagem desta pena teve início no dia 29 de Maio de 2003, que foi o dia seguinte ao da notificação à arguida.
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29388-1939-504345
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29388-1939-504345
+  content_url: https://files.diariodarepublica.pt/1s/1939/01/00500/00090009.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:45:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e43a1865a56784347eadd052910c1f23d88c465c4979ab1a688a4603d6c09f1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:45:02Z'
+  checked_at: '2026-12-23T14:48:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29388
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/01/00500/00090009.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/01/00500/00090009.pdf)
+
+As comissões venatórias regionais têm pedido ao Govêrno medidas de protecção e defesa das espécies cinegéticas indígenas, que a pouco e pouco vão rareando.
+
+Na reforma da lei da caça se cuidará especialmente de promover o seu repovoamento. Há, porém, uma providência que desde já pode ser adoptada — a antecipação da data de encerramento da época da caça, de que se esperam alguns resultados benéficos. Pode mesmo dizex-se que ela corresponde a uma aspiração das pessoas mais afeiçoadas ao desporto da caça.
+
+E certo que as comissões venatórias têm a faculdade de propor essa antecipação relativamente à perdiz, mas a experiência tem demonstrado a ineficácia, ou pelo menos a inconveniência, dessa medida desde que se permita ao mesmo tempo a caça de outras espécies indigenas.
+
+Finalmente, parecem estar já suficientemente acantelados, na legislação em vigor, os legítimos interêsses dos proprietários contra os prejuízos resultantes da caça. . Nestes termos :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte :
+
+Artigo único. É alterada para 15 de Janeiro a data do encerramento da época da caça às espécies indígenas no continente.
+
+Publique-se e cumpra-se como nôle se contém.
+
+Paços do Covêrmmo da República, 6 de Janeiro de 1939. — Axtóxio Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Rafael da Silva Neves Duque.

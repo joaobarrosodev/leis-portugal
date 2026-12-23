@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3958-1918-403691
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3958-1918-403691
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/05800/02230223.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:01:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d190aa8d61da507419b0f0441302456562cd896e3b7a3d420fc9bbfd7f905bbc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:01:09Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3958
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/05800/02230223.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/05800/02230223.pdf)
+
+Lutando a Comissão de Assistência Pública da cidade do Fórto, assim como as Comissões Municipais de Assistência dos concelhos do distrito com falta de recursos para poderem exercer uma mais ampla acção, auxiliando não só as instituições de caridade e de beneficência, e as classes indigentes e proletárias, mas tendo tambêm em vista o momentoso problema da mendicidade, representaram ao (Govêrno solicitando a aplicação dam selo de assistência sôbre os bilhetes de entrada nos divertimentos públicos que se realizarem no distrito do Pôrto, sendo o seu produto destinado a constituir receita exclusiva do seu cofre ;
+
+Atendendo aos elevados fins que animam a iniciativa benemerente da Comissão do Assistência Pública do distrito do Pôrto:
+
+Fei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Sôbre o preço dos bilhetes de entrada ou assistência pessoal a diversões, divertimentos, exposições ou espectáculos públicos nos treatros ou em quaisquer recintos ou locais na cidade e distrito do Porto recairá uma.sobretaxa que será cobrada por meio de sêlo.
+
+§ 1.º As sobretaxas a aplicar serão de:
+
+Nos bilhetes de preço até 820. . ... 501 De d2la 349........... 802 De B50a 599... ......... 308 De 1800 a 2850. +... ....... 505 De importância superior a 2850 . . . . S10 § 2.º O selo será aposto nos bilhetes de entrada, ficando os directores ou empresários dos espectáculos, diversões, ou exposições exclusivamente responsáveis pelo pagamento dêste sêlo.
+
+Art. 2.º O sêlo da Assistência será fornecido directamente pela Casa da Moeda à Comissão de Assistência Pública da cidade do Pôrto, e esta por sua vez os fornecerá aos directores ou empresários de divertimentos públicos.
+
+S único. O pagamento do sêlo da Assistência também poderá ser feito por meio de avença, à semelhança do imposto do selo.
+
+Art. 3.º As faltas de pagamento desta sobretaxa serão punidas pela forma e com as multas estabelecidas para as infracções do imposto do sêlo. .
+
+Art. 4.º Fica rêvogada a legislação em contrário. Os- Ministros do Interior e das Finanças o façam publicar. Paços do Govêrno da República, 16 de Março de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Fruncisco Xavier Esteves.

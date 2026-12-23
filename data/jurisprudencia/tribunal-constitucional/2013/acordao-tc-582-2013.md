@@ -1181,7 +1181,7 @@ A cada um destes requerimentos juntou quatro documentos:
 
 - lista dos candidatos, efetivos e respetivos ordenação e nomes (1 a 33 no caso da Assembleia Municipal e 1 a 11 no caso da Câmara Municipal) e lista dos candidatos suplentes e respetivos ordenação e nomes (34 a 50 no caso da Assembleia Municipal e 12 a 18 no caso da Câmara Municipal),
 
-- texto final segundo o qual « Mais declaram, para os efeitos previstos no artigo 22° da Lei Eleitoral dos Órgãos das Autarquias Locais, aprovada pela Lei Orgânica n.º 1/2001, de 14 de agosto, os a seguir identificados eleitores proponentes que designam seu mandatário ALBINO ILÍDIO NEVES CARDOSO, recenseado neste Município, com o Cartão de Cidadão n.º 05823073-4ZZ8, e com morada na sede do município em Rua Novais da Cunha, 217 - 4420-223 GONDOMAR. ».
+- texto final segundo o qual « Mais declaram, para os efeitos previstos no artigo 22° da Lei Eleitoral dos Órgãos das Autarquias Locais, aprovada pela Lei Orgânica n.º 1/2001, de 14 de agosto, os a seguir identificados eleitores proponentes que designam seu mandatário ALBINO ILÍDIO NEVES CARDOSO, recenseado neste Município, com o Cartão de Cidadão n.º [número], e com morada na sede do município em Rua Novais da Cunha, 217 - 4420-223 GONDOMAR. ».
 
 – e um formulário, não preenchido, da lista de proponentes (cfr. fls. 3092 e Apenso A, fls. 2602), invocando consistir a lista de candidatos a folha de rosto das declarações dos proponentes, que, por lapso, não teria sido logo junta aos autos no momento da apresentação das candidaturas no Tribunal Judicial de Gondomar.
 

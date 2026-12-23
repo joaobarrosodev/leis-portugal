@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40104-1955-541980
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40104-1955-541980
+  content_url: https://files.diariodarepublica.pt/1s/1955/03/06500/02340234.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:31:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 694affef7fb2a100cef922c10d7d575b47dee4b1b830fccb5c2db35344163e8b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:31:44Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40104
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/03/06500/02340234.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/03/06500/02340234.pdf)
+
+Os produtores de sisal das províncias de Angola e Moçambique solicitaram ao Governo o alargamento das medidas de protecção estabelecidas em 1953. |
+
+Ouvidos os Governos daquelas províncias, reconheceu-se que a única providência directa que pode ser tomada é a suspensão da cobrança de todos os direitos e mais imposições aduaneiras que incidem sobre a exportação de sisal, embora sejam já muito reduzidos por virtudo do Decreto n.º 39408, de 30 de Outubro de 1953.
+
+Desejando-se que esta isenção aproveite aos cultivadores tão cedo quanto possível e considerando-se, por isso, urgente a publicação deste diploma ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É suspensa nas províncias de Angola é Moçambique a cobrança da taxa e das sobretaxas que incidem sobre a exportação de sisal por furça do Decreto n.º 39 408, de 30 de Outubro de 1953.
+
+Art. 2.º Quando as circunstâncias o permitirem, poderá o Ministro do Ultramar, em portaria, pôr termo à suspensão determinada pelo artigo anterior.
+
+Art. 3.º Este decreto entra imediatamente em vigor. . Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Março de 1955. -— Fraxcisco Hraerxo Craverro LOPES — António de Oliveira Salazar — Manuel Maria Sarmento Rodriques.
+
+Para ser publicado no Boletim Oficial de Angola e Moçambique. — M. M. Sarmento Rodrigues.

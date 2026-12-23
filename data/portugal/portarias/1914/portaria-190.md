@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/190-1914-478981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/190-1914-478981
+  content_url: https://files.diariodarepublica.pt/1s/1914/07/11900/05060506.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:48:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd4c7ffd446a12fb28953e9c3e86bd2b4109f2f7387b7285e0c4b3a60eb308bb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:48:12Z'
+  checked_at: '2026-12-23T14:46:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 190
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/11900/05060506.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/11900/05060506.pdf)
+
+Tendo 'o artigo 33.º do decreto de 27 de Junho de 1907 criado uma repartição de Fazenda de 3.º classe no concelho de Praganã Nagar Avely, de Damão, conforme os preceitos e com as atribuições estatuídas nos decretos de 14 de Setembro de 1900 e 3 de Outubro de 1901, e suscitando-se agora dúvidas sôbre o provimento do lugar, actualmente vago, de recebedor de Fazenda do referido concelho: i
+
+Manda o Govêrno dá República Portuguesa, pelo Ministro das Colónias, esclarecer que é de 3.º classe o. alnudido lugar e o seu provimento da competência do governador geral da Índia.
+
+Dada nos Paços do Govêrno da República, e publicada em 17 de Julho de 1914.==O Ministro das Colónias, ÁA!lfSredo Augusto Lisboa de Lima.

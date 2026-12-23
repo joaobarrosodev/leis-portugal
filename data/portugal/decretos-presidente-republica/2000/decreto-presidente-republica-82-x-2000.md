@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:516971:por
 title: Decreto do Presidente da República n.º 82-X/2000
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Ernesto Domingos Jerónimo, em quatro anos de prisão, por
-  razões humanitárias
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome], em quatro anos de prisão, por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Ernesto Domingos Jerónimo, de 75 anos de idade, no processo n.º 68/96 do 1.º Juízo do Tribunal do Círculo de Sintra é reduzida, por indulto, em quatro anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 75 anos de idade, no processo n.º [número] do 1.º Juízo do Tribunal do Círculo de Sintra é reduzida, por indulto, em quatro anos de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

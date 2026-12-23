@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4629
 title: Autorização da CNPD n.º 1223/2006
 short_title: null
-summary: MARIA UMBELINA C. BOAL - (FARMÁCIA SIMÕES LOPES) — Videovigilância
+summary: '[nome] - (FARMÁCIA SIMÕES LOPES) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA UMBELINA C. BOAL - (FARMÁCIA SIMÕES LOPES)'
+- 'Entidade: [nome] - (FARMÁCIA SIMÕES LOPES)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 96/02
-AUTORIZAÇÃO N.° 1223 /2006 1. Maria Umbelina Correia Boal (Farmácia Simões Lopes) veio notificar o tratamento de videovigilância a realizar na sua farmácia sita na Av. Elias Garcia, 51 - 51A em Queluz.
+AUTORIZAÇÃO N.° 1223 /2006 1. [nome] (Farmácia Simões Lopes) veio notificar o tratamento de videovigilância a realizar na sua farmácia sita na [morada].
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7° e 8.º n.º° 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 Efectivamente, justifica-se que sejam utilizados estes meios de prevenção nas farmácias, no âmbito geral e em particular da protecção de pessoas e bens para prevenir actos de violência em relação ao furto de certos medicamentos (v.g. psicotrópicos). Acresce, por outro lado, que o facto de as farmácias estarem abertas ao público durante a noite («farmácias de serviço») é um factor de risco que reforça a justificação da colocação destes meios de dissuasão.
@@ -96,7 +96,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (*).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Umbelina Correia Boal (Farmácia Simões
+1. Responsável pelo tratamento - [nome] (Farmácia Simões
 Lopes)
 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

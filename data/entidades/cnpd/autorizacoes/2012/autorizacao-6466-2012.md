@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46650
 title: Autorização da CNPD n.º 6466/2012
 short_title: null
-summary: Zélia Rosa Marques Mendes Rainho — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Zélia Rosa Marques Mendes Rainho'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 8308/ 2012
 AUTORIZAÇÃO N.º 6466/ 2012
-Zélia Rosa Marques Mendes Rainho, com a actividade de armeiro1
-, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação Zélia Rainho - Artigos de Caça e Pesca e endereço Rua Alferes Cristovão Pinto Nº4 7350-137 Elvas
+[nome], com a actividade de armeiro1
+, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação [nome] - Artigos de Caça e Pesca e endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Área de vendas/Zona de exposição de produtos/ Balcão de atendimento ao público/ Cofres/
 Há visualização das imagens em tempo real.
@@ -97,7 +97,7 @@ O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas. A Lei n.º 5/2006, 23 de Fevereiro, e o Regulamento de Segurança aprovado pela
 Portaria n.º 933/2006, de 8 de Setembro, vêm condicionar a actividade de armeiro à existência de um sistema de videovigilância permanente no interior das instalações.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Zélia Rosa Marques Mendes Rainho
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:292719:por
 title: Decreto do Presidente da República n.º 100-R/2004
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Armando do Lala Ferreira
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Armando do Lala Ferreira, de 76 anos de idade, no processo n.º 22/99, do 1.º Juízo do Tribunal Judicial da Comarca de Aveiro, é reduzida, por indulto, em 1 ano e 6 meses de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 76 anos de idade, no processo n.º [número], do 1.º Juízo do Tribunal Judicial da Comarca de Aveiro, é reduzida, por indulto, em 1 ano e 6 meses de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

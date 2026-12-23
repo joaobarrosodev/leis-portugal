@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7597-1921-512006
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7597-1921-512006
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/14200/09570958.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:54:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 39555d38cbdc91c7b2af66efacc74fc2057d11366e6b4ae4bb92e5ef16b26907
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:54:08Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7597
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/14200/09570958.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/14200/09570958.pdf)
+
+Com fundamento no artigo 113.º do decreto n.º 6:955, de 22 de Setembro de 1920, e tendo em atenção as disposições constantes do decreto n.º 7:088, de 4 de Novembro de 1920, e sob proposta do Ministro do Comércio e Comunicações: hei por bem decretar o seguinte regime de subvenções diferenciais para os funcionários do Pórto de Lisboa, o qual entrará em vigor a contar de 1 de Setembro de 1920, de harmonia com o citado decreto n.º 7:088: . '
+
+Inspector dos serviços de exploração. ......... 820800 Chefes derepartição . . 1. ...cc cc. 295800 Sub-chefes de repartição, chefes de entreposto e chefes de secção. « .. 260800 Sub-chefes de entreposto, médico-chefe e encarregado de dragagens. . ...... 255500 Médicos adjuntos, proposto de tesoureiro, primeiros oficiais, chefes dos maquinistas dos guindastes, encarregados do tráfego, mestres e maquinistas de rebocadores e de dragas, todos de 1 classe, encarregados de acostagens, de serviços de passageiros e bagagens, de instalações eléctricas e da oficina de ajustamento de guindastes e de serviço da eclusa, fiel de depósito de materiais, fiéis de armazém de 1.º classe, chefes de cais, fiscais de trabalhos hidráulicos . . ..... .. 250800 Desenhadores, mestres e maquinistas de rebocadores e de dragas de 2.º classe cintérprete. . “...... 240,500 Recebedores-pagadores de 1.º classe. . . ..... . 225800 Segundos oficiais, capatazes de 1.º classe e agentes de cais de 1.º classe 215309 Recebedores-pagadores de 2.º classe, fiéis de armazém de
+
+2. classe, enfermeiros e mestres de carpinteiros e de serralheiros. . . ..... Cerro. «+ 190800 Terceiros oficiais, mestres de ferreiros e maquinistas principais dos guindastes eléetricos . . . . +... ... - 120500 Capatazes de via, ajudante do encarregado de dragagens e fiéis de armazém de 3.º classe. . . .. ec 175300 Chefe do pessoal menor, capatazes de 2.º classe, artifices de 1.º classe, maquinistas dos guindastes e elevadores eléctricos, maquinista principal dos guindastes hidráulicos, maquinista dos guindastes e elevadores a vapor, mestres de pedreiros e de calceteiros, contramestre de secção de dragagens e ajudantes de enfermeiro. . . .-170300 Aspirantes, fogueiros de embarcações, agentes de cais de
+
+2.2 classe, maquinistas dos guindastes hidráulicos e marinheiros . .....cccclcrsc rr 165500 Dactilógrafas de Le classe . .. cc cc cc. 160500 Dactilógrafas de 2.º classe, ajudantes de encarregados de acostagens, apontadores e artífices de 2.º classe . .. 150500 Praticantes de agentes de cais. +... ++. 140500 Telefonistas de 1.º classe. . +... Crccra a s - 145800 'Telefonistas de 2.º classe. . e. . - 135800 Contínuos :
+
+Com mais de 15 anos de serviço. . . . .... -. 150800 Com 10 a 15 anos de serviço . . ..... 1. 145300 Ató 10 anos de serviço. . . . 2... 000... + 140500 Serrentes : ,
+
+Com mais de 16 anos de serviço ..... e» 135800 Com 10 a 15 anos de serviço +. . . +... 0. ++ — 130800 Até 10 anos de serviço. +... cc cc... 125300 Guardas ecc erra cc o. + 125800
+
+O Ministro do Comércio e Comunicações assim o tonha entendido e faça executar. Paços do Govêôrno da República, 14 de Julho de 1921. — Axrónio José DE ALMEIDA — António Joaquim Granjo.

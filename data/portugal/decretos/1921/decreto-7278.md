@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7278-1921-362940
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7278-1921-362940
+  content_url: https://files.diariodarepublica.pt/1s/1921/01/02000/00610061.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 75a2e41610f83bee0f6211afdaca1ee3b620acc9c38771ad4fae3162bb01e638
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:41Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7278
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/02000/00610061.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/02000/00610061.pdf)
+
+Usando da faculdade que me confere o n.º 3 do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919: hei por bem, sob proposta do Ministro da Agricultura, decretar que as declarações de consumo semanal de coiros e cabedais, a que se refere o artigo 7.º do decreto n.º 6:680, nos concelhos de Lisboa e Pôrto, passem a ser entregues nas respectivas administrações de bairro, distribuindo-se pelas mesmas as declarações de existência e consumo arquivadas na Direcção Ceral de Ecónomia e Estatística Agrícola, e no Govêrno Civil do Poôrto.
+
+Os Ministros do Interior, Comércio e Comunicações e Agricultura assim o tenham entendido e façam executar. Paços do Govêrno da República, 28 de Janeiro de 1921. -— António José DE ALMEIDA — Liberato Damião Ribeiro Pinto — António Joaquim Ferreira da Fonseca— João Gonçalves.

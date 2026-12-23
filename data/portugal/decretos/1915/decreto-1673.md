@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1673-1915-409905
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1673-1915-409905
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/11900/05670568.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:07:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f89626f66d3c3f85118112e76ccf112e238db21eaa5fdf2beb14db18f2f79b8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:07:52Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1673
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/11900/05670568.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/11900/05670568.pdf)
+
+Atendendo à mecessidade de assegurar o serviço de polícia e conservação das levadas de irrigação o cursos de água naturais da Ilha da Madeira e de regularizar à situacão dos chefes de consorvação que é indispensável manter naquele serviço, emquanto não fôr possivel aupliar convenientemento o quadro respectivo, fixado no decreto orgânico de 24 de Outubro de 1901 : hei por bem decretar o seguinte:
+
+1.º Que o n.º 30, secções de conservação, atribuído pelo referido decreto aos serviços hidráulicos, tenha a seguinte distribuição: vinto e seis socções nas Direcções de Serviços Fluviais e Marítimos, sendo oito na primeira Direcção, cinco na segunda, nove na terecira e quatro na quarta, e quatro secções na Direcção das Obras Públicas do distrito do Funchal, Ilha da Madeira.
+
+2.º Que até nova determinação, as sedos das secções de conservação dos serviços hidráulicos sejam as designadas na relação que com ôste decreto baixa assinada pelo Ministro do Fomento.
+
+O mesmo Ministro assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, o publicado em 23 de Junho de 1915. — Joaquim Teófilo Braga — Manuel Monteiro.
+
+Relação a que se refere o decreto desta data

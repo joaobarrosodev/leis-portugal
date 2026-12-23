@@ -98,7 +98,7 @@ Nome: Célia Maria Ferreira Tavares Cravo.
 
 Naturalidade: Alcobaça.
 
-Data de nascimento: 21 de Novembro de 1967.
+Data de nascimento: [data].
 
 Estado civil: casada.
 

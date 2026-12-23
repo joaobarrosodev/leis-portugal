@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Carla Cristina Esteves Coimbra;
 
-Data de Nascimento: 21.02.1975.
+Data de Nascimento: [data].
 
 2 - Habilitações literárias:
 

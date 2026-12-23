@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:78796
 title: Autorização da CNPD n.º 6005/2015
 short_title: null
-summary: Helena Margarida Matos Pité — Estudo intitulado "Metaboloma e Purinas na Avaliação Não-invasiva da Asma Brônquica
-  Pediátrica".
+summary: '[nome] — Estudo intitulado "Metaboloma e Purinas na Avaliação Não-invasiva da Asma Brônquica Pediátrica".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Helena Margarida Matos Pité'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 6005 12015
 I. Pedido
-Helena Margarida Matos Pité notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Metaboloma e Purinas na Avaliação Não-invasiva da Asma Brônquica
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Metaboloma e Purinas na Avaliação Não-invasiva da Asma Brônquica
 Pediátrica"
 O objetivo deste estudo consiste em avaliar a concentração de adenosina e moléculas relacionadas no condensado do ar exalado (EBC) e o metaboloma do EBC e da urina em função da presença de asma e do grau de controlo, em crianças atópicas com asma e rinite com idades entre 6 e 12 anos, seguidas no Centro de Alergia do Hospital
 CUF Descobertas.
@@ -169,7 +168,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Helena Margarida Matos Pité;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Metaboloma e Purinas na Avaliação Não-invasiva da
 Asma Brônquica Pediátrica*;
 Categoria de Dados pessoais tratados: código do participante; idade; género; altura;

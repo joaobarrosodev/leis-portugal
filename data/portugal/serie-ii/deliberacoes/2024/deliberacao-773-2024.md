@@ -129,7 +129,7 @@ Nota Curricular
 
 Nome: Cláudia Silva Araújo;
 
-Data de nascimento: 18 de março de 1977.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

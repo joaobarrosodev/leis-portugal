@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 237/2000 (2.ª série)
 
-Edital n.º 237/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por despacho do presidente do Conselho Distrital de Lisboa de 9 de Março de 2000, nos termos do disposto nos artigos 143.º e 144.º do Estatuto da Ordem dos Advogados, foi levantada a suspensão da inscrição da advogada Dr.ª Maria Pinheiro Carapinha, por ter cumprido a pena aplicada nos autos de processo disciplinar n.º 57/D/96.
+Edital n.º 237/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por despacho do presidente do Conselho Distrital de Lisboa de 9 de Março de 2000, nos termos do disposto nos artigos 143.º e 144.º do Estatuto da Ordem dos Advogados, foi levantada a suspensão da inscrição da advogada Dr.ª [nome], por ter cumprido a pena aplicada nos autos de processo disciplinar n.º [número].
 
 17 de Março de 2000. - O Bastonário, António Pires de Lima.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12606-1948-368780
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12606-1948-368780
+  content_url: https://files.diariodarepublica.pt/1s/1948/11/25400/12101210.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:43:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9754f7fe5e174361b9fe5ad196902703bc718def5dc76d655294ec48a88492e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:43:49Z'
+  checked_at: '2026-12-23T14:49:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12606
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/25400/12101210.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/25400/12101210.pdf)
+
+Considerando o proposto pela Junta Nacional do Vinho : manda o Governo da República Portuguesa, pelo Ministro da Economia, ao abrigo do disposto no artigo 3.º do Decreto-Lei n.º 31:665, de 10 de Outubro de 1941, e na alinea e) do artigo 14.º e no artigo 22.º, ambos do Decreto-Lei n.º 35:846, de 2 de Setembro de 1946, o seguinte :
+
+1.º São autorizados, a partir do dia 11 de Novembro de 1948, à compra e venda é o trânsito de vinhos comuns ou de pasto, por grosso ou a retalho, simples ou misturados.
+
+2.º As graduações alcoólicas mínimas dos vinhos comuns maduros, de pasto ou de consumo, a vender ou a expor à venda directamente ao público na campanha vinícola que se inicia no dia 11 de Novembro de 1948, serão :
+
+«) 12 graus centesimais nos distritos de Leiria, Castelo Branco, Beja, Iivora, Portalegre, Setúbal, Lisboa, Santarém e Faro ; .
+
+b) 11,5 graus centesimais na área da delegação do Grémio dos Armazenistas de Vinhos na cidade do Porto;
+
+c) 11 graus centesimais nos distritos de Vila Real, Bragança, Guarda e Coimbra e nos concelhos de Anadia, Mealhada e Oliveira do Bairro, do distrito de Aveiro ;
+
+d) 10 graus centesimais na parte do distrito de Viseu não incluída na área da Federação dos Vinicultores do Dio e nos concelhos do distrito de Aveiro não mencionados na alínea c).
+
+Ministério da Economia, 1 de Novembro de 1948. — Pelo Ministro da Economia, José Garcês Pereira Caldas, Subsecretário de Estado da Agricultura.

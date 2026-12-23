@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2203
 title: Autorização da CNPD n.º 1164/2007
 short_title: null
-summary: SOFIA DE OLIVEIRA MAJOR — Tese de doutoramento, questionário, avaliação psicológica
+summary: '[nome] — Tese de doutoramento, questionário, avaliação psicológica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SOFIA DE OLIVEIRA MAJOR'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 8 de 8 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo 3222/06
 AUTORIZAÇÃO N° 1164 12007
 I RELATÓRIO
-A Lic. SOFIA OLIVEIRA MAJOR veio notificar um tratamento de dados pessoais respeitante à tese de doutoramento em Avaliação Psicológica que está a preparar no âmbito da Faculdade de Psicologia e Ciências da
+A Lic. [nome] veio notificar um tratamento de dados pessoais respeitante à tese de doutoramento em Avaliação Psicológica que está a preparar no âmbito da Faculdade de Psicologia e Ciências da
 Educação da Universidade de Coimbra;
 Esse estudo consiste na "adaptação e aferição para a população portuguesa de uma escala de avaliação de competências sociais e de problemas de comportamento para a idade pré-escolar";
 Para tal será efectuado um questionário de resposta rápida, sobre aspectos que abordam questões de competências sociais e problemas comportamentais das crianças com idades compreendidas entre os 3 e os 6 anos de idade, tais como, capacidade de relacionamento com os seus pares em brincadeiras, capacidade de concentração para ouvir histórias,
@@ -92,7 +92,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS capacidade para defender os seus direitos, capacidade de reacção, agressividade, comportamento previsível, etc;
 Tal questionário é de preenchimento facultativo, o que acontece com a participação no estudo;
 È obtido o consentimento do pai/mãe ou encarregado de educação da criança, mediante o preenchimento de uma autorização de participação, onde consta o texto "Declaro que tomei conhecimento dos objectivos e das condições de participação no estudo (...) de que é responsável a licenciada
-Sofia de Oliveira Major (...)
+[nome] (...)
 Concordo em participar neste estudo e autorizo o (a) educador (a)/professor (a) do meu filho (a)/educando (a) a preencher, igualmente, a referida escala"
 Dos questionários constam para além da grelha de perguntas acima referida, o nome, data de nascimento, idade, sexo, residência, instituição escolar e eventuais apoios especiais, relativos à criança;
 Igualmente consta informação relativa a quem preenche, a qual integra a indicação de quem preenche, relação com a criança, data do preenchimento, profissão dos pais, habilitações dos pais;
@@ -156,7 +156,7 @@ De todo o modo, tem sentido adoptar ainda outras duas, a saber:
 .A destruição física dos documentos de resposta aos questionários, após validação dos dados integrados no tratamento.
 III) DECISÃO
 A CNPD nos termos dos normativos combinados dos arts° 4/n°s 1 e 3 al.a), 5°, 7nº2, 28° e 30° da Lei n°67/98 de 26 de Outubro AUTORIZA o tratamento de dados declarado, nas seguintes condições:
-Responsável: Sofia de Oliveira Major;
+Responsável: [nome];
 Finalidade: Trabalho de investigação, destinado a tese de doutoramento, sobre " adaptação e aferição para a população portuguesa de uma escala de avaliação de competências sociais e de problemas de comportamento para a idade pré-escolar;
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

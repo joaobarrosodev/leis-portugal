@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4054-1924-543539
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4054-1924-543539
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11600/07550755.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9f1ae4c21f93ff24b1a2ad04e17ea0e7e7f02b306622134287a4d71f5c4149b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:45Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4054
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11600/07550755.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11600/07550755.pdf)
+
+Tendo-se, pela portaria de 18 de Outubro de 1911, declarado aplicável ao recurso de apelação nas causas de divórcio o processo estabelecido. nos artigos 1084.º a 1086.º do Código do Processo Civil para as apelações das sentenças que tiverem autorizado a separasão dos cônjuges; e suscitando-se dúvidas sôbre se o. artigo 1050.º do mesmo Código, a que o primeiro daqueles artigos se refere, proibindo as alegações escritas, autoriza que os autos saiam do cartório para o exame e o visto facultado aos advogados das partes e ao Ministério Público: manda o Govêrno da República. .Portuguesa, pelo Ministro da Justiça e dos Cultos, declarar que aquele artigo 1050.º deve entender-se no sentido do que, para as alegações em 1.º instância, dispõe o n.º 5.º do artigo 8.º do decreto de 3 de Novembro de 1910, cujo n.º 6.º fóra já, por aquela dita portaria, mandado aplicar ao julgamento das apelações.
+
+Paços do Govêrno da República, 26 de Maio de 1924. — q Ministro da Justiça e dos Cultos, José Domingues dos antos.

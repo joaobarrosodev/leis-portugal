@@ -113,11 +113,11 @@ Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Minis
 
 Resumo da actividade curricular de João Armando Capela Ruivo
 
-Data de nascimento - 16 de Novembro de 1940.
+Data de nascimento - [data].
 
 Local de nascimento - freguesia de Santo André, concelho de Estremoz, distrito de Évora.
 
-Residência - Rua de D. Aleixo Corte-Real, 5, 3.º, E, 1800-166 Lisboa.
+Residência - [morada].
 
 1962 - bacharel em Engenharia Electrotécnica e Mecânica pelo IIL, actual ISEL.
 

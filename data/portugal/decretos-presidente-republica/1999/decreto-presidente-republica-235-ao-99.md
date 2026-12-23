@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380678:por
 title: Decreto do Presidente da República n.º 235-AO/99
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Noé Domingos Matos João
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Noé Domingos Matos João, de 28 anos de idade, no processo n.º 82/95 da 2.ª Secção da 5.ª Vara Criminal de Lisboa é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 28 anos de idade, no processo n.º [número] da 2.ª Secção da 5.ª Vara Criminal de Lisboa é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

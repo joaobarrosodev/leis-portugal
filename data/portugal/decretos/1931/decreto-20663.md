@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20663-1931-506391
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20663-1931-506391
+  content_url: https://files.diariodarepublica.pt/1s/1931/12/29500/27542755.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:48:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 89101f6e1ed638a0aa7b0d7769d5978db676ca5bdd4c96dd501fe94bfd5a79ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:48:31Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20663
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/29500/27542755.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/29500/27542755.pdf)
+
+Usando da faculdade que me”confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de
+
+1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de .todas as Repartições: hei por bem decretar, . para valer como lei, o seguinte:
+
+Artigo 1º É o Govêrno autorizado a reforçar, quando necessário e mediante decreto referendado pelos Ministros das Finanças e dos Negócios Estrangeiros, as verbas inscritas no orçamento do Ministério dos Negócios Estrangeiros em vigor no corrente ano económico, respeitantes a quaisquer compromissos que tenham sido assumidos pelo País em moedas estrangeiras.
+
+Art. 2.º Fica também o Govêrno autorizado a inscrever no orçamento do referido Ministério e pela forma indicada no artigo anterior as verbas julgadas necessárias à satisfação de um abono suplementar para despesas de representação e residência, rendas de casas e material e expediente a funcionários do Ministério dos Negócios Estrangeiros em exercício fora do País, durante o corrente ano económico, com princípio no mês de Outubro de 1931.
+
+S§ único. Para execução do disposto neste artigo a 7º Repartição da Direcção Geral da Contabilidade Pú-' blica organizará em cada mês, com relação ao mês anterior, uma tabela dos abonos suplementares a satisfazer, ue terão por base a aplicação de uma percentagem fixada por acôrdo entre os Ministros das Finanças e dos Negócios Estrangeiros sôbre os abonos individualmente descritos no orçamento do Ministério dos Negócios Estrangeiros.
+
+Art. 3.º São desde já inscritas no orçamento do Ministério dos Negócios Estrangeiros para 1931-1932 e sob a designação de «Abono suplementar para despesas de representação e residência, rendas de casas e material e expediente», as seguintes importâncias:
+
+Artigo 23.º, novo n.º 4) 500.000 Artigo 33.º, novo n.º 5) 500.000$ Art. 4.º De harmonia com o disposto no artigo 35.º' do decreto n.º 18:381, de 24 de Maio de 1930, serão oportunamente anuladas nas dotações de um ou mais Ministérios as quantias correspondentes & totalidade dos reforços efectuados nos. termos do presente decreto.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da "República, em 23 de Dezembro de 1981.— AxntónIO Ós-CAR DE FrAGOSO CARMONA %— Domingos Augusto' Alves da Costa Oliveira— Mário Pais de Sousa— José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus— Luiz António de Magalhãis Correia— Fernando Augusto Branco— João Antunes Guimarãdis— Armindo Rodrigues Monteiro— Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

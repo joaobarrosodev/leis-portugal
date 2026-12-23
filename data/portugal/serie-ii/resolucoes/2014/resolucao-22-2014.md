@@ -152,7 +152,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo ii ao [Dec
 
 Carlos Manuel Pereira Andrade Costa
 
-Data de nascimento: 23/07/1965
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 
@@ -192,7 +192,7 @@ Administrador Hospitalar em diversos hospitais.
 
 Cristina Maria de Castro Gonçalves Horta Marques
 
-Data de nascimento: 09 junho de 1959
+Data de nascimento: [data]
 
 Nacionalidade: Moçambique.
 
@@ -218,7 +218,7 @@ Formação profissional:
 
 António José Horta Lérias
 
-Data de nascimento - 06 de julho de 1957
+Data de nascimento - [data]
 
 Nacionalidade - portuguesa
 
@@ -250,7 +250,7 @@ Técnico Oficial de Contas n.º 6600 (membro da Ordem dos Técnicos Oficiais de 
 
 Bruno Miguel dos Santos Ferreira
 
-Data de nascimento: 08/04/1975
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 
@@ -284,7 +284,7 @@ Gestor de Compras e Responsável pelo Armazém de Não Produção e Serviço de 
 
 Nelson Paulino da Silva
 
-Data de nascimento: 17/06/1965
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa.
 

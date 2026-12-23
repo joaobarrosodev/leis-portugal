@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14014-1927-691204
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14014-1927-691204
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/16300/15151515.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:40:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8516aced2e79c439f67b4db7ffeab9c6bb177a49c37aa3e12b0b7a3c6582d883
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:40:27Z'
+  checked_at: '2026-12-23T14:47:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14014
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16300/15151515.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16300/15151515.pdf)
+
+Tornando-se urgente ultimar os trabalhos que estavam - sendo realizados pela Secretaria da Junta do Crédito o 1515 Público, relativos à conferência, registo o verificação dos pagamentos de juros e amortizações dos fundos de 4 !/a por cento de 1891 o 1896 (Tabacos); à preparação dos livros novos, últimamento adquiridos, para registo do cupõos e amortizações dos diversos fundos, internos e externos, e à arrumação das contas (atrasadas por efeitos da Grande Guerra e deficiência de pessoal) por forma a conseguir-se a actualização dos relatórios das gerêôncias da Junta do Crédito Público, fornecendo-se ao país elementos valiosíssimos para o conhecimento do estado da divida pública:
+
+Usando da faculdade que me confore o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro das Finanças e tendo ouvido o Conselho de Ministros, com fandamento no 8 5.º do artigo 6.º do decreto-lei n.º 13:872, de 1 do Julho de 1927:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º São autorizados, durante o corrente ano económico, trabalhos extraordinários na. Secretaria da Junta do Crédico Público, para a conferência, registo o verificação dos pagamentos dos juros e amortizações dos fundos de 41/a por cento de 1891 e 1396 (tabacos); para a preparação dos livros novos de registos dos cupões e amortizações dos diversos fundos internos e externos e para a arrumação e actualização das contas da mesma unta.
+
+Art. 2.º A Junta do Crédito Público doterminará quais os funcionários que os devem executar e em que dias o horas, segundo as necessidades do serviço.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Goyêrno da República, 1 de Agosto de 1927. — AntóxiIO Óscar DE FRAGOSO CARMONA — «João José Sinel de Cordes.

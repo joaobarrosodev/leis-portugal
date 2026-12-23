@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22314-1933-266359
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22314-1933-266359
+  content_url: https://files.diariodarepublica.pt/1s/1933/03/06000/03160317.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:22:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d44457e70cc2ba0e3d86f8756acfd73b1d158e61634e44ec6de6dc7b7d90cdf5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:22:04Z'
+  checked_at: '2026-12-23T14:48:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22314
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/03/06000/03160317.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/03/06000/03160317.pdf)
+
+Tendo a Direcção Geral da Acção Social Agrária ponderado a necessidade de adquirir para a Divisão de
+
+Informação e Propaganda Agrícola uma máquina de somar;
+
+Não existindo no desenvolvimento da despesa do Ministério do Comércio, Indústria e Agricultura, aprovado para o presente ano económico de 1932-1933, verba destinada ao seu pagamento;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem, decretar para valer como lei, o seguinte:
+
+Artigo 1.º É inscrita no desenvolvimento da despesa do Ministério do Comércio, Indústria o Agricultura, aprovado para o corrente ano económico de 1932-1933, no capítulo 3.º «Direcção Geral da Acção Social Agrária -— Divisão de Informação e Propaganda Agrícola» na classe «Despesas com o material», em artigo novo, sob o n.º 70.º-A, «Aquisições de utilização permanente», “na rubrica «Aquisições de móveis» e sub-rabrica « Aqguisição de uma máquina de somar», a quantia de 5.000$, anulando-se concorrente quantia na verba de 70.000$, inscrita no n.º 1) «Impressos», do artigo 72.º «Material de. consumo corrente», do referido capítulo 3.º «Direcção Geral da Acção Social Agrária».
+
+Art. 2.º Éiste decreto entra imediatamente em vigor . e revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça 'de lei pertencer o cumpram é façam cumprir e guardar tam inteiramente como nêle se contém,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do CGovêrno da República, em 15 de Março de 1933. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Albino Soures Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimaráis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues . Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

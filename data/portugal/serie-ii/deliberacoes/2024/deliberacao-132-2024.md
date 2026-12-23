@@ -185,7 +185,7 @@ Presidente da Direção do Colégio da Competência em Adictologia Clínica da O
 
 Identificação: Alcina de Assunção Correia
 
-Data de nascimento:18/01/1966
+Data de nascimento:[data]
 
 Habilitações Académicas:
 
@@ -203,7 +203,7 @@ Destaca-se a publicação: IDT, "Contextos de Trabalho e Processos de Integraç�
 
 Identificação: Maria José Fatela Ribeiro
 
-Data de nascimento: 03/04/1958
+Data de nascimento: [data]
 
 Habilitações Académicas: Mestrado em Gestão dos Serviços de Saúde, pelo Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE)
 
@@ -253,7 +253,7 @@ Participação em diversos cursos, seminários, congressos e outras ações de f
 
 Identificação: Ana Sofia Borrego Soares dos Santos Silva Dores
 
-Data de nascimento: 29/01/1972
+Data de nascimento: [data]
 
 Habilitações académicas e formação profissional:
 
@@ -309,7 +309,7 @@ Participação em júris de concursos de pessoal e de estágios de ingresso na a
 
 Identificação: Ana Sofia Roseira da Silva Albuquerque Franco
 
-Data de nascimento: 11/08/1975
+Data de nascimento: [data]
 
 Grau Académico
 
@@ -357,7 +357,7 @@ Ações de formação profissional em diversas áreas, nomeadamente: Comportamen
 
 Identificação: Francisco Manuel Abelho Bolas
 
-Data de nascimento: 14/09/1978
+Data de nascimento: [data]
 
 Habilitações Académicas
 
@@ -401,7 +401,7 @@ Participação em diversos cursos, seminários, congressos e outras ações de f
 
 Nome: Domingos Paulo Duran Marques Correia
 
-Data de Nascimento: 3 de fevereiro de 1964
+Data de Nascimento: [data]
 
 Estado Civil: Divorciado
 
@@ -449,7 +449,7 @@ Responsável de Estágios pré e pós-graduados de Psicologia. Foi Responsável 
 
 Identificação: Raul António Soares de Melo
 
-Data de nascimento: 25/02/1963
+Data de nascimento: [data]
 
 Psicólogo Clínico com a cédula profissional 3607, especialista pela Ordem dos Psicólogos Portugueses em Saúde, Educação e Intervenção Comunitária. Licenciado em 1986 pela Faculdade de Psicologia e Ciências de Educação da Universidade de Lisboa. Pertence aos quadros do Ministério da Saúde desde 1987, integrando enquanto Técnico Superior primeiro o Centro das Taipas, posteriormente o Serviço de Prevenção e Tratamento das Toxicodependências, seguido já como Assessor de Saúde da carreira dos Técnicos Superiores de Saúde, o Instituto Português da Droga e da Toxicodependência e o Instituto Droga e da Toxicodependência e, mais recentemente, o Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências (SICAD), na Divisão de Prevenção e Intervenção Comunitária da Direção de Serviços de Planeamento e Intervenção, no âmbito do qual assumiu entre setembro e dezembro de 2023 a função de Chefe de Divisão.
 
@@ -465,7 +465,7 @@ Integra Comissão de Ética da Ordem dos Psicólogos Portugueses desde 2015 e me
 
 Identificação: Carla Maria de Oliveira Ribeiro
 
-Data de nascimento: 22/07/1963
+Data de nascimento: [data]
 
 Formação académica:
 
@@ -497,7 +497,7 @@ Cargos dirigentes:
 
 Identificação: Sónia Cristina Barbeiro Martins Ferreira nasceu em Loures
 
-Data de nascimento: 13/01/1975.
+Data de nascimento: [data].
 
 Licenciou-se em Comunicação Social e Cultural, na Universidade Católica Portuguesa, em 1998 e fez uma especialização em Marketing das Artes Performativas e Visuais, no Instituto das Novas Profissões, em 2001. Paralelamente, fez várias formações relacionadas com Comunicação.
 
@@ -513,7 +513,7 @@ Frequentou a European Summer Drug School, no ISCTE, em 2019 e foi membro do comi
 
 Identificação: Pedro Manuel Domingues Costa
 
-Data de Nascimento: 01/06/1976
+Data de Nascimento: [data]
 
 Habilitações Académicas:
 

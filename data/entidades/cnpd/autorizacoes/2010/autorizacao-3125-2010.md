@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:24219
 title: Autorização da CNPD n.º 3125/2010
 short_title: null
-summary: HENRIQUE MANUEL GIL MARTINS — Estudo observacional.
+summary: '[nome] — Estudo observacional.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HENRIQUE MANUEL GIL MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 4196/2010
 AUTORIZAÇÃO N.º 3125 12010
-Henrique Manuel Gil Martins notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a incidência real da Doença de
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a incidência real da Doença de
 Fabry.
 Serão incluídos no estudo indivíduos que tenham tido um AVC em idade jovem, ou cuja
 Doença Renal Crónica não corresponda à idade e comorbilidades conhecidas, ou que tenham
@@ -104,7 +104,7 @@ DE PROTECÇÃO DE DADOS
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, nos termos do artigo 28°, n.º1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Henrique Manuel Gil Martins
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para avaliar a incidência real da Doença de Fabry.
 Categoria de Dados pessoais tratados: código do doente, iniciais do nome, hospital, dados demográficos (sexo e data de nascimento), sinais e sintomas actuais, progressos e patologias existentes, classificação do AVC, estádio da doença renal e alterações laboratoriais associadas, relatório do ecocardiograma e estadiamento da doença cardíaca, alterações no exame de imagem, resultado da análise para diagnóstico de Fabry.
 Entidades a quem podem ser comunicados: Não há.

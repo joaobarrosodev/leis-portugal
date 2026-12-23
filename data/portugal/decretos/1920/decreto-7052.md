@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7052-1920-393837
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7052-1920-393837
+  content_url: https://files.diariodarepublica.pt/1s/1920/10/21400/14421442.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:52:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 99281ba4cfe334adf3301c12b1389762e54b6b742e680a85a1ff917bb9642252
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:52:32Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7052
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/21400/14421442.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/21400/14421442.pdf)
+
+Determinando o decreto n.º 4:268, de 13 de Maio de 1917, que os elarins e corneteiros do exército da metró-* pole tenham a graduação de segundo cabo;
+
+Estabelevondo o decreto n.º 4:109, de 13 de Abril de 1918, que as referidas praças pertencentes às fôrças € loniais sejam graduadas em soldado ;
+
+Considerando que posteriormente têm ido servir nas colónias clarins o corneteiros com graduação de segundo cabo, desempenhando os mesmos serviços e nas mesmas unidades dos que ali se encontravam e conservam a graduação de soldado ;
+
+Não sendo justo que indivíduos da mesma origem e prestando os mesmos serviços tenham graduação diferente; . o
+
+Usando da faculdade que me confere o artigo 3.º da lei n.º 1:005, de 7 de Agosto de 1920, que alterou a Constituição Política da República Portuguesa, e tendo em vista o disposto no & 1.º do artigo 3.º da lei n.º 1:022, de 20 do mesmo mês, sob proposta do Ministro das Colónias:
+
+Hei por bem deéretar que os clarins e corneteiros das fórças colóniais tenham a graduação de segundo cabo.
+
+O Presidente do Ministério e Ministro da Agricultura e Ús Ministrós de totlas as Repartições o façati imprimir, publicar 6 torrer. Paços do Govêriv da República, 18 de Outubro de 1920. — ANTÓNIO JOSÉ DE ALMEIDA— António Joaguim Granjo — Felisberto Alves Pedrosa — Artur Alberto Camacho Lopes Cardoso — Heider Armando dos Santos Ribeiro — Ricardo Pais (Gomes — Jodo Carlos de Melo Barreto — Fráncisco Gonçalves Velhinho Correia — Manuel Ferreira da Rocha — Júlio Ernesto de Lima Duque.

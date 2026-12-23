@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34075-1944-563178
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34075-1944-563178
+  content_url: https://files.diariodarepublica.pt/1s/1944/11/24100/10171017.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:03:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 41ef86043b01d685860ff4db92ffe655aa65ea08f2c1d0f8deda131320c64d5c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:03:34Z'
+  checked_at: '2026-12-23T14:48:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34075
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/11/24100/10171017.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/11/24100/10171017.pdf)
+
+Tendo em vista o disposto no artigo 4.º do decreto-lei n.º 27:003, do 13 de Março do 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govôrno decreta e eu promulgo o seguinto:
+
+Artigo único. 4 autorizado o Instituto Nacional do Trabalho o Previdência a tomar de arrendamento, por tempo indeterminado, o prédio sito na Rua da Janqueira, 112 o 114, em Lisboa, pertenconte à Caixa Sindical de Previdência do Pessoal da Indústria de Lanitícios, para nêle instar alguns dos seus serviços.
+
+A importância das rendas será paga pelo Instituto Nacional do Trabalho e Previdencia e pela Junta de Província da Estremadura, competindo àquele a verba anual de 120.000$ e a esta a parte restanto.
+
+A parto da renda à cargo do Justituto Nacional do Trabalho e Previdência será satisfeita, no ano cconómico corrente, por conta da vorba inscrita no capítulo 8.º, artigo 132.º, n.º 1), do orçamento do Ministério das Finanças.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Novembro de 1944. — Axtróxio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite.

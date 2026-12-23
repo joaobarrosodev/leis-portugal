@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2385-1920-346934
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2385-1920-346934
+  content_url: https://files.diariodarepublica.pt/1s/1920/08/15100/09510952.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:13:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6091011d60c33854a3695cd3b825f2e7d04621670b3ab15c50171711b480adc0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:13:44Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2385
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/15100/09510952.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/15100/09510952.pdf)
+
+Determinando o artigo 76.º do decreto com fôrça do lei n.º 5:787-B que os diplomados pelas Escolas Normais Primárias poderão frequentar qualquer curso universitário ou superior especial, mediante um exame de admissão às respectivas Faculdades ou.Escolas ;
+
+Tendo já dado entrada neste Ministério alguns requerimentos de indivíduos habilitados com o curso do magistério primário :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que os conselhos escolares «das Faculdades de Letras, do Sciências e de Direito enviem à Dirceção Geral do Ensino Superior, até 10 do “Outubro próximo, os seus pareceres sôbre as mátérias que devem constituir os respectivos exames de admissão a essas Faculdades, à fim do so poder por em execução o disposto no artigo 76.º do decreto acima mencionado.
+
+Paços do Govêrno da República, 18 de Julho do 1920. — O Ministro da Instrução Pública, Augusto Pereira Nobre. E EDCDDOCDCSCDSSCOPLDCDO Coe

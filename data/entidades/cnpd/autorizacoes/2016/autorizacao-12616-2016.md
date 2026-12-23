@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:98735
 title: Autorização da CNPD n.º 12616/2016
 short_title: null
-summary: Maria Gouveia Pereira — Objectivo da recolha dos dados prende-se com uma investigação sobre os comportamentos de
-  risco na adolescência, mais especificamente pretende-se analisar a relação entre o funcionamento familiar a depressão e
-  os comportamentos autolesivos.
+summary: '[nome] — Objectivo da recolha dos dados prende-se com uma investigação sobre os comportamentos de risco na adolescência,
+  mais especificamente pretende-se analisar a relação entre o funcionamento familiar a depressão e os comportamentos autolesivos.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Gouveia Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ Processo N.° 2345/2016 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 DELIBERAÇÃO N.º 12616 / 2016
-Maria Gouveia Pereira no âmbito de mestrado em Psicologia Clínica do ISPA - Instituto
+[nome] no âmbito de mestrado em Psicologia Clínica do ISPA - Instituto
 Universitário de Ciências Psicológicas, Sociais e da Vida notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Jovens e Comportamentos de Risco".
 Trata-se de investigação sobre os comportamentos de risco na adolescência, a relação sobre o funcionamento familiar, a depressão e os comportamentos autolesivos.
 A participação no estudo consistira na resposta a questionários (escalas), nos quais se inserem questões demográficas, do funcionamento familiar, da depressão e comportamentos autolesivos.

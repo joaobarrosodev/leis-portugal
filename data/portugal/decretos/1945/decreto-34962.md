@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34962-1945-467062
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34962-1945-467062
+  content_url: https://files.diariodarepublica.pt/1s/1945/10/21900/07870788.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:16:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f8b98e6e2e272dbc046b1f395250b2918f75d489e448643f392208c28a541ae9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:16:20Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34962
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/21900/07870788.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/21900/07870788.pdf)
+
+Com fundamento nas disposições do artigo 2.º e seu | § único do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e medianto proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdado conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 3:400.000$, destinado ao pagamento de compensações às juntas gerais dos distritos autónomos dos Açóres, sendo:
+
+1:350.000$ para refôrço da verba do n.º 2.º do artigo 231.º, capítulo 13.º, do orçamento respeitante ao corrento ano econômico do mencionado! Ministério, inscrita pelo decreto n.º 34:498, de 17 de Abril de 1945, passando a respectiva rubrica a ter a seguinte redacção: «Pagamento às juntas gerais dos distritos autónomos dos Açõres da compensação E que se referem o decreto-lei n.º 33:601 o o artigo 2.º

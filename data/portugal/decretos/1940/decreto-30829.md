@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30829-1940-195985
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30829-1940-195985
+  content_url: https://files.diariodarepublica.pt/1s/1940/10/24900/12381239.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:42:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b8201a2772ddc0ed7c3ce29aa172d6501b0507b07b31a86490e6c720ef65debb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:42:31Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30829
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/10/24900/12381239.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/10/24900/12381239.pdf)
+
+Com fundamento no disposto no artigo 15.º do decreto-lei n.º 30:517, de 18 de Junho de 1940;
+
+Usando da faculdade conferida pelo n.º 3.º do ar-=——D[[D[D["[D"—""——DD orr—r—-—----r—N—---"——— DDD O tigo 109.º da. Constituição, o Gtovêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os preços e as quantidades mínimas de mosto a adquirir em cada ano pelas emprêsas exportadoras de vinho da Madeira, nos termos do decreto-lei n.º 29:967, de 12 de Outubro de 1939, serão fixados pelo Ministro da Economia sob proposta da Junta Nacional do Vinho e emquanto êste organismo exercer acção na região vinícola da Madeira, em conformidade com o disposto no decreto-lei n.º 30:517, de 18 de Junho do ano corrente.
+
+Art. 2.º O delegado da Junta Nacional do Vinho na região vinícola da Madeira fará parte da comissão arbitral de que trata o § 1.º do artigo 3.º do citado decreto-lei n.º 29:967, em substituição do delegado do governador civil e nas mesmas condições.
+
+Art. 3.º Fica autorizada a Junta Nacional do Vinho a expedir as instruções regulamentares que forem necessárias para a execução dêste decreto e do referido decreto-lei n.º 29:967.
+
+Art. 4.º Esto decreto entra imediatamente em vigor e aplica-se já na presente campanha.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Outubro de 1940.— Axtónio Óscar DE FRAGoSo CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Rafael da Silva Neves Duque.

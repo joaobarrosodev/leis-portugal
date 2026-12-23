@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:74234
 title: Autorização da CNPD n.º 1631/2015
 short_title: null
-summary: Helena Maria Morais de Sousa — Estudo observacional destinado a avaliar o comportamento de células que infiltram
-  o rim transplantado.
+summary: '[nome] — Estudo observacional destinado a avaliar o comportamento de células que infiltram o rim transplantado.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Helena Maria Morais de Sousa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +81,7 @@ DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 163) 12015
 I.
 Pedido
-Helena Maria Morais de Sousa notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito da sua tese de doutoramento, um tratamento de dados pessoais com a finalidade de realizar um estudo observacional destinado a avaliar o comportamento de células que infiltram o rim transplantado.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito da sua tese de doutoramento, um tratamento de dados pessoais com a finalidade de realizar um estudo observacional destinado a avaliar o comportamento de células que infiltram o rim transplantado.
 O estudo decorrerá no Serviço de Nefrologia do Hospital Curry Cabral, para um universo expectável de 20 doentes biopsados durante seis meses consecutivos, com agravamento da função renal.
 Serão recolhidos dados clínicos e resultados de exames complementares de diagnóstico:
 a)
@@ -120,7 +119,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7°, do n.º 1 do artigo 27°, da alínea a) do n.º 1 do artigo 28° e do artigo 30°, todos da LPD, e da Lei n.º 12/2005, de 26 de janeiro, autoriza-se o tratamento nos seguintes termos:
-Responsável pelo tratamento: Helena Maria Morais de Sousa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional destinado a avaliar o comportamento de células que infiltram o rim transplantado.
 Categoria de dados pessoais tratados: dados clínicos e resultados de exames complementares de diagnóstico:
 a)

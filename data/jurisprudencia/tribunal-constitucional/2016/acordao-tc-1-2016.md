@@ -95,7 +95,7 @@ Com efeito, verifica-se que a identificação dos progenitores da referida candi
 
 2. Assim, importa proceder à seguinte rectificação:
 
-i) No ponto 1., alínea d), do Acórdão n.º 700/2015, onde se lê “MARISA ISABEL DOS SANTOS MATIAS, com 39 anos, nascida a 20 de fevereiro de 1976, portadora do cartão de cidadão n.º 10771054 4ZY7, filha de José Maria Moreira Capelo e de Maria Adelaide Martins Gomes, natural da Sé Nova, Coimbra, casada e residente na Rua José Pinto Loureiro, 16, r/c, Coimbra” deve ler-se “MARISA ISABEL DOS SANTOS MATIAS, com 39 anos, nascida a 20 de fevereiro de 1976, portadora do cartão de cidadão n.º 10771054 4ZY7, filha de Agostinho Loureiro Matias e Maria Irene China dos Santos Matias, natural da Sé Nova, Coimbra, casada e residente na Rua José Pinto Loureiro, 16, r/c, Coimbra”.
+i) No ponto 1., alínea d), do Acórdão n.º 700/2015, onde se lê “MARISA ISABEL DOS SANTOS MATIAS, com 39 anos, nascida a [data], portadora do cartão de cidadão n.º [número], filha de José Maria Moreira Capelo e de Maria Adelaide Martins Gomes, natural da Sé Nova, Coimbra, casada e residente na [morada]” deve ler-se “MARISA ISABEL DOS SANTOS MATIAS, com 39 anos, nascida a [data], portadora do cartão de cidadão n.º [número], filha de Agostinho Loureiro Matias e Maria Irene China dos Santos Matias, natural da Sé Nova, Coimbra, casada e residente na [morada]”.
 
 3. Decisão
 

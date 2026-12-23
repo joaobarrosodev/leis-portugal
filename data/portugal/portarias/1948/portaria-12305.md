@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12305-1948-152476
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12305-1948-152476
+  content_url: https://files.diariodarepublica.pt/1s/1948/03/05800/01810181.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:45:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5620097c7e0b7315556545be1570e06d79d549329d7a5ab02dcc97125a813464
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:45:33Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12305
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/05800/01810181.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/05800/01810181.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar mensalmente ào cônsul encarregado dos preparativos para a reabertura do Consulado de Portugal em Hamburgo a quantia de 2.300$ para despesas de material e expediente, em conta da verba do n.º 2) do artigo 42.º, do capítulo 4.º, do orçamento em vigor e também mensalmente a quantia de 2.396 francos suíços para pessoal assalariado, em conta da verba do n.º 3) do artigo 37.º, do capítulo 4.º, do mesmo orçamento, cuja admissão será aprovada por esta Secretaria de Estado. (Não carece de visto ou anotação pelo Tribunal de Contas).
+
+Ministério dos Negócios Estrangeiros, 11 de Março de 1948. — O Ministro dos Negócios Estrangeiros, José Caeiro da Matta.

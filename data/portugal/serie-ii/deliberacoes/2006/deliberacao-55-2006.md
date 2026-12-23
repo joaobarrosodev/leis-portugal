@@ -106,9 +106,9 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas nos artigos 20.�
 
 Nome completo: José Eduardo Areias Meira da Cunha.
 
-Data de nascimento: 5 de Setembro de 1947.
+Data de nascimento: [data].
 
-Morada: Rua de Margarida Palla, 1495-143 Algés, Miraflores.
+Morada: [morada].
 
 Formação académica: Escola Superior de Meios de Comunicação Social (1972).
 

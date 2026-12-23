@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10171-1942-315707
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10171-1942-315707
+  content_url: https://files.diariodarepublica.pt/1s/1942/08/19700/11081108.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:48:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e0a56647aef88bfeada6c309d9a94d8423786580fec3664030a9d3c1dd6b3a2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:48:08Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10171
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/19700/11081108.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/08/19700/11081108.pdf)
+
+Tendo-so suscitado dúvidas sôbre se o delegado do Procurador da República que nas comarcas de mais de um juízo substitue o Procurador da República, por fórça do artigo: 13.º da Organização Judiciária das Colônias, deve, quando no exercicio destas funções, substituir também o delegado de outro juízo nas suas faltas ou impedimentos;
+
+E sendo certo que ao espírito da lei repugna a simultaneidade de duas substituições no mesmo funcionário, e designadamente nos serviços de justiça:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 10.º da Carta Orgânica do Império Colonial, que o delegado do Procurador da República que nas comarcas de mais de um juízo substituir o Procurador da República, nos termos do artigo 13.º da Organização Judiciária das Colónias, aprovada pelo decreto com fôrça de lei n.º 14:453, de 20 de Outubro de 1927, se considere impedido de substituir o delegado de outro juízo emquanto durar aquela substituição, devendo em tal hipótese ser chamado a servir no cargo o substituto nomeado em conformidade com a 2.º parte do artigo 28.º da mesma Organização Judiciária.
+
+Para ser publicada no «Boletim Oficial» de todas as colónias,
+
+Ministério das Colónias, 24 de Agosto de 1942. — O Ministro das Colónias, intorino, Francisco José Caeiro.
+
+comerem pra cem

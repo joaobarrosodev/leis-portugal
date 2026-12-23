@@ -116,35 +116,35 @@ Artigo 1.º As zonas confinantes com o Centro de Fiscalização Radioeléctrica 
 
 Art. 2.º O Centro de Fiscalização Radioeléctrica do Sul situa-se no lugar do Alto do Pai Mó, freguesia de Barcarena, concelho de Oeiras, e ocupa uma área de cerca de 170000 m2, confinando com prédios, cujos proprietários são os a seguir indicados:
 
-a) A norte: Octávio Garcia, residente em Oeiras;
+a) A norte: [nome], residente em Oeiras;
 
 b) A sul:
 
-Álvaro Chichorro, residente na Rua de Diogo Gomes, 12, Restelo, Lisboa;
+[nome], residente na [morada];
 
-José Januário Sacramento, residente em Queijas;
+[nome], residente em Queijas;
 
-Abel Gravata, residente em Queijas;
+[nome], residente em Queijas;
 
-Grandrup Gens, residente na Quinta de Morval, Queijas:
+[nome], residente na [morada]
 
 c) A nascente:
 
-Januário António Sacramento, residente em Queijas;
+[nome], residente em Queijas;
 
-António Martins Ferreira, residente em Valejas;
+[nome], residente em Valejas;
 
 d) A poente:
 
 Estrada militar;
 
-Álvaro Chichorro, residente na Rua de Diogo Gomes, 12, Restelo, Lisboa;
+[nome], residente na [morada];
 
-Domingos João Pereira, residente em Valejas;
+[nome], residente em Valejas;
 
-Sebastião Lucas, residente em Queijas;
+[nome], residente em Queijas;
 
-Octávio Garcia, residente em Oeiras.
+[nome], residente em Oeiras.
 
 Art. 3.º A zona de libertação primária a que alude o artigo 7.º do [Decreto-Lei n.º 597/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/597-1973-411631), bem como o limite de 1000 m referente à zona secundária e previsto no artigo 10.º, I, do mesmo decreto-lei, encontram-se demarcados na planta topográfica, na escala de 1:25000, incluída na parte final deste diploma.
 

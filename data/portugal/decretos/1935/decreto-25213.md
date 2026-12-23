@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25213-1935-378144
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25213-1935-378144
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/07500/04650465.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:45:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5be0f1313ab7a55f322df9e407d96bb070fd02990b34d341b7609bcd00a36d03
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:45:14Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25213
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/07500/04650465.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/07500/04650465.pdf)
+
+Com fundamento na lei n.º 1:888, de 23 de Março de 935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: '
+
+Ártigo 1.º A missão diplomática a que fica confiada a representação de Portugal na União Sul-Africana terá a sua sede em Pretória e eventualmente em qualquer outra cidade da União onde venha à encontrar-se o Govêrno daquele Estado.
+
+Art. 2.º Esta missão diplomática será confiada a um primeiro secretário de legação com o título de encarregado de negócios.
+
+S único. Poderá também prestar serviço na missão, subordinado ao encarregado de negócios, um segundo secretário de legação.
+
+Art. 3.º É aumentado de um lugar de primeiro secretário o quadro dos primeiros secretários de logação.
+
+Art. 4.º Fica sujeito à regra geral estabelecida para o3 consulados de carreira no artigo 1.º do decreto n.º 20:598, de 30 de Novembro de 1931, o Consulado de Portugal em Johannesburgo.
+
+Art. 5.º As verbas para despesas de representação, auxilio para renda de casa e material e expediente da missão diplomática em Pretória são as que constam do mapa junto ao presente decreto.
+
+Art. 6.º As verbas para residência e material e expodiente do Consulado de Portugal em Johannesburgo passam a ser, a partir de 1 de Julho de 1935, as que constam do mapa junto ao presente decreto.
+
+Art. 7.º Fica por esta forma alterado, pelo que respeita.ao número dos primeiros secretários de legação, 0 disposto no mapa a que se refere o artige 81.º da organização do Ministério dos Negócios Estrangeiros, aprovada pelo decreto n.º 16:822, de 2 de Maio de 1929, erevogados ou alterados o artigo 1.º do decreto n.º 20:598, de 30 de Novembro de 1931, eomapan.º 2a que se refere o artigo 1.º do decreto-lei n.º 24:098, de 29 de Junho de 1934. ;
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govôêrno da República, 2 de Abril de 1935. — AxTóxNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Aníbal de Mesquita Guimarãts.
+
+% o
+
+Mapa a que se refere o decreto n.º 25:213, da presente data,
+
+6 que dêis fica fazendo parte
+
+Designação da despesa
+
+! Mat a 2 o
+
+Postos faterial e expediente Anão o | mestaêneia || Boot
+
+Pretória 150.000,500 A | 26,.000500] 18.000$00 J ohannesburgo —Z- | 92.000$00 —$- | 36.000$00

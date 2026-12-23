@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:275789:por
 title: Decreto do Presidente da República n.º 138-A/2006
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Paulo Eduardo
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Paulo Eduardo, de 35 anos de idade, no processo n.º 426/96.2TCLSB, da 3.ª Secção da 7.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 35 anos de idade, no processo n.º [número], da 3.ª Secção da 7.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3812-1918-404905
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3812-1918-404905
+  content_url: https://files.diariodarepublica.pt/1s/1918/02/02500/00790080.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff3b59b43caab2e4111f3126f3bc890ea61a18d830ce933dcf9913fc9899c49c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:40Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3812
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02500/00790080.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02500/00790080.pdf)
+
+Atendendo a que a lei n.º 827; de 24 de Setembro último, é não só prejudicial aos interôsses financeiros do Hospital de D. Leonor, das Caldas da Rainha, mas ainda nociva para a grande população de.indigentes que, na época própria, da assistência do referido hospital e respectivas termas se socorrem ;
+
+Atendendo ainda a que a desanexação do Hospital de Santo Isidoro, que a mesma lei determina, da administração daquele estabelecimento, para ser entregue à da Câmara Municipal, é atentatória da disposição testamentária que o criou:
+
+O Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º E suspensa, até ulterior resolução, a execução da lei nº 827, de 24 de Setembro de 1917.
+
+Art. 2.º São dissolvidas as comissões nomeadas por portaria de 8 de Novembro e 3 de Dezembro do referido ano, para execução da mesma lei. .
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros do Interior e da Justiça e Cultos o façam publicar. Paços do Govêrno da República, 2 de Fevereiro de 1918. — Sidónio Pais — .Intónio Maria de Azevedo Machado Santos — .ilberto de Moura Pinto — António dos Santos Viegas —- Antônia Aresta Branco — Francisco Xavier Esteves — João Tumagnini de Sousa Barbosa -— José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.

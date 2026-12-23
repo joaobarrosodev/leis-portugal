@@ -201,7 +201,7 @@ Responsável pela Formação em Serviço (2009-2010).
 
 Nota Curricular
 
-Lúcia Bela Lemos Carvalho, nascida em 2 de novembro de 1972, casada, licenciada em Serviço Social pelo Instituto Superior de Serviço Social do Porto em 1996, exerce atividade na Administração Regional de Saúde Norte I. P., desde 2004, como Assistente Social, no Centro de Saúde de Baião. Até então e desde 1997, exerceu a sua atividade profissional como Assistente Social no Centro Distrital de Segurança Social do Porto, integrada em diversas equipas e projetos.
+Lúcia Bela Lemos Carvalho, nascida em [data], casada, licenciada em Serviço Social pelo Instituto Superior de Serviço Social do Porto em 1996, exerce atividade na Administração Regional de Saúde Norte I. P., desde 2004, como Assistente Social, no Centro de Saúde de Baião. Até então e desde 1997, exerceu a sua atividade profissional como Assistente Social no Centro Distrital de Segurança Social do Porto, integrada em diversas equipas e projetos.
 
 De 24 setembro de 2012 até ao presente, é vogal do Conselho Clínico e da Saúde do Agrupamento Centros Saúde (ACES) Tâmega I - Baixo Tâmega. Entre dezembro de 2011 e setembro de 2012, foi Coordenadora da Unidade de Recursos Assistenciais Partilhados. É também desde 2012, a responsável do Gabinete do Cidadão do mesmo ACES.
 

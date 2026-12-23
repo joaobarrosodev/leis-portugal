@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/989-1917-269182
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/989-1917-269182
+  content_url: https://files.diariodarepublica.pt/1s/1917/06/09300/04650465.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:17:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 536dfc67a0cd0909d3564bb71bd376eae6634f16c7aadad1d6f835475243544e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:17:25Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 989
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/09300/04650465.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/09300/04650465.pdf)
+
+Atendendo ao pedido feito pela companhia concessionária do caminho de ferro'do Vale do Vouga para alienar diferentes parcelas de terreno da sua linha que considera sobrantes:
+
+Manda o Governo da República Portuguesa, tendo ouvido a Procuradoria Geral da República e o Conselho Superior de Obras Públicas, declarar sobrantes e alienáveis os referidos terrenos, que estão indicados com uma aguada à carmim na planta cadastral do trôço do ramal de Aveiro, compreendido entre Aveiro e o rio Agueda, planta visada pela Direcção Fiscal de Esploração de Caminhos de Ferro e arquivada no respectivo processo, devendo, porêm, ser dada preferência na venda aos antigos proprietários ou herdeiros pelo preço da expropriação respectiva. . .
+
+Paços do Crovêrno da República, 13 de Junho de 1917. — Pelo Ministro do Trabalho e Previdência Social o Sub-Secretário de Isstado, Ernesto Júlio Navarro. “ Para o Director Fiscal de Exploração de Caminhos de Ferro.
+
+DA CA NIDA CDMA DAM Ma E DS DO Ut tn A

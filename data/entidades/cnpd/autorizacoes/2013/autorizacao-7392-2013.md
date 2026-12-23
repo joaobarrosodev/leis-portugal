@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57928
 title: Autorização da CNPD n.º 7392/2013
 short_title: null
-summary: Ana Catarina Pires de Azevedo — Estudo intervencional sobre a eficácia e segurança da lidocaína com bicarbonato em
-  anestesia epidural obstétrica.
+summary: '[nome] — Estudo intervencional sobre a eficácia e segurança da lidocaína com bicarbonato em anestesia epidural obstétrica.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Catarina Pires de Azevedo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 7392 12013
 I. Do Pedido
-Ana Catarina Pires de Azevedo notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo intervencional sobre a eficácia e segurança da lidocaína com bicarbonato em anestesia epidural obstétrica.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo intervencional sobre a eficácia e segurança da lidocaína com bicarbonato em anestesia epidural obstétrica.
 Serão incluídas no estudo parturientes com cateter epidural e com indicação para cesariana no serviço de urgência do Hospital Garcia da Orta.
 A participação no estudo consiste na recolha de variáveis sociodemográficas, clínicas e dados anestésicos, pelo médico assistente.
 O médico assistente, investigador no estudo, solicitará ainda o consentimento informado dos participantes no estudo, que será conservado, em lugar de acesso reservado, na respetiva unidade de saúde.
@@ -107,7 +106,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alinea b) do
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ana Catarina Pires de Azevedo
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a eficácia e segurança da lidocaína com bicarbonato em anestesia epidural obstétrica.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (idade e género), dados antropométricos (peso e altura), motivo da cesariana, intercorrências clínicas, dados anestésicos, score APGAR e eficácia do bloqueio.
 Entidades a quem podem ser comunicados: Não há.

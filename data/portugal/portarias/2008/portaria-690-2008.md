@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:454795:por
 title: Portaria n.º 690/2008
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Michaela Kleba a zona de caça turística da Herdade do Ameal e outras, englobando
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade do Ameal e outras, englobando
   vários prédios rústicos sitos nas freguesias de Nossa Senhora da Conceição, Pardais e Ciladas, município de Vila Viçosa
   (processo n.º 4918-DGRF)
 jurisdiction: portugal
@@ -123,7 +123,7 @@ Ouvido o Conselho Cinegético Municipal de Vila Viçosa:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Michaela Kleba, com o número de identificação fiscal 176846220 e sede na Avenida de Portugal, 639, 2765-272 Estoril, a zona de caça turística da Herdade do Ameal e outras (processo n.º 4918-DGRF), englobando vários prédios rústicos sitos nas freguesias de Nossa Senhora da Conceição, Pardais e Ciladas, município de Vila Viçosa, com a área de 589 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade do Ameal e outras (processo n.º 4918-DGRF), englobando vários prédios rústicos sitos nas freguesias de Nossa Senhora da Conceição, Pardais e Ciladas, município de Vila Viçosa, com a área de 589 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

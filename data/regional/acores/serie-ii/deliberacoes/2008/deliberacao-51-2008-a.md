@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2406926:por
 title: Deliberação n.º 51/2008/A
 short_title: null
-summary: Redução horário semanal - Dr.ª Maria Teresa Silveira
+summary: Redução horário semanal - Dr.ª [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 51/2008/A
 
-Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E.P.E, de 10 de Setembro de 2008, autorizada a redução de uma hora em cada ano no horário de trabalho semanal à Dr.ª Maria Teresa Silveira Dias Flor de Lima, Chefe de Serviço de Anestesiologia.
+Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E.P.E, de 10 de Setembro de 2008, autorizada a redução de uma hora em cada ano no horário de trabalho semanal à Dr.ª [nome], Chefe de Serviço de Anestesiologia.
 
 19 de Novembro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

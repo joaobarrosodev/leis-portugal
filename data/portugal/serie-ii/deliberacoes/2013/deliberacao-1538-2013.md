@@ -111,7 +111,7 @@ Elementos de identificação
 
 Nome: Sandra Isabel Cunha de Oliveira Cruz
 
-Data de Nascimento: 17 de maio de 1973
+Data de Nascimento: [data]
 
 Formação académica
 

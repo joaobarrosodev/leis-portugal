@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12481-1948-386384
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12481-1948-386384
+  content_url: https://files.diariodarepublica.pt/1s/1948/07/15700/06260626.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:55:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 562a56f6dca38bb215e5263b052662cba532e270bfc6f088b27be07f3111b36a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:55:42Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12481
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/07/15700/06260626.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/07/15700/06260626.pdf)
+
+Manda o Governo da República Portuguesa, pelos Ministros das Finanças e da Economia, por força do disposto no n.º 2.º do artigo 2.º do Decreto n.º 36:539, de 13 de Outubro de 1947, e nos termos da alínea a) do artigo 3.º do mesmo decreto, afectar a quantia de 10:000.000$ do Fundo do fomento industrial à garantia principal de um empréstimo em conta corrente por trôs anos, amortizável em dez anos, a contar do termo da mesma conta, a contratar pela Companhia de Carvões e Cimentos do Cabo Mondego na Caixa-Geral de Depósitos, Crédito e Previdência, cobrando-se para o Fundo, nos termos do § 2.º do artigo 6.º do referido decreto, a comissão de 1/, por cento.
+
+Ministérios das Finanças e da Economia, 8 de Julho de 1948. — O Ministro das Finanças, João Pinto du Costa Leite. — O Ministro da Economia, Daniel Mariu Vieira Barbosa.

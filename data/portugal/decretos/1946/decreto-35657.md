@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35657-1946-158184
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35657-1946-158184
+  content_url: https://files.diariodarepublica.pt/1s/1946/05/11300/03890390.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9fd67d65d911d2c2c189eeaf5194fc77608dcdb0d8b87feefbb2a7640ae614a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:43Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35657
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/11300/03890390.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/11300/03890390.pdf)
+
+Visto o § único do artigo 3.º e os n.º 6.º, 7.º e 12.º do artigo 4.º da Reforma Aduaneira, aprovada pelo decreto-lei n.º 31:665, de 22 de Novembro de 1941;
+
+Ouvida a Comissão Revisora das Pautas;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aditado o artigo 34.º das instruções preliminares das pautas do seguinte parágrafo:
+
+§ único. Aplicar-se-á porém a pauta mínima às referidas mercadorias se a presunção de infracção for ilidida pela apresentação de certificado consular ou documento de força probatória não inferior, que prove não ser exacta a origem denunciada pelas marcas ou dizeres nem ilegal o seu uso.
+
+Art. 2.º À nota ao artigo 62-A da pauta de importação passa a ter a seguinte redacção:
+
+Consideram-se desperdícios: a borracha em pó e os fragmentos de borracha quando não possam ser aplicados como artefactos ou quando, sendo susceptíveis de aplicação em artefactos, o respectivo corte, esfacelamento, trituração ou fusão tenham Jugar com assistência da Alfândega.
+
+Art. 3.º São inseridos no texto da pauta de importação os artigos 682-A e 914-A, com as seguintes redacções:
+
+Artigo 682-A — Fieiras de metais preciosos:
+
+Pauta máxima. .... cc... Quilograma 1340 Pauta mínima . +... cc... Quilograma 870 Artigo 914-A — Livros e folhetos, brochados, em folhas, ou encadernados, impressos na metrópole e para ela devolvidos — livres.
+
+Art. 4.º Ficam abrangidos pela excepção constante do primeiro período da nota c) aos artigos 897, 898 e 900 da pauta de importação os artefactos tributados pelo artigo 682-A.
+
+Art. 5.º São introduzidas no Índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões :
+
+Fieiras de metais preciosos — artigo 682-A.
+
+Livros e folhetos brochados, em folhas, ou encadernados, impressos na metrópole e para ela devolvidos — artigo 914-A. Ouro ou suas ligas, com excepção das de platina:
+
+Em fieiras — artigo 682-A.
+
+Platina ou suas ligas :
+
+Em fieiras — artigo 682-A.
+
+Prata ou suas ligas, com excepção das de ouro ou platina :
+
+Em fieiras — artigo 682-A.
+
+Art. 6.º À sinopse do índice remissivo da pauta de importação deverá ser alterada de harmonia com o estabelecido no presente diploma.
+
+Art. 7.º As mercadorias classificadas pelos “artigos 682-A e 914-A ficam sujeitas a despacho por declaração.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Maio de 1946. — AnrónNiIO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite.

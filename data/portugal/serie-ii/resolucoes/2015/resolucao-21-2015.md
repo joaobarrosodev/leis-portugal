@@ -162,7 +162,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo ii ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Miguel Castelo-Branco Craveiro Sousa, nascido em 4 de fevereiro de 1961, residente na Covilhã. Doutorado em Medicina pela Universidade da Beira Interior (UBI) em 2008. Licenciado em Medicina pela Universidade de Lisboa em 1985. Médico especialista em Medicina Interna desde 1994, assistente graduado sénior de Medicina Interna do Centro Hospitalar Cova da Beira. Subespecialista em Medicina Intensiva, e titular da competência de Emergência Médica. Especialista clínico de Hipertensão pela Sociedade Europeia de Hipertensão, especialista europeu pela Organização Europeia do AVC.
+Miguel Castelo-Branco Craveiro Sousa, nascido em [data], residente na Covilhã. Doutorado em Medicina pela Universidade da Beira Interior (UBI) em 2008. Licenciado em Medicina pela Universidade de Lisboa em 1985. Médico especialista em Medicina Interna desde 1994, assistente graduado sénior de Medicina Interna do Centro Hospitalar Cova da Beira. Subespecialista em Medicina Intensiva, e titular da competência de Emergência Médica. Especialista clínico de Hipertensão pela Sociedade Europeia de Hipertensão, especialista europeu pela Organização Europeia do AVC.
 
 Desempenhou funções de direção de serviço e departamento no Centro Hospitalar Cova da Beira. Foi presidente do conselho de administração do CHCB entre 2002 e 2005 e entre 2012-2015. Frequentou cursos de especialização nas áreas de medicina, mas também em diversas áreas de gestão, organização de empresas, qualidade e segurança, designadamente o PAGE-Hospitais e o PADIS. Codificador clínico. Participou em comissões técnicas e outras de âmbito médico na Ordem dos Médicos Saúde e na Administração Central do Sistema de Saúde.
 
@@ -172,7 +172,7 @@ Participou como promotor, coordenador ou investigador em vários projetos e ensa
 
 Artigos científicos publicados em revistas nacionais ou internacionais: mais de 50; Membro de Sociedade Portuguesa de Medicina Interna: Sociedade Portuguesa de Cuidados Intensivos, Sociedade Portuguesa de Aterosclerose, Sociedade Portuguesa de Hipertensão, Sociedade Portuguesa de Acidentes Vasculares Cerebrais, Sociedade Portuguesa para a Simulação Aplicada às Ciências da Saúde, Conselho Português de Ressuscitação, European Society of Intensive Care Medicine, European Society of Hypertension, European Stroke Organization. Foi presidente da Delegação da Cruz Vermelha da Covilhã.
 
-Vasco Júlio Morão Teixeira Lino, nascido em 19 de novembro de 1956, casado, duas filhas.
+Vasco Júlio Morão Teixeira Lino, nascido em [data], casado, duas filhas.
 
 Mestre em Gestão de Unidades de Saúde, Universidade da Beira Interior, Covilhã.
 
@@ -222,7 +222,7 @@ Membro do conselho geral do Instituto Politécnico da Guarda.
 
 Presidente do Rotary Clube da Covilhã.
 
-João Henrique Pereira Bento, nascido em 17 de junho de 1954.
+João Henrique Pereira Bento, nascido em [data].
 
 Habilitações literárias:
 
@@ -274,7 +274,7 @@ Técnico superior - coordenador do Fundo Social Europeu, IEFP - 1987-1989.
 
 Diversos: membro do conselho diocesano para os assuntos económicos - Diocese de Coimbra, 2012; vice-presidente da direção do Instituto Universitário Justiça e Paz, Coimbra, 2011; docente das disciplinas «Gestão Estratégica de Recursos Humanos» e «Gestão Previsional» na pós-graduação de Recursos Humanos do Instituto Superior Bissaya Barreto, Coimbra, 2001, 2002 e 2003; colaborador e membro consultor do Banco Alimentar Contra a Fome.
 
-Arminda Maria Mateus Pinto, portuguesa, nascida em 31 de outubro de 1961, natural do Barco, concelho da Covilhã.
+Arminda Maria Mateus Pinto, portuguesa, nascida em [data], natural do Barco, concelho da Covilhã.
 
 Licenciada em Enfermagem, em 1983, com a especialidade em Enfermagem Médico-Cirúrgica pela Escola Superior Ângelo da Fonseca com a classificação de 16 valores.
 

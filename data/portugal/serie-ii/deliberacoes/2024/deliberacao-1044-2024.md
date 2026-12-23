@@ -121,7 +121,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 2 de junho de 2024,
 
 Nota curricular
 
-Cristina Isabel Cortesão Serém, nascida a 20 de maio de 1974, natural de S. Silvestre, Coimbra.
+Cristina Isabel Cortesão Serém, nascida a [data], natural de S. Silvestre, Coimbra.
 
 Habilitações académicas:
 

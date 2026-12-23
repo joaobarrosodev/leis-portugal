@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5187-1928-650709
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5187-1928-650709
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/02400/02270227.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:03:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd526dc3a31d0c445a453856b8e98599b45566ec4057db6c0f35917765f96ab3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:03:44Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5187
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/02400/02270227.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/02400/02270227.pdf)
+
+Tendo sido antorizada a importação de trigo exótico pelas fábricas de moagem matriculadas: manda o Go-
+
+Imprar sá NACIONAL DE LISBOA vêrno da República Portuguesa, pelos Ministros das Finanças e da Agricultura, nos termos do artigo 7.º do decreto n.º 14:905, de 14 do corrente mês, que o direito definitivo a pagar pelas referidas fábricas pela importação de 37.500:000 quilogramas, metade da quantidade autorizada a importar pelo artigo 1.º do referido decreto, de 7.000:000 e de 5.000:000 de quilogramas, a que se referem os artigos 4.º e 5.º do mesmo decreto, seja O seguinte, tendo em atenção o disposto no § único do artigo 2.º, os artigos 3.º e 4.º e no § único do artigo 5.º do já citado decreto:
+
+Na base de 1338:
+
+Pelo trigo entrado por Lisboa . . ... 805,35 Pelo trigo entrado pelo Pôrto. . +... 502,85
+
+Na base de 1850:
+
+Pelo trigo entrado por Lisboa ..... 817,85 Pelo trigo entrado pelo Pórto. . +... 814,85 Paços do Govêrno da República, 28 de Janeiro de -1928. — O Ministro das Finanças, João José Sinel de Cordes—O Ministro da Agricultura, Felisberto Alves Pedrosa.

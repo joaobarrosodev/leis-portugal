@@ -107,7 +107,7 @@ Dados biográficos:
 
 Nome: Teresa Margarida Cantanhede Novais Baptista;
 
-Data de nascimento/Naturalidade: 28 de abril de 1974, em São Julião do Tojal, Lisboa;
+Data de nascimento/Naturalidade: [data], em São Julião do Tojal, Lisboa;
 
 Habilitações académicas:
 

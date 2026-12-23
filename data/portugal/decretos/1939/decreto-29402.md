@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29402-1939-425507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29402-1939-425507
+  content_url: https://files.diariodarepublica.pt/1s/1939/01/01700/00430043.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:24:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d7e6cf96ac9e79cc3db8ec400e0af093cd8cf8a9f89cb8709a5bb4d9bb28e9a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:24:04Z'
+  checked_at: '2026-12-23T14:48:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29402
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/01/01700/00430043.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/01/01700/00430043.pdf)
+
+Considerando que, pelo decreto n.º 7:249, de 26 de Janeiro de 1921, foram cedidos à Junta de Freguesia de Vila Chã, concelho de Vila do Conde, distrito do Pôrto, a antiga residência paroquial e o passal da mesma freguesia, para construção das escolas primárias;
+
+Considerando que, pelo decreto n.º 8:802, de 4 de Maio de 1923, foi a referida Junta de Freguesia autorizada a doar ao Estado, por intermédio do antigo Ministério da Instrução Pública, os bens que lhe foram cedidos pelo citado decreto n.º 7:249, com todos os direitos e obrigações daquela Junta de Freguesia;
+
+Considerando porém que os roferidos edifício e terreno não têm sido aplicados ao fim para que foram destinados pelos mencionados decretos e que é há muito passado o respectivo prazo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Gtovêrno decreta e eu promulgo o seguinte:
+
+Artigo único. E declarado nulo e de nenhum efeito, nos termos do artigo 6.º da lei n.º 420, de 11 de Setembro do 1915, o decreto n.º 7:249, de 26 de Janeiro de 1921, pelo qual foram cedidos à Junta de Freguesia de Vila Chã a antiga residência paroquial e o passal da mesma freguesia, e bem assim o decreto n.º 8:802, de 4 de Maio de 1923, que autorizou aquela Junta de Freguesia a doar ao antigo Ministério da Instrução Pública os ditos bens, revertendo agora, em conseqiiência, o prédio e o terreno referidos à posse do Estado, por intermédio da Comissão Jurisdicional dos Bens Cultuais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Janciro de 1939. — Axrôóxio Oscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Manuel Rodrigues Júnior. DCD EDTA SOTO DO

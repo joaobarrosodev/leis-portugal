@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25663-1935-581608
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25663-1935-581608
+  content_url: https://files.diariodarepublica.pt/1s/1935/07/16900/10851085.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:20:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15fa3a8703629da8f70027f35f003d3f742ba21081c92272fe0e46ebc05db74c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:20:28Z'
+  checked_at: '2026-12-23T14:48:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25663
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/16900/10851085.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/07/16900/10851085.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Instrução Pública, um crédito especial da quantia de 7358, destinada à satisfação dos encargos com os vencimentos de um contínuo e que fieará inscrita nos seguintes termos:
+
+CAPÍTULO 4.º
+
+Direcção Geral do Ensino Secundário
+
+Instrução secundária
+
+Liceu de Alexandre Herculano (Pôrto)
+
+Despesas com o pessoal :
+
+Artigo 616.º — Remunerações certas ao pessoal em exercicio :
+
+2) Pessoal de nomeação vitalícia além dos quadros:
+
+1 contínuo. ... cc... 735800 Art. 2.º É anulada igual quantia nos mesmos capítulo, artigo e número na dotação do Liceu de Emídio Garcia, em Bragança.
+
+Éste crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, conforme preceitua o 8 único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1980.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Julho de 1935. — AntTóxio Óscar DE Fragoso CARMONA — Ántônio de Oliveira Salazar — Henrique Linhares de Lima -— Manuel Rodrigues Júnior — Abilio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarais — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

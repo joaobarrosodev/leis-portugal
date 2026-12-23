@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21674-1932-597937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21674-1932-597937
+  content_url: https://files.diariodarepublica.pt/1s/1932/09/22100/19281929.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:52:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6ea9695f70afe321e9762ab5b3dd30f21e97a18de10b557b218daafdc3e41161
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:52:45Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21674
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/22100/19281929.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/22100/19281929.pdf)
+
+Considerando que o decreto n.º 18:097, de 15 do Março de 1930, se inspirou na necessidade urgente, por outros paises já sancionada, do obstar à entrada do papagaios e outros psitacídeos, entre os quais estava grassando uma infecção—a psitacose —, facilmente transmissível ao homem, grave e mortal, de que felizmente até agora se não deu caso algum entre nós;
+
+Considerando que esta medida enérgica se esperava fôsso transitória pela cessação da epizootia que a determinara, mas atendendo a que esta situação sanitária se prolonga e em diversos países continuam a registar-se casos de morte pelo contágio da moléstia dos papagaios, o que levou o Conselho Superior de Higiene a consultar o Govêrno no sentido de manter-se a proibição decretada e só em casos muito excepcionais se poder consentir a entrada do tais aves, mediante a aplicação de providências rigorosas de preservação, e tendo sido ouvida a Direcção Geral de Saúde;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinto: Artigo 1.º É proibida a importação de papagaios o outros psitacideos no continente da República e ilhas adjacentes, excepto nas condições do artigo seguinte.
+
+Art. 2.º A importação de psitacíideos poderá etectuar-se:
+
+a) Em casos excepcionais, sob consulta expressa do Conselho Superior de Higiene para cada caso e medianto as providências preventivas pelo mesmo Conselho impostas, devendo os psitacídeos manter-se isolados até ser conhecido o parecer do Cunselho;
+
+b) Quando adquiridos pelo Jardim Zoológico o do Aclimação em Portugal, ou ao mesmo oferecidos, e venhara acompanhados de atestado oficial do serviço voterinário do país de origem, probatório de terem estado sob inspecção sanitária durante os dez dias que antecederem o embarque.
+
+§ 1.º A chegada das aves a que se refere a alínea b) será imodiatamente notificada pela Alfândega do Lisboa à Direcção Geral de Saúde, devendo as mesmas aves seguir, imediata e directamente, para o Jardim Zoológico de Lisboa, onde serão isoladas em lugar apropriado e não exposto ao público e observadas durante dez dias por veterinário oficial, que, findo êsse período, prestará a devida informação à Direcção Geral de Saúdo.
+
+g 2.º Os papagaios e outros psitacídeos cuja entrada não fôr autorizada nos termos da alínea a) deverio sair ————w—W[[V[WDW———-————>————————————————— o ——— do País no mais curto prazo ou ser imolados, da mesma forma se procedendo com respeito às aves do quo trata a alínea b), conforme a informação do veterinário a que so refere 0 § 1.º indicar a saida ou a imolação.
+
+Art. 3.º Nica rovogada a legislação em contrário. Determina-so portanto a todas as autoridados a quem o conhecimento o execução do presento decreto com fôrça do lei pertencer o cumpram o façam cumprir e guardar tom inteiramento como nêlo so contém.
+
+Os Ministros do todas as Repartiçõos o façam imprimir; pablicar e corror. Dado nos Paços do Govêrno da República, om 19 de Sotembro do 1932. — ANTÓNIO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodri. ques Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimardis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

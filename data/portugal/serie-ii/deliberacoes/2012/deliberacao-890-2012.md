@@ -129,7 +129,7 @@ Súmula curricular
 
 Nome: Regina Filomena Mesquita Pimentel
 
-Data de nascimento: 30 de novembro de 1953.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

@@ -180,7 +180,7 @@ b) «Estacionamento», a imobilização de um veículo que não constitua parage
 
 c) «Paragem», a imobilização de um veículo pelo tempo estritamente necessário para a entrada ou saída de passageiros ou para breves operações de carga ou descarga, desde que o condutor esteja pronto a retomar a marcha e o faça sempre que estiver a impedir ou a dificultar a passagem de outros veículos;
 
-d) «Residente», a pessoa singular, proprietária, arrendatária ou detentora a qualquer título de um fogo, onde conste a sua condição de residente na Urbanização Vale das Almas, freguesia de Montenegro, que se localiza na área delimitada no Anexo I deste Regulamento.
+d) «Residente», a pessoa singular, proprietária, arrendatária ou detentora a qualquer título de um fogo, onde conste a sua condição de residente na [morada], que se localiza na área delimitada no Anexo I deste Regulamento.
 
 ### CAPÍTULO II — Estacionamento
 

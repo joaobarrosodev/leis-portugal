@@ -31,7 +31,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:491877:por#n-10'
     detail: 10.º É revogada a [Portaria n.º 16138], de 22 de Janeiro de 1957.
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -50,13 +53,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16138-1957-654748
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16138-1957-654748
+  content_url: https://files.diariodarepublica.pt/1s/1957/01/01800/00570057.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:10:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27ecb754cfd0e13d87f22c33d5ab3cd429f42ed12030f5def221afa07b0a865e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:10:51Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16138
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/01800/00570057.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/01800/00570057.pdf)
+
+Convindo dar execução ao estabelecido no artigo 16.º do Decreto-Lei n.º 40 391, de 22 de Novembro de 1955:
+
+Manda o Governo da República Portuguesa, pelos Ministros da Defesa Nacional e do Exército, que se observem as seguintes disposições: a
+
+1.º Junto das Oficinas Gerais de Material Aeronáutico e na dependência do seu director é organizado um centro de mobilização.
+
+2.º O pessoal do centro de mobilização das Oficinas Gerais de Material Aeronáutico é designado pelo director destas Oficinas dentre o seu pessoal permanente.
+
+3.º Todo o pessoal civil, permanente e eventual, das Oficinas Gerais de Material Aeronáutico nas situações de disponibilidade ou de licenciado passa, desde já, a pertencer à força aérea e a ser inscrito no centro de mobilização daquelas Oficinas, regressando à sua anterior situação se, por qualquer razão, for exonerado ou abatido ao efectivo das mesmas Oficinas.
+
+4.º Todo o pessoal civil, permanente e eventual, das Oficinas Gerais de Material Aeronáutico presentemente nas fileiras para prestação do período obrigatório de serviço efectivo é, desde já, transferido para a força aérea e, logo que na disponibilidade, inscrito no centro de mobilização daquelas Oficinas, regressando à sua anterior situação se, por qualquer razão, for exonerado ou abatido ao efectivo das mesmas Oficinas.
+
+5.º Todo o pessoal civil, permanente e eventual, das Oficinas Gerais de Material Aeronáutico que for incorporado para prestação do período obrigatório de serviço efectivo será, após a escola de recrutas frequentada no Exército, obrigatoriamente transferido para a força aérea e, logo que na disponibilidade, inscrito no centro de mobilização daquelas Oficinas, passando às secções de mobilização das unidades da força aérea ou dos comandos das regiões ou zonas aéreas se, por qualquer razão, for exonerado ou abatido das mesmas 0ficinas.
+
+6.º Todo o pessoal civil, permanente e eventual, das Oficinas Gerais de Material Aeronáutico nas situações de disponibilidade ou de licenciado e, consequentemente, inscrito no seu centro de mobilização é, em caso de mobilização que diga respeito às referidas Oficinas, considerado mobilizado, sem que para isso seja interrompido o seu trabalho nas mesmas Oficinas.
+
+7.º O pessoal civil, permanente e eventual, das Oficinas Gerais de Material Aeronáutico nas fileiras das unidades da força aérea para prestação do período obrigatório do serviço efectivo pode, durante o mesmo período, ser mandado prestar serviço nas referidas Oficinas.
+
+Presidência do Conselho e Ministério do Exército, 22 de Janeiro de 1957. — O Subsecretário de Estado da Aeronáutica, Kaulza Oliveira de Arriaga. — O Subsecretário de Estado do Exército, Afonso Magalhães de Almeida Fernandes.

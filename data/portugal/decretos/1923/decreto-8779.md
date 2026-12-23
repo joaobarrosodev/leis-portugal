@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8779-1923-341184
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8779-1923-341184
+  content_url: https://files.diariodarepublica.pt/1s/1923/04/08400/04490449.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:43:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f79691fa3db4e45052e3aaff6873b53f0116857e77c15a6b3a7f710d24fb9dc3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:43:58Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8779
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/04/08400/04490449.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/04/08400/04490449.pdf)
+
+Tornando-se necessário remediar algumas das lacunas do regulamento da fiscalização das cortiças, de 21 de Novembro de 1910, nos termos do n.º 3.º do artigo 1.º da lei constitucional n.º 891, de 22 de Setembro de 1919: hei por bem, sob proposta do Ministro das Finanças, decretar o seguinte:
+
+Artigo 1.º À fiscalização das cortiças destinadas a oxportação será feita nas fábricas, nos locais de ombarque e no seu trânsito e estacionamento no interior do país.
+
+Art. 2.º Além dos agentos do fiscalização a que se refero o regulamento de 21 de Janeiro de 1911, continuario a exercer fiscalização os agentos operários vogais da extinta comissão técnica dos ostudos corticeiros, com os vencimentos que lhes têm sido atribuídos o melhorias a que tiverem direito.
+
+§ único. Os vencimentos e melhorias aos operários a que alude o presente artigo serão abonados desde a data da extinção da comissão técnica dos estudos corticeiros.
+
+Art. 3.º A fiscalização nos cais de embarquo o no trânsito das cortiças continuará a ser oxercida pelos operários de que trata o artigo antecedente, os quais poderão substituir om Lisboa os fiscais das fábricas, em caso de impedimento.
+
+Art. 4.º Será punida como delito de contrabando a exportação ou tentativa de exportação do cortiça om bruto e consideradas como transgressões dos regulamentos fiscais as demais infracções ao disposto na legislação e regulamentos respeitantes às cortiças, sendo os rospectivos processos julgados nos termos do docreto n.º 2 de 27 de Setembro de 1894 e mais legislação aplicável.
+
+Art. d.º Todos os agentes de fiscalização de cortiças são competentes para apreender as cortiças encontradas em contravenção das disposições legais c participar as respectivas transgressões. .
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Governo da República, 23 de Abril de 1923. — Axtôxio JosÉ DE ALMEIDA — Vitorino Máximo de Carvalho Guimarães.

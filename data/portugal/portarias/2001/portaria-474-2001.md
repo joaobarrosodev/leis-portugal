@@ -122,7 +122,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade da Ervideira» e «Monte Alto», sitos na freguesia de Santa Maria, município de Alcácer do Sal, com uma área de 2956,50 ha, conforme planta anexa à presente portaria, que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a António Luís Carraça Fernandes de Castro, entidade equiparada a pessoa colectiva com o n.º 813091446 e sede na Rua de Joaquim Brandão, 14, 1.º, esquerdo, a zona de caça turística da Herdade da Ervideira (processo n.º 2479 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade da Ervideira (processo n.º 2479 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu por parte da Direcção-Geral do Turismo parecer favorável condicionado à apresentação do projecto de arquitectura do pavilhão de caça, no prazo de dois meses a contar da data da publicação da presente portaria, à aprovação do projecto, à conclusão da obra no prazo de 12 meses a contar da data da notificação da aprovação do projecto e à verificação da conformidade da obra com o projecto aprovado.
 

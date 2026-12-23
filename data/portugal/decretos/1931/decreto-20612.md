@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20612-1931-506593
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20612-1931-506593
+  content_url: https://files.diariodarepublica.pt/1s/1931/12/28500/26872687.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:49:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b91b7e51e235aab855910a68e236bab05d200de32498ef756e228efd3b817c71
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:49:00Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20612
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/28500/26872687.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/28500/26872687.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do ai tigo 2.º do decreto n.º 12:740, de 26 de Novembro de leo: por fôrça do disposto no artigo 1.º do decreto º 15:381, do 9 de Abril de 1928: hei por bem, sob proposta dos Ministros de todas as Repartições, decretar; para valer como lei, 0 eguinte:
+
+Artigo 1.º É aprovada, para ser ratificada pelo Poder Executivo, a Convenção sôbré Processo Civil e Comer-“cial entre Portugal e a Grã-Bretanha e Irlanda do Norte, assinada em Londres em 9 de Julho de 1981.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas 'as autoridades a quem o conhecimento o execução do presente decreto com fórça do lsi pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam impri mir, publicar e correr. Dado nos Paços do Govêrno da, República, em 7 de Dezembro de 1931. AntóxiO Ós-CAR DE Fragoso CarMoNA — Domingos Augusto Alves da Custo Oliveira — Mário Pais de Sousa — José de Al. meida Eusébio —- António de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalhâis Correia — Fernando Augusto Branco— João Antunes (uimarãis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+Por ordem superior sc faz público que, segundo. comunicação do Ministério dus Negócios Estrangeiros “da França, o Govêrno da Finlândia resolveu aderir, ax partir de 1 de Janeiro de 1932, à Convenção Interna-“cional de Navegação Aérea, assinada em Paris em 13 de Outubro de 1919, e aôs Protocolos de 27 do Outubro de 1922 e de 30 de Junho de 1923, relativos à emendas àquela Conv enção.. .
+
+Direcção Geral dos Negócios Políticos, 7 de Dezem: bro de 1981.— 0 Secrotário Geral, Luiz T. de. Sampaio:

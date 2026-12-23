@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5617
 title: Autorização da CNPD n.º 449/2006
 short_title: null
-summary: PAULO JORGE SILVA MATOS — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO JORGE SILVA MATOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc 1252/06
 Autorização n° 49/06
 A) O pedido
-Paulo Jorge Silva Matos, proprietário de uma oficina e posto de venda e assistência de telecomunicações e acessórios, vem notificar um tratamento de vídeovigilância constituído por 3 câmaras fixas, destinadas à captação de imagem sem gravação, no seu estabelecimento sito na Avª Dr. António José de
-Almeida, 7, 3680-111 Oliveira de Frades. As câmaras vão abranger a zona interior do estabelecimento comercial.
+[nome], proprietário de uma oficina e posto de venda e assistência de telecomunicações e acessórios, vem notificar um tratamento de vídeovigilância constituído por 3 câmaras fixas, destinadas à captação de imagem sem gravação, no seu estabelecimento sito na [morada]. As câmaras vão abranger a zona interior do estabelecimento comercial.
 Como finalidade do tratamento é indicada a protecção de pessoas e bens.
 Afirma-se que não haverá comunicação nem interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.
 B) Apreciação

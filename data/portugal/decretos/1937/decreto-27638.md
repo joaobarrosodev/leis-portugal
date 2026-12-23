@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27638-1937-418844
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27638-1937-418844
+  content_url: https://files.diariodarepublica.pt/1s/1937/04/07800/03170317.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:19:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a4b7ca015eb7605de07fa418bfc7f63c9a6a567976ebf7ff981e4008fcaa558
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:19:22Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27638
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/07800/03170317.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/07800/03170317.pdf)
+
+Com fundamento no disposto no § 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, e no artigo 37.º do decreto n.º 18:381, de 2t de Maio de
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É transferida a quantia do 151.647$50 da verba inscrita no n.º 1) do artigo 9.º, capitulo 1.º, do orçamento do Ministério das Finanças respeitanto ao actual ano económico para refórço da verba de 67+4.897$08, destinada a pagamento de juros de diversos empréstimos à província de Angola, inscrita no n.º 2) do artigo 1.º dos mesmos capítulo e vrçamento.
+
+Este decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle so contém.
+
+Paços do Govêrno da República, 5 de Abril de 1937. — António Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3630-a-1917-158895
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3630-a-1917-158895
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/20901/1254A1254A.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 76f6ae7f76af424360739d41bee3dfa82e0b72d1f0e5ff213c5c17e927021fbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:09Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3630-A
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20901/1254A1254A.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20901/1254A1254A.pdf)
+
+Tendo, em algumas comarcas do pais, sido considerados ausentes em parte incerta os militares mobilizados actualmente no teatro das operações, o que não é justo nem admissível, e acarreta, além de outros prejuízos, custas desnecessárias;
+
+Usando da faculdade concedida pelas leis n.ºº 373, de 2 de Setembro de 1915, e 491, de 12 de Março de 1916, “hei por bem, sob proposta dos Ministros da Justiça e dos Cultos, das Finanças é da Guerra, decretar o seguinte:
+
+Artigo 1.º Os militares mobilizados e em campanha, ainda que o teatro de operações seja em pais estrangeiro, não são considerados ausentes em parte incerta para efeitos judiciais.
+
+§ único. São considerados de nenhum efeito, gratuitos e isentos de sêlo, em todos os processos pendentes, os actos ou termos judiciais ordenados em razão de se ter considerado ausente em parte incerta qualquer militar nas condições dêste artigo.
+
+Art. 2.º As citações e ainda as intimações pessoais dos militares a que se refere o artigo anterior serão feitas a por carta precatória dirigida, por intermédio do Ministério da Guerra, aos auditores dos tribunais militares no teatro de operações.
+
+S único. O prazo minimo para o cumprimento das referidas cartas será de seis meses.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros da Justiça e dos Cultos, das Finanças e da Guerra assim o tenhari entendido e façam executar. Paços do Govêrno da República, 28 de Novembro de 1917. — BerxaRDINO MACHADO — Alexandre Braga — Artur R. de Almeida Ribeiro — José Mendes Ribeiro Norton de Matos. so '

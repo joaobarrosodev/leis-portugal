@@ -24,9 +24,21 @@ publication:
   pages: 1102 - 1102
   pdf_url: https://files.diariodarepublica.pt/1s/1956/07/15100/11021102.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: no próximo dia 1 de Agosto
+  method: clausula
+  article: null
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +57,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15913-1956-232095
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15913-1956-232095
+  content_url: https://files.diariodarepublica.pt/1s/1956/07/15100/11021102.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:45:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e9f5a6572f8e5b2ba96881e0c7f1fb32e0993063b35ed8256c627fa24cf26d02
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +92,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:45:12Z'
+  checked_at: '2026-12-23T14:49:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15913
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/07/15100/11021102.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/07/15100/11021102.pdf)
+
+Considerando que, enquanto não se faz a sua revisão completa, convém desde já introduzir algumas alterações no Regulamento para a Classificação dos Cafés Coloniais Portugueses, aprovado pela Portaria n.º 10 835, de 12 de Janeiro de 1945;
+
+Atendendo a que aquele regulamento não se ajusta já, quanto às classificações, aos regulamentos e normas em vigor nos principais mercados metropolitanos :
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos da alinea d) do n.º 7 da base x da Lei Orgânica do Ultramar, tendo em vista o disposto no artigo 65.º do Decreto n.º 31 221, de 16 de Abril de 1941, e o que foi proposto pela Junta de Exportação do Café, que os n.º 2) e 3) da alinea 4) do artigo 10.º do Regulamento para a Classificação dos Cafés Coloniais Portugueses, aprovado pela Portaria n.º 10 835, de 12 de Janeiro de 1945, passem a ter a seguinte redacção:
+
+2) 2.º qualidade. — Quando classificados com mais de 165 até 360 defeitos, seja qual for o crivo ou designação do tamanho do bago, com uma tolerância de bagos furados que não vá além de 10 por cento.
+
+3) 3.º qualidade. — Quando classificados com mais de 360 até 720 defeitos. No entanto, esta qualidade não poderá conter mais de 1 por cento de matérias estranhas, tais como cascas, cocos, pedras, paus, etc., nem mais de 10 por cento de trinca ou bagos que atravessem o crivo 11.
+
+Esta portaria entra em vigor no próximo dia 1 de Agosto. |
+
+Ministério do Ultramar, 19 de Julho de 1956. — O Ministro do Ultramar, Raul Jorge Rodrigues Ventura.
+
+Para ser publicada no Boletim Oficial de todas as províncias ultramarinas. — &. Ventura.

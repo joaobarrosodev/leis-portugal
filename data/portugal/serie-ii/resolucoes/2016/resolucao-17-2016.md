@@ -132,7 +132,7 @@ Nos termos do artigo 28.º dos Estatutos da Entidade Reguladora dos Serviços En
 
 Nome: Maria Cristina Portugal de Andrade.
 
-Data de nascimento: 25 de abril de 1965.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 

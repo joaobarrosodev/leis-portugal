@@ -145,7 +145,7 @@ Acentua que, mesmo na reclamação, o recorrente continua a não identificar, de
 
 Face às razões expostas, o Ministério Público conclui pelo indeferimento da reclamação.
 
-5. A recorrida Vânia Fonseca, em resposta, igualmente manifesta a sua concordância com a decisão reclamada, acentuando que o reclamante não procedeu, atempadamente, à autonomização de um critério normativo que pudesse considerar-se objeto idóneo do recurso de constitucionalidade, pelo que o mesmo é inadmissível.
+5. A recorrida [nome], em resposta, igualmente manifesta a sua concordância com a decisão reclamada, acentuando que o reclamante não procedeu, atempadamente, à autonomização de um critério normativo que pudesse considerar-se objeto idóneo do recurso de constitucionalidade, pelo que o mesmo é inadmissível.
 
 Nestes termos, finaliza pugnando pela manutenção da decisão sumária proferida.
 

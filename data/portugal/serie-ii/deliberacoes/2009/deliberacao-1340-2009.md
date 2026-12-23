@@ -104,7 +104,7 @@ Notas curriculares
 
 Dados Biográficos
 
-Maria Cristina Pereira Andrade Monteiro da Costa, nascida a 23 de Setembro de 1950, no concelho de Lisboa, casada, residente em Viseu, licenciada em Medicina e Cirurgia pela Faculdade de Medicina da Universidade de Lisboa, inscrita no Colégio da Especialidade da Ordem dos Médicos com a cédula profissional n.º 17.693, iniciando a sua actividade medica a 16 de Janeiro de 1978.
+Maria Cristina Pereira Andrade Monteiro da Costa, nascida a [data], no concelho de Lisboa, casada, residente em Viseu, licenciada em Medicina e Cirurgia pela Faculdade de Medicina da Universidade de Lisboa, inscrita no Colégio da Especialidade da Ordem dos Médicos com a cédula profissional n.º 17.693, iniciando a sua actividade medica a 16 de Janeiro de 1978.
 
 Formação Académica
 

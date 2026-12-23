@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9693
 title: Autorização da CNPD n.º 164/2002
 short_title: null
-summary: EMÍLIO EDUARDO GUERRA SALGUEIRO — Acesso à BDRE, Seguimento de tese de doutoramento, localização de individuos objecto
-  de estudo anterior…
+summary: '[nome] — Acesso à BDRE, Seguimento de tese de doutoramento, localização de individuos objecto de estudo anterior…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: EMÍLIO EDUARDO GUERRA SALGUEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 8 de 8 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. N° 624/01
 Autorização N°/64/02 1.
-Emílio Salgueiro, médico psiquiatra de crianças e de adolescentes, Professor na
+[nome], médico psiquiatra de crianças e de adolescentes, Professor na
 Faculdade de Medicina de Lisboa e no Instituto Superior de Psicologia Aplicada, solicita o acesso à base de dados do STAPE a fim de lhe serem fornecidas as moradas de 21 cidadãos.
 Justifica o seu pedido com os seguintes fundamentos :
 Entre 1981 e 1987, no âmbito de uma longa investigação clínica que conduziu à sua Dissertação de Doutoramento em Psiquiatria, intitulada "Crianças Irrequietas", defendida na Faculdade de Medicina de Lisboa em 1992, realizou um estudo com 85 crianças (65 "irrequietas" e 20 "paradas"), pelo mesmo seguidas no, já extinto, Instituto

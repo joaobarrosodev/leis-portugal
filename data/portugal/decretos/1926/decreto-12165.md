@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12165-1926-162617
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12165-1926-162617
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/18400/11211122.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:02:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 30af51bd99b05953f17985f6a06f8e25beb7d8af865b5859ceaf446c1adf58da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:02:01Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12165
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18400/11211122.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18400/11211122.pdf)
+
+O Govêrno da República Portuguesa, sob proposta do Ministro da Guerra, decreta o seguinte:
+
+Artigo 1.º Emquanto não fôr revisto'o regulamento para o serviço dos quartéis generais de 1899 é criado nas regiões militares e no govêrno militar do Lisboa o lugar de segundo comandante, o qual será desempenhado por um coronel tirocinado para general.
+
+Art. 2.º Competo aos segundos comandantes das regiões militares e do govêrno militar de Lisboa, afora outros deveres que forem prescritos no regulamento citado no artigo antecedente:
+
+1.º Substituir o comandante da região ou governador militar na sua ausência ou impedimento ;
+
+2 [[WN——Nl——
+
+92,º Substituir o comandante da região ou governador militar no desempenho de algumas das suas funções, quando êste lho ordenar ;
+
+8.º Assumir quando lhe fôr ordenado o comando dos destacamentos mixtos que forem mandados constituir para instrução ou para qualquer outro fim pelo comandante da região on governador militar de Lisboa;
+
+4.º Examinar a maneira como se faz o serviço do guarnição em toda a área da região ou govêrno militar.
+
+Art. 8.º O comandante e o segundo comandante substituem-se um ao outro e só na falta de ambos assume O comando da região ou o govêrno militar de Lisboa o oficial mais graduado ou antigo do activo que preste serviço na respectiva área.
+
+Art. 4.º Fica revogada a legislação em contrário. - O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 21 de"Agosto de 1926, — António Oscar de Fragoso Carmona — Manuel Rodrigues Júnior.

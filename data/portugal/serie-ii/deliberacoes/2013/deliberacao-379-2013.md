@@ -99,7 +99,7 @@ Nota curricular
 
 Álvaro Eduardo da Costa Amaral
 
-Nascido em Moçambique, em 6 de fevereiro de 1967, Licenciado em Organização e Gestão de Empresas, exerce, desde fevereiro de 2008, as funções inerentes ao cargo de Diretor de Serviços Partilhados da Casa Pia de Lisboa, I. P., até janeiro de 2011, em contrato de comissão de serviço, de fevereiro a junho de 2011, em regime de substituição e, desde junho de 2011, mediante procedimento concursal, em regime de comissão de serviços.
+Nascido em Moçambique, em [data], Licenciado em Organização e Gestão de Empresas, exerce, desde fevereiro de 2008, as funções inerentes ao cargo de Diretor de Serviços Partilhados da Casa Pia de Lisboa, I. P., até janeiro de 2011, em contrato de comissão de serviço, de fevereiro a junho de 2011, em regime de substituição e, desde junho de 2011, mediante procedimento concursal, em regime de comissão de serviços.
 
 Em fevereiro de 2001 iniciou o exercício das funções inerentes ao cargo de Diretor de Serviços de Gestão e Administração da Casa Pia de Lisboa, tendo sido renovada a respetiva comissão de serviço em junho de 2002 e Junho de 2005, cargo que desempenhou até janeiro de 2008.
 

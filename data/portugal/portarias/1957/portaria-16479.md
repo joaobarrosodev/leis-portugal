@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16479-1957-251784
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16479-1957-251784
+  content_url: https://files.diariodarepublica.pt/1s/1957/11/26700/12141215.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:02:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b86856a0f3e5e92460ef730f8cae784d2ca2049a2c9775fff0c230612d34c08b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:02:12Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16479
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/26700/12141215.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/26700/12141215.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar aos consulados de Portugal abaixo mencionados, a partir de 1 de Novembro de 1957, pela verba do n.º 3) do artigo 38.º, capítulo 4.º, do orçamento em vigor, as importâncias mensais abaixo designadas, para ocorrer ao pagamento de salários ao pessoal assalariado em serviço naqueles postos consulares, ficando assim alteradas, a partir daquela data, as Portarias n.º 16 208 e 16 403, respectivamente de 14 de Março e de 9 de Setembro do ano corrente, na parte respeitante aos mesmos consulados :
+
+Consulado-Geral em Paris: Francos franceses Vice-cônsul. . ...ccccc... 126:000,00 Chanceler ......... 90:000,00 Contabilista . ..cccc.c.. 84:000,00 Caixa ..ccccclccl cs, 66:000,00
+
+Francos franceses Estenógrafa ...ccccco. 55:200,00 Escriturário ...cccccc cs. 45:600,00 Escriturário ....cccccc..s. 45:600,00 Escriturário . .... 45:600,00 Arquivista . «cc cc... 45:600,00 Continuo. +... ..ccccc ce... 32:400,00
+
+636:000,00 Consulado em Bordéus:
+
+Vice-cônsul. +... ...ccccctro. 102:000,00 Chanceler ....ccccccc. 72:000,00 - Dactilógrafo +... cc... 48:000,00 Escriturário ...c.cccccc.. 36:000,00 Continuo. ...... 21:600,00
+
+279:600,00 Consulado em Marselha :
+
+Chanceler o. 60:000,00 Escriturário -. +... ... . 42:000,00 Servento. . +... cc... 19:200,00
+
+121:200,00 Ministério dos Negócios Estrangeiros, 25 de Novembro de 1957. — O Ministro dos Negócios Estrangeiros, Paulo Arsénio Virissimo Cunha.
+
+(Não carece de visto ou anotação do Tribunal de Contas).

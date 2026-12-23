@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4009-1918-403768
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4009-1918-403768
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/06500/03180318.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:01:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 06b470f81b3c408d4feaef1f058af4ebfa83223a787846288a889e4b599d2217
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:01:46Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4009
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06500/03180318.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06500/03180318.pdf)
+
+Tendo em vista as reclamações dos alunos das Faculdades de Medicina das três Universidades da República; - Considerando que não é possível efeetivar por completo o tirocínio prático complementar, criado pelo artigo 5.º e seu § único do. decreto com fórga de lei de 22 de Fevereiro de 1911; . -
+
+Considerando, porêm, que, à medida que as três Faculdades de Medicina instituam o tirocínio prático, muito convirá que a sua freghôncia seja sancionada por um diploma, cuja apresentação não deixará de conferir merecidas vantagens a quem demonstre possuir êsse complemento de instrução clínica;
+
+Conformando-me com o parecer dos três membros da comissão de revisão do ensino universitário, representantes das três Faculdades de Medicina:
+
+- O Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º O tirocínio prático complementar, a que se refere o artigo 5.º e seu 8 único do decreto com fôrça de lei de 22 de Fevereiro de 1911, deixa desde já de ser obrigatório.
+
+Art. 2.º Os alunos são obrigados .a apresentar, no tim do curso, uma tese original, impressa, sôbre assunto da sua escolha. A sua regulamentação pertence às respectivas Faculdades, o
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e à execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramento como nele se contêm.
+
+O Ministro da Instrução Pública o faça publicar. Paços do Governo da República, 28 de Março de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Maia — Manuel José Pinto Osório — João Tamagnini de Sousa Barbosa — José «lfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — António Maria de Azevedo Machado Santos.

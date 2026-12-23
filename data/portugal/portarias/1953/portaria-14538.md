@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14538-1953-653531
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14538-1953-653531
+  content_url: https://files.diariodarepublica.pt/1s/1953/09/20500/12331233.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:08:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 495f3abeed20926298503388972f2955af0bd6e56ae1e8480fab00a2a90650ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:08:45Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14538
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/09/20500/12331233.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/09/20500/12331233.pdf)
+
+Tendo sido revistos os quadros orgânicos de tempo de paz dos hospitais militares, fixados na Portaria n.º 12 193, de 19 de Dezembro de 1947, e verificando-se a conveniência de neles se introduzirem algumas alterações para se obter melhor rendimento dos oficiais que constituem presentemente o quadro de médicos do serviço de saúde: manda o Governo da República Portuguesa, pelo Ministro do Exército :
+
+1.º Os directores do Hospital Militar Principal e do Iospital Militar Regional n.º 1 poderão ter a patente de coronel e os dos restantes hospitais militares regionais a de tenente-coronel;
+
+2º Em caso de evidente conveniência para o serviço, e mediante informação da Direcção do Serviço de Saúde Militar, poderão tenentes-coronéis desempenhar as funções de chefe de clínica ou de serviço no Hospital Militar Principal ou no Hospital Militar Regional n.º 1 e, em tais circunstâncias, ficar em qualquer desses estasuperiores fixado no quadro correspondente anexo à Portaria n.º 12 198, de 19 de Dezembro de 1947.
+
+Ministério do Exército, 18 de Setembro de 1953. — O Ministro do Exército, Adolfo do Amaral Abranches Pinto.

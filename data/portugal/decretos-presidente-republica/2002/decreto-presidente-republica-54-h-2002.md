@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:668366:por
 title: Decreto do Presidente da República n.º 54-H/2002
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Antonino Tavares Borges
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Antonino Tavares Borges, de 46 anos de idade, no processo n.º 77/98 do 1.º Juízo do Tribunal de Círculo de Portimão é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 46 anos de idade, no processo n.º [número] do 1.º Juízo do Tribunal de Círculo de Portimão é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

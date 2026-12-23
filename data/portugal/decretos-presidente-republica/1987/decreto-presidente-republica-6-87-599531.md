@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:599531:por
 title: Decreto do Presidente da República n.º 6/87
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Belarmino Vieira da Silva no processo n.º 854/86
-  da 1.ª Secção do 4.º Juízo do Tribunal Judicial da Comarca de Cascais
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 1.ª Secção
+  do 4.º Juízo do Tribunal Judicial da Comarca de Cascais
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -93,7 +93,7 @@ de 9 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Belarmino Vieira da Silva, de 38 anos de idade, no processo n.º 854/86 da 1.ª Secção do 4.º Juízo do Tribunal Judicial da Comarca de Cascais é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 38 anos de idade, no processo n.º [número] da 1.ª Secção do 4.º Juízo do Tribunal Judicial da Comarca de Cascais é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1986.
 

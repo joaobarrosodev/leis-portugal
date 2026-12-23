@@ -6,11 +6,10 @@ short_title: null
 summary: Exclui da zona de caça municipal da Malhada Velha e outras vários prédios rústicos sitos nas freguesias de Odivelas
   e Figueira de Cavaleiros, município de Ferreira do Alentejo (processo n.º 2762-AFN), anexa à zona de caça turística das
   Cortes o prédio rústico denominado «Vale de Ouro», sito na freguesia de Odivelas, município de Ferreira do Alentejo (processo
-  n.º 622-AFN), concessiona, pelo período de seis anos, a António Manuel Bernardo Mendes a zona de caça turística da Quinta
-  Verde, englobando vários prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo
-  (processo n.º 5205-AFN), e concessiona, pelo período de 12 anos, a Jorge de Mello e Faro Maldonado Passanha a zona de caça
-  turística da Malhada Velha, englobando vários prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de
-  Ferreira do Alentejo (processo n.º 5206-AFN)
+  n.º 622-AFN), concessiona, pelo período de seis anos, a [nome] a zona de caça turística da Quinta Verde, englobando vários
+  prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo (processo n.º 5205-AFN),
+  e concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Malhada Velha, englobando vários prédios rústicos
+  sitos na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo (processo n.º 5206-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -124,7 +123,7 @@ de 26 de Maio
 
 Pela Portaria n.º 318/2008, de 24 de Abril, foi renovada a zona de caça municipal da Malhada Velha e outras (processo n.º 2762-AFN), situada no município de Ferreira do Alentejo e cuja entidade titular é a Associação de Caça Desportiva de Figueira de Cavaleiros.
 
-Entretanto, proprietários de terrenos incluídos na zona de caça acima referida vieram requerer a exclusão dos respectivos prédios, tendo em vista a sua anexação à zona de caça turística das Cortes, a concessão da zona de caça turística da Quinta Verde e da zona de caça turística da Malhada Velha, requeridas respectivamente pela Colbom, S. A. - Companhia Agrícola das Cortes e Valbom, por António Manuel Bernardo Mendes e por Jorge de Mello e Faro Maldonado Passanha.
+Entretanto, proprietários de terrenos incluídos na zona de caça acima referida vieram requerer a exclusão dos respectivos prédios, tendo em vista a sua anexação à zona de caça turística das Cortes, a concessão da zona de caça turística da Quinta Verde e da zona de caça turística da Malhada Velha, requeridas respectivamente pela Colbom, S. A. - Companhia Agrícola das Cortes e Valbom, por [nome] e por [nome].
 
 Assim:
 
@@ -134,9 +133,9 @@ Com base no disposto no artigo 46.º do [Decreto-Lei n.º 202/2004](https://diar
 
 2.º É anexado à zona de caça turística das Cortes (processo n.º 622-AFN), renovada até 23 de Junho de 2013 pela [Portaria n.º 141/2002](https://diariodarepublica.pt/dr/detalhe/portaria/141-2002-284916), de 12 de Fevereiro, o prédio rústico denominado «Vale de Ouro», sito na freguesia de Odivelas, município de Ferreira do Alentejo, com a área de 174 ha, ficando a mesma com a área total de 3103 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-3.º É concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a António Manuel Bernardo Mendes, com o número de identificação fiscal 120589702, com residência na Alameda da Música, 13, 5.º-A, 1750-171 Lisboa, a zona de caça turística da Quinta Verde (processo n.º 5205-AFN), englobando vários prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo, com a área de 673 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+3.º É concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número], com residência na [morada], a zona de caça turística da Quinta Verde (processo n.º 5205-AFN), englobando vários prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo, com a área de 673 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-4.º É concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Jorge de Mello e Faro Maldonado Passanha, com o número de identificação fiscal 170299902, com residência na Rua de Ferrão Castelo Branco, 29, 2780 Paço de Arcos, a zona de caça turística da Malhada Velha (processo n.º 5206-AFN), englobando vários prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo, com a área de 554 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+4.º É concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número], com residência na [morada], a zona de caça turística da Malhada Velha (processo n.º 5206-AFN), englobando vários prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo, com a área de 554 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 5.º A exclusão, a anexação e as concessões previstas na presente portaria produzem efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

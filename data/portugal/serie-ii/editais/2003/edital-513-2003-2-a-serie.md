@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 513/2003 (2.ª série)
 
-Edital n.º 513/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho de Deontologia de Coimbra em 24 de Janeiro de 2003, nos autos de processo disciplinar n.º 52/01, foi aplicada ao Dr. Carlos Emanuel Nogueira Dias, que também usa Carlos Emanuel, titular da cédula profissional n.º 9634-L, a pena disciplinar de suspensão da inscrição, pelo período de seis meses, por infracção do disposto nos artigos 56.º, n.º 1, 76.º, n.º 1, 79.º, alíneas a), c) e h), 83.º, n.º 1, alíneas g) e h), e 84.º, n.º 1, todos do Estatuto da Ordem dos Advogados.
+Edital n.º 513/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho de Deontologia de Coimbra em 24 de Janeiro de 2003, nos autos de processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de suspensão da inscrição, pelo período de seis meses, por infracção do disposto nos artigos 56.º, n.º 1, 76.º, n.º 1, 79.º, alíneas a), c) e h), 83.º, n.º 1, alíneas g) e h), e 84.º, n.º 1, todos do Estatuto da Ordem dos Advogados.
 
 O cumprimento desta pena terá início no dia seguinte ao levantamento da suspensão da inscrição, situação em que actualmente se encontra.
 

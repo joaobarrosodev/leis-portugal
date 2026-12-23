@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:37829
 title: Registo da CNPD n.º 25/2011
 short_title: null
-summary: MARGARET MARIA GODINHO PIRES JOÃO — Newsletter
+summary: '[nome] — Newsletter'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARGARET MARIA GODINHO PIRES JOÃO'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,12 +76,12 @@ validation:
 
 Processo n.º 5508/2010
 REGISTO N.º 25 / 2011
-Margaret Maria Godinho Pires João notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão de newsletter (marketing).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de gestão de newsletter (marketing).
 Os dados são recolhidos directamente pela Internet.
 Os dados recolhidos são pertinentes, adequados e não excessivos face à finalidade declarada (Cf. al. b) do artº 5º da Lei 67/98).
 O fundamento de legitimidade indicado para o tratamento é, nos termos do corpo do artigo 6º da LPD, o consentimento inequívoco dos titulares.
 Assim, de acordo com as disposições conjugadas dos artigos 27º n.º 1 e 30º n.º 1 da Lei n.º67/98, de 26 de Outubro, regista-se o tratamento nos seguintes termos:
-Responsável Margaret Maria Godinho Pires João
+Responsável [nome]
 Finalidade Gestão de newsletter (marketing).
 Categoria de dados pessoais
 Nome e e-mail.

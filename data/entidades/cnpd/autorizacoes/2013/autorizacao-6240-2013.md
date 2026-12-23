@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56783
 title: Autorização da CNPD n.º 6240/2013
 short_title: null
-summary: MARIA JOSÉ LUÍS RODRIGUES TENAZINHA — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA JOSÉ LUÍS RODRIGUES TENAZINHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ D
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 6 240 /2013
-Maria José Luís Rodrigues Tenazinha veio notificar um tratamento de dados de videovigilância. (Av. Sá Carneiro Edifício, 8125 Quarteira)
+[nome] veio notificar um tratamento de dados de videovigilância. (Av. Sá Carneiro Edifício, 8125 Quarteira)
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras nas zonas de entrada e saída e esplanada.
 Através da deliberação n.º 61/2004, de 19 de abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +102,7 @@ DE PROTECÇAO DE DADOS
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a recolha de imagens nas zonas de mesas (esplanada), já que tal permite a recolha uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede aqueles locais.
 Considera-se, por isso, legítimo o tratamento - pretende a CNPD autorizar, parcialmente, a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) -devendo ser observadas, ainda, as seguintes condições:
-1.Responsável pelo tratamento - Maria José Luís Rodrigues Tenazinha.
+1.Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

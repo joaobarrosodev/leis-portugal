@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56801
 title: Autorização da CNPD n.º 6205/2013
 short_title: null
-summary: ALEXANDRE DA SILVA RODRIGUES ( LUAR DE BELICHE) — videovigilância
+summary: '[nome] ( LUAR DE BELICHE) — videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALEXANDRE DA SILVA RODRIGUES ( LUAR DE BELICHE)'
+- 'Entidade: [nome] ( LUAR DE BELICHE)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processos n° 1054/09
 AUTORIZAÇÃO N.º 62 O-S'/2013
-Alexandre da Silva Rodrigues (Luar de Beliche) veio notificar um tratamento de dados de videovigilância. (Urbanização da Barquinha - Lote 12, 2:° Esquerdo, 8900-000 Vila
-Real)
+[nome] (Luar de Beliche) veio notificar um tratamento de dados de videovigilância. ([morada])
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 8 câmaras nos pontos de acesso ao exterior, zona de sala (área de mesas), acesso ao 1.° piso e zona de caixa registadora.
 Através da deliberação n.º 61/2004, de 19 de abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -104,7 +103,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Não se autoriza a recolha de imagens na sala (área de mesas) já que tal permite a
 - uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Considera-se, por isso, legítimo o tratamento - pretende a CNPD autorizar, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.º 1, alínea a), da LPD) -devendo ser observadas, ainda, as seguintes condições:
-1.Responsável pelo tratamento - Alexandre da Silva Rodrigues (Luar de Beliche).
+1.Responsável pelo tratamento - [nome] (Luar de Beliche).
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

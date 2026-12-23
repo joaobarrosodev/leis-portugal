@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10676-1944-548192
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10676-1944-548192
+  content_url: https://files.diariodarepublica.pt/1s/1944/06/11900/04890490.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:32:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7b42d808604315175a5f646cf1b901897e0f00a924a1f6525fce0ff10c6fe723
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:32:02Z'
+  checked_at: '2026-12-23T14:49:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10676
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/06/11900/04890490.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/06/11900/04890490.pdf)
+
+Manda o Govêmo da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do disposto no artigo 3.º do decreto-lei n.º 23:499, de 24 de Janeiro de 1934, que o artigo 42.º do regulamento especial de transportes em automóveis pesados, aprovado pelo referido decreto-lei, tenha a seguinte redacção:
+
+Artigo 42.º As tarifas das carreiras de automóveis pesados devem ser estabelecidas em harmonia com as disposições dos artigos 18.º, 43.º, 44.º e 45.º dêste regulamento e estão sujeitas à aprovação da Direcção Geral dos Serviços de Viação.
+
+§ único. Carecem igualmente de prévia aprovação pela Direcção Geral dos Serviços de Viação as tarifas dos transportes de aluguer referidos na alínea a) do § 2.º do artigo 2.º do presente regulamento.
+
+Ministério das Obras Públicas e Comunicações, 5 de Junho de 1944. — Felo Ministro das Obras Públicas e Comunicações, Roberto Espregueira Mendes, Sub-Secretário de Estado das Obras Públicas e Comunica-

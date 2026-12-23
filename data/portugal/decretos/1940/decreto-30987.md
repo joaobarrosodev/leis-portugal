@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30987-1940-202042
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30987-1940-202042
+  content_url: https://files.diariodarepublica.pt/1s/1940/12/29600/14921493.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:47:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d65733cf5f4a0b1ca680da899739a2e92dac0e25721677983dab144e9fede520
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:47:58Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30987
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/29600/14921493.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/29600/14921493.pdf)
+
+Com fundamento nas disposições da alínea e) do artigo 35.º do decreto n.º 18:381, de 24 de Maio de 1930, depois de ouvido o Ministro das Finanças, nos termos do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1983;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promuigo o seguinte:
+
+Artigo 1.º & aberto no Ministério das Finanças, a favor do das Obras Públicas e Gomunicações, um crédito especial da quantia de 750.000$, que refurcará a dotação do capitulo 8.º e artigo 142.º «Pagamento de serviços o diversos eucargos» do actual orçamento do se zundo dos referidos Ministérios.
+
+Art. 2.º No orçamento das receitas do Estado do corrente ano econômico é acrescida de igual quantia a verba do artigo 155.º «Porto de Lisboa», do capítulo 5.º
+
+Art. 3.º No orçamento privativo da Adniinistração Geral do Pôórto de Lisboa é elevada ua despesa, também de 7509.0008, a dotação do n.º 5) «Tráfego» do artiga 15.º, acrescentando-se por contrapartida correspondente importância na receita ordinária, na rubrica « Tráfego ».
+
+Este crédito foi rogistado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, nos termos do 8 único do artigo 36.º do decreto n.º 18:381, do 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govôrno da República, 21 de Dezembro de 1940. — Axtóxio Oscar DE Fragoso Canmoxa — António de Oliveira Saluzur — João Pinto da Costa Leite — Duarte Pacheco.
+
+ICAC ED O, INETI DA ETTA AD O O CETTE ED UT MO

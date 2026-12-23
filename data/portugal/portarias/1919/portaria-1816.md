@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1816-1919-363531
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1816-1919-363531
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/10500/14071407.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 74f8de5316bd4d6f9841ea9ddb608b4cd00eb562f1b136738c367256a5665d3e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:11Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1816
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10500/14071407.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10500/14071407.pdf)
+
+Atendendo a que cessaram as operações militares na província de Moçambique e por êsse facto deixou de subsistir a necessidade de manter a constituição do batalhão de marinha, organizado por virtude do decreto com fôrça de lei n.º 4:086, de 5 de Abril de 1918: manda o CGovêrno da República Portuguesa, pelo Minis- , tro da Marinha, dissolver o referido batalhão e louvar os comandantes, oficiais, sargentos e praças de marinhagem pelos serviços prestados na província de -Mocambique.
+
+Os sargentos e praças que pertenciam ao mencionado batalhão passam a pertencer ao Depósito de Praças da Armada.
+
+Paços do Covêrno da República, 31 do Maio de 1919. — O Ministro da Marinha, Vitor José de Deus de Macedo Pinto.

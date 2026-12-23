@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:570364:por
 title: Decreto n.º 10/81
 short_title: null
-summary: Comuta a pena de treze anos de prisão maior aplicada, em cúmulo jurídico, a Armando de Almeida Freitas
+summary: Comuta a pena de treze anos de prisão maior aplicada, em cúmulo jurídico, a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 9 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de treze anos de prisão maior aplicada, em cúmulo jurídico, a Armando de Almeida Freitas pelo Acórdão de 15 de Novembro de 1978 do Tribunal da Relação do Porto (processo n.º 300/77, 1.ª Secção, do Tribunal de S. João da Madeira) para a pena de oito anos de prisão maior.
+É comutada a pena de treze anos de prisão maior aplicada, em cúmulo jurídico, a [nome] pelo Acórdão de 15 de Novembro de 1978 do Tribunal da Relação do Porto (processo n.º [número], 1.ª Secção, do Tribunal de S. João da Madeira) para a pena de oito anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1980.
 

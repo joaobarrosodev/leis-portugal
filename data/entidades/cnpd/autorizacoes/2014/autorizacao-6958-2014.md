@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67274
 title: Autorização da CNPD n.º 6958/2014
 short_title: null
-summary: Cristina Miranda da Silva — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cristina Miranda da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 6958 12014
 I. Do Pedido
-Cristina Miranda da Silva notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional designado Efeitos da terapia da antineoplásica na fertilidade de mulheres com cancro da mama: contribuição de novos marcadores na identificação do risco.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional designado Efeitos da terapia da antineoplásica na fertilidade de mulheres com cancro da mama: contribuição de novos marcadores na identificação do risco.
 Este é um estudo observacional, longitudinal, prospetivo.
 A população em estudo é constituída por mulheres em idade reprodutiva com diagnóstico de cancro da mama inicial (não metastizado) e indicação para terapêutica sistémica com antineoplásicos.
 Prevê-se a participação, no mínimo, de 72 doentes.
@@ -118,7 +118,7 @@ Proc. N.º: 3710/2014 3
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento
-Responsável pelo tratamento: Cristina Miranda da Silva
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional designado Efeitos da terapia da antineoplásica na fertilidade de mulheres com cancro da mama: contribuição de novos marcadores na identificação do risco.
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade, estado civil, habilitações e profissão), peso, altura, data de diagnóstico da doença oncológica, características do tumor (biologia, histologia, grau e estadio), habitos de consumo de tabaco, alcool e outras drogas, história pessoal ou familiar de infertilidade, história cirúrgica, problemas de saúde, história farmacoterapêutica, uso de contracetivos hormonais tipo, data e dose dos tratamentos da doença oncológica níveis de marcadores de fertilidade.
 Entidades a quem podem ser comunicados: Não há.

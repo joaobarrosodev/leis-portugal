@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/818-1914-486572
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/818-1914-486572
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/15700/07810782.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:30:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70b455197f367a25f1b8d572513aec3d2fd7c3454c3c90c2b3f8d6a76cfb201b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:30:12Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 818
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/15700/07810782.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/15700/07810782.pdf)
+
+Sob proposta do Ministro da Justiça, e nos termos do artigo 104.º do decreto tom fôrça de lei de 20 de Abril de 1911: hei por bem decretar que à Câmara Municipal do concelho de Santarêm sejam cedidos, a título precário, 903 metros quadrados do terreno proveniente das demolições do antigo palácio da Mitra, da mesma cidade, conforme a planta junta ao processo, para a construção dum edifício destinado a servir de sede da benemérita Associação dos Bombeiros Voluntários de Santarêm e arrecadação do respectivo material, mediante a indemuização anual de 128, que será entregue à Comissão Central de Execução da citada lei, por intermédio da sua delegada nesse concelho e com as seguintes condições:
+
+Quando, por motivo justificado, o Estado precisar do referido terreno, reverterá êste para a Fazenda Pública, que terá de indemnizar a Corporação dos Bombeiros Vov82 luntários das bemfeitorias por cla feitas no mencionado terreno, o bem assim quando essa Assotiação se desvie dos fins para que foi instituída, na conformidade dos, estatutos por que: sc rege, sem obrigação de pagar, neste “caso; indemnização alguma, seja. pelo que tor, e, portanto, pelas mesmas bemfeitorias..
+
+Dado: nos Paços do Govêrno da República, e publicado em 2 de Setembro de 1914.== Manuel de Arriaga= Eduardo Augusto de Sousa Monteiro.
+
+NsTÁRIO DAS FINANÇAS

@@ -156,7 +156,7 @@ Ou seja, no âmbito da mesma investigação, os factos praticados pelo arguido C
 
 Do exposto decorre que consideramos lícita a recolha e valoração das provas obtidas mediante as escutas telefónicas (…).
 
-As considerações expostas são totalmente transponíveis para o recurso do arguido Pinto de Sousa. Resta apenas acrescentar que não existe, neste caso, a violação de qualquer preceito constitucional, designadamente os arts. 18.º e 32.º da Constituição.
+As considerações expostas são totalmente transponíveis para o recurso do arguido [nome]. Resta apenas acrescentar que não existe, neste caso, a violação de qualquer preceito constitucional, designadamente os arts. 18.º e 32.º da Constituição.
 
 Há, desde logo, a devida proporcionalidade na valoração da prova obtida no decurso da investigação de um crime de corrupção desportiva ativa, convolado em crime de abuso do poder, desde que o crime de corrupção desportiva ativa chegue, pelo menos, à fase da acusação. Deste modo se afasta a possibilidade de a “escuta” ser camufladamente invocada para um crime inexistente (que a permitia), para provar um crime que, pela sua pouca gravidade, a não permite.
 

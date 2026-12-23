@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:24717
 title: Autorização da CNPD n.º 3484/2010
 short_title: null
-summary: DIANA MILEU MIRANDA ANTUNES — Estudo sobre a Relação entre o médico e o professor no desenvolvimento da Criança com
-  deficiência para projecto de dissertação de mestrado…
+summary: '[nome] — Estudo sobre a Relação entre o médico e o professor no desenvolvimento da Criança com deficiência para
+  projecto de dissertação de mestrado…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: DIANA MILEU MIRANDA ANTUNES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 7542/2010
 AUTORIZAÇÃO N.° 3484 12010
-Diana Mileu Miranda Antunes, no âmbito da sua tese de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a relação entre o médico e o professor no desenvolvimento da criança com deficiência.
+[nome], no âmbito da sua tese de mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a relação entre o médico e o professor no desenvolvimento da criança com deficiência.
 O estudo será composto por uma entrevista realizada separadamente a professores e a médicos, que será gravada em sistema áudio pela responsável pelo tratamento
 Serão incluídos no estudo professores e professores de ensino especial, assim como médicos especializados na área de cardiologia, neurologia, fisiatria, ortopedia, oncologia, gastroentrologia, endocrinologia, oftalmologia, otorrinolaringologia, pediatria ou psiquiatria, a quem a investigadora solicitará consentimento para a sua colaboração no estudo.
 Os dados serão recolhidos num caderno de recolha de dados em formato em papel.
@@ -99,7 +99,7 @@ Dias úteis das 10 às 13 h
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: Diana Mileu Miranda Antunes
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para avaliar a relação entre o médico e o professor no desenvolvimento da criança com deficiência.
 Categoria de Dados pessoais tratados: código de participante, data e hora da entrevista, idade, sexo, formação académica, nível de ensino em que trabalha/especialidade médica, formação em educação especial, cargo que desempenha na escola/onde exerce a sua especialidade, anos de docência/de exercício da sua especialidade, experiência com crianças com deficiência/incapacidade, referenciação, relatório técnico-pedagógico/relação médico-doente, programa educativo individual, opiniões e voz.
 Entidades a quem podem ser comunicados: Não há.

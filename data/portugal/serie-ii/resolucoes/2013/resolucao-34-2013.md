@@ -151,9 +151,9 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Luís Manuel Abrantes Marques
 
-Data de Nascimento - 06.08.1964
+Data de Nascimento - [data]
 
-Morada - Av. Marquês de Tomar, n.º 92 - 6.º 1050-157 Lisboa
+Morada - [morada]
 
 Licenciatura em Economia (1987), Faculdade de Economia - Universidade Nova de Lisboa
 
@@ -197,7 +197,7 @@ Natural da Covilhã, Distrito de Castelo Branco,
 
 Nacionalidade portuguesa,
 
-Nascida a 31 de janeiro de 1958,
+Nascida a [data],
 
 Administradora Hospitalar
 
@@ -227,7 +227,7 @@ Membro da Bolsa de auditores do Programa de Acreditação de Hospitais do IQS.
 
 Foi formadora em vários cursos e ações de formação na área de gestão de serviços de saúde.
 
-Luís Miguel Ferreira Rodrigues Gouveia, nascido a 29 de setembro de 1972, em Lisboa.
+Luís Miguel Ferreira Rodrigues Gouveia, nascido a [data], em Lisboa.
 
 Formação académica:
 
@@ -261,7 +261,7 @@ Acreditação pelo Health Quality Service do Kings Fund do HFF (2000; 2003).
 
 Nuno Afonso da Costa Alves
 
-Data de nascimento - 18 de dezembro de 1957. Inscrito na Ordem dos Médicos com a cédula profissional n.º 32798.
+Data de nascimento - [data]. Inscrito na Ordem dos Médicos com a cédula profissional n.º 32798.
 
 É Licenciado em Medicina pela Faculdade de Medicina da Universidade Católica de Lovaina e pela Faculdade de Medicina de Lisboa, desde junho de 1982. Especialista em Medicina Interna em 31 de agosto 1987, pela Universidade Católica de Lovaina, em Bruxelas e Assistente Hospitalar em Medicina Interna, da Carreira Médica Hospitalar; Especialista em Gastrenterologia desde 4 de junho de 1989, pela mesma Universidade e Assistente da Carreira Médica Hospitalar em Gastrenterologia. Admissão no Colégio da Especialidade de Gastrenterologia da Ordem dos Médicos, a 17 de dezembro de 1994. É Assistente Graduado em Gastrenterologia da Carreira Médica Hospitalar, do Hospital Prof. Doutor Fernando Fonseca desde 2005 e Consultor de Gastrenterologia da Carreira Médica Hospitalar desde 2006. Em 1982 iniciou funções no Serviço de Medicina Interna do Hospital Universitário de S. Luc da Universidade Católica de Lovaina, em Bruxelas. Exerceu as funções de Assistente Hospitalar desde 1 de setembro 1987 até 31 de agosto 1989, nos Hospitais Universitários de S. Luc, no serviço de Gastrenterologia das Clínicas Universitárias de St. Luc da U.C. Lovaina; de 29 de março 1991 até junho 1995 no Serviço de Gastrenterologia do Hospital Militar Principal, e desde julho 1995, no Serviço de Gastrenterologia do Hospital Prof. Doutor Fernando Fonseca. Assistente Hospitalar Graduado de Gastrenterologia do Serviço de Gastrenterologia do Hospital Prof. Doutor Fernando Fonseca, desde 2005. Foi vogal do Júri do Exame Nacional dos Internos da Especialidade de Gastrenterologia em janeiro 2009, Docente livre convidado pela Escola Nacional de Saúde Pública, no Mestrado da Segurança do Doente, em 3 novembro 2011. Participou em 2011, na elaboração do questionário do estudo piloto da incidência de eventos adversos nos hospitais, em colaboração com a Escola de Saúde Pública. Estagiou em 1998 no Laboratório da Gastrenterologia, de Cirurgia Experimental e de Física Nuclear, da Universidade Católica de Lovaina, onde participou no estudo da regeneração hepática, através da tomografia de emissão de positrões.
 

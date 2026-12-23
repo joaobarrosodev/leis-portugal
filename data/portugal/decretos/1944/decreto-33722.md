@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33722-1944-550196
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33722-1944-550196
+  content_url: https://files.diariodarepublica.pt/1s/1944/06/13000/05180518.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:42:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6cdc43f63782b11bbf3fbf70dd594f877ea70b7c03403a72e24ed22983526c42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:42:00Z'
+  checked_at: '2026-12-23T14:48:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33722
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/06/13000/05180518.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/06/13000/05180518.pdf)
+
+Atendendo ao quo representou o govôrno geral do Angola no sentido de so definir o regimo cm quo doverá cfectuar-so a pesquisa co lavra dos jazigos do quartzo ;
+
+Considerando que tanto êsto como outros minerais não metálicos, que frequentemente ocorrem nas colónias, podom oferecer interôsse pelas suas aplicações industriais ec quo não é possível fomentar convenientemente a sua exploração do harmonia com as disposiçõos do regulamento sôbre a lavra do pedreiras no ultramar, aprovado pelo decreto do 3 do Novembro do 1905;
+
+Tendo em vista o artigo 28.º do Acto Colonial;
+
+Usando da faculdado conferida pelo n.º 3.º do artigo 109.º da Constituição c nos termos do 8 “2.º do artigo 10.º da Carta Orgânica do Império, por mot'vq do urgência, o Govêrno decreta e cu promulgo o seguinto:
+
+Artigo único. Os minérios o minerais não motálicos em suas jazidas primárias, em aluviões ou depósitos aluvionários, quando susceptiveis do aproveitamento industrial, nomeadamente para fins metalúrgicos, como abrasivos, pedras semi preciosas 0 aplicações ópticas ou piezo cléctricas, ficam para todos os círitos sujeitos ao regimo estabelecido para as substâncias mincrais mencionadas no artigo 2.º do decreto de 20 do Setembro de 1906, quo regula a pesquisa o lavra do minas no ultramar.
+
+Publiquo-so o cumpra-se como nélc so contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Govêrno da República, 19 do Junho de 1944. — AxTÓxIO Óscar DE FRAGOSO CARMONA — António de Oliveira Sala:ar — Francisco José Vieira Machado.

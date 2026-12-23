@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13605-1927-465411
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13605-1927-465411
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/09900/07580758.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:12:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d318dd6a66965dfb092487cda18cae0961657e0c47798a1e00782c9b7a9ba5a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:12:54Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13605
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09900/07580758.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/09900/07580758.pdf)
+
+Tendo-se levantado dúvidas sôbre se o disposto no artigo 6.º da lei n.º 1:668, de 9 de Setembro de 1924, pode ter aplicação aos prédios ainda não concluídos, e sendo da maior conveniência facilitar a sua transmissão, a fm de que com maior rapidez o seu acabamento se possa fazer, dada a enorme crise de casas de habitação de todos conhecida;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar o seguinte :
+
+Artigo 1.º O artigo 6.º da. loi n.º 1:668, de 9 de Setembro de 1924, passa a ter a seguinte redacção:
+
+Art. 6.º Na primeira transmissão dos prédios urbanos em que fôr devida contribuição de registo por título oneroso, desde que essa transmissão seja feita pelos próprios construtores e dentro do prazo de três anos após o início dasua construção, a contribuição de registo respectiva será de 1 por cente do valor dos prédios transmitidos, quer estes estejam coneluídos ou não.
+
+8 único. O disposto no artigo anterior tem aplicação não sô à primeira transmissão voluntâriamente feita pelos proprios construtores o dentro do prazo de três anos indicado, como também aos casos em que essa primeira transmissão seja feita em hasta pública por execução havida contra os mesmos construtores.
+
+Art. 2.º Este decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir 6 guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 16 de Maio de 1927. — AxTÔNIO ÓSCAR “DE Fragoso CARMONA — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes— Abélio Augusto Valdês de Passos e Sousa — Jaime Afreiaxo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira-— João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

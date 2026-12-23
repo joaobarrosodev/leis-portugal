@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50234
 title: Autorização da CNPD n.º 9910/2012
 short_title: null
-summary: FRANCISCO RODRUGES ROCHA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FRANCISCO RODRUGES ROCHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 99/0 12012
 I - Pedido 1.
-Francisco Rodrigues Rocha veio notificar junto da Comissão Nacional de
-Proteção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações sitas em Felgueiras - Resende, 4660-080 Resende.
+[nome] veio notificar junto da Comissão Nacional de
+Proteção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações sitas em [morada].
 2. Pretende-se a colocação de 1 câmara na área do cofre.
 3. A entidade declara que não existe comissão de trabalhadores.
 II - Análise 4. A CNPD, através da Deliberação n° 61/2004, de 19 de Abril (1), estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -117,7 +117,7 @@ Processo n° 5250/08
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 7.°, n.° 2, e 28.°, n.º 1, alínea a), da Lei n.° 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Francisco Rodrigues Rocha.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Proteção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.° 67/98.

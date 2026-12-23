@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:638321:por
 title: Decreto do Presidente da República n.º 62-AC/2003
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a João Garcia Mendes Cardoso
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a João Garcia Mendes Cardoso, de 25 anos de idade, no processo n.º 658/97.6TBLLE, do 4.º Juízo do Tribunal Judicial da Comarca de Loulé, é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 25 anos de idade, no processo n.º [número], do 4.º Juízo do Tribunal Judicial da Comarca de Loulé, é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

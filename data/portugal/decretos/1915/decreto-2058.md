@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2058-1915-418001
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2058-1915-418001
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/23700/12761276.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 69a728a6ffafce5220dfc30fc4afba8fbed04b0e954f31f2c20de2139a5cfe25
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:16Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2058
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23700/12761276.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23700/12761276.pdf)
+
+- Sucedendo frequentemente os pescadores portugueses venderem, no mar, toda ou parte da sua pescaria a bar-" “cos estrangeiros, e resultando de semelhante prática graves prejuizos para os interêsses do Estado e da eco: -nomia pública, visto que, sendo o peixe pescado por barcos de pesca portugueses matriculados nas capitanias dos portos do continente e das ilhas adjacentes, su-“jeito ao imposto do pescado deixa, pelo facto da venda -do peixe no -mar a barcos estrangeiros, de ser cobrado não: só o referido imposto mas tambêm o direito de exportação, acrescendo ainda não menor prejuizo para o conveniente abastecimento dos mercados nacionais: hei por bem, sob proposta dos Ministros das Finanças e da Marinha, e usando da faculdade concedida ao Govêrno pelo § único do artigo 2.º do decreto n.º 1, de.27 do Maio de 1911, decretar o seguinte:
+
+Artigo 1.º A venda feita no mar, por. barcos de pesca portugueses matriculados nas capitanias dos portos do continente ou das ilhas adjacentes, de toda ou de parte da sua pescaria a barcos estrangeiros, constitui um de-Jito de descaminhos de diréitos, e como tal será punido -de conformidade com a legislação em vigor.
+
+Art. 2.º Pela fiscalização costeira da pesca serão adoptadas as necessárias providências para evitar a realizacão do facto incriminado no antecedente artigo, sendo feita apreensão dos barcos que o praticarem bem como da pescaria e mais objectos neles contidos, os quais se-. rão entregues com as respectivas tripulações e a competente participação às autoridades aduaneiras ou fiscais -do pôrto nacional mais próximo.
+
+Os Ministros das Finanças e da Marinha assim o tenham entendido e façam executar. Dado nos Paços do Governo da República, e publicado em 18 de Novembro de 1915. — Bernardino Machado — José de Castro — Vitorino Máximo de Carvalho Guimarães.

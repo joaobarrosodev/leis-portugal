@@ -99,7 +99,7 @@ Nota curricular
 
 Nome: Elsa Rute Fernandes Teigão
 
-Data de Nascimento: 10 de fevereiro de 1967
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas:
 

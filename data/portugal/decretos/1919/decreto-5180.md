@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5180-1919-206427
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5180-1919-206427
+  content_url: https://files.diariodarepublica.pt/1s/1919/02/04100/02600260.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:03:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eb1167669635df44227f79faac6adfb3b799c0f419c5cef3b67c96349ffd09ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:03:52Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5180
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/04100/02600260.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/04100/02600260.pdf)
+
+Com . fundamento na alínea d) do artigo 3.º e de conformidade com o preceituado no artigo 4.º da lei de 29 de Abril de 1913: hei por bem, sob proposta do Ministro das Colônias e tendo ouvido o Conselho de Ministros, decretar o seguinte: |. . ç aberto no Ministério das Finanças, a favor do Minis-: tório das Colónias, um crédito especial da quantia de
+
+008 para refôrço da verba consignada no artigo 20.º do capítulo 2.º da despesa ordinária do orçamento do segundo dos referidos Ministérios em vigor no corrente ano económico sob a epigrafe «Livros e impressos para a Direcção Geral da Administração Civil», anulando-se por indispensável igual importância no artigo 39.º do capítulo 4.º do aludido orçamento do Ministério das Colónias. -
+
+Éste crédito foi registado na Direcção Geral da Con- tabilidade Pública nos termos do artigo 1.º do decreto 'n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior da Administração Financeira do . Estado nos da alinea a) do n.º 2.º do artigo 13.º go re-. gimento do mesmo Conselho, do 17 de Agosto de 1915.
+
+O' Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições o façam publicar. Paços do Govêrno da República, 10 de Fevereiro de 1919. — João po CantTO E CASTRO E SILVA ANTUNES — José Relvas — Francisco Manuel Couceiro da Costa— António de Paiva Gomes — Antônio Maria de Freitas Soures— Tito Augusto de Morais — Manuel José Pinto Osório— José Carlos da Maia — Domingos Leite Pereira— Augusto Dias da Silva — Jorge de Vasconcelos Nunes — João Henriques Pinheiro. ,
+
+CDC TOTO TOTO OT

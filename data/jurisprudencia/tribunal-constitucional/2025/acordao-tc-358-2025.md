@@ -93,7 +93,7 @@ Em 10/03/2025, o impugnante remeteu ao Tribunal Constitucional uma impugnação 
 
 “[…]
 
-Eu, João Vasco Ribeiro Ferreira Gama, filiado ao partido LIVRE (como Membro), residente em Avenida Camilo Castelo Branco, 22 1º Dto, venho por este meio interpor recurso junto ao Tribunal Constitucional ao abrigo da Lei n.º 28/82, de 15 de novembro, artigo 103.º-D/2, solicitando a intervenção deste Tribunal.
+Eu, João Vasco Ribeiro Ferreira Gama, filiado ao partido LIVRE (como Membro), residente em [morada] por este meio interpor recurso junto ao Tribunal Constitucional ao abrigo da Lei n.º 28/82, de 15 de novembro, artigo 103.º-D/2, solicitando a intervenção deste Tribunal.
 
 No dia 4 de julho de 2024, em conjunto com outros filiados no mesmo partido, submeti a impugnação de uma decisão da Assembleia do LIVRE que se anexa. Nela argumento que decisão da Assembleia que impugno viola os estatutos do partido forma flagrante e inequívoca.
 

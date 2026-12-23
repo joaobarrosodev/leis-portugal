@@ -183,7 +183,7 @@ I - Dados pessoais:
 
 Nome: Isabel Maria Rufino Gaspar;
 
-Data de nascimento: 18 de abril de 1973.
+Data de nascimento: [data].
 
 II - Habilitações académicas:
 

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/559-1916-614157
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/559-1916-614157
+  content_url: https://files.diariodarepublica.pt/1s/1916/01/01000/00250025.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:29:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f0b9f68a0790b0ef9c12fa5761165eb2ae15fc8df104f650574eed51eeaad6e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:29:19Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 559
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/01/01000/00250025.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/01/01000/00250025.pdf)
+
+Suseitando-se dúvidas sôbre se os corpos administrativos devem ser isentos de pagamento à Imprensa Nacional da importância dos éditos, quando se trate de processo de expropriação, os quais tem de ser publicados para cumprimento do que é exigido pelo artigo 6.º do decreto de 15 de Fevereiro de 1913, segundo o artigo 197.º do Código do Processo Civil, tanto no Diário do Goxêrno como em algam' periódico da localidade, e verificando-se que o preço de tais publicações não é emolamento ou salário judicial o não entra portanto, rigorosamente, na isenção de custas e preparos, concedida pelo artigo 23.º da lei de 26 de Junho. de 1912 e peló artigo 181.º da lei n.º 88, de 7 de Agosto de 1913, e porque nenhuma lei estabeleçe que.os corpos administrativos sejam equiparados ao Estado para o efeito de poderem: fazer livremente no Diário do Govêrmo as publicações a que são obrigados, e sempre sem qualquer pagamento do custo da publicação: manda o Govêrno da República Portuguesa, pelos Ministros do Interior, Justiça e Fomento, que os anúncios em processos de expropriação em que não seja parte o Estado ou estabelecimento dele directamente dependente, mandados publicar pelos corpos administrativos no Ixário do Govêrno, deverão ser por eles pagos.
+
+Paços do Govêrno da República, 19 de Janciro de. 1916. — Artur R. de Almeida Ribeiro — João Cantanho de Meneses — António Maria da Silva.

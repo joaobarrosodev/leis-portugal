@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/880-1917-262980
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/880-1917-262980
+  content_url: https://files.diariodarepublica.pt/1s/1917/02/02500/01030103.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0bfe5a561a6dd7778aa7a20a217dbebf0e9776cbfd08035358d5abf38a2f9ff0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:32Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 880
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/02500/01030103.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/02500/01030103.pdf)
+
+Atendendo ao quo foi reprosentado ao Ctovôrno da República Portuguesa pelo Conselho da Direcção Goral das Alfindegas, manda o mesmo Govêrno, pelo Ministro das Finanças, declarar quo o decreto n.º 2:861, de 30 do Novembro último, ao permitir a admissão ao concurso de que trata o artigo 108.º do decreto n.º 1 do 2% do Maio de 1911 aos aspirantos interinos nomeados duranto a froquência do último ano de qualquer dos cursos superiores de comércio ou aduaneiro, apenas modificou os requisitos exigidos, para aquele concurso, na parto referente a habilitações literárias, deixando em pleno vigor os rostantes.
+
+Outrossim manda declarar que a escolha de candidatos a aspirantes interinos nos termos do aviso de 21 do indicado mês de Novembro, publicado no Diário do Govêrno, 2.º sóric, de 23 do mesmo mês, ficará dependente da apresentação, por parto deles, não só dos documentos do habilitações literárias, como daquclos a que sc referom os n.º 2." a 6.º do § 1.º do citado artigo 108.º do docreto n.º 1, de 27 de Maio de 1911.
+
+Paços do Govêrno da República, 17 de Fevereiro do 1917. — O Ministro das Finanças, “lfonso Costa.

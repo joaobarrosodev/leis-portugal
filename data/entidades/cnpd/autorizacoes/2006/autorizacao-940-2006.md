@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5032
 title: Autorização da CNPD n.º 940/2006
 short_title: null
-summary: JULIANA MARIA TORRES GOMES — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JULIANA MARIA TORRES GOMES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc 1016/06
 Autorização n° 940 106
 A) O pedido
-Juliana Maria Torres Gomes, proprietária da Farmácia Cristal, vem notificar um tratamento de vídeovigilância constituído por 8 câmaras fixas, destinadas à captação de imagem com gravação (sistema CCTV), no seu estabelecimento sito na Ava da Liberdade, 571, Braga. As câmaras vão abranger a zona interior do estabelecimento comercial.
+[nome], proprietária da Farmácia Cristal, vem notificar um tratamento de vídeovigilância constituído por 8 câmaras fixas, destinadas à captação de imagem com gravação (sistema CCTV), no seu estabelecimento sito na [morada]. As câmaras vão abranger a zona interior do estabelecimento comercial.
 Como finalidade do tratamento é indicada a protecção de pessoas e bens.
 Afirma-se que não haverá comunicação nem interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.
 B) Apreciação

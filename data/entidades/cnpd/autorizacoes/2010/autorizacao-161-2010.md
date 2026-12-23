@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21223
 title: Autorização da CNPD n.º 161/2010
 short_title: null
-summary: MARIA DEL CARMEN BENTO TEIXEIRA — Tese de Doutoramento em pediatria
+summary: '[nome] — Tese de Doutoramento em pediatria'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DEL CARMEN BENTO TEIXEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n.° 7974/2009
 AUTORIZAÇÃO N.º 16/ 12010
 Na emissão da Autorização n° 5578/2009 relativa ao tratamento notificado no
 Proc. n° 7974/2009, por lapso, foram indicadas as escolas das áreas de Coimbra e Lisboa, quando deveriam ter sido as de Coimbra e Leiria. Assim, o presente instrumento corrige o erro, emitindo-se nova Autorização, que substitui a anterior:
-Maria Del Carmen Bento Teixeira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um projecto de Tese sobre atitudes alimentares e perfeccionismo.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um projecto de Tese sobre atitudes alimentares e perfeccionismo.
 Neste estudo será utilizado um mesmo questionário em três períodos de tempo nas Escolas
 Básicas e Secundárias de Coimbra e Leiria entre 2010 e 2011.
 Nos questionários propostos aos alunos não há identificação nominal, sendo apenas recolhidos os últimos 4 algarismos do B.I. para comparação dos resultados ao longo do estudo, sexo, idade, e ano escolar, peso e altura.
@@ -92,7 +92,7 @@ Assim, nos termos da alínea d) do n.º1 do artigo 28° da Lei 67/98, com as con
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Maria Del Carmen Bento Teixeira
+Responsável pelo tratamento: [nome]
 Finalidade: projecto de Tese sobre atitudes alimentares e perfeccionismo.
 Categoria de Dados pessoais tratados: últimos 4 algarismos do B.l., sexo, idade, ano escolar, turma, peso e altura, figura com que se assemelha a figura corporal.
 Entidades a quem podem ser comunicados: Não há.

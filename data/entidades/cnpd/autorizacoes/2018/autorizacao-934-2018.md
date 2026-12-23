@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:115181
 title: Autorização da CNPD n.º 934/2018
 short_title: null
-summary: Helena Isabel Judas Lageira Simão de Almeida — Consulta de Reconciliação Terapêutica, é uma análise que visa aumentar
-  a segurança do uso da medicação pelo utente, evitar a duplicação de medicação, prevenir iterações medicamentosas e outros
-  erros que podem surgir em vários pontos do circuito do medicam…
+summary: '[nome] — Consulta de Reconciliação Terapêutica, é uma análise que visa aumentar a segurança do uso da medicação
+  pelo utente, evitar a duplicação de medicação, prevenir iterações medicamentosas e outros erros que podem surgir em vários
+  pontos do circuito do medicam…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Helena Isabel Judas Lageira Simão de Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n.º 17250/2016 / 1 V
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Autorização n.º 934/2018 1 - Pedido
-Helena Isabel Judas Lageira Simão de Almeida, farmacêutica, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento com a finalidade de "Consulta de
+[nome], farmacêutica, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento com a finalidade de "Consulta de
 Reconciliação Terapêutica", com o objetivo de aumentar a segurança do uso da medicação pelo utente.
 Para tal pretende criar para o utente uma pasta com o seu perfil terapêutico, para que este a possa disponibilizar aos profissionais de saúde, de acesso fácil e informação clara e sucinta, de modo a reduzir erros de medicação.
 Afirma a responsável que cumulativamente este projeto tem por objeto apoiar e incentivar o uso de ferramentas eletrónicas como o Portal do Utente para registos clínicos, pedidos de consulta e medicação.
@@ -114,12 +114,11 @@ Finalmente, quanto à segurança da informação deve a responsável adotar as m
 3 - Conclusão
 Nestes termos, ao abrigo do disposto nos artigos 7.°, n.ºs 1 e 2, 28° n° 1, alínea a), e 30° da
 LPD, a CNPD autoriza o tratamento notificado pela requerente, consignando-se o seguinte:
-Responsável pelo tratamento: Helena Isabel Judas Lageira Simão de Almeida
+Responsável pelo tratamento: [nome]
 Finalidade: Consulta de Reconciliação Terapêutica
 Categoria de dados pessoais tratados: nome, morada, telefone de contacto, data de nascimento, n.° de bilhete de identidade, de identificação fiscal e do sistema de saúde, nome e contacto do médico assistente, perfil farmacoterapêutico (patologias, reações adversas e alergias), listagem de medicação e respetiva posologia
 Comunicações de dados: Não há
-Formas de exercício do direito de acesso e retificação: Mediante pedido presencial ou escrito no endereço eletrónico helena.lageira@gmail.com e no endereço postal Av. Bombeiros
-Voluntários, n.º 45-3.° Esq., 1495-025 Algés.
+Formas de exercício do direito de acesso e retificação: Mediante pedido presencial ou escrito no endereço eletrónico [nome]@gmail.com e no endereço postal [morada].
 Interconexões de tratamentos: Não há
 Transferências de dados para países terceiros: Não aplicável
 Prazo máximo de conservação dos dados: um mês após o fim do contrato, sem prejuízo da conservação da informação contabilística, pelo prazo de 10 anos.

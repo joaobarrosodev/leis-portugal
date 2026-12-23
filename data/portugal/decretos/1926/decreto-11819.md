@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11819-1926-154246
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11819-1926-154246
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/14000/06680668.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d4c074c436d361266e4574dc44e2a53d3b54fecfc0bfbd27b090b6db3a761848
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:03Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11819
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14000/06680668.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14000/06680668.pdf)
+
+Não podendo continuar a ter aplicação a doutrina expressa nos artigos 1.º é 4.º do decreto n.º 10:160, de 2 de Outubro de 1924, mantido em vigor pelo decreto n.º 10:927, de 16 de Junho de 1925, sôbre julgamento de faltas e situações delas provenientes aos funcionários do Ministério da Agricultura, porquanto os referidos decretos, como simples que são, não podiam legalmente ter revogado o disposto nos artigos 318.º a 322.º e & 3.º da alinea c) do artigo 278.º do decreto com fôrça de lei n.º 4:249, de 8 de Maio de 1918:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Ficam nulos e de nenhum efeito os artigos 1.º e 4.º do decreto n.º 10:160, de 2 de Outubro de 1924, continuando em vigor os artigos 318.º a 322.º e § 3.º da alinea e) do artigo 278.º do decreto n.º 4:249, de 8 de Maio de 1918.
+
+Art. 2.º Fica revogada a legislação em contrário. " Determina-se portanto a todas as autoridades a quem o conhecimento é execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir publicar e correr. Dado nos Paços do Govêrno da República, em 30 de Junho de 1926. — Manuel de Oliveira Gomes da Costa — António Claro — Manuel Rodrigues Júnior —Filomeno da Câmara Melo Cabral — Jaime Afreixo — Antônio Oscar de Fragoso Carmona — Abílio Augusto Valdês de Passos e Sousa -— Armando Flumberto da Gama Ochoa — Artur Ricardo Jorge — Felisberto Alves Pedrosa. .

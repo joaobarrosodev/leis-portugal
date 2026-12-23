@@ -86,7 +86,7 @@ validation:
 
 # Deliberação n.º 462/2011
 
-Na sequência das deliberações da Direcção do CIRE- Centro de Integração e Reabilitação de Tomar, conforme Actas de 7,14 e 18 de Outubro de 2010 e Acta de 4 de Novembro de 2010, foi deliberada a aquisição de serviços de consultoria de gestão, nos termos do art.115.º do Decreto [Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/lei/18-2008-249977) de 29 de Janeiro, para as vertentes de contabilidade, gestão da qualidade, assessoria de gestão/direcção e responsável de formação do CRP, à entidade CONTÉCNICA de Otelindo Pereira Andrade, NIF 140361308, para o triénio de 2011 a 2013, conforme processo contratual interno de convite a uma entidade.
+Na sequência das deliberações da Direcção do CIRE- Centro de Integração e Reabilitação de Tomar, conforme Actas de 7,14 e 18 de Outubro de 2010 e Acta de 4 de Novembro de 2010, foi deliberada a aquisição de serviços de consultoria de gestão, nos termos do art.115.º do Decreto [Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/lei/18-2008-249977) de 29 de Janeiro, para as vertentes de contabilidade, gestão da qualidade, assessoria de gestão/direcção e responsável de formação do CRP, à entidade [nome], NIF [número], para o triénio de 2011 a 2013, conforme processo contratual interno de convite a uma entidade.
 
 4 de Fevereiro de 2011. - A Presidente da Direcção, Arlinda Segorbe.
 

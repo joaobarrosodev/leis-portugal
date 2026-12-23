@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:101086
 title: Autorização da CNPD n.º 1340/2017
 short_title: null
-summary: Norvinda Amaral — Registo clínico, Prescrição medicamentosa através de receita electrónica, Gestão de consultas,
-  Facturação…
+summary: '[nome] — Registo clínico, Prescrição medicamentosa através de receita electrónica, Gestão de consultas, Facturação…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Norvinda Amaral'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 1340/2017
 I - Pedido
-Norvinda Amaral, médica, notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome], médica, notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade gestão de processos clínicos.
 Os dados pessoais objeto de registo são os seguintes: dados de identificação e dados de saúde.
 Os dados são recolhidos de forma direta, presencialmente.
@@ -125,7 +124,7 @@ c) Devem ser adotadas medidas de segurança que impeçam o acesso à informaçã
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015 de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Norvinda Amaral
+Responsável: [nome]
 Finalidade: Gestão de processos clínicos;
 Categorias de dados pessoais tratados: dados de identificação e dados de saúde;
 Comunicação de dados: não se verifica;

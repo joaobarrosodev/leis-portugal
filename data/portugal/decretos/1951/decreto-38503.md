@@ -36,7 +36,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'prova manual: pt:dre:275619:por'
     detail: Decreto-Lei n.º 38503, de 12 de Novembro de 1951;
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -55,13 +58,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38503-1951-591114
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38503-1951-591114
+  content_url: https://files.diariodarepublica.pt/1s/1951/11/23500/09790979.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:37:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c1326c354625e05946ffa4d3165a31df01d6995d8d366c3c16557f742a024e1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -123,18 +126,68 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:37:16Z'
+  checked_at: '2026-12-23T14:49:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38503
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/23500/09790979.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/23500/09790979.pdf)
+
+Tendo em vista o preceituado no artigo 12. º da Lei n.º 2:045, de 23 de Dezembro de 1950;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+“ Artigo 1.º As juntas, conselhos, comissões, os directores e administradores de serviços e quaisquer outros gerentes responsáveis por dinheiros ou materiais do Estado são obrigados a aplicar as verbas que fazem faco às despesas das suas instituições, estabelecimentos e serviços por forma a proporcionar o máximo de rendimento com o mínimo dispêndio possível. Somente nestas circunstâncias as despesas podem ser consideradas econômicamente correctas.
+
+Art. 2.º A correcção econômica das despesas e a eficiência dos serviços podem obter-se por meio de providências relativas à organização e à técnica dos serviços.
+
+Estas providências consistem:
+
+a) Quanto à organização: na adaptação dos quadros do pessoal às tarefas e finalidade dos mesmos serviços, evitando perdas de tempo e dilações ; na correcção de uma especialização excessiva; na adopção de' medidas tendentes a limitar e a coordenar os gastos geráis e a diminuir os custos;
+
+b) Quanto à técnica: na simplificação racional dos serviços; na mecanização; no desembaraço de . formalidades inúteis, evitando-se duplicações, das; na concentração e aplicação oportuna dos meios materiais postos à sua ordem; na renovação dos métodos e práticas adoptados.
+
+Art. 3.º Nos termos do artigo 12.º da Lei n.º 2:045, de 23 de Dezembro de 1950, é criada no Ministério das Finanças uma Comissão Central de Inquérito e Estudo da Eficiência dos Serviços Públicos, assim constituída:
+
+O Subsecretário de Estado do Tesouro, como presidente;
+
+Um alto magistrado designado pelo Ministro das
+
+Finanças, como vice-presidente ;
+
+O director-geral da Contabilidade Pública ou o seu adjunto ;
+
+Os directores-gerais de Administração Política e
+
+Civil dos Ministérios do Interior e do Ultramar; Um professor de Finanças ou de Contabilidade Pú- blica; : Um. professor ou especialista de administração científica das empresas;
+
+O chefe da 1.º Repartição da Direcção-Geral do
+
+Tribunal de Contas; ,
+
+Um inspector-chefe da Inspecção-Geral de Finanças, designado pelo Ministro desta pasta;
+
+Um publicista especializado no conhecimento dos métodos de administração, designado pelo Ministro das Finanças, para servir como secretário desta Comissão.
+
+S§ único. O Ministro das Finanças poderá requisitar a quaisquer serviços do Estado os funcionários indis-, pensáveis ao regular funcionamento da Comissão.
+
+Art. 4.º A Comissão tem a faculdade de requisitar dos organismos do Estado, corporativos e de coordenação económica os elementos que entender para o bom andamento dos seus trabalhos.
+
+Art. 5.º Os membros da Comissão, quando se desloquem, por motivo de serviço, da sua residência oficial, têm direito aos abonos legais de ajudas de custo e transportes.
+
+Art. 6.º A Comissão Central de Inquérito e Estudo da Eficiência dos Serviços Públicos tem por missão principal averiguar e estudar os factores de que depende a produtividade daqueles serviços e propor as medidas que tendam a aumentá-la.
+
+Art. 7.º As averiguações e estudos necessários podem ser realizados directamente ou por meio de trabalhos, exames e inquéritos requisitados ao Tribunal de Contas, Direcção-Geral da Contabilidade Pública, Inspecção-Geral de Finanças e Inspecção Administrativa da Direcção-Geral de Administração Política e Civil.
+
+Art. 8.º Este diploma entra imediatamente em vigor. Paços do Governo da República, 12 de Novembro de 1951. — Fraxcrsco Higino Craveiro LOPES — Ántónio de Oliveira Salazar — Artur Águedo de Oliveira.

@@ -101,7 +101,7 @@ Frustrada a citação por via postal, a secretaria solicitou informação sobre 
 
 Obtida tal informação, e não coincidindo a residência indicada na petição com as várias residências constantes da base de dados daqueles serviços, foi expedida carta simples para cada um desses locais, tendo os distribuidores depositado, no dia 01.06.2004, as cartas nas caixas postais indicadas nas bases de dados daqueles serviços e indicado, nas declarações remetidas ao Tribunal, o depósito naquele dia.
 
-No dia 13.10.2004, o Réu contestou e arguiu a falta de citação, dizendo que não reside na morada indicada na petição, e desde Dezembro de 2001 que reside no Bairro …, em Várzea, Marinha Grande, e só no dia 29 de Setembro de 2004 tomou conhecimento da carta para citação.
+No dia 13.10.2004, o Réu contestou e arguiu a falta de citação, dizendo que não reside na morada indicada na petição, e desde Dezembro de 2001 que reside no [morada], e só no dia 29 de Setembro de 2004 tomou conhecimento da carta para citação.
 
 Foi proferido despacho a julgar válida a citação por depósito da carta na caixa do correio do Réu, por via postal simples, remetida que foi a carta para uma das caixas postais que correspondia à residência indicada pelo Réu, ou seja, o Bairro Gustavo de Carvalho, n.º8, Várzea, Marinha Grande. Foi, ainda, julgada extemporânea a contestação, ordenando-se o seu desentranhamento e dos demais articulados posteriores apresentados pela Autora e Réu. De seguida, e como efeito da revelia do Réu, foi proferida sentença condenatória.
 

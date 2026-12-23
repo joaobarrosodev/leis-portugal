@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24011-1934-464869
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24011-1934-464869
+  content_url: https://files.diariodarepublica.pt/1s/1934/06/13700/08310831.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:12:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d7b1f9f5ce04f2c4d2bbf55a83ffc51eb06a3db456cf8d35efbb01c5d3bf6ef9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:12:07Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24011
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/13700/08310831.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/13700/08310831.pdf)
+
+O decreto n.º 20:525, de 16 de Novembro de 1931, exigiu a aprovação em exames singulares de disciplinas não professadas nas escolas de ensino técnico aos alunos que, habilitados com o 1.º ou 2.º ano dos cursos comerciais ou industriais, pretendam matricular-se ou inscrever-se na 2.º ou 3.º classe dos liceus; mas não foi convenientemente regulada a forma da prestação dêsses exames, que devem estar terminados antes da abertura das aulas.
+
+Tendo sido ouvido o Conselho Superior da Instrução Pública (secção do ensino secundário);
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os exames singulares a que se refere o artigo 6.º e § único do decreto n.º 20:525, de 16 de Novembro de 1931, serão requeridos conjuntamente com a matrícula, que só se tornará efectiva se os alunos obti verem aprovação nesses exames.
+
+§ único. Se os alunos pretenderem inscrever-se no ensino particular, os exames deverão ser requeridos até 15 de Setembro.
+
+Art. 2.º Os exames deverão ser realizados, até ao dia -4 de Outubro, no liceu ou escola em que o requerente pretenda matricular-se ou inscrever-se.
+
+Art. 3.º Após a realização dos exames, e se 0 aluno tiver sido aprovado, será efectuada a matrícula ou inscrição, sendo observadas as restantes disposições legais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+- Pagos do Govêrno da República, 13 de Junho de 1934. — António ÓSCAR DE Fragoso CARMONA — Alexandre Alberto de Sousa Pinto.
+
+IO.* Repartição da Direcção Geral da Contabilidade Pública

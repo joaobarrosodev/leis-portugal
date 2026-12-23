@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17250
 title: Autorização da CNPD n.º 2764/2009
 short_title: null
-summary: MIGUEL JOSÉ AMADOR TIGELEIRO — Videoivgilância - Instalações
+summary: '[nome] — Videoivgilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MIGUEL JOSÉ AMADOR TIGELEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 10015/08
 AUTORIZAÇÃO N.º276 4 /2009
-I - O Pedido 1. A empresa Miguel José Amador Tigeleiro veio notificar os tratamentos de videovigilância. (Rua Pimenta, 111 Lisboa)
+[nome] veio notificar os tratamentos de videovigilância. (Rua Pimenta, 111 Lisboa)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na copa, balcão, escadas de acesso ao 1° piso e cozinha.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -128,7 +128,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Miguel José Amador Tigeleiro.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

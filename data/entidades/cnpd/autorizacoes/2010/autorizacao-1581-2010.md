@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22833
 title: Autorização da CNPD n.º 1581/2010
 short_title: null
-summary: CRISTINA ISABEL FERRARIA DA SILVA PAULINO SOLNADO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CRISTINA ISABEL FERRARIA DA SILVA PAULINO SOLNADO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 7388/09
 AUTORIZAÇÃO N.º 1S8/ /2010 1. O Pedido
-Cristina Isabel F. Silva Paulino Solnado veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Dr. António José
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 D'Almeida, em Vila da Marmeleira.
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 4 câmaras que abrangem as seguintes áreas: zona de atendimento ao público e entrada da farmácia.
@@ -123,7 +123,7 @@ Face ao exposto, a entidade requerente veio aos autos, alegar em síntese, o seg
 Atendendo aos argumentos invocados, a CNPD decide autorizar as câmaras exteriores, no sentido exacto agora enunciado pela entidade requerente, apenas captando a zona que diz respeito à farmácia.
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Cristina Isabel F. Silva Paulino Solnado 2. Finalidade - Protecção de pessoas e bens legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

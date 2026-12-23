@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2636
 title: Autorização da CNPD n.º 828/2007
 short_title: null
-summary: LI XIAOBIN — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LI XIAOBIN'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 3142/06
-AUTORIZAÇÃO N.° 828/2007 1. A LI XIAOBIN empresa que se dedica ao comércio a retalho de vestuário e acessórios, veio notificar o tratamento de videovigilância a realizar nas suas instalações (C.C. Sol Mar - Ponta Delgada).
+AUTORIZAÇÃO N.° 828/2007 1. A [nome] que se dedica ao comércio a retalho de vestuário e acessórios, veio notificar o tratamento de videovigilância a realizar nas suas instalações (C.C. Sol Mar - Ponta Delgada).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se colocar câmaras na área de exposição dos produtos.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -109,7 +109,7 @@ Internet: http://www.cnpd.pt 2
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - LI XIAOBIN 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, um aviso que informe as pessoas sobre a recolha de som e imagem com os seguintes dizeres «Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem e som».

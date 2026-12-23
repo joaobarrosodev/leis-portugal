@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305417:por
 title: Decreto do Presidente da República n.º 68/87
 short_title: null
-summary: Reduz, por indulto, em um ano de prisão a pena residual de prisão aplicada a António Augusto da Costa no processo
-  n.º 17/84 do Tribunal Judicial de Mirandela
+summary: Reduz, por indulto, em um ano de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número] do Tribunal
+  Judicial de Mirandela
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a António Augusto da Costa, de 33 anos de idade, no processo n.º 17/84 do Tribunal Judicial de Mirandela é reduzida, por indulto, em um ano de prisão.
+A pena residual de prisão aplicada a [nome], de 33 anos de idade, no processo n.º [número] do Tribunal Judicial de Mirandela é reduzida, por indulto, em um ano de prisão.
 
 Assinado em 22 de Dezembro de 1987.
 

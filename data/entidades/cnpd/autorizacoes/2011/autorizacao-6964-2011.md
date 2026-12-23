@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33632
 title: Autorização da CNPD n.º 6964/2011
 short_title: null
-summary: MARIA OLÍVIA J.M. MAGALHÃES SILVEIRA — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA OLÍVIA J.M. MAGALHÃES SILVEIRA'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -75,16 +75,13 @@ validation:
 # Autorização da CNPD n.º 6964/2011
 
 Proc esso n.º 937 75/2011
-MAR
-IA OLÍVIA J
+[nome]
 AUTOR
 RIZAÇÃO N
 .º 6964/2011
-. M. MAGAL
-LHÃES SILV
+[nome]
 VEIRA, propr rietária de fa armácia/para afarmácia, no otificou um tratam mento de da ados pessoa ais resultant te de videov vigilância, co om a finalid dade de pro otecção de a realizar no o seu estabel lecimento co om a designa ação Farmác cia Silveira e pesso oas e bens, endereço
-Aven ida da Carva alha, nº 781/ 3 4510-518
-Fânzeres
+[morada]
 O sis stema é comp posto por 12 2 câmaras, co olocadas nos s seguintes l ocais:
 Balcã ão/ Área pag amento/ Áre ea de venda/
 / Zona de exp posição de p produtos/ Pon ntos de aces sso a partir do ex xterior/ Arma azém/ Área d e conferênci ia/
@@ -165,4 +162,4 @@ Helena Delga ado António o, Carlos Ca mpos Lobo,
 Paiva a de Andrade e.
 Luís L
 Lingnau da S
-Silveira (Pres sidente)
+[nome] (Pres sidente)

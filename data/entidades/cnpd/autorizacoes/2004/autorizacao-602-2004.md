@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8962
 title: Autorização da CNPD n.º 602/2004
 short_title: null
-summary: MARIA FERNANDA B. VERÍSSIMO OLIVEIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA FERNANDA B. VERÍSSIMO OLIVEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 2.532/02
-AUTORIZAÇÃO N.°6°2/04 1. Maria Fernanda Veríssimo Oliveira veio notificar a CNPD da recolha de imagens com vista à segurança das suas instalações farmacêuticas e protecção de pessoas e bens.
+AUTORIZAÇÃO N.°6°2/04 1. [nome] veio notificar a CNPD da recolha de imagens com vista à segurança das suas instalações farmacêuticas e protecção de pessoas e bens.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir in concreto os pressupostos aludidos na citada

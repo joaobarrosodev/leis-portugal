@@ -1,0 +1,160 @@
+---
+schema_version: '1.0'
+id: eu:celex:31990D0551:por
+title: DECISAO DA COMISSAO de 30 de Outubro de 1990
+short_title: null
+summary: DECISAO DA COMISSAO de 30 de Outubro de 1990 que autoriza o Reino de Espanha a admitir temporariamente a comercializaçao
+  de sementes de trigo duro que nao satisfazem as exigências da Directiva 66/402/CEE do Conselho (90/551/CEE)
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1990/551
+official_date: null
+publication_date: '1990-11-13'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 313 de 13.11.1990
+  number: '313'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/13cb2457-a4ba-4df2-a9f9-5df98e50ea13.0009.02/DOC_1
+entry_into_force_dates:
+- '1990-10-30'
+end_of_validity_date: '1991-03-31'
+legal_status: not_in_force
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31990D0551
+  eli: http://data.europa.eu/eli/dec/1990/551/oj
+  oj: oj:JOL_1990_313_R_0037_030
+  dre: null
+  dre_path: null
+  internal: eu:celex:31990D0551:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31990D0551
+  metadata_url: http://publications.europa.eu/resource/cellar/13cb2457-a4ba-4df2-a9f9-5df98e50ea13.0009
+  content_url: http://publications.europa.eu/resource/cellar/13cb2457-a4ba-4df2-a9f9-5df98e50ea13.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:23Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-07-14T17:27:26.498+02:00'
+integrity:
+  source_sha256: d54d20ff2705c2851d70282c4ead5162576c9b59499f111169c0c913ed8b9296
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:23Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- Espanha
+- comercialização
+- semente
+relationships:
+- type: based_on
+  target: celex:31966L0402
+  label: null
+  source: http://publications.europa.eu/resource/cellar/7fc42eea-19dd-4763-90ac-2ae9268d818f
+  date: '2010-03-08'
+article_structure:
+  article_count: 4
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:23Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# DECISAO DA COMISSAO de 30 de Outubro de 1990
+
+*****
+
+DECISÃO DA COMISSÃO
+
+de 30 de Outubro de 1990
+
+que autoriza o Reino de Espanha a admitir temporariamente a comercialização de sementes de trigo duro que não satisfazem as exigências da Directiva 66/402/CEE do Conselho
+
+(90/551/CEE)
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta a Directiva 66/402/CEE do Conselho, de 14 de Junho de 1966, relativa à comercialização das sementes de cereais (1), com a última redacção que lhe foi dada pela Directiva 89/2/CEE da Comissão (2), e, nomeadamente, o seu artigo 17º,
+
+Tendo em conta o pedido apresentado pelo Reino de Espanha,
+
+Considerando que, em Espanha, a produção de sementes de trigo duro que satisfazem as exigências da Directiva 66/402/CEE foi deficitária em 1990 e, por essa razão, não permite garantir o abastecimento desse país;
+
+Considerando que não é possível satisfazer adequadamente essas necessidades com sementes provenientes de outros Estados-membros ou de países terceiros, que preencham todas as condições fixadas pela referida directiva;
+
+Considerando que é conveniente, por conseguinte, autorizar o Reino de Espanha a admitir, durante um período que termina em 31 de Março de 1991, a comercialização de sementes da espécie acima referida, submetidas a exigências reduzidas;
+
+Considerando que é conveniente, além disso, autorizar outros Estados-membros que possam abastecer Espanha nessas sementes, que não satisfazem as exigências da directiva supracitada, a admitir a comercialização de tais sementes desde que sejam destinadas a Espanha;
+
+Considerando que as medidas previstas na presente decisão estão em conformidade com o parecer do Comité Permanente das Sementes e Propágulos Agrícolas, Hortícolas e Florestais,
+
+ADOPTOU A PRESENTE DECISÃO:
+
+###### Artigo 1º
+
+O Reino de Espanha é autorizado a admitir, durante um período que termina em 31 de Março de 1991, a comercialização no seu território de 2 300 toneladas, no máximo, de sementes de trigo duro (Triticum durum Desf.), que pertençam a variedades muito precoces de caule curto, das categorias « sementes certificadas da primeira reprodução » ou « sementes certificadas da segunda reprodução » que não preenchem as condições do anexo II da Directiva 66/402/CEE no que diz respeito à faculdade germinativa mínima, desde que sejam satisfeitas as seguintes exigências:
+
+a) A faculdade germinativa atinge no mínimo 80 % das sementes puras;
+
+b) O rótulo oficial contém as seguintes indicações:
+
+- « Faculdade germinativa mínima: 80 % »,
+
+- « Destinadas exclusivamente a Espanha ».
+
+###### Artigo 2º
+
+Os outros Estados-membros são autorizados a admitir, nas condições previstas no artigo 1º, a comercialização nos seus territórios de 2 300 toneladas, no máximo, de sementes de trigo duro, desde que estas sejam exclusivamente destinadas a Espanha. O rótulo oficial deve ostentar as indicações previstas na alínea b) do artigo 1º
+
+###### Artigo 3º
+
+Os Estados-membros comunicam à Comissão, antes de 31 de Maio de 1991, as quantidades de sementes comercializadas nos seus territórios a título da presente decisão. A Comissão informará desse facto os outros Estados-membros.
+
+###### Artigo 4º
+
+Os Estados-membros são os destinatários da presente decisão.
+
+Feito em Bruxelas, em 30 de Outubro de 1990.
+
+Pela Comissão
+
+Ray MAC SHARRY
+
+Membro da Comissão
+
+(1) JO nº 125 de 11. 7. 1966, p. 2309/66.
+
+(2) JO nº L 5 de 7. 1. 1989, p. 31.

@@ -165,7 +165,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Teresa Maria da Silva Sustelo, nascida em Vila Cabral/Moçambique a 30 de janeiro de 1955, Cartão de Cidadão N.º 0 7134834, n.º de contribuinte 169206653, residente em Lisboa.
+Teresa Maria da Silva Sustelo, nascida em Vila Cabral/Moçambique a [data], Cartão de Cidadão N.º [número], n.º de contribuinte [número], residente em Lisboa.
 
 Habilitações académicas/Formação universitária
 
@@ -177,11 +177,11 @@ Hospitais Civis de Lisboa - Administradora Hospitalar de 3ª Classe entre setemb
 
 Laura Maria Figueiredo de Sousa Dâmaso da Silveira
 
-Data de Nascimento: 23 de outubro de 1961
+Data de Nascimento: [data]
 
 Estado Civil: Casada
 
-BI N.º: 6001462 do Arq. Ident. Lisboa
+BI N.º: [número] do Arq. Ident. Lisboa
 
 Dados Académicos
 
@@ -211,7 +211,7 @@ setembro. 96/outubro 97 - Exercício de funções de Administradora de Área no 
 
 Ana Isabel Higino Figueiredo Gonçalves
 
-Residente em Urbanização Nova, Praceta Alfredo Antunes Flôr, Lote 21, 2.º Dto., Abóboda.
+Residente em [morada].
 
 Habilitações Literárias
 
@@ -245,7 +245,7 @@ Entre 1993 e 1998: Em regime de acumulação exerceu as funções de Gestora Pri
 
 01.09.1984: Colocada no Hospital Egas Moniz, como Administradora Hospitalar de terceira classe por despacho do Ministro da Saúde de 16 de agosto de 1984, ao abrigo do artigo 17.º do [Decreto-Lei n.º 41/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1984-367855), de 3 de fevereiro.
 
-Eduardo José Gomes da Silva, nascido a 5 de janeiro de 1953 em Óbidos. Curso de Medicina concluído na FCM de Lisboa em fevereiro de 1978. Curso de Higiene e Medicina Tropical do IHMT de Lisboa (1979), e Curso de Medicina do Trabalho da ENSP (1983). Chefe de Serviço de Medicina Interna do CHLC desde 1998. Nomeado; responsável pela instalação, organização e gestão da U.C.I.P./Desterro (1990-2004), Diretor do Serviço de Medicina e da UCIP do H.D (2004-06), Diretor do Departamento de Medicina do CHL-ZC (2004-06) e Diretor Clínico do CHL-ZC (2006-07) - posteriormente Diretor Clínico do CHLC 2007-12. Desenvolveu atividade científica e académica tendo sido responsável pelo ensino prático de Medicina I, da FCM da UNL nos serviços que dirigia (2004-10). Formador no Curso de Sépsis e Infeção Grave - Reanima - Porto. Apresentados, cerca de 150 trabalhos no Hospital (50) e em Simpósios, Congressos, Cursos e Mestrados (98). Publicados quinze trabalhos (15). Coordenação e/ou participação em estudos epidemiológicos (11) na área da sepsis; infeção nosocomial e CI (Helics-UCI; SACiUCI; EPIC; EURO-NIS; Euricus II e III).
+Eduardo José Gomes da Silva, nascido a [data] em Óbidos. Curso de Medicina concluído na FCM de Lisboa em fevereiro de 1978. Curso de Higiene e Medicina Tropical do IHMT de Lisboa (1979), e Curso de Medicina do Trabalho da ENSP (1983). Chefe de Serviço de Medicina Interna do CHLC desde 1998. Nomeado; responsável pela instalação, organização e gestão da U.C.I.P./Desterro (1990-2004), Diretor do Serviço de Medicina e da UCIP do H.D (2004-06), Diretor do Departamento de Medicina do CHL-ZC (2004-06) e Diretor Clínico do CHL-ZC (2006-07) - posteriormente Diretor Clínico do CHLC 2007-12. Desenvolveu atividade científica e académica tendo sido responsável pelo ensino prático de Medicina I, da FCM da UNL nos serviços que dirigia (2004-10). Formador no Curso de Sépsis e Infeção Grave - Reanima - Porto. Apresentados, cerca de 150 trabalhos no Hospital (50) e em Simpósios, Congressos, Cursos e Mestrados (98). Publicados quinze trabalhos (15). Coordenação e/ou participação em estudos epidemiológicos (11) na área da sepsis; infeção nosocomial e CI (Helics-UCI; SACiUCI; EPIC; EURO-NIS; Euricus II e III).
 
 Integra o grupo coordenador do Programa Nacional de Controlo de Infeção - DGS (desde 1999). Coordenador nacional do HELICS- UCI (Hospitals in Europe Link for Infection Control through Surveillance) (desde 1996), integrado no ECDC (European Centre for Disease Prevention and Control).
 
@@ -261,7 +261,7 @@ Ocupou cargos na direção do Colégio da Especialidade de Medicina Interna da O
 
 Ana Maria da Mota Soares
 
-Data de Nascimento: 13 de maio de 1957
+Data de Nascimento: [data]
 
 Graus Académicos
 

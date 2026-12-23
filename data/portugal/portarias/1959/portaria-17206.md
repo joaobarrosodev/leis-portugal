@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17206-1959-432626
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17206-1959-432626
+  content_url: https://files.diariodarepublica.pt/1s/1959/06/12700/06540654.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:25:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3fff3aa16a65396101c1c472ba3df5f6e84825b0795e1ba63a7d8b10ddf22fb6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:25:23Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17206
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/12700/06540654.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/12700/06540654.pdf)
+
+O II Plano de Fomento prevê a montagem de uma instalação siderúrgica com fornos Krupp-Renn, com o objectivo de aproveitar os minérios siliciosos do Norte do País de mais baixo teor. o
+
+Os ensaios em escala semi-industrial efectuados na Alemanha no Verão passado mostraram o bom comportamento desses minérios pobres (40 por cento de ferro) quando tratados com carvões das minas do Pejão, o que constitui resultado de grande interesse e justifica se prossiga no estudo da nova unidade industrial. . '
+
+Infelizmente, alguns problemas. ligados à baixa cotação actual do ferro e algumas dúvidas sobre a provável evolução da técnica daqueles foros só agora permitiram à comissão encarregada de apreciar os ensaios a apresentação do relatório — mesmo assim não inteira-' mente isento de reticências.. . o
+
+Mas enquanto se esclarecem, com a ajuda do tempo, estas questões basilares ainda em aberto, convém aproveitar a ocasião para tratar de outros aspectos, independentes daqueles, mas igualmente : importantes: a localização, a colocação dos produtos, a capacidade dos fornos, as matérias-primas e o preço de custo.
+
+Têm-se chocado as opiniões sobre a localização mais conveniente; Leixões, Pocinho e Moncorvo são três das hipóteses formuladas, que os critérios do mínimo encargo de transportes e do 'abastecimento de água per-“mitirão escolher; mas não se esconde a simpatia com que se encara qualquer das duas últimas, pelas vantagens de atenuar a concentração fabril nos arredores do Porto, ajudar o desenvolvimento de Trás-os-Montes e oferecer à linha férrea do Douro um tráfego nos dois sentidos sensivelmente compensado.
+
+A colocação dos produtos — a lupa de ferro — não pode deixar de ser também . cuidadosamente investigada, uma vez que se trata de um artigo de aplicação restrita, cujo escoamento não pode deixar-se à contingência de uma improvisação. Simultâneamente com este escoamento — e porque tem com ele alguma ligação — há que considerar a hipótese, também formulada, de | aumentar até ao limite de 100 000 t anuais a produção de gusa de Vila Cova, mediante montagem, dentro de alguns anos, de novo forno com modificação da técnica actual. , o .
+
+Os outros aspectos da instalação Krupp-Renn, que merecem ainda ser considerados, são. também essenciais para se ver claro: a capacidade e número de fornos, encarados no duplo aspecto do capital a investir e da quantidade e preço do produto a obter, o tipo de miné-. rio e outras matérias-primas que mais convém empregar e o preço de custo provável das lupas depois de fixados todos os elementos anteriores. |
+
+Para o estudo deste assunto:
+
+Manda o- Governo da República Portuguesa, pelo Ministro da Economia, nomear uma comissão, que apresentará o relatório dos seus trabalhos no prazo de quatro meses, a contar da data da sua nomeação.
+
+Ministério da Economia, 4 de Junho de 1959. — “O Ministro da Economia, José do Nascimento Ferreira Dias Júnior. =

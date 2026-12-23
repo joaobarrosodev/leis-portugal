@@ -271,7 +271,7 @@ Cursos, Congressos, Conferências, Seminários, Reuniões, Workshops e Estágios
 
 Maria de Jesus Trocado Marques
 
-Data de nascimento: 31 de dezembro de 1964, Póvoa do Varzim.
+Data de nascimento: [data], Póvoa do Varzim.
 
 Habilitações Académicas:
 
@@ -297,7 +297,7 @@ Estados Unidos da América. Múltiplas participações em programas formativos d
 
 João José Carvalhão Ramalhinho
 
-Data de nascimento: 31 agosto 1957.
+Data de nascimento: [data].
 
 Formação Académica:
 

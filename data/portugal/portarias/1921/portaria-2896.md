@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2896-1921-510022
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2896-1921-510022
+  content_url: https://files.diariodarepublica.pt/1s/1921/09/18400/11271128.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:01:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0deaac31232ca7bad41910ae372860064f1d2368a6dd4f59b1ea491bae7d20b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:01:48Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2896
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/09/18400/11271128.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/09/18400/11271128.pdf)
+
+Considerando que a elevação do preço dos jornais e materiais se tom sucessivamento acentuado, atingindo nos últimos anos extraordinárias proporções, determinando consequentemente o exagerado aumento do custo das obras e fornecimentos ;
+
+Considerando que a verba de 1.000$ fixada no § 2.º do artigo 3.º das instruções para a arrematação e adjudicação de obras públicas e suas respectivas liquidações, como limite da importância dos concursos para os quais é dispensada a publicação dos anúncios na fólha oficial e outros jornais, corrosponde na época actual apenas a um diminuto volnme de trabalhos ou materiais, comparativamente ao seu valor em 1887, data da expedição das aludidas instruções ; .
+
+Considerando ainda que a publicação dos anúncios para os concursos, pelos preços que atingiram os trabalhos tipográficos. representa um ónus relativamente importante a satisfazer por conta das reduzidas dotações concedidas para as obras ou fornecimentos a que aqueles se referem:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que seja elevada à 5.000$ a importância máxima dos concursos a que se refere o 8 2.º do artigo 3.º das supramencionadas instruções, aprovadas por portaria de 18 de Julho de 1887. “Paços do Govêrno da República, 10 de Setembro de 1921. O Ministro do Comércio e Comunicações, Francisco José Fernandes Costa.

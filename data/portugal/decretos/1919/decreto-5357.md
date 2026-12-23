@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5357-1919-204787
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5357-1919-204787
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/06800/05750576.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 710ffd0d75dd1fe8f9ce907aff43b4c9cf8759ab453eafaca70444ecb8452747
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:13Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5357
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/06800/05750576.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/06800/05750576.pdf)
+
+'Tornando-se necessário reforçar diferentes verbas do orçamento pará 1917-1918, a fim de se satisfazerem diversas despesas que em relação ao aludido ano se encontram ainda por pagar; é
+
+Tendo a maioria delas compensação em reccita:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, o eu promulgo, para valer como lei, o seguinte: :
+
+Artigo 1.º É aberto no Ministério das Finanças e a seu favor um crédito especial da quantia de 31.840$54, destinado a reforçar diferentes verbas do orçamento da despesa do mesmo Ministério aprovado para o ano económico de 1917-1918, constantes do mapa junto que faz parto do presente decreto e baixa assinado pelo Ministro das Finanças.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto quo todas as autoridades, a quem o conhecimento o a execução do presente decreto com força de lei pertencer, o cumpram « façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Presidente do Ministório e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 27 de Março de 1919. — João po Canto E CASTRO SILVA ANTUNES — José Relvas — Francisco Manuel Couceiro da Costa — António de Paiva Gomes — Antônio Maria de Freitas Soares — Tito Augusto de Morais — Júlio do Patrocínio Martins — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes.
+
+Mapa das importâncias com que são reforçadas as verbas abaixo indicados do orçamento do Ministério das Finag-“nanças aprovado para o ano economico de 4817-4018,
+
+Robricas urçaneatals Verbas Reforgoa &.º | 92.º] Subsídios variáveis:
+
+o Ao Montepio das Alfândegas. cre 1300800] 9.916$61 8º | 88.º Pagadoria do Ministório da nerta: .
+
+Subsídio de renda de casa nos termos do artigo 1.º da lei n.º 774, de 20 de
+
+Agosto de 1917, ... 1,8445800 82480 8.º | B7.º|Material e diversas despesas:
+
+Despesas de expediente do
+
+Gabinete do Ministro. . 660400 115456 Dospesas gerais do Minis tório . ..... .. 9.600$00 2927845 49.º) Despesas com contribuição de registo : .
+
+Emolumentos cobrados na contribuição de registo, nos termos do decreta com fôrça de lei de 24 de
+
+Maio de 1911 ...... 178000300 4.666$57 11º 51.º| Despesas diversas das contribuições :
+
+Despesa com a venda de e papel selado e estâmpiilhas las 4 a 20.000$00] 10.000$00 15.º 6t.'|Direcção Geral das Alfândegas!
+
+Pessoal do quadro:
+
+Um chefe da 2.º secção da

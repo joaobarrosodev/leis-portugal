@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5981-1919-366619
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5981-1919-366619
+  content_url: https://files.diariodarepublica.pt/1s/1919/07/15000/18391840.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7b2167a6d736d8fcc8854096a4f1b0508fa2cf60087c9bb5db111673001b4407
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:44Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5981
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/15000/18391840.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/15000/18391840.pdf)
+
+Havendo: alguns candidatos a chaufeurs de embarcações de tráfego local e pesca que não possuem o exame do instrução primária e tirocínio exigidos pelo decreto n.º 5:302, de 2 de Abril de 1919: .
+
+Considerando que é justo quo a êsses candidatos, que o Estado utilizou, durante à guerra com a Alemanha, como chaufeurs dos barcos a gasolina da esquadrilha de patrulhas, seja dispensada a exigência dessa habilitação;
+
+Considerando que é igualmente justo, como medida transitória, estender êsso benefício a, outros indivíduos que desejem obter o título de chaufeur de embarcações:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinto:
+
+Artigo único. E dispensado, pelo período máximo de dois anos, aos candidatos a chauffeurs do embarcações de “1840
+
+Ill — tráfego local e pesca o exame de instrução primária o tirocínios exigidos pelo decreto n.º 5:362, de 2 de Abril de 1919, devendo contudo provar no exame para essa especialidade que sabem ler, escrever e as necessárias operações aritméticas.
+
+O Ministro da Marinha o faça publicar. Paços do Govérno da República, 30 de Julho de 1919. João DO Caxto E Castro SILVA ANTUNES — Silvério Ribeiro da Rocha e Cunha.
+
+“ MINISTÉRIO DO COMÉRCIO E, COMUNICAÇÕES

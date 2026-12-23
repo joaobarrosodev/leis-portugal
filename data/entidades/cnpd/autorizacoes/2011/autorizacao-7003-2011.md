@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33695
 title: Autorização da CNPD n.º 7003/2011
 short_title: null
-summary: Herdeiros de Domingos Rodrigues — Videovigilância - Protecção de Pessoas e bens
+summary: Herdeiros de [nome] — Videovigilância - Protecção de Pessoas e bens
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Herdeiros de Domingos Rodrigues'
+- 'Entidade: Herdeiros de [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 9705/ 2011
 AUTORIZAÇÃO N.º 7003/ 2011
-Herdeiros de Domingos Rodrigues, proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação FARMÁCIA MARQUES RÊGO e endereço
-Praça do Comércio, 47, Ferreiros, AMARES 4720-337 Ferreiros AMR
+[nome], proprietária de farmácia/parafarmácia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação FARMÁCIA MARQUES RÊGO e endereço
+[morada]
 O sistema é composto por 3 câmaras, colocadas nos seguintes locais:
 Balcão/ Área de venda/ Pontos de acesso a partir do exterior/
 Há visualização das imagens em tempo real.
@@ -95,12 +95,11 @@ O tratamento de dados pessoais efectuado no âmbito da videovigilância enquadra
 de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Herdeiros de Domingos Rodrigues
+Responsável Herdeiros de [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Praça do Comércio, 47, Ferreiros,
-AMARES 4720-337 Ferreiros AMR
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infracção penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8427-1936-362337
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8427-1936-362337
+  content_url: https://files.diariodarepublica.pt/1s/1936/05/10400/04790480.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04d72cebb32d4c05f8b4994c37e82d1c651833b19f74ea9f3c356cdbcad7b72b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:10Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8427
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/10400/04790480.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/10400/04790480.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do n.º 8.º do artigo 13.º do regulamento do serviço de permutação de fundos por intermédio do correio, apro-— MN ema mm e mr erra mem na nã vado por decreto de 16 de Novembro de 1912, e do decreto n.º 25:820, de 6 de Setembro de 1935, que seja elevado a 3.000$ o máximo do pagamento de vales do correio e telegráficos na estação telégrafo-postal de Pedras Salgadas, concelho de Vila Pouea de Aguiar, distrito de Vila Real.
+
+Ministério das Obras Públicas e Comunicações, 5 de Maio de 1936. — O Ministro das Obras Públicas é Comunicações, Joaguim José de Andrade e Silva Abran-

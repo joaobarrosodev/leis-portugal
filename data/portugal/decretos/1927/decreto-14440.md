@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14440-1927-678416
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14440-1927-678416
+  content_url: https://files.diariodarepublica.pt/1s/1927/10/23100/20082009.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:20:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c2cd1fc5eb29850a226b5e944ebb57373d659bba8746b68f042c18109b0689e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:20:49Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14440
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/23100/20082009.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/23100/20082009.pdf)
+
+Considerando que pelo decreto com fôrça de lei n.º 14:233, de 7 de Setembro de 1927, deve o novo Arsenal Naval ser feito por empreitadas sucessivas, utilizando as reparações alemãs;
+
+Considerando que uma vez iniciadas as obras com o trabalho da primeira empreitada, elas não poderão ser interrompidas sob pena de se perder parte do trabalho feito, o que traria graves prejuízos;
+
+Considerando pois que é indispensável para o conjunto geral das obras fixar antecipadamente o quantitativo a empregar com proveniência das reparações alemãs, evitando que ao fazer-se segunda ou terceira empreitada já se encontrem esgotadas essas disponibilidades ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Ficam desde já reservadas para ocorrerem à satisfação de contratos relativos às obras do novo Arsenal Naval as importâncias abaixo designadas, a receber por conta das reparações alemãs, na parte consignada à metrópole, a que se refere o artigo 1.º do decreto n.º 12:601, de 5 de Novembro de 1926, importâncias estas que não poderão ter outra aplicação:
+
+No 5.º ano Dawes (1928-1929) 1 milhão de mar-
+
+COs-OuTO ;
+
+Em cada um dos anos seguintes até o 16.º (1939-
+
+19490), inclusivo, 3 milhões de marcos-ouro.
+
+Árt. 2.º Os contratos feitos ao abrigo do artigo anterior serão imediatamente enviados à Comissão Excentiva da Conforência da Paz, seguindo-se as prescrições legais logo que sejam aprovados polas entidades a quo se refero o artigo 3.º do decreto n.º 14:233, de 7 de Setembro de 1927.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-so portanto a todas as autoridades a quem o conhecimento e exccução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 19 de Outubro de 1927.-— ANTÓNIO USCAR DE FRAGOSO CARMONA — José Vicente de Freitas — Manuel Rodriques Júnior — João José Sinel de Cordes— Abilio Augusto Valdês de Passas. e Sousa— Agnelo Portela— António Maria de Bettencourt Rodrigues— Artur Trens Ferraz — João Belo— José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+—qcUDCBMS<———

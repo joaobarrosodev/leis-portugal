@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:55865
 title: Autorização da CNPD n.º 5497/2013
 short_title: null
-summary: YE LIUMEI — video - Loja - Rua Eng Frederico Ulrich - Maia
+summary: '[nome] — video - Loja - Rua Eng Frederico Ulrich - Maia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: YE LIUMEI'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ Proc. n° 4754/10
 AUTORIZAÇÃO N° 5497/2013
 I.
 O Pedido
-Ye Liumei veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Rua Eng. Frederico Ulrich, n.° 2809 na Maia.
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada]. Frederico Ulrich, n.° 2809 na Maia.
 Não existe comissão de trabalhadores.
 Pretende-se colocar 8 câmaras que abrangem as seguintes áreas: interior da loja e corredores/zonas de exposição de produtos e entrada.
 Análise
@@ -107,7 +107,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 II.
 Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Ye Liumei.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

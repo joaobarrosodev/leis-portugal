@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2775-1921-511414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2775-1921-511414
+  content_url: https://files.diariodarepublica.pt/1s/1921/06/11400/08000800.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:03:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8b6716ce0af47b99aa4f3f9bce8114698565af82d38c0037027b0e653258a01a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:03:22Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2775
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/11400/08000800.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/11400/08000800.pdf)
+
+A fim de se regular a execução do disposto nos artigos 80.º e 31.º da Lei da Separação, sob proposta da respectiva Comissão Central e nos termos do artigo 191.º da mesma lei: manda o Govêrno da República Portaguesa, peló Ministro da Justiça e dos Cultos, observar as seguintes instruções :
+
+1.º Que em cada concelho seja organizada, pela respectiva autoridade administrativa, uma relação de todos os templos ou edifícios nas condições dos artigos 30.º e 81.º da lei de 20 de Abril de 1911, devendo, relativamente a cada edifício, ser feita a respectiva descrição com indicação da invocação religiosa, do lugar e freguesia em que é situado, do nome da pessoa ou entidade proprietária, do título de aquisição, sua data ou cartório ou repartição pública onde existe.
+
+2.º A relação referida no artigo anterior será feita em duplicado, devendo um dos exemplares ser enviado à Direcção Geral da Justiça e dos Cultos (4.º Repartição).
+
+3.º Na descrição de cada edificio deverá indicar-se se êle já era aplicado ao culto em 20 de Abril de 1911, ou qual a data em que ao mesmo culto foi aberto pela primeira vez, se se tratar de edifício construído ou adquirido posteriormente à Lei da Separação.
+
+4.º De futuro, e para os efeitos do mencionado artigo 30,º da Lei da Separação, será sempre lavrado, perante a autoridade administrativa, um auto da abertara, pela primeira vez, ao culto, dos edifícios ou templos que venham a ser adquiridos ou construídos expressamente para fins cultuais, auto de que será enviada cópia à Direecão Geral da Justica e dos Cultos, e no qual se conterão as indicações a que se refere o n.º 1.º desta portaria.
+
+5.º Na disposição dos citados artigos 30.º e 31.º não se compreendem os edifícios que não tenham sido adquiridos ou construídos para fins cultuais, nem os prédios, ou partes de prédios, pertencentes a particulares e tomados de arrendamento por quaisquer agrupamentos, igrejas ou confissões religiosas, para o exercício do culto, e bem assim as capelas-jazigos.
+
+6.º Sempre que as autoridades tenham conhecimento de que nos edificios nas condições dos artigos 30.º e 31.º da Lei da Separação se pretende impor qualquer hipoteca ou ónus real, ou que se pretende fazer a sua alienação, ou ainda de que são por qualquer forma desvalorizados, devem do facto dar conhecimento à Direcção Geral da Justiça e dos Cultos, indicando o cartório, tribunal on repartição por onde se, tenha ou esteja para praticar o acto.
+
+Paços do CGovêrno da República, 4 de Junho de 1921. — O Ministro da Justiça e dos Cultos, José do Vale de Matos Cid. '

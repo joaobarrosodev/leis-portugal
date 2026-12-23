@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16932-1929-295995
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16932-1929-295995
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/12500/12931293.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 215c7c5bec6064c1839dddd3e1adb8a33c574c1fa4cbe1b155812bca4cab8bf9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:36Z'
+  checked_at: '2026-12-23T14:48:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16932
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/12500/12931293.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/12500/12931293.pdf)
+
+Considerando que pelo decreto n.º 10:457, publicado no Diário do Govêrno n.º 10, 1.º série, de 14 de Janeiro de 1925, foi cedido à Junta de Freguesia de Cerdal, concelho de Valença, para construção de um lavadouro público, o resto do terreno do antigo passal do pároco da freguesia, com a área de 800 metros quadrados;
+
+Considerando que a entidade cessionária nenhuma aplicação deu ao terreno cedido, não tendo assim sido executada a cláusula principal do decreto de cedência;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro da Justiça e dos Cultos: hei por bem decretar, nos termos do artigo 6.º da lei n.º 420, de 11 de Setembro de 1915, que seja declarado nulo e sem efeito o decreto n.º 10:457, publicado no Diário do Govêrno n.º 10, 1.º série, de 14 do Janeiro de 1925, em virtude do qual foi cedido à Junta de Freguesia de Cerdal, concelho de Valença, 0 resto do terreno do antigo passal do pároco da freguesia, com a área de 800 metros quadrados, para construção de um lavadouro público.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 1 de Junho de 1929. —. AxTÓNIO OsCAR DE FRAGOSO Carmona — Mário de Figueiredo.

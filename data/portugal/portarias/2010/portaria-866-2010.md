@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:344206:por
 title: Portaria n.º 866/2010
 short_title: null
-summary: Concessiona a zona de caça turística das Serras, por um período de 12 anos, a Francisco Miguel Tojo Palhavã de Almeida,
-  constituída por dois prédios rústicos sitos na freguesia de Alqueva, município de Portel (processo n.º 5576-AFN)
+summary: Concessiona a zona de caça turística das Serras, por um período de 12 anos, a [nome], constituída por dois prédios
+  rústicos sitos na freguesia de Alqueva, município de Portel (processo n.º 5576-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -116,7 +116,7 @@ Manda o Governo, pelo Secretário de Estado das Florestas e Desenvolvimento Rura
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística das Serras (processo n.º 5576-AFN), por um período de 12 anos, renovável automaticamente por período de igual duração, a Francisco Miguel Tojo Palhavã de Almeida, com o número de identificação fiscal 177640030 e sede na Rua dos Combatentes da Grande Guerra, 16, 7220-414 Portel, constituída por dois prédios rústicos, sitos na freguesia de Alqueva, município de Portel, com a área total de 542 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística das Serras (processo n.º 5576-AFN), por um período de 12 anos, renovável automaticamente por período de igual duração, a [nome], com o número de identificação fiscal [número] e sede na [morada], constituída por dois prédios rústicos, sitos na freguesia de Alqueva, município de Portel, com a área total de 542 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Efeitos da sinalização
 

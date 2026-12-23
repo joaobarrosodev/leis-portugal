@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:600919:por
 title: Decreto n.º 8/82
 short_title: null
-summary: Comuta a pena de prisão maior aplicada a Dinis Afonso Lima de Almeida Lucas
+summary: Comuta a pena de prisão maior aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -91,7 +91,7 @@ de 26 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de prisão maior, subsistente após a aplicação do perdão da [Lei n.º 3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068), de 13 de Março, aplicada a Dinis Afonso Lima de Almeida Lucas por Acórdão de 2 de Julho de 1980 do Tribunal de Matosinhos (processo n.º 2739/78 - Q - 2.º Juízo), reduzindo-a em 2 anos, 11 meses e 24 dias de prisão maior.
+É comutada a pena de prisão maior, subsistente após a aplicação do perdão da [Lei n.º 3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068), de 13 de Março, aplicada a [nome] por Acórdão de 2 de Julho de 1980 do Tribunal de Matosinhos (processo n.º [número] - Q - 2.º Juízo), reduzindo-a em 2 anos, 11 meses e 24 dias de prisão maior.
 
 Assinado em 22 de Dezembro de 1981.
 

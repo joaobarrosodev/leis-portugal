@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:66085
 title: Autorização da CNPD n.º 5793/2014
 short_title: null
-summary: Ramiro Manuel Cardoso Catarino — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ramiro Manuel Cardoso Catarino'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 8521/ 2014
 AUTORIZAÇÃO N.º 5793/ 2014
-Ramiro Manuel Cardoso Catarino, proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço Av. dos Combatentes da Grande
-Guerra nº 43 1495-039 Algés
+[nome], proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço [morada]
 O sistema é composto por 5 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Locais de atendimento ao público/ Balcão/ Armazém/ Zonas de exposição de artigos/ Montras/ Zonas da caixa/
 Há visualização das imagens em tempo real.
@@ -94,7 +93,7 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 vida privada, previsto no artigo 7º, n.º 2, da LPD. O artigo 8.º, n.º3 e o artigo 31.º da Lei n.º 34/2013, de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Ramiro Manuel Cardoso Catarino
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

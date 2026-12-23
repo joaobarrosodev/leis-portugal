@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:59270
 title: Autorização da CNPD n.º 8761/2013
 short_title: null
-summary: Ana Paula dos Santos Monteiro — Estudo observacional sobre as propriedades das iamgens usadas na elicitação e avaliação
-  de comportamentos linguísticos…
+summary: '[nome] — Estudo observacional sobre as propriedades das iamgens usadas na elicitação e avaliação de comportamentos
+  linguísticos…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Paula dos Santos Monteiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.9: 11615/2013 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 876| 12013 1. Do Pedido
-Ana Paula dos Santos Monteiro, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre as propriedades das imagens usadas na elicitação e avaliação de comportamentos linguísticos.
 O estudo visa analisar a adequação das propriedades das imagens que os terapeutas da fala usam para fazer o diagnóstico das alterações da linguagem da criança. Assim.
 serão incluídas neste estudo setenta e duas crianças com oito anos, monolingues e falantes nativos de Português Europeu, sem défice de acuidade visual, sem alterações visuo-percetivas, sem défice de atenção e sem patologias da linguagem, a frequentar as escolas participantes neste projeto. As crianças serão distribuídas em dois grupos de controlo com desenvolvimento da linguagem típico e um grupo experimental com desenvolvimento da linguagem atípico. O diagnóstico de perturbação da linguagem expressiva de tipo evolutivo do grupo experimental será estabelecido ou confirmado pela investigadora e confirmado por outro terapeuta da fala.
@@ -132,7 +132,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Paula dos Santos Monteiro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre as propriedades das imagens usadas na elicitação e avaliação de comportamentos linguísticos.
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (sexo, idade, mês e ano de nascimento, língua materna, monolingue, escola), grelha da observação da linguagem - nivel escolar, teste de atenção d2, prova da figura complexa de Rey, teste de Snellen, gravação em formato vídeo dos registo dos movimentos oculares com recurso à metodologia de eye tracking e registo áudio dos enunciados linguísticos produzidos.
 Entidades a quem podem ser comunicados: Não há.

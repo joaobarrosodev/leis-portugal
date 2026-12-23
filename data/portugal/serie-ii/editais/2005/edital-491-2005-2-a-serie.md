@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 491/2005 (2.ª série)
 
-Edital n.º 491/2005 (2.ª série). - Para os devidos efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 9 de Março de 2005, é dada sem efeito a suspensão da inscrição da Dr.ª Ana Cristina Delgado (cédula profissional n.º 15 342-L), edital n.º 255/2004, publicado no Diário da República, 2.ª série, n.º 43, de 20 de Fevereiro de 2004, tendo sido nesta data efectuados todos os averbamentos e comunicações.
+Edital n.º 491/2005 (2.ª série). - Para os devidos efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 9 de Março de 2005, é dada sem efeito a suspensão da inscrição da Dr.ª [nome] (cédula profissional n.º [número]), edital n.º 255/2004, publicado no Diário da República, 2.ª série, n.º 43, de 20 de Fevereiro de 2004, tendo sido nesta data efectuados todos os averbamentos e comunicações.
 
 9 de Março de 2005. - O Bastonário, Rogério Alves.

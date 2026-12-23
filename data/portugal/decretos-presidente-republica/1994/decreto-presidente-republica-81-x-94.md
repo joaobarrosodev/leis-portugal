@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:478821:por
 title: Decreto do Presidente da República n.º 81-X/94
 short_title: null
-summary: Revoga, por indulto, por razões humanitárias, a pena acessória de expulsão do País aplicada a Maria Teresa Martins
-  Batista no processo n.º 238/92 do Tribunal de Círculo de Portimão
+summary: Revoga, por indulto, por razões humanitárias, a pena acessória de expulsão do País aplicada a [nome] no processo
+  n.º [número] do Tribunal de Círculo de Portimão
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -90,7 +90,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Maria Teresa Martins Batista, de 30 anos de idade, no processo n.º 238/92 do Tribunal de Círculo de Portimão é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 30 anos de idade, no processo n.º [número] do Tribunal de Círculo de Portimão é revogada, por indulto, por razões humanitárias.
 
 Assinado em 22 de Dezembro de 1994.
 

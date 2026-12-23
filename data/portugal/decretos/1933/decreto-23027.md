@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23027-1933-330206
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23027-1933-330206
+  content_url: https://files.diariodarepublica.pt/1s/1933/09/20800/16291629.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:33:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8688f587b47843a8708779e84d20f2968969d070e51aa683cff4a0de2d1fd0b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:33:39Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23027
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/09/20800/16291629.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/09/20800/16291629.pdf)
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal do Asilo de Salvador Brandão, da freguesia de Gulpilhares, destinado a inválidos, a cargo da, Misericórdia de Vila Nova. de Gaia, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+Imédico. .....clcccc cs 300500 1 capelão. .....cccc o... 800800 l regente. ... cc... 0.2. 240800 1 ajudante... e... 240800 1 cozinheira .......c. 0... 240500 5 auxiliares, a 1208 +... ....is. 600800 l porteiro ... cc... <<... 120500 1 barbeiro . ............ 100800 1 hortelão . ... cc... 0... 120800 1 feitor . cc... 0... 250800 1 chefe de serviços agrícolas ..... 240800 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Setembro de 1933. — António Oscar DE FRAGOSO CARMONA — Antonino Raúl da Mata Gomes Pereira.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15003-1928-651321
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15003-1928-651321
+  content_url: https://files.diariodarepublica.pt/1s/1928/02/03300/02960296.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:50:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b46cc2eeec08e1ce751729ae8d61fc2fa8f9d6fbd98e3bf3f5893b36f569201
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:50:04Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15003
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/03300/02960296.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/03300/02960296.pdf)
+
+Sendo necessário manter com a regularidade indispensável as publicações dêste Ministério: Arquivo das Colónias, Anuário Colonial e Estatistica Geral, que têm sido feitas apenas a largos intervalos, e perdendo, por êsse facto, uma grande parte da sua utilidade;
+
+Considerando que os trabalhos de organização de tam úteis publicações representam um grande excesso de serviço para os funcicnários que dêles forem encarrega-08; €
+
+Considerando que as gratificações em tempo arbitradas para a remuneração de tais trabalhos devem ser actualizadas, mas que não há diploma legal que o permita;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte :
+
+Artigo 1.º No orçamento para o ano económico de 1928-1929 será inscrita a verba de 7.200, sob a rubrica de «Gratificações a três funcionários encarregados, um dos trabalhos de organização do Arquivo das Colónias, outro dos do Anuário Colonial, e o terceiro dos da Estatística Geral, a 2.400$».
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer 9 cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Paços do Govêrno da Repáblica, em 8 de Fevereiro de 1928. — AntTÓNIO ÓsCAR. DE Fragoso CARMONA — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — Antônio Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa — Artur Ivens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+Impnwrsa NACIONAL DE LISBOA

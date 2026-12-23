@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4764-1926-161290
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4764-1926-161290
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/26600/20872087.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70460b1a2ba13393461e59254511a1d001a5be63046ee787aadb363e5b5a5e64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:25Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4764
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26600/20872087.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26600/20872087.pdf)
+
+Considerando que so torna indispensável coibir abazos que, com grave prejuizo da economia nacional, se " podem dar por virtudo dá não entrega das declarações, -modêlo A, em resgate dos compromissos tomados pelos “Importadores ; .
+
+Atendendo ainda a que sôbre as operações realizadas antes de 31 do Agosto do corrente ano e destinadas ao pagamento do mercadorias a importar é já decorrido um período de quási três meses :
+
+Manda o Govêmo da República Portuguesa, pelo Miuistro das Finanças, determinar o seguinte:
+
+a) São mulas todas as anturizações de compra de cambiais concedidas pela Inspecção do Comércio Bancirio e bem assim as declarações, medêlo À, à que se refere o artigo 13.º do deeroto n.º 10:71, de 6 de Sctembro de 4924, emitidas com data anterior a 1 de Setembro de 1920, podendo, no emtanto, serrir para resgatar eomproimissos tomados nos bancos e banqueiros autorizados até aquela data; . .
+
+b) Pela Inspeoção do Comércio Bancário ou saas delegações poderão ser substituídas ou revalidadas aquebs autorizações mediante comprovação de que não foram ainda pagas nO esitungero as mercadorias a que dizem TeSpeito ; ' e
+
+20817 c) Desds a data da publicação desta portaria é expressamente proibida aos bancos e banqueiros autoriza-«dos a aceitação, para venda de cambiais, das autorizações referidas na alinea a) que não tenham sido substituídas ou revalidadas nos termos da alinea 5).
+
+Paços do Governo da República, 27 de Novembro de 1926. — O Ministro das Finanças, João «José Sinel de Cordes. . , a

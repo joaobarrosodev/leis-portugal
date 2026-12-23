@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17272-1959-431846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17272-1959-431846
+  content_url: https://files.diariodarepublica.pt/1s/1959/07/16400/08270827.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:23:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: df4ddf17a53d215765454aa62d194be38117b71e2c144b8fe83d75e90b686e63
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:23:44Z'
+  checked_at: '2026-12-23T14:49:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17272
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/16400/08270827.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/16400/08270827.pdf)
+
+Tornando-se necessário definir a posição no quadro dos capitães-de-mar-e-guerra da classe de marinha dos oficiais do mesmo posto provenientes do extinto quadro de pilotos aviadores aeronavais a quem, pelo Conselho Superior da Armada, tenha sido atribuída uma antiguidade relativa correspondente à dos oficiais do quadro de capitães-de-fragata da mesma classe:
+
+Manda o Governo da República Portuguesa, pelos Ministros da Defesa Nacional e da Marinha, ao abrigo do disposto no Decreto-Lei n.º 41 594, de 23 de Abril de 1958, o seguinte:
+
+1. Aos capitães-de-mar-e-guerra da classe de marinha provenientes do extinto quadro de pilotos aeronavais à quem, nos termos da Portaria n.º 16 738, tenha sido atribuída, pelo Conselho Superior da Armada, antiguidade relativa entre capitães-de-fragata poderá ser fixada oportunamente, pelo conselho de promoções a capitão-de-mar-e-guerra da referida classe, nova antiguidade relativamente a capitães-de-mar-e-guerra.
+
+2. Para este efeito, os referidos oficiais, tal como se fossem capitães-de-fragata, serão incluídos na lista dos “capitães-de-fragata da sua classe a submeter à escolha para promoção a capitão-de-mar-e-guerra quando a antiguidade que lhes foi fixada pelo Conselho Superior da Armáda o determinar, de acordo com as normas em vigor reguladoras das condições em que os capitães-de-fragata são submetidos à escolha para promoção a capitão-de-mar-e-guerra, sendo então apreciados pelo aludido conselho de promoções.
+
+3. O funcionamento do conselho de promoções a capitão-de-mar-e-guerra da classe de marinha, no respeitante à determinação da posição relativa dos oficiais referidos em 1 entre os capitães-de-mar-e-guerra, obedecerá às condições estabelecidas para a escolha dos oficiais a promover a capitão-de-mar-e-guerra, e das “decisões do conselho não há recurso.
+
+Presidência do Conselho e Ministério da Marinha, 20 de Julho de 1959. — O Ministro da Defesa Nacional, Júlio Carlos Alves Dias Botelho Moniz. — O Ministro da Marinha, Fernando Quintanilha M endonça Dias.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26261-1936-686013
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26261-1936-686013
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/02000/01000100.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:28:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7f4f7993e921d7e2f7e846c6c25dab0242b4a04ec0d0ffa3e8370b6d30d859a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:28:59Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26261
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02000/01000100.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02000/01000100.pdf)
+
+Usando da faculdade conferida pelo artigo 45.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935, o Govêrno deereta e eu promulgo o seguinte:
+
+' Artigo 1.º Nos termos do artigo 13.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935, são atribuídas a título de despesas de representação ao secretário geral e ao director geral dos serviços administrativos do Mi: nistório dos Negócios Estrangeiros respectivamente as mensalidades de 5003 e 2503.
+
+Art. 2.º As despesas de representação e de residência referidas nos artigos 233.º e 235.º do decreto n.º 26:162 e os subsídios consignados no Orçamento Geral do Estado para os cônsules de 4.º classe. serão pagos apenas com a dedução do imposto do sêlo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Janeiro de 1936. AxTÓNIO ÓsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima —: Manuel Rodrigues Júnior — Abilio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarâis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião - Garcia Ramires — Rafael da Silva Neves Duque.
+
+DOTADAS TD OT

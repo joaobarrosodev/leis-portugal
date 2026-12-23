@@ -112,7 +112,7 @@ I - Dados pessoais:
 
 Nome: Lídia de Jesus das Neves Gonçalves.
 
-Data de nascimento: 18.07.1982
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

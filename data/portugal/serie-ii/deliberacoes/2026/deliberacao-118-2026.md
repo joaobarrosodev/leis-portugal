@@ -101,7 +101,7 @@ Nome: Paulo Jorge Nunes Gonçalves Carmona.
 
 Nacionalidade: Portuguesa.
 
-Data de Nascimento: 1966-01-24.
+Data de Nascimento: [data].
 
 Cédula Ordem dos Engenheiros: 45 264
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14202
 title: Autorização da CNPD n.º 447/2009
 short_title: null
-summary: Fernando dos Santos Madeira — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fernando dos Santos Madeira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 829/08
 AUTORIZAÇÃO N.° 447/2009
 Pedido
-Fernando dos Santos Madeira veio notificar um tratamento de videovigilância a realizar no Edifício sito na Av. Infante Santo, n.º 355, em Lisboa, com a finalidade de "protecção de pessoas e bens".
+[nome] veio notificar um tratamento de videovigilância a realizar no Edifício sito na [morada], com a finalidade de "protecção de pessoas e bens".
 Pretende-se colocar 7 câmaras fixas que captam imagens do hall de entrada do prédio, porta lateral de acesso às traseiras do edifício, entradas dos elevadores (hall)
 nos diferentes pisos.
 Análise
@@ -129,7 +129,7 @@ Dias úteis das 10 às 13 h 3 duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Face ao exposto, a CNPD autoriza a recolha de imagens, na condição de todos os condóminos e arrendatários prestarem o seu consentimento (artigos 4.°, n.° 4, 27.°, 28.°, n.º 1, alínea a) e 30.°, todos da Lei n.º 67/98) - devendo ser observadas as seguintes condições:
-1. Responsável pelo tratamento - Fernando dos Santos Madeira 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Categoria de dados pessoais tratados: imagens.
 4. Transmissão de dados pessoais: Não há.
 5.

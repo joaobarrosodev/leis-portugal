@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:72991367:por
 title: Edital n.º 2/2016
 short_title: null
-summary: Torna público o levantamento da suspensão da inscrição na Ordem dos Advogados da senhora Dra. Cláudia Esteves
+summary: Torna público o levantamento da suspensão da inscrição na Ordem dos Advogados da senhora Dra. [nome]
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 2/2016
 
-Rui Santos, Presidente do Conselho de Deontologia de Lisboa Faz Saber, que, com efeitos a partir de 11/11/2015, foi determinado o levantamento da suspensão da inscrição da Sra. Dra. Cláudia Esteves, Portador da cédula profissional n.º 44262L, em virtude do cumprimento da pena aplicada no processo disciplinar n.º 1577/2012-L/D.
+Rui Santos, Presidente do Conselho de Deontologia de Lisboa Faz Saber, que, com efeitos a partir de 11/11/2015, foi determinado o levantamento da suspensão da inscrição da Sra. Dra. [nome], Portador da cédula profissional n.º [número], em virtude do cumprimento da pena aplicada no processo disciplinar n.º [número].
 
 21 de dezembro de 2015. - O Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados, Rui Santos.
 

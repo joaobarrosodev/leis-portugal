@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:80047
 title: Autorização da CNPD n.º 7230/2015
 short_title: null
-summary: Olga Esmeralda Padrão Azevedo da Silva — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Olga Esmeralda Padrão Azevedo da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7230/2015
 I. Pedido
-Olga Esmeralda Padrão Azevedo da Silva notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo sobre a Prevalência da Doença de Fabry em Doentes com Miocardiopatia Não
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um "Estudo sobre a Prevalência da Doença de Fabry em Doentes com Miocardiopatia Não
 Compactada".
 Este estudo prevê a participação de aproximadamente 80 doentes com Miocardiopatia
 Não Compactada, recrutados num período de cerca de 2 anos, num dos seguintes centros: Centro Hospitalar do Alto Ave, Centro Hospitalar Tondela e Viseu, Hospital dos Covões, Hospital de Viana do Castelo, Hospital Garcia de Orta, Centro Hospitalar de Tâmega e Sousa, Centro Hospitalar de Trás-os-Montes e Alto Douro, Hospital de
@@ -121,7 +121,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 m.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Olga Esmeralda Padrão Azevedo da Silva;
+Responsável pelo tratamento: [nome];
 Finalidade: "Estudo sobre a Prevalência da Doença de Fabry em Doentes com
 Miocardiopatia Não Compactada";
 Categoria de Dados pessoais tratados: código do participante; género; data de nascimento; sinais vitais; história clínica pessoal e familiar; dados clínicos sobre a doença; resultados de exames imagiológicos; medicação; tratamento; resultados de exames laboratoriais; estudo genético.

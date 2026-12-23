@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39658-1954-635265
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39658-1954-635265
+  content_url: https://files.diariodarepublica.pt/1s/1954/05/10900/05550556.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:31:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd4c00cb79db845ad7015274a7f8c505132296c79a8c86aaab5797e74336fc0c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:31:15Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39658
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/05/10900/05550556.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/05/10900/05550556.pdf)
+
+Pelo & único do artigo 7.º da Portaria Ministerial n.º 16, publicada em Luanda em 23 de Outubro de 1945, foi autorizado o Governo-Geral de Angola a criar um lugar de inspector do ensino particular, a prover por professor efectivo de qualquer grau de ensino e com vencimento de 1.º classe do grupo F da tabela anexa ao Decreto n.º 29 680, de 12 de Junho de 1939.
+
+O vencimento assim atribuído ao novo lugar, que veio de facto a ser criado ao abrigo da referida autorização legal, é o dos inspectores do ensino primário.
+
+Acontece, porém, que na província de Angola é bastante considerável o número de estabelecimentos que ministram ensino de grau mais elevado do que aquele o que impõe a necessidade de o cargo ser provido por pessoa com habilitação mais elevada do que a exigida aos inspectores de instrução primária. ? 556 a
+
+Por este motivo, e tendo em consideração o que representou o Governo-Geral;
+
+De harmonia com o parecer do Conselho Ultramarino; Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º O lugar de inspector do ensino particular atribuido à província de Angola será de futuro provido em indivíduo habilitado com um curso superior e que tenha exercido o ensino liceal ou profissional em estabelecimentos oficiais ou particulares e terá o vencimento dos professores do ensino liceal da mesma província, sem diuturnidades, e ainda direito aos abonos de despesas de viagem e ajudas de custo que a lei prevê para as deslocações, na província, dos funcionários da categoria que lhe fica reconhecida. ,
+
+Art. 2.º Fica o governador-geral autorizado a abrir, observadas as disposições legais aplicáveis, o crédito especial necessário para suportar 0 encargo criado por esto decreto, servindo de contrapartida disponibilidades ou recursos orçamentais.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Maio de 1954. — Fraxcisco Hrerxo CraveIRO LOPES — Antônio de Oliveira Salazar — Manuel Maria Sarmento Rodrigues.
+
+Para ser publicado no Boletim Oficial de Angola. — HM. M. Sarmento Rodrigues.

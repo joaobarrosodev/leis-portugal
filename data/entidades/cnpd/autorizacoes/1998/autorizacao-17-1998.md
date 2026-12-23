@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10584
 title: Autorização da CNPD n.º 17/1998
 short_title: null
-summary: MARIA MADALENA RIBEIRO PEIXOTO PEREIRA — Base de dados, gestão de clientes, análises laboratoriais
+summary: '[nome] — Base de dados, gestão de clientes, análises laboratoriais'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA MADALENA RIBEIRO PEIXOTO PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 Proc. N° 253/97
-AUTORIZAÇÃO NI· 98 1. Maria Madalena Ribeiro Peixoto Pereira veio requerer Autorização para funcionamento do ficheiro de gestão dos clientes que pedem a realização de análises laboratoriais. A informação de identificação do cliente é recolhida pessoalmente. E registado, igualmente, o nome da entidade ou médico requisitante. É tratada automaticamente o tipo de análise requerida e, após a sua realização, são registados os resultados laboratoriais das análises efectuadas pela empresa.
+AUTORIZAÇÃO NI· 98 1. [nome] veio requerer Autorização para funcionamento do ficheiro de gestão dos clientes que pedem a realização de análises laboratoriais. A informação de identificação do cliente é recolhida pessoalmente. E registado, igualmente, o nome da entidade ou médico requisitante. É tratada automaticamente o tipo de análise requerida e, após a sua realização, são registados os resultados laboratoriais das análises efectuadas pela empresa.
 Os dados recolhidos são pertinentes, necessários e não excessivos em relação à finalidade do ficheiro (cf. art° 12° n° 1 e 2 da Lei 10/91).
 Porém, porque se trata de dados sensíveis (dados de saúde), enquadráveis na previsão do art° 11° n° 1 al. b) da Lei 10/91 de 29 de Abril, na redacção da Lei 28/94 de 29 de
 Agosto, o tratamento automatizado só pode ser efectuado se o laboratório, responsável pelo ficheiro, obtiver - dos titulares dos dados - autorização para o tratamento daquela informação (cf. art° 11° n° 3 e 17° n° 2 dos referidos diplomas).
@@ -104,7 +104,7 @@ Seguros) à informação sem autorização expressa dos titulares.
 Deve ter-se em atenção o disposto no art° 28° n° 3 da Lei 10/91 que estabelece que o direito de acesso aos dados de carácter médico «deve ser comunicada à pessoa a quem respeite, por intermédio de médico por ela designada». Nos casos de análises mais sensíveis, nomeadamente em relação a "diagnósticos fatais", deverá ser limitado o acesso à informação (cf. art° 40° n° 1 e 2 do Código Deontológico da Ordem dos
 Médicos).
 A Comissão Nacional de Protecção de Dados Pessoais Informatizados delibera autorizar, nos termos do art° 8° nº1 al. b) , 17° n° 2 e 18° da Lei 10/91, na redacção introduzida pela Lei 28/94 de 29 de Agosto, a manutenção do ficheiro automatizado, nos seguintes termos:
-1. Responsável: Maria Madalena Ribeiro Peixoto Pereira, com sede na Av. Vasco da
+1. Responsável: [nome]
 Gama, n.º 150 R/C 4470 MAIA
 Rua de São Bento, n." 148, 3." - 1200 LISBOA — Telefones: (01) 396 62 28 - 396 61 90 - Fax: (01) 397 68 32
 
@@ -142,7 +142,7 @@ EM CONCLUSÃO:
 4. O responsável do ficheiro deverá tomar medidas rigorosas para tornar efectiva a confidencialidade, estabelecer níveis de acesso (mediante password) em função do tipo de dados e das funções desempenhadas.
 5. Os resultados das análises clínicas só poderão ser conservados por um período não superior a 3 anos.
 Lisboa, 12 de Fevereiro de 1998 den
-Amadeu Francisco Ribeiro Guerra (relator)
+Amadeu Francisco [nome] Guerra (relator)
 Luís José Durão Barroso
 João Alfredo M. Labescat da Silva
 Augusto Victor Coelho (Presidente)

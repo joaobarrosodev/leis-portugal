@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21783-1932-599555
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21783-1932-599555
+  content_url: https://files.diariodarepublica.pt/1s/1932/10/25000/20802080.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:56:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e066672a3afa75ac339cb068e76b3cfcbbdbf70b33ba6ff2d39ed66f08e6bed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:56:01Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21783
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/25000/20802080.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/25000/20802080.pdf)
+
+Sendo indispensável alterar o decreto n.º 18:104, de 19 de Março de 1950, que reorganizou o Conselho S3nperior da Instrução Pública, na parte referente à constituição da Secção do Ensino Técnico, por forma a dar representação ao reitor da Universidade Técnica, a exemplo do que sucede com a Secção do Ensino Superior, da qual fazem parte os reitores das Universidades ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Da Secção do Ensino Técnico do Conselho Superior da Instrução Pública, além dos representantes indicados no artigo 24.º do decreto n.º 18:104, de 19 de Março de 1930, faz parte, como vogal, o reitor da Universidade Técnica de Lisboa.
+
+Art. 2.º Os encargos resultantes da execução do presente decreto são custeados, no corrente ano económico, pelas fôrças da dotação inscrita no capítulo 2 º, artigo 19.º, n.º 1), do orçamento do Ministério da Instrução Pública para o referido ano económico, destinada aó Conselho Superior da Instrução Pública.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se*portanto a todas as autoridades a quem » conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramerte como nêle se contém.
+
+Os Ministros dé todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 14 de Outubro de 1932.— ANTÓNIO ÓSCAR DE Fragoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigres Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimarais — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebustião Garcia Ramires.

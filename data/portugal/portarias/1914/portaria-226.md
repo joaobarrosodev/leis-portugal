@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/226-1914-490458
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/226-1914-490458
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/16400/08250825.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:54:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8903ad73f285b18ed3c8ea837d526bc1c8f9aa2447dd5e14e090bcf9c01ee83
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:54:48Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 226
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16400/08250825.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16400/08250825.pdf)
+
+Sendo de reconhecida vantagem não obrigar um aluno a repetir o exame duma disciplina em que já tenha sido aprovado, pelo facto de pretender usar dela com um fim diferente daquele que correspondeu à forma como o realizou a primeira vez;
+
+Atendendo a que sôbre o assunto foram unânimes os Conselhos da Faculdades de Sciências das três Universidades da República e ainda o Conselho de Instrução da Escola de Ctucrra:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro de Instrução Pública, que o aluno que tenha obtido aprovação num exame de grupo de bacharelato que compreenda uma disciplina preparatória para qualquer das escolas de apiicação, designadamente a de Guerra e a Naval, não seja obrigado, para a admissão nessas escolas, à repetir a disciplina isolada, podendo concorrer com a certidão do exame do grupo, desde que nela expliíeitamente so indique a disciplina preparatória exigida pelo regulamento da escola a que o candidato se destina e a cota de mérito que nela alcançou.
+
+Dada nos Paços do Govêrno da República, e publicada em 10 de Setembro de 1914.==0 Ministro de Instrução Pública, José de Matos Sobral Cid.

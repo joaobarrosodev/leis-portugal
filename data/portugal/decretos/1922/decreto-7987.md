@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7987-1922-570142
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7987-1922-570142
+  content_url: https://files.diariodarepublica.pt/1s/1922/01/01700/00650066.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:12:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 897d78b3a0b1506b82e1cae8e9f9dd215cdd632203ebe9bafa0e4b4035fc9d58
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:12:05Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7987
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/01700/00650066.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/01700/00650066.pdf)
+
+Havendo sido cedido à Sociedade de Instrução Militar Preparatória n.º 1, por decreto n.º 5:761, de 10 de Maio de 1919, publicado. no 14.º suplemento ao Diário do Govêrno n.º 98, da mesma data, o edifício do ex-cohvento dos Franciscanos, sito na Ruá da Graça, desta cidade; mas |. -
+
+Considerando que o referido edifício está judicialmente - reclamado pelos:seus antigos possuidores na 4.º vara civel da comarca de Lisboa; .
+
+» Considerando que, tendo sido susponsa há um ano a instrução militar preparatória e antorizado o funcionamento. facnltativo da Sociedade n.º 1, esta não tem, de facto, funcionado também; ,
+
+Considerando assim que é oportuno o momento de, sem prejuízo para qualquer serviço, fazer reverter o edifício à posse da Comissão Jurisdicional dos Beus das Esxtintas Congregações Religiosas, nos termos da lei n.º 1:062, de 5 de Novembro de 1920, para lhe dar qualquer aplicação legal;
+
+Considerando ainda que a fruição gratuita do” mesmo edifício pela mencionada Sociedade contraria abertamente o preceito expresso na lei n.º 1:062, precedentemente citada; . .
+
+Tendo ouvido u Comissão Jurisdicional dos Bens das Extintas Congregações réligiosas: .
+
+Hei por bem, nos termos e ao ubrigo dos decretos de 8 de Outubro e 31 de Dezembro de 1910, e lei n.º 1:062, de 5 do Novembro de 1920, e sob proposta do Ministro da Justiça e dos Cultos, decretur o seguinte:
+
+Artigo 1.º Fica sem efoito a cedôucia feita, por de-“ ereto n.º 5:761, de 10 de Maio de 1919, à Sociedade de Instrução Militar Preparatória n.º 1 do edifício do extinto Convento dos Franciscanos, sito na Raa da Graça, da cidade. de Lisboa, que voltará imediatamente, bem como O mobiliário, livros e instrumentos nele existentes, à posse da Comissão Jurisdicional dos Bens das Extintas Congregações Religiosas, nos termos 6 para Os fins da lei n.º 1:062, de 5 de Novembro de 1920.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Justiça e dos Cultos assim O tenha entendido e faço. executar. Paços do Govérno da República, 94 de Janeiro de 1922.— ANTÓNIO JOSÉ DE ÁLMEIDA — António de Abranches Ferrão. .

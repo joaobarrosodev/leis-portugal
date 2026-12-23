@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12810-1949-385628
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12810-1949-385628
+  content_url: https://files.diariodarepublica.pt/1s/1949/05/09700/03180318.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:54:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 32c563cf536ad8d23f6d313d2e0ad520b04f4b13383a19251ad4b0b8a941a279
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,74 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:54:44Z'
+  checked_at: '2026-12-23T14:49:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12810
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/05/09700/03180318.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/05/09700/03180318.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, fixar para a Estação Radiogoniométrica Aeronaval de Apúlia a seguinte lotação :
+
+Oficiais .
+
+Primeiro ou segundo-tenente (R) ...... 1
+
+Sargentos e praças do Corpo de Marinheiros da Armada
+
+1.º brigada
+
+Primeiro ou segundo-marinheiro artilheiro (a) 1
+
+2.º brigada
+
+Primeiro ou segundo-sargento radiotelegrafista . «cc cclcc lc.
+
+Primeiro ou segundo-sargento artífice Tadiotelegrafista .. cc...
+
+Cabos radiotelegrafistas . . .....
+
+Primeiros-marinheiros radiotelegrafistas.
+
+Segundos-marinheiros radiotelegrafistas. PSD) ita ha Primeiros-grumetes radiotelegrafistas ..
+
+Cabo fogueiro (D). . .....c...
+
+Primeiro ou segundo-marinheiro fogueiro (c) cc. ...
+
+Cabo torpedeiro . ....cccc...
+
+Primeiro ou segundo-marinheiro torpedeiro 18
+
+3.º brigada
+
+Cabo enfermeiro ......cc...
+
+Cabo do serviço geral. +... ...s.
+
+Primeiro ou segundo-marinheiro de manobra(a) cc ciclo. tipá Oo ája ao Primeiro ou segundo-marinheiro do serviço geral. cc cc.
+
+Segundo-cozinheiro . +... .. cc...
+
+Segundos-grumetes (d). . . . «1...
+
+Total... 2... 388 (a) Pode ser do serviço geral.
+
+(b) Pode ser da reserva.
+
+(ec) Com carta de motorista de carros pesados e ligeiros.
+
+(4) Uma das praças deve ter o oficio de barbeiro e outra o oficio de sapateiro.
+
+Ministério da Marinha, 9 de Maio de 1949. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

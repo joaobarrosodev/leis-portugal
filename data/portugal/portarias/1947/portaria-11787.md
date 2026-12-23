@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11787-1947-414795
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11787-1947-414795
+  content_url: https://files.diariodarepublica.pt/1s/1947/04/08300/02860286.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:10:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2b9180ba1a8b6d4beaf64acc3245b06dd956d9593c61cb105b73bc2797507a4a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:10:51Z'
+  checked_at: '2026-12-23T14:49:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11787
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/08300/02860286.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/08300/02860286.pdf)
+
+Tendo-se reconhecido a conveniência de sistematizar melhor o serviço de pensões às famílias dos oficiais, sargentos e praças em comissão de embarque fora do continente: manda o Governo da República: Portuguesa, pelo Ministro da Marinha, que a redacção da vIII das normas aprovadas pela portaria n.º 9:724, de 11 de Janeiro de 1941, passe a ser a seguinte:
+
+VHI
+
+O abono das pensões cessa imediatamente nos casos de falecimento, deserção ou qualquer outro em que o interessado deixe de haver direito a vencimentos pela armada. Se o navio for mandado regressar ao porto de Lisboa, o abono cessa no próprio mês do regresso, se este se verificar até ao dia 15, inclusive, ou no mês seguinte, no caso contrário. Ministério da Marinha, 12 de Abril do 1947. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

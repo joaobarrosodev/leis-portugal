@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1899-1915-415615
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1899-1915-415615
+  content_url: https://files.diariodarepublica.pt/1s/1915/09/18800/10091009.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:13:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8038de2abffd67de118a114b00e173ba3d2253ab948a1c830521ef911aabaabc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:13:42Z'
+  checked_at: '2026-12-23T14:46:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1899
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/18800/10091009.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/18800/10091009.pdf)
+
+. Tendo o Conselho Superior do Saúde Naval ponderado a conveniência de se alterarem álguns artigos e parágra-" fos do regulamento de saúde nával e de acrescentar um parágrafo a outro artigo que se reconheceu ser deficiente : hei por bem, sob proposta do Ministro da Marinha, deeretar que os artigos e parágrafos do rogulamento de saúde naval em vigor, adiante indicados, sejam substituídos pelos seguintes: O
+
+Art. 52.º O cargo de primeiro praticante da farmácia do hospital será provido em enfermeiro naval que melhores informações tiver como segundo praticante.
+
+§ único. Semelhantemente se procederá quanto av texceiro praticante na promoção a segundo. o
+
+Art. 53.º O cargo de terceiro praticante será dado ao enfermeiro naval preferido em examefeito perante um júri formado pelo director do hospital e por dóis farmacôuti-: cos navais.
+
+Art. 64.º, § único. O porteiro, cozinheiro « serventes do hospital, quando julgados incapazes do serviço pela Junta de Saúde Naval, terão direito à mesma reforma que as praças de marinhagem suas equiparadas.
+
+Art. 143.º Na farmácia e neste depósito farão serviço os dois farmacêuticos navais, os três praticantes de far» mácia e dois serventes. .
+
+Art. 182.º fisto conselho reunir-se há na! Secretaria da Majoria General da Armada, sob a presidência do membro do conselho mais graduado ou mais antigo.
+
+Dado nos Paços do Govêrno da República em 11, e publicado em 17 de Setembro de 1915:— Joaquim Teófilo Braga — José de Castro.

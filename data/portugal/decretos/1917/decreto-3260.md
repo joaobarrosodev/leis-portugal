@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3260-1917-497205
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3260-1917-497205
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/12300/05610561.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:39:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 24434becdd9646950d359ff3934a976c3be4ff4e4dd96865534e5ef1835cd614
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:39:28Z'
+  checked_at: '2026-12-23T14:46:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3260
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12300/05610561.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12300/05610561.pdf)
+
+Tendo a Direcção dos Serviços Florestais, em virtude do reconhecimento a que procedeu na serra da Lousã, reconhecido a necessidade, para o hom regime das águas dalguns dos afluentes do Mondego, dali se criar na referida serra um novo polívono de arborização além daquele que abrange as matas do Sobral, Braçal e Cabeça Gorda;
+
+Tendo em consideração que o Conselho Superior Técnico da Agricultura foi de opinião que os terrenos compreendidos no referido perímetro se encontram nas condições previstas no artigo 25.º do decreto de 24 de Dezembro de 1901, e que a sua arborização se impõe como conveniente e necessária para o bom regime das águas º para a conservação do solo; e
+
+Sob proposta do Ministro do Fomento:
+
+Hei por bem decretar o seguinte:
+
+1.º Que seja criado na serra da Lousã um novo perímitado à oeste 6 norte pela estrada distrital n.º 108 da Lousã a Góis até a Ribeira Maior e Cabanões, e pela estrada distrital n.º 120 da Lousã ao Candal e à sul e este pela Lomba da Selada Lavrada e limite da Cumeada Tervim-Mouro;
+
+2.º Que os terrenos compreendidos neste polígono sejam incluídos no regime florestal parcial, elaborando-se o respectivo plano de arborização e procedendo-se ao inquérito determinado pelo artigo 14.º do decreto de 24 de Dezembro de 1903, que regulamentou a execução do regimo florestal, a fim de ser decretada a sua submissão ao regime florestal o se dar eumprimonto aos preceitos legais mandados observar no capítulo Xv, título vm, do referido regulamento.
+
+O Ministro do Fomento assim o tenha entendido e faça executar. Paços do Gtovêrno da República, 27 de Julho de 1917. — BeRNARDINO MaCHADO — Herculano Jorge Galhardo.

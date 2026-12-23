@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:669528:por
 title: Portaria n.º 621/2003
 short_title: null
-summary: Transfere para Nuno Gonçalo Lynce Faria a zona de caça turística da Herdade de Vale Ferreira e Alfebre do Mar, situada
-  na freguesia de Santiago, município de Alcácer do Sal
+summary: Transfere para [nome] a zona de caça turística da Herdade de Vale Ferreira e Alfebre do Mar, situada na freguesia
+  de Santiago, município de Alcácer do Sal
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -110,9 +110,7 @@ validation:
 
 de 23 de Julho
 
-Pela [Portaria n.º 1158/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1158-2002-174103), de 29 de Agosto, foi renovada até 15 de Julho de 2011 a zona de caça turística da Herdade de Vale Ferreira e Alfebre do Mar (processo n.º 1456-DGF), situada no município de Alcácer do Sal, com uma área de 1330,6250 ha, concessionada a Heliodoro Francisco Garvato Pereira.
-
-Vem agora Nuno Gonçalo Lynce Faria requerer a transmissão da concessão da zona de caça atrás citada.
+Pela [Portaria n.º 1158/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1158-2002-174103), de 29 de Agosto, foi renovada até 15 de Julho de 2011 a zona de caça turística da Herdade de Vale Ferreira e Alfebre do Mar (processo n.º 1456-DGF), situada no município de Alcácer do Sal, com uma área de 1330,6250 ha, concessionada a [nome] agora [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
@@ -120,7 +118,7 @@ Com fundamento no disposto no artigo 42.º e na alínea a) do n.º 2 do artigo 3
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria a zona de caça turística da Herdade de Vale Ferreira e Alfebre do Mar (processo n.º 1456-DGF), situada na freguesia de Santiago, município de Alcácer do Sal, é transferida para Nuno Gonçalo Lynce Faria, contribuinte fiscal n.º 145856372 e sede na Avenida dos Aviadores, 12, 2.º, esquerdo, 7580-151 Alcácer do Sal.
+1.º Pela presente portaria a zona de caça turística da Herdade de Vale Ferreira e Alfebre do Mar (processo n.º 1456-DGF), situada na freguesia de Santiago, município de Alcácer do Sal, é transferida para [nome], contribuinte fiscal n.º [número] e sede na [morada].
 
 2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º, parecer favorável, mantendo-se em vigor as condicionantes constantes na [Portaria n.º 1158/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1158-2002-174103), de 29 de Agosto, designadamente a aprovação do projecto de arquitectura do pavilhão de caça, a conclusão da obra no prazo de 12 meses a contar da data de notificação da aprovação do projecto, a verificação da conformidade da obra com o projecto aprovado e a legalização do quarto previsto para o pavilhão de caça, caso seja afecto à exploração turística.
 

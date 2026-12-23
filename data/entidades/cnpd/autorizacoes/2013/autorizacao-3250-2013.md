@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53593
 title: Autorização da CNPD n.º 3250/2013
 short_title: null
-summary: Ana Catarina Fernandes Barata — estudo observacional - sobre o tema " Estado funcional em pais primíparos e multíparos
-  no pós-parto…
+summary: '[nome] — estudo observacional - sobre o tema " Estado funcional em pais primíparos e multíparos no pós-parto…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Catarina Fernandes Barata'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 325O 12013
 I. Do Pedido
-Ana Catarina Fernandes Barata, no âmbito da sua Tese de Mestrado, notificou à
+[nome], no âmbito da sua Tese de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre o tema "Estado funcional em pais primíparos e multíparos no pós-parto".
 O estudo pretende descrever e comparar o estado funcional dos pais primíparos e multiparos nos primeiros dois meses após o parto, assim como analisar a associação entre fatores de natureza sociodemográfica e obstétrica.
 Serão incluídos no estudo homens, cujos filhos tenham entre um mês e meio e dois meses e que sejam acompanhados nos centros de saúde pertencentes à ARS Centro.
@@ -119,7 +118,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Catarina Fernandes Barata
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o tema Estado funcional em pais primiparos e multiparos no pós-parto".
 Categoria de Dados pessoais tratados: código de participante, idade, habilitações literárias, situação profissional (empregado/desempregado), onde reside (aldeia, vila, cidade), concelho, estado civil, primeiro filho, n.º de filhos, n.º de semanas de gestação, existência de complicações na gravidez/parto/puerpério, consultas de vigilância de gravidez (médico particular, maternidade ou centro de saúde), atividades domésticas habituais antes e depois da gravidez, atividades sociais antes e depois da gravidez, tarefas que realiza relacionadas com o bebé e produtividade no trabalho.
 Entidades a quem podem ser comunicados: Não há.

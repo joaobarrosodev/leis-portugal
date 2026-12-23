@@ -90,13 +90,13 @@ Torna-se público que a Assembleia Municipal de Elvas, por deliberação tomada 
 
 Prédio urbano, sito em Elvas na Rua de Três n.º 13 e 14, 7350-161 Elvas, inscrito na matriz predial urbana da Freguesia de Assunção, Ajuda, Salvador e Santo Ildefonso sob o artigo 304, descrito na Conservatória do Registo Predial de Elvas sob a ficha 2115 de Assunção, cujos proprietários são:
 
-1 - Maria de Santana Lopes Anselmo Calado Carrilho, viúva, residente na Rua de São Lourenço, n.º 3 A, 1.º esq., 7350-026 Elvas;
+1 - [nome], viúva, residente na [morada];
 
-2 - João Miguel Anselmo Carrilho, casado, residente na Rua Ilha do Porto Santo, n.º 8, 4.ºdto, 2670-443 Loures;
+2 - [nome], casado, residente na [morada];
 
-3 - Jorge Anselmo Carrilho, casado, residente na Rua de São Lourenço, n.º 3 A, 1.º esq., 7350-026 Elvas;
+3 - [nome], casado, residente na [morada];
 
-4 - Maria Helena Anselmo Carrilho, casada, residente na Rua de São Lourenço, n.º 3 A, 1.º esq., 7350-026 Elvas.
+4 - [nome], casada, residente na [morada].
 
 6 de setembro de 2017. - O Presidente da Assembleia, Paulo Alexandre Bencatel Canhão.
 

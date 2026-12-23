@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9545-1924-651948
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9545-1924-651948
+  content_url: https://files.diariodarepublica.pt/1s/1924/03/06800/04440444.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:51:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8899f3ffbe3d048386846d692a0b62276ae578d3d60de8b6e8bb2eac300674ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:51:40Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9545
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/06800/04440444.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/06800/04440444.pdf)
+
+Sob proposta do Ministro do Comércio e Comunicações, tendo ouvido o Conselho de Ministros, e com fundamento no artigo 11.º e seus parágratos do decreto-lei n.º 5:019, de 8 de Maiosde 1919: hei por bom decretar que o saldo de 300.000$ existente na dotação do capitulo 5.º Administração Geral dos Edifícios e Monumentos Nacionais — e artigo 67.º— Construção, reparação e melhoramentos nos cdifícios dos estabelecimentos de ensino industrial e comercial — do orçamento do Ministério do Comércio e Comunicações que vigorou para o ano económico de 1922-1923 seja transferido para idêntico - orçamento do actnal ano económico, indo reforçar a dotação de igual capítulo e artigo 53.º, sob a mesma rabrica, em harmonia com o disposto no artigo 30.º da carta de lei de 9 de Setembro do 1908.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam exccutar. Paços do Govêrno da República, 22 de Março de 1924. — MaxveL Teixema Go-MES — .llvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso — José Domingues dos Santos — Américo Olavo Correia de Azevedo — Fernando Augusto Pereira , da Silva — Domingos. Leite Pereira — Nuno Simões — Mariano Martins — Ilelder Armando dos Santos Ribeivo — Júlio Ernesto de Lima Duque — Joaquim António de Melo e Castro Ribeiro.

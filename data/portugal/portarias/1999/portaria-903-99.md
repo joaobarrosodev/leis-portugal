@@ -147,7 +147,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos denominados, nomeadamente, «Herdades dos Álamos do Meio e de Cima, dos Álamos de Baixo e da Amendoeira», sitos nas freguesias de Messejana e de Rio de Moinhos, município de Aljustrel, com uma área de 1087,18 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de seis anos, a José António Soares Fernandes, entidade equiparada a pessoa colectiva com o n.º 803813511 e residente na Rua de 5 de Outubro, 3, Rio de Moinhos, Aljustrel, a zona de caça turística dos Assentos dos Álamos (processo n.º 2221 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de seis anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e residente na [morada], a zona de caça turística dos Assentos dos Álamos (processo n.º 2221 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável, condicionado à apresentação do projecto de arquitectura do pavilhão de caça no prazo de 2 meses a contar da data de publicação da presente portaria e à sua aprovação, bem como à execução da respectiva obra no prazo de 12 meses, a contar da data de notificação da aprovação do projecto do pavilhão de caça e ainda à verificação da conformidade da obra com o projecto aprovado.
 

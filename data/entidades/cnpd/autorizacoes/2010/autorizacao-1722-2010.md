@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22849
 title: Autorização da CNPD n.º 1722/2010
 short_title: null
-summary: ANA CATARINA MARTINS ROLEIRA MARINHO — Estudo clinico"Prevalência de traumatismo dentário em adolescentes e factores
-  associados"
+summary: '[nome] — Estudo clinico"Prevalência de traumatismo dentário em adolescentes e factores associados"'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA CATARINA MARTINS ROLEIRA MARINHO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 2959/2010
 AUTORIZAÇÃO N.9 72212010
-Ana Catarina Martins Roleira Marinho notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico para avaliar os factores associados ao traumatismo dentário em adolescentes.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiológico para avaliar os factores associados ao traumatismo dentário em adolescentes.
 Serão incluídos no estudo os alunos entre os 15 e os 19 anos, regularmente inscritos nas
 Escolas Secundárias do Porto, que apresentem os quatro incisivos superiores e inferiores erupcionados. A investigadora no estudo solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Aos participantes serão aplicados 5 instrumentos de pesquisa: questionário Graffar acerca da situação socioeconómica, ficha clínico epidemiológica adaptada de Cardoso e Rocha, entrevista específica para avaliar a relação de traumatismo com violência e factores etiológicos, o ASSIST 2.0 que verifica o risco de consumo de drogas, e o AUDIT para verificação de consumo de álcool.
@@ -102,7 +101,7 @@ DE PROTECÇAO DE DADOS
 O fundamento de legitimidade é o consentimento expresso do titular dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impõe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo. O estudo deve ter em conta o superior interesse da criança.
 Assim, nos termos do artigo 28°, n.º1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Ana Catarina Martins Roleira Marinho
+Responsável pelo tratamento: [nome]
 Finalidade: estudo epidemiológico para avaliar os factores associados ao traumatismo dentário em adolescentes.
 Categoria de Dados pessoais tratados: dados sócio-demográficos (nome, data de nascimento, sexo, morada, telefone e telemóvel), data do exame, factores predisponentes, história de traumatismo prévio, exame clínico, questionário Graffar, ASSIST 2.0, AUDIT.
 Entidades a quem podem ser comunicados: Não há.

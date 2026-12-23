@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11488-1926-208186
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11488-1926-208186
+  content_url: https://files.diariodarepublica.pt/1s/1926/03/04800/02010201.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:09:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 233265a3686c608ae8038dbbd30104ff93bc76280bc609a18271f3753ca50e7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:09:56Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11488
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/03/04800/02010201.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/03/04800/02010201.pdf)
+
+Considerando que tanto a Câmara dos Deputados como a do Senado já votaram que so anule e fique de nenhum efeito o decreto n.º 10:776, de 28 de Maio de 1925; " Considerando que todos os serviços de administração do ensino primário confiados às secretarias escolares distritais pelo artigo 3.º do referido decreto, com excepção do processo de fôlhas de vencimento, já estão por completo entregues às inspecções escolares, por se ter reco-. nhecido que aquelas secretarias não as podiam efectivar ;
+
+Considerando que é urgente e moral atender às reclamações do professorado primário sôbre a falta de pagamento dos seus vencimentos, resultante da demora no processo das respectivas fôlhas e ainda da sua deficiente organização ;
+
+Considerando que o facto de se entregar às inspecções escolares a confecção das fôlhas de vencimento do professorado é o natural complemento das determinações pelas quais lhes foram confiados, provisoriamente, todos os outros serviços de administração do ensino e de que, com vantagem para os mesmos serviços, se têm desempenhado ;
+
+Considerando que alguns fancionários das Escolas Primárias Superiores se deslocaram ao serem providos nas secretarias escolares para as sedes dos distritos e nelas fixaram as suas residências e que seria injusto impor-lhes uma nova deslocação ;
+
+Tendo em vista o disposto no artigo 1.º da lein.º 1:648, de 11 de Agosto de 1924;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portaguesa :
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º & suspensa a execução do decreto n.º 10:776, de 19 de Maio de 1925, rectificado em 28 do mesmo mês, com excepção do seu artigo 1.º
+
+Art. 2.º Os serviços de administração do ensino primário confiados às secretarias escolares distritais ficam provisdriamente a cargo das inspecções escolares, pertencendo a cada inspecção os concelhos compreendidos na área de cada círculo. -
+
+S§ único. Aos inspectores do círculo será abonada a totalidade das gratificações que eram devidas aos secretários das antigas juntas escolares, a fim de remunerarem directamente os seus auxiliares caso dêles careçam.
+
+Art. 3.º Os funcionários das secretarias escolares distritais regressam à situação em que estavam à data da publicação do referido decreto n.º 10:776.
+
+§ único. Os funcionários que pertenciam a escolas fora das sedes dos distritos podem ficar, a requerimento seu, na situação de adidos e em serviço nas escolas primárias superiores das" localidades em que funcionavam as respectivas secretarias escolares. a
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 8 de Março de 1926. BERNARDINO MACHADO — Antómo Maria da Silva— Joãô Catanho de Meneses — Ar- . mando Marques Guedes — José Esteves da Conceição Mascarenhas — Fernando Augusto Pereira da Silva— Vasco Borges — Manuel Gaspar de Lemos — Ernesto Maria Vieira da Rocha — Eduardo Ferreira dos Santos Silva — Antônio Alberto Torres Garcia.

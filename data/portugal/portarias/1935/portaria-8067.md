@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8067-1935-378159
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8067-1935-378159
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/07600/04670468.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:50:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e8a91f45eb263cb758a12d6f2fcb2df463954ce5055edffacdba7ba9d6630a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:50:42Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8067
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/07600/04670468.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/07600/04670468.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colônias, nos termos do decreto com fôrça de lei n.º 16:415, de 24 de Janeiro de 1929, fixar nas quantias abaixo indicadas o encargo das colônias portuguesas no próximo ano econômico de 1935-1936 relativo às despesas resultantes das convenções é acordos internacionais acêrea dos serviços postais, telegráficos e radiotelegráficos, a saber :
+
+Cota parte nas despesas das Secretarias Internacionais da União Postal e de Telecomunicações . cc ccrcrsra rn 135.000$00 -
+
+Aquisição das publicações feitas pelas mes- | mas Secretarias. +... cc cc. «>. 45000800
+
+Tradução das convenções e acordos . . . . ++: -2.000$00 Impressão das convenções, acordos e listas o das estações postais, telegráficas e radiotelegráficas o de todas as demais publicações referen- . tes a0s serviços telégrafo-postais +... «... 8.000$00
+
+Passagens 6 ajudas de custo aos delegados representantes das administrações coloniais nos congressos e conferências internacionais. . . 70.000$00
+
+250.000$00 A referida quantia de 250.000$, nos termos do artigo 1.º do supracitado decreto n.º 16:415, de 24 de Janeiro de 1929, deverá ser distribuída pelos orçamentos das mesmas colónias, nas próporções seguintes :
+
+Cabo Verde. . . ...rcccll cc 7.8273850 Guinó ...ccllccccc cce 8.100$00 S. Tomé e Principe . ... cc cc. 3.265$00 Angola. ...ccccccc care 61.147$50 Moçambique. . . . cc cce cercas 122.080$00
+
+Índia. ..cccccccc css 18.6755º0 Macau +... cc... A 23.130$00 Timor + .lLcccccrecrc era 5.175$00
+
+250.000$00 Para ser publicada nos «Boletins Oficiais» de todas as colónias.
+
+Ministório das Colônias, 3 de Abril de 1985. — O Ministro das Colónias, Armindo Rodrigues Monteiro. CS DICICDSOC CSS OO OS

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:41747
 title: Autorização da CNPD n.º 1552/2012
 short_title: null
-summary: SARA CRISTINA FOLGADO FERNANDES ALBERTO — tese de doutoramento em medicina- ramo investigação clinica com estudo
-  observacional epidemiologico não invasivo…
+summary: '[nome] — tese de doutoramento em medicina- ramo investigação clinica com estudo observacional epidemiologico não
+  invasivo…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SARA CRISTINA FOLGADO FERNANDES ALBERTO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 46/2012
 AUTORIZAÇÃO N.º 1552
 /2012 1. Do Pedido
-Sara: Cristina Folgado Fernandes Alberto, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional nacional para avaliar a prevalência da infecção pelo vírus da Hepatite E na população portuguesa.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional nacional para avaliar a prevalência da infecção pelo vírus da Hepatite E na população portuguesa.
 Serão incluídos no estudo aproximadamente 2310 indivíduos maiores, residentes em Portugal
 Continental, que durante o período que decorrer a amostragem, se desloquem as unidades de colheita de sangue pertencentes a uma rede de laboratórios (do grupo Joaquim Chaves), distribuídas por todos os distritos de Portugal continental, por qualquer motivo de colheita de sangue.
 A colheita da amostra será feita de modo aleatório seleccionando de modo consecutivo os primeiros 10 indivíduos que se dirijam a um ponto de colheita, por qualquer motivo e que preencham os critérios de inclusão, até atingir o número de indivíduos pretendido para aquele subgrupo (Residentes de áreas suburbanas; Veterinários ou trabalhadores com animais;
@@ -112,7 +112,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28º e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Sara Cristina Folgado Fernandes Alberto
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

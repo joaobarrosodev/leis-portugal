@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7740
 title: Autorização da CNPD n.º 72/2005
 short_title: null
-summary: JÚLIA DA CONCEIÇÃO ANTUNES SALAVISA ISIDRO — Acesso a dados clínicos, familiar falecido, seguradoras
+summary: '[nome] — Acesso a dados clínicos, familiar falecido, seguradoras'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JÚLIA DA CONCEIÇÃO ANTUNES SALAVISA ISIDRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc 1560/2004
 Autorização n° †2 12005
-A) Os factos 1. Júlia da Conceição Antunes Salavisa Isidro veio solicitar o acesso aos dados clínicos respeitantes a seu marido, Hermínio Farinha
+[nome] veio solicitar o acesso aos dados clínicos respeitantes a seu marido, Hermínio Farinha
 Isidro, falecido no Hospital de Santa Maria, em Lisboa, em 1 de
 Março de 2004.
 E, isto, para apresentação à companhia de seguros Financial
@@ -115,7 +115,7 @@ Não é essa, porém, a situação que ocorre no caso presente.
 De facto, a autorização que o segurado prestou no seu Boletim de Adesão teve em vista permitir à seguradora obter toda a informação necessáriaipara determinar" o seu "estado de saúde" - entenda-se, o seu estado de saúde à data da celebração do contrato de seguro.
 Tal consentimento não abrangeu, assim, os dados clínicos relativos ao período que antecedeu o seu falecimento.
 C) Conclusão
-Nestes termos, a CNPD apenas autoriza o Hospital de Santa Maria a comunicar a Júlia da Conceição Antunes Salavisa Isidro a causa da morte de seu marido, Hermínio Farinha Isidro.
+Nestes termos, a CNPD apenas autoriza o Hospital de Santa Maria a comunicar a [nome] a causa da morte de seu marido, Hermínio Farinha Isidro.
 Lisboa, / de 19IÇo de 2005 eque
 Luís Lingnau da Silveira (Presidente/Relator)
 Areden

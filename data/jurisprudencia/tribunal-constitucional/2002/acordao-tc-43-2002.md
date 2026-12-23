@@ -133,7 +133,7 @@ E acrescentou, a partir de semelhante premissa, decorrente da qual uma dose indi
 
 “Ante este critério fixado pela jurisprudência, ao qual aderimos, a dose média individual para o período de três dias a que alude o artº 40º, nº 2, do D.Lei nº 15/93, rondará, relativamente à “heroína”, os 4,5 gramas ... podendo ir até aos 6 gramas.
 
-Acresce que no caso dos autos vem provado que a arguida Vera Janardo, sendo toxicodependente, consumia cerca de 5/6 “quartas” de heroína por dia, sendo que a quantidade que lhe foi apreendida era a necessária para o seu consumo durante 5/6 dias.
+Acresce que no caso dos autos vem provado que a arguida [nome], sendo toxicodependente, consumia cerca de 5/6 “quartas” de heroína por dia, sendo que a quantidade que lhe foi apreendida era a necessária para o seu consumo durante 5/6 dias.
 
 Do que vem de referir-se já resulta claro, a nosso ver, que as quantidades que a arguida V... detinha de droga excedem claramente a quantidade necessária para o consumo médio individual durante o período de três dias, donde que os factos apurados consubstanciem um ilícito, pois que, e por outro lado, tal arguida agiu de forma livre, consciente e deliberada, bem conhecendo a natureza estupefaciente do mencionado produto, bem como do carácter proibido da sua conduta, ilícito esse a enquadrar no tipo previsto e punível pelo art. 40º, nº 2, do dito D. Lei nº 15/93, para este tipo de ilícito devendo, assim, e quanto a esta arguida, convolar-se a douta acusação.
 
@@ -147,7 +147,7 @@ Com efeito, e embora à arguida, atenta a sua idade à data dos factos, seja apl
 
 É que a atenuação especial relativa a jovens não opera automaticamente, isto é, apenas em função da idade, antes se impondo que, a mais de tal idade, o Tribunal conclua pela existência de sérias razões para crer que da atenuação resultarão vantagens para a reinserção social do jovem condenado (artº 4º referido), juízo esse que tem de efectuar-se perante a factualidade provada no caso.
 
-Ora, no caso dos autos, o circunstancialismo global apurado não é de molde a permitir o necessário juízo favorável à arguida Vera Janardo em sede de atenuação, antes ressaltando, no quadro de tal circunstancialismo, a quantidade e a qualidade do produto por si adquirido, transportado, e detido, o que tem forçosamente de merecer adequada ponderação em sede de ilicitude, de grau algo elevado, do facto praticado, a desaconselhar a dita atenuação.”
+Ora, no caso dos autos, o circunstancialismo global apurado não é de molde a permitir o necessário juízo favorável à arguida [nome] em sede de atenuação, antes ressaltando, no quadro de tal circunstancialismo, a quantidade e a qualidade do produto por si adquirido, transportado, e detido, o que tem forçosamente de merecer adequada ponderação em sede de ilicitude, de grau algo elevado, do facto praticado, a desaconselhar a dita atenuação.”
 
 3. - Coloca-se, assim, como questão prévia, a de saber se está efectivamente levantada uma questão de constitucionalidade enquadrável na alínea a) do nº 1 do artigo 70º da Lei do Tribunal Constitucional, na medida em que, ao menos em primeira leitura, não houve recusa de aplicação de qualquer norma com fundamento na sua inconstitucionalidade.
 

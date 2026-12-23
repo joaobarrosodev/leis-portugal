@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5722-1919-274976
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5722-1919-274976
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09811/11371137.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6572c056125a498dc297f2fc203b7397e76227695d7f30a72c0bceaea2376b64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:28Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5722
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11371137.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11371137.pdf)
+
+Considerando que pelo decreto n.º 5:331 foi determi-nado que os oficiais no situação de reserva ou reforma podem ser obrigados a prestar serviço nas unidades e estabelecimentos dependentes da Secretaria da Gaerra em determinadas condições;
+
+Considerando que devido so estado de guerra foram tambêm chamados a prestar serviço activo oficiais de reserva 0 reformados no Ministério das Colônias e estabelecimentos dêles dependentes, bem como nas unidades o estabelecimentos militares das colónias ;
+
+Sendo justo que aos oficiais reformados ou na situacão de reserva chamados a prestar serviço cfectivo durante o estado de guerra cu quando as necessidades do serviço o exijam nas condições citadas, lhes seja contado êsse tempo como serviço activo para efeito de melhoria do réspectivo vencimento; e .
+
+Usando da faculdade que me confere a lei n.º 421, de 10 de Março de 1916:
+
+Iei por bem decretar, sob proposta do Ministro das Colónias, o seguinte:
+
+Artigo 1.º O decreto n.º 5:381, de 26 de Março de 1919, é aplicável a todos os oticiais na situação de reserva ou reforma que, durante o período de guerra entre Portugal e Alemanha, tenham préstado qualquer servigo militar no Ministério das Colónias e estabelecimentos dele dependentes, bem como nas unidades e estabelecimentos das colónias.
+
+§ único. E considerado como serviço militar, para 08 efeitos dêste artigo, o serviço prestado durante o período nele indicado, na antiga Direcção Geral de Fazenda das Colônias e na 9.º Repartição da Direcção Geral de Contabilidade Pública.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-so portanto que todas as autoridades, a quem o conhecimento e oxecução do presente decreto com fórça de. lei pertencer, o cumpram é façam cumprir e guardar tam inteiramente-como nele se contêm. .
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Governo da República, 10 de Maio de 1919.— João Do Oaxto E CastRO SILVA ÁXTUXES — Domingos Leite Pereira — Antônio Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista — Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior-— Júlio do Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Cruimarões.

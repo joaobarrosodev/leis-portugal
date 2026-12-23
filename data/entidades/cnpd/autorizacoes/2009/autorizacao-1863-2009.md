@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:15834
 title: Autorização da CNPD n.º 1863/2009
 short_title: null
-summary: MANUELA MARIA CORREIA DE BARROS MAGALHÃES — projecto de investigação que tem por finalidade estudar "popularidade
-  versus impopularidade, em contexto escolar, de crianças dos 6 aos 10 anos de idade…
+summary: '[nome] — projecto de investigação que tem por finalidade estudar "popularidade versus impopularidade, em contexto
+  escolar, de crianças dos 6 aos 10 anos de idade…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUELA MARIA CORREIA DE BARROS MAGALHÃES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo n° 3263/09
 AUTORIZAÇÃO N° 863
 /2009
-Manuela Maria Correia de Barros Magalhães notificou à CNPD de um tratamento de dados pessoais realizado no âmbito de um mestrado, que tem por finalidade estudar a popularidade versus impopularidade, em contexto escolar, de crianças dos 6 aos 10 anos de idade ".
+[nome] notificou à CNPD de um tratamento de dados pessoais realizado no âmbito de um mestrado, que tem por finalidade estudar a popularidade versus impopularidade, em contexto escolar, de crianças dos 6 aos 10 anos de idade ".
 Aos alunos das escolas de Ponte de Lima será aplicado um questionário de caracterização social (aluno e da família) e um teste sociométrico.
 Será feito o contacto com os pais, através da escola, informando da existência e metodologia do estudo e solicitando o consentimento expresso para a participação.
 Os dados pessoais objecto de recolha são os seguintes: Nome próprio, idade, escola, ano de frequência, nacionalidade, concelho de residência, dados da família (profissão dos pais, estado civil, habilitações académicas, n.º total de elementos do agregado familiar, dados de fratria - sexo, idade e tipo de irmão), características da habitação, ocupação dos tempos livres e respostas ao questionário sociométrico.
@@ -105,7 +105,7 @@ LPD, nos termos descritos na referida Deliberação 227/07.
 Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados autoriza o tratamento de dados pessoais supra apreciado, nos termos dos artigos 27.° nº1, 28 nº1 alínea a) e 30.º nº1 da Lei n.º 67/98, de 26 de
 Outubro, consignando-se o seguinte:
-1 - Responsável do tratamento: Manuela Maria Correia de Barros Magalhães 2 - Categorias de dados pessoais tratados: Código de identificação, idade, escola, ano de frequência, nacionalidade, concelho de residência, dados da família (profissão dos pais, estado civil, habilitações académicas, n.º total de elementos do agregado familiar, dados de fratria - sexo, idade e tipo de irmão), características da habitação, ocupação dos tempos livres e respostas ao questionário sociométrico 3 - Finalidade: projecto de investigação, que tem por finalidade estudar popularidade versus impopularidade, em contexto escolar, de crianças dos 6 aos 10 anos de idade ".
+1 - Responsável do tratamento: [nome] 2 - Categorias de dados pessoais tratados: Código de identificação, idade, escola, ano de frequência, nacionalidade, concelho de residência, dados da família (profissão dos pais, estado civil, habilitações académicas, n.º total de elementos do agregado familiar, dados de fratria - sexo, idade e tipo de irmão), características da habitação, ocupação dos tempos livres e respostas ao questionário sociométrico 3 - Finalidade: projecto de investigação, que tem por finalidade estudar popularidade versus impopularidade, em contexto escolar, de crianças dos 6 aos 10 anos de idade ".
 4 - Forma de exercício do direito de acesso e rectificação: junto da responsável pelo tratamento.
 6 - Comunicação de dados: Não há 7 - Interconexão e fluxos transfronteiriço de dados: Não há 8 - Tempo de conservação dos dados: um mês após a conclusão do estudo os códigos dos participantes devem ser destruídos pela investigadora.
 Lisboa, 4 de Abril de 2009

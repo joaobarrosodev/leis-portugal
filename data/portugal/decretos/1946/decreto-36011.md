@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36011-1946-149034
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36011-1946-149034
+  content_url: https://files.diariodarepublica.pt/1s/1946/12/27700/11821183.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:43:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7193256ba5442b2d83d2135658fc553ff20bacda57d6a7b70cfbd91cba6ab2c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,74 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:43:26Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36011
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/12/27700/11821183.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/12/27700/11821183.pdf)
+
+Tendo o decreto-lei n.º 35:879, de 26 de Setembro de 1946, restabelecido o quadro dos oficiais farmacênticos e sendo necessário regular a forma de admissão a esse quadro ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta é eu promulgo o seguinte:
+
+Artigo 1.º A admissão ao quadro dos farmacêuticos navais é feita no posto de segundo-tenente farmacêutico, após concurso.
+
+Art. 2.º O“concurso a que se refere o artigo anterior é aberto e organizado na Repartição do Pessoal da Superintendência dos Serviços da Armada, conforme o estabelecido no artigo 26.º-B do Estatuto dos Oficiais da Armada.
+
+Art. 3.º O concurso, anunciado por aviso publicado no Diário do Governo, estará aberto durante os primeiros trinta dias que se seguirem a essa publicação e é válido para o número de vacaturas existentes e para as que ocorrerem no quadro dos farmacêuticos navais até um ano após a publicação no Diário do Governo da lista dos candidatos que lograrem aprovação, número que será calculado segundo o determinado no § 2.º do artigo 20.º do Estatuto dos Oficiais da Armada.
+
+Art. 4.º As condições de admissão ao concurso são as seguintes :
+
+1.º Ser cidadão português, filho de pais portugueses e europeus ;
+
+2.º Ter idade não superior a 28 anos, contados por anos completos, feitos no ano civil do concarso ;
+
+3.º Ter diploma de licenciatura em Farmácia por qualquer das Universidades de Lisboa, Porto ou Coim-
+
+4.º Não estar inscrito nos registos criminal e policial; 5.º Possuir em alto grau o sentimento de devoção à Pátria; o
+
+6.º Dar garantias de cooperar na realização dos fins superiores do Estado e defender os princípios fandamentais da ordem política e social estabelecidos na Constituição;
+
+7.2 Ter satisfeito às leis do recrutamento militar e não ter sido isento dele por incapacidade física ;
+
+8.º Ter, pelo menos, 1",62 de altura e aptidão física para o serviço da armada.
+
+§ 1.º Os candidatos requererão ao superintendente dos serviços da armada a sua admissão ao concurso, juntando a esse requerimento os documentos pelos quais se verifique que satisfazem às condições 1.º, 2.2, 3.º, 4.º 6 7.2 deste artigo e as declarações a que se referem a lei n.º 1:901, de 21 de Maio de 1935, e o decreto-lei n.º 27:008, de 14 de Setembro de 1936, podendo igualmente juntar quaisquer outros documentos ou trabalhos comprovativos do seu mérito científico.
+
+§ 2.º Os candidatos que a Repartição do Pessoal verificar satisfazerem às primeiras sete condições do concurso serão presentes à Junta de Saúde Naval para verificação da 8.º
+
+8 3.º A inspecção médica dos candidatos será feita segundo o determinado no regulamento de saúde naval.
+
+Art. 5.º Os candidatos julgados aptos pela Junta de Saúde Naval serão admitidos ao concurso, prestando provas teóricas e práticas no Hospital da Marinha, perante um júri nomeado pela Superintendência, sob proposta da Repartição de Saúde Naval, júri que será constituído pelo director do Hospital da Marinha e três farmacêuticos navais do serviço activo ou da reserva, sendo dois efectivos e um suplente.
+
+§ 1.º Dos membros efectivos do júri o director do Hospital da Marinha será o presidente e o menos graduado o secretário.
+
+§ 2.º O vogal suplente deverá assistir a todas as provas, mas só entrará em exercício em caso de impedimento de algum dos vogais efectivos, que será então por ele substituído.
+
+Art. 6.º Serão fixadas em portaria as provas a prestar pelos candidatos admitidos ao concurso, as condições em que devem ser prestadas e o modo de as classificar.
+
+Art. 7.º Em presença das classificações feitas pelo júri a Repartição do Pessoal elaborará a lista dos candidatos aprovados, que serão colocados pela ordem que resultar das médias dessas classificações e das classificações do curso de farmacêutico, lista que, depois de aprovada superiormente, será publicada no Diário do Governo.
+
+§ único. Em caso de igualdade de classificação será dada preferência ao candidato de menor idade.
+
+Art. 8.º Serão oportunamente alistados na Superintendência dos Serviços da Armada como segundos-tenentes farmacêuticos os candidatos que pela sua classificação estiverem dentro do número de vacaturas que nessa data existirem, ficando os restantes aprovados com direito a admissão no quadro, durante um ano, se nesse prazo ocorrerem vacaturas.
+
+Art. 9.º Os candidatos alistados farão um estágio de quinze dias na Escola Naval para conhecimento dos Tegulamentos gerais, disciplinares e de cerimonial.
+
+Art. 10.º Este decreto revoga e substitui o decreto n.º 18:092, de 15 de Março de 1930.
+
+Publique-se e campra-se como nele se contém.
+
+Paços do Governo da República, 5 de Dezembro de 1946. — Antônio Oscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Américo Deus Rodrigues Thomaz.

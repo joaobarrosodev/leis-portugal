@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380687:por
 title: Decreto do Presidente da República n.º 235-AZ/99
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Maria da Glória Teixeira Ferreira, por razões humanitárias
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Maria da Glória Teixeira Ferreira, de 58 anos de idade, no processo n.º 891/96 do 2.º Juízo Criminal do Tribunal Judicial de Guimarães, por razões humanitárias.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 58 anos de idade, no processo n.º [número] do 2.º Juízo Criminal do Tribunal Judicial de Guimarães, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

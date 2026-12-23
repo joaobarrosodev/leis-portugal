@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5928-1929-357548
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5928-1929-357548
+  content_url: https://files.diariodarepublica.pt/1s/1929/02/03900/05270527.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:28:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ba4d79500047cd2f0a21f324e64d1661dc50c89911093a06e108359bd0e41ac4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:28:36Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5928
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/03900/05270527.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/03900/05270527.pdf)
+
+Tendo-se suscitado dúvidas por parte de alguns corpos administrativos sôbre quais as entidades que deviam roceder ao julgamento dos processos de transgressão as posturas e regulamentos municipais;
+
+Tendo em vista o que dispõem os artigos 1.º e 2.º do decreto n.º 13:589, de 9 de Maio de 1927, no que respeita à cobrança coereiva das dívidas aos corpos administrativos, por impostos, contribuições e mais rendimentos que não sejam cobrados cumulativamente com os do Estado;
+
+Considerando que, como se verifica do relatório que precede o decreto n.º 13:589, a promulgação do citado diploma teve em vista abreviar o julgamento dos respectivos processos;
+
+Considerando que com a publicação do decreto posições da lei n.º 636, de 29 de Setembro de 1916:
+
+Manda o Govêrno da República Pertuguesa, pelo Ministro do Interior, que, para o efeito do julgamento-dos processos respeitantes a transgressões de posturas 6 regulamentos municipais, sejam aplicáveis os preceitos expressos nos artigos 1.º e 2.º do já mencionado decreto n.º 13:589, de 9 de Maio de 1927.
+
+Paços do Governo da República, 15 de Fevereiro de 1929. — O Ministro do Interior, José Vicente de Freitas.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54366
 title: Autorização da CNPD n.º 3998/2013
 short_title: null
-summary: MARIA DE LURDES MARTINS SILVA — Videovigilância - Instalações - Rua Vasco da Gama - Beach Bar - Costa da Caparica
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE LURDES MARTINS SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 12744/12 !
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 3998/2013
-Maria de Lurdes Martins Silva veio notificar o tratamento de videovigilância a realizar no «Cabana Beach» sito na Rua Vasco da Gama, Beach bar, 2825-000 Costa da Caparica.
+[nome] veio notificar o tratamento de videovigilância a realizar no «Cabana Beach» sito na [morada].
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 6 câmaras nas entradas, balcão, salas do bar e cozinha.
 Há visualização de imagens em tempo real.
@@ -105,7 +105,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2), pelo que não se autoriza a recolha de imagens no interior da cozinha.
 Não se autoriza a recolha de imagem nas salas do bar, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àquele local, pelo que as câmaras aí instaladas, devem ser retiradas.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria de Lurdes Martins Silva.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
@@ -117,7 +117,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n° 12744/12 | 3
 COMISSAO NACIONAL
-DE PROTECÇAO DE DADOS 4. Forma de exercício do direito de acesso - Por solicitação presencial ao responsável no seguinte endereço: Rua Vasco da Gama, Cabana Beach Bar, 2825-000 Costa da Caparica.
+DE PROTECÇAO DE DADOS 4. Forma de exercício do direito de acesso - Por solicitação presencial ao responsável no seguinte endereço: [morada].
 5. Comunicação de imagens - As imagens só podem ser tratadas nos termos da lei processual penal. Detetada a eventual infração penal, o responsável, juntamente com a participação, enviar à autoridade judiciária ou ao órgão da polícia criminal competentes as imagens recolhidas. Noutras situações em que as autoridades solicitem acesso às imagens, tal só poderá ocorrer, no âmbito de processo judicial devidamente identificado, em cumprimento do despacho fundamentado da autoridade judiciária competente. Fora destas condições não pode o responsável comunicar as imagens.
 6. Interconexões - Não há 7. Fluxo transfronteiriço para países terceiros - Não há.
 8. Conservação de dados - 90 dias (artigo 2.° nº4 da Lei 54/2012, de 6 de

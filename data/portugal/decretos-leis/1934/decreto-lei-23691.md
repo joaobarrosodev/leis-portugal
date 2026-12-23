@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23691-1934-672637
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23691-1934-672637
+  content_url: https://files.diariodarepublica.pt/1s/1934/03/06700/03660366.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:08:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b1cb77f9c3270a33a931b9ece6eda8d2992c1fefea9aa6931dc662362145ace
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:08:40Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23691
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/03/06700/03660366.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/03/06700/03660366.pdf)
+
+Pelo decreto n.º 19:547, de 1 de Abril de 1931, mantove-se, na nova redacção dada ao artigo 18.º do deereto n.º 16:666, de 27 de Março de 1929, o princípio de que os fundos de reserva da Caixa Nacional de Crédito seriam sempre constituídos em títulos ouro.
+
+À obrigatoriedade da constituição em títulos ouro dos fundos de reserva da Caixa Nacional de Crédito, aconselhada antes da reforma monetária de 1931, não se compreenderia depois de efectuadas a estabilização do escudo é a reforma do Banco emissor, nos termos em que o foi. Já pela mesma razão se estabeleceu no decreto n.º 20:266, de 2 de Setembro do 1931, que as obrigações ouro da Caixa Nacional de Crédito passariam a ser expressas em escudos.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, oe Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Os fundos do reserva da Caixa Nacional de Crédito serão constituídos em títulos da dívida pública portuguesa, ou em títulos ouro estrangeiros de primeira ordem.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Março de 1934. — ANTÓNIO ÓscCAR DE FRAGOSO CARMONA — Ámntónio de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Antbal de Mesquita Guimardis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrtques Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

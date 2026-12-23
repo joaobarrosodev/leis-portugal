@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305424:por
 title: Decreto do Presidente da República n.º 54/87
 short_title: null
-summary: Revoga, por indulto, a pena de 200 dias de prisão, em alternativa da pena de multa de 250000$00, aplicada a Ana Maria
-  Vargas Flambury no processo n.º 233/86 da 1.ª Secção do 4.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
+summary: Revoga, por indulto, a pena de 200 dias de prisão, em alternativa da pena de multa de 250000$00, aplicada a [nome]
+  no processo n.º [número] da 1.ª Secção do 4.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena de 200 dias de prisão, em alternativa da pena de multa de 250000$00, aplicada a Ana Maria Vargas Flambury, de 33 anos de idade, no processo n.º 233/86 da 1.ª Secção do 4.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa é revogada por indulto.
+A pena de 200 dias de prisão, em alternativa da pena de multa de 250000$00, aplicada a [nome], de 33 anos de idade, no processo n.º [número] da 1.ª Secção do 4.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1987.
 

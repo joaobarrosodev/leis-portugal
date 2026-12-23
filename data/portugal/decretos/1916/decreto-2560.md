@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2560-1916-268621
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2560-1916-268621
+  content_url: https://files.diariodarepublica.pt/1s/1916/08/16000/07770777.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a30c3a248f9a1408b17a822d0274b958ad1a2eba185c0a60647f1f55397016e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:11Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2560
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/16000/07770777.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/16000/07770777.pdf)
+
+Sob proposta do Ministro do Interior e nos termos do artigo 2.º da lei de 13 de Abril último, hei por bem decretar que os limites da freguesia com sede na povoação de Quarteira, no concelho de Loulé, criada pela citada lei, sejam os seguintes:
+
+Ao norte, a estrada nacional de Vila Rial de Santo António; ao sul, o Oceano Atlântico; ao nascente, o ribeiro denominado Queda Vai, e ao poente, a estrada municipal que vai para Albufeira e o concelho dêste nome.
+
+Para ulteriores efeitos da aludida lei, e designadamente para o da última parte do artigo 4.º, deverá ser enviado oportunamente ao Ministério do Interior o processo do qual se verifiquem os requisitos fixados no artigo 3.º, procedendo-se ao referendum, nos termos do capítulo 2.º da lei n.º 621 de 23 de Junho do actual ano.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 10 de Agosto de 1916. — BerNARDINO MacHaDO — Brás Mousinho de Albuquerque. op
+
+Direeção Geral de Assistência

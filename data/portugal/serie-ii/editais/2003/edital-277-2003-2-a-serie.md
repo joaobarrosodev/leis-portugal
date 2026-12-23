@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 277/2003 (2.ª série)
 
-Edital n.º 277/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo conselho de deontologia de Faro, em 14 de Janeiro de 2003, que transitou em julgado, no processo disciplinar n.º 02/D/2002, foi aplicada ao Dr. Eduardo de Sá Ferreira de Brito, que também usa Eduardo Brito, titular da cédula profissional n.º 5156 L, a pena disciplinar de dois meses de suspensão da inscrição, por violação do disposto nos artigos 83.º, n.º 1, alíneas c) e g) e 84.º, n.º 1, todos do Estatuto da Ordem dos Advogados.
+Edital n.º 277/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo conselho de deontologia de Faro, em 14 de Janeiro de 2003, que transitou em julgado, no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de dois meses de suspensão da inscrição, por violação do disposto nos artigos 83.º, n.º 1, alíneas c) e g) e 84.º, n.º 1, todos do Estatuto da Ordem dos Advogados.
 
 O cumprimento da pena teve início a 5 de Fevereiro de 2003, dia seguinte ao do trânsito em julgado do referido acórdão.
 

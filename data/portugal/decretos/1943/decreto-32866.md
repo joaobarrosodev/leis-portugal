@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32866-1943-398325
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32866-1943-398325
+  content_url: https://files.diariodarepublica.pt/1s/1943/06/13000/04120412.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:56:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4f665f23aa8db8d67ea5c32262ad11c7436bacafdd32a2e0e21b85feb2478d05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:56:11Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32866
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/13000/04120412.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/13000/04120412.pdf)
+
+- Algumas associações agrícolas legalmente constituídas suspenderam as suas operações por mais de seis meses e entre elas algumas estão em situação irregular.
+
+À existência de associações nestas condições é contrária às disposições do § 1.º do artigo 561.º do regulamento do crédito e das instituições sociais agrícolas, aprovado pelo decreto n.º 5:219, de 8 de Janeiro de 1919, e ao que dispõe a alínea b) do artigo 42.º do decreto n.º 4:523, de 30 de Maio de 1918; e por isso,
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º São retirados os alvarás de aprovação dos estatutos às associações agrícolas seguintes:
+
+| 2) Por suspenderem por mais de seis meses as suas operações os Sindicatos Agrícolas de Santa Marta de Penaguião e de Pecuária Margem do Tâmega;
+
+b) Por suspenderem por mais de seis meses as suas operações e se encontrarem em situação irregular os Sindicatos Agrícolas de Alcochete, Aveiro, Boliqueime, Feira-Sul, Margem do Tâmega e Vinhais.
+
+Art. 2.º As associações agrícolas citadas no artigo anterior são consideradas como não existentes, procedendo-se à sua liquidação e depositando-se es saldos que delas resultarem na Caixa Geral de Depósitos, Crédito e Previdência à ordem da Direcção Geral dos Serviços Agrícolas, para efeitos do disposto no decreto n.º 22:359, de 25 de Março de 1988.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Junho de 193, — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — João Pinto da Costa Leite— Rafael da Silva Neves Duque.
+
+meme DE mm
+
+W.' Repartição da Direcção Geral da Contabilidade Pública

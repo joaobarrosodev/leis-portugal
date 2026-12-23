@@ -112,13 +112,13 @@ Curriculum vitae
 
 Nome - José António Aranha Antunes.
 
-Morada - Rua de Mariano Pina, 3, 11.º, esquerdo, 1500-442 Lisboa.
+Morada - [morada].
 
 Estado civil - casado.
 
 Bilhete de identidade n.º 9617, de 21 de Abril de 2004, do arquivo de identificação de Lisboa.
 
-Data de nascimento - 29 de Maio de 1945.
+Data de nascimento - [data].
 
 1 - Habilitações
 

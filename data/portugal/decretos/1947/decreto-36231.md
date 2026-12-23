@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36231-1947-415664
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36231-1947-415664
+  content_url: https://files.diariodarepublica.pt/1s/1947/04/08500/02960296.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:13:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8749f4e5a59a1a2f617081d1b94a4fff9f7303dd1309f26579fe43f4980f1300
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:13:50Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36231
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/08500/02960296.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/08500/02960296.pdf)
+
+Atendêndo ao que foi proposto pelo governador geral da colónia de Angola no sentido de se ajustar o quadro docente do Liceu Diogo Cão, em Sá da Bandeira, às necessidades crescentes da frequência, pois nos últimos cinco anos a matrícula de alunos internos passou de 191 a 358, o que determinou o aumento do núméro de turmas de 9 para 12;
+
+Ouvido o Conselho do Império Colonial e tendo em vista o artigo 10.º, § 1.º, da Carta Orgânica do Império Colonial Portoguês, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. O quadro dos protessores do Liceu Diogo Cão, em Sá da Bandeira, é aumentado de mais um professor em cada um dos grupos 2.º, 8.º e 9.º
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+Paços do Governo da República, 15 de Abril de 1947.— António ÓscAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Teófilo Duarte.

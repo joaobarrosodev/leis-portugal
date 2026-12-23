@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:49597
 title: Autorização da CNPD n.º 9469/2012
 short_title: null
-summary: Susana Filipa Saraiva Leal Abrantes Pereira — estudo observacional para caraterizar a ocorrência e determinantes
-  de complicações neurológicas, em particular a polineuropatia secundária à quimioterapia e a dor neuropática, em doentes
-  recentemente diagnostico com cancro da mama e durante o primeiro ano…
+summary: '[nome] — estudo observacional para caraterizar a ocorrência e determinantes de complicações neurológicas, em particular
+  a polineuropatia secundária à quimioterapia e a dor neuropática, em doentes recentemente diagnostico com cancro da mama
+  e durante o primeiro ano…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Susana Filipa Saraiva Leal Abrantes Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 469 12012
 I. Do Pedido
-Susana Filipa Saraiva Leal Abrantes Pereira notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caraterizar a ocorrência e determinantes de complicações neurológicas, em particular a polineuropatia secundária à quimioterapia e a dor neuropática, em doentes recentemente diagnosticadas com cancro da mama e durante o primeiro ano após esse diagnóstico.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caraterizar a ocorrência e determinantes de complicações neurológicas, em particular a polineuropatia secundária à quimioterapia e a dor neuropática, em doentes recentemente diagnosticadas com cancro da mama e durante o primeiro ano após esse diagnóstico.
 Serão incluídas no estudo 500 mulheres com a patologia há pelo menos três meses, sem tratamento iniciado, recrutadas sequencialmente no Instituto Português de
 Oncologia do Porto.
 A participação no estudo consiste na recolha de dados demográficos, informações de saúde, na realização de um exame neurológico pelo médico ou enfermeiro assistente e no preenchimento pela utente de questionários sobre a qualidade de vida, escala hospitalar de ansiedade e depressão, inventário resumido da dor, índice de incapacidade relacionada coma a dor, total neuropathy score - versão clínica e qualidade do sono, ao longo de um ano.
@@ -108,7 +108,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, al. a) do n.º 1 do artigo 28.° e art. 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Susana Filipa Saraiva Leal Abrantes Pereira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para caraterizar a ocorrência e determinantes de complicações neurológicas, em particular a polineuropatia secundária à quimioterapia e a dor neuropática, em doentes recentemente diagnosticadas com cancro da mama e durante o primeiro ano após esse diagnóstico.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

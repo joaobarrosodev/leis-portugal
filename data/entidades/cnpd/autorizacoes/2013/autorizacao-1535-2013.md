@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51814
 title: Autorização da CNPD n.º 1535/2013
 short_title: null
-summary: António Maria de Bettencourt Nicolau e Lucas — Estudo observacional intitulado " Erosão Dentária Infantil e Hábitos
-  Alimentares"
+summary: '[nome] — Estudo observacional intitulado " Erosão Dentária Infantil e Hábitos Alimentares"'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Maria de Bettencourt Nicolau e Lucas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO / 53.5 12013
 I. Do Pedido
-António Maria de Bettencourt Nicolau e Lucas, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional intitulado "Erosão Dentária Infantil e Hábitos Alimentares".
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional intitulado "Erosão Dentária Infantil e Hábitos Alimentares".
 Serão incluídas no estudo aproximadamente sessenta crianças, com idades compreendidas entre os três e os sete anos, que apresentem a dentição decídua completa e que sejam beneficiárias dos Serviços Médicos dos SAMS.
 A participação no estudo consiste na resposta a um inquérito alimentar pelos representantes legais das crianças e na observação da cavidade oral da criança pelo investigador.
 O investigador no estudo solicitará consentimento informado aos representantes legais, cuja declaração será conservada em local de acesso reservado.
@@ -124,7 +123,7 @@ Proc. N.9: 439/2013 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: António Maria de Bettencourt Nicolau e Lucas
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional um estudo observacional intitulado "Erosão Dentária
 Infantil e Hábitos Alimentares".
 Categoria de Dados pessoais tratados:
@@ -137,7 +136,7 @@ Transferências de dados para países terceiros: Não há.
 Prazo de conservação: A chave de codificação dos dados deve ser destruída um mês após a defesa da Tese.
 Dos termos e condições fixados na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 26 de fevereiro de 2013
-Ana Roque, Helena Delgado António, Carlos Campos Lobo, Luís Paiva de Andrade (Relator), Vasco Almeida
+Ana Roque, Helena Delgado [nome], Carlos Campos Lobo, Luís Paiva de Andrade (Relator), Vasco Almeida
 Luís Barroso (Vogal em substituição da Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

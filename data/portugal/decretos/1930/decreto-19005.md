@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19005-1930-658269
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19005-1930-658269
+  content_url: https://files.diariodarepublica.pt/1s/1930/11/25700/22522252.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:02:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 09b46f264da94bbbc6b546a07adfa2d952744f1415853cd5b476cd8e1cf6847b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:02:29Z'
+  checked_at: '2026-12-23T14:48:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19005
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/11/25700/22522252.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/11/25700/22522252.pdf)
+
+Atendendo a.que o regime de contrato anual adoptado para o provimento dos lugares" do quadro interno do Ministério da Instrução Pública é o mais adequado para estimular e garantir o interêsse pelo serviço, a diligência e disciplina necessárias para o bom desempenho de funções públicas; E
+
+Sendo portanto de toda a, conveniência que o provimento dos lugares de segundos e terceiros oficiais, ou seus equivalentes, dos quadros administrativos dos estabelecimentos dependentes do Ministério da Instrução Pública seja feito por forma idêntica à adoptada para o provimento dos lugares das mesmas categorias do quadro interno do referido Ministério ;
+
+Usando da faculdade que.me confere o.n.º 8.º do ar-” tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: .
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Os cargos de segundos e terceiros oficiais dos quadros administrativos de todos os estabelecimentos dependentes do Ministério da Instrução Pública serão desempenhados por funcionários contratados por um ano, considerando-se êsses .contratos renovados se, mediante proposta fundamentada do director respectivo, o Ministro assim o entender,
+
+Art. 2.º Fica ressalvado o direito à promoção dos actuais segundos e terceiros oficiais nos termos da legislação ém vigor à data da publicação dêste decreto.
+
+Art. 3.º Os funcionários a que se refere o artigo 1.º descontarão para a Caixa de Aposentações importância igual à descontada pelos funcionários efectivos de igual categoria e poderão aposentar-se com pensão idêntica à daqueles se estiverem nas condições da legislação aplicável. :
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 31 de Outubro de 1930. — Axróxio Ôscar DE Fragoso CarmoNA — Domingos Augusto Alves da Costa Oliveira — Antônio Lopes Mateus — Luis Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia — Fernando Augusto Branco — João Antunes Quimardes — Eduardo Augusto Marques — Gustavo Cordeiro Ramos — Henrique Linhares de Lima,

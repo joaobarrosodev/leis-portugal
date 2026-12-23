@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13298-1927-458052
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13298-1927-458052
+  content_url: https://files.diariodarepublica.pt/1s/1927/03/05600/04010401.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:59:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab0677d3fb866e1bf5021a33f2b8fb54bc23961f2747cb2b56e8ae58e61a68b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:59:51Z'
+  checked_at: '2026-12-23T14:47:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13298
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/05600/04010401.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/05600/04010401.pdf)
+
+Considerando que se encontram completamente esgotadas as verbas de 11.700$ e 110.000$, descritas no capitulo 4.º, artigo 11.º, do orçamento do Ministério da . Agricultura decretado para o corrente ano económico de 1926-1927, para ocorrer ao pagamento de ajudas de custo e despesas de transporto respectivamento dos «Serviços de Ensino Escolar» e «Serviços de Investigação e Fomento» da Direcção Geral do Ensino e Fomento do mesmo Ministério ;
+
+Considerando que para a boa marcha dos serviços a cargo daquela Direcção (teral, e que se encontram disseminados por todo o País, se torna necessário o refôrço das aludidas verbas; . l
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º São reforçadas com as quantias de 20.000$ e de 130.000$ respectivamente as verbas de 11.700$ e 110.000$, inscritas ambas no capítulo 4.º, «Direcção Geral do Ensino e Fomento», e artigo 11.º, «Ajudas de gusto o despesas do transportes», do orçamento do Ministório da Agricultura decretado para o ano económico de 1926-1927, e consignadas, pela ordem por que são indicadas, aos serviços do ensino escolar e de investigação e fomento da mesma Direcção Geral.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Covêrno da República, em 12 de Março de 1927. — António Oscar DE Fragoso Carmona — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreiao — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto alves Pedrosa.
+
+Rectificação

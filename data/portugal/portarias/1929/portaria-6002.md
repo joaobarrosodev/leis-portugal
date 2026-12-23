@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6002-1929-354092
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6002-1929-354092
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/05700/06280628.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:24:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab8f8293635b7f7be936facfcb97cbc9c78f1ad8d61446311fc367c477012bf3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:24:16Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6002
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05700/06280628.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05700/06280628.pdf)
+
+Manda o Govôrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos dos artigos 10.º o 11.º do decreto n.º 11:887, de 6 do Julho de 1926, que à corporação enenrregada do culto católico na freguesm de Vade (5. Tomé), concelho de Ponte da Burca, distrito de Viana do Castelo, sejam entregues, em uso e administração, a igreja paroquial, adro e objectos do culto, e a residência paroquial com o respoctivo terreiro e passal, circundados sôbre si, com exclusão da, Leira da Mangarela e da torna de monte do Lagar do Azeite, bens estes oportunamente arrolados por efeito da lei do 20 de Abril de 1911, cuja entioga será feita, mediante inventáriu, pelas entidades a quem está actualmente coufiada a sua gumda ou administração, com intervenção do administrador do concelho.
+
+A corporação cultual declarará, no compotente auto do entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens que recebo, ficando obrigada a apresentar no Ministério da Justiça e dos Cultos um duplicado do referido auto do entrega. no prazo de três meses.
+
+Esta entrega caducurá caso so dê a hipótese do artigo 13.º do decreto n.º 11:887, ou se deixarem de ser cumpridas as obrigações aqui consignadas, nos prazos marcados, que começam a decorrer desde a publicação deste diploma.
+
+Paços do Govêrno da República, 9 de Março de 1929. — O Ministro da Justiça e dos Cultos, Mário de Figueiredo.

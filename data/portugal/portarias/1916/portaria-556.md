@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/556-1916-233768
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/556-1916-233768
+  content_url: https://files.diariodarepublica.pt/1s/1916/01/00900/00230023.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:46:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0ec62d365856a0b01e2926cc4d7f796cda271351d8aee481432ffebc0e7e5689
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:46:28Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 556
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/01/00900/00230023.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/01/00900/00230023.pdf)
+
+Atendendo a que a portaria de 20 de Setembro de 1911 que por motivo de se não achar legalmente constituída a Comissão de Socorros aos Inundados, mandou transitar para a administração da Provedoria da Assistência de Lisboa os saldos existentes em poder do respectivo tesoureiro e os títulos de divida pública à mesma Comissão averbados, foi omissa relativamente à posse o administração dos prédios construídos em Espinho com os fundos angariados pela referida Comissão: manda o Governo da República Portuguesa, pelo Ministro do Tndantas mma o edminatnanãoa dano afihraditna nrádina nnega vwWiârcs MAM MTC cart To Ter TT A Td
+
+, TE CqrOeTTTr TE Ho TOCA. Bemestro . .. .«. 9850 | cido de &0! de sêlo por enda um, devendo vir
+
+5 retro ao | acompanhados das respectivas importâncias. As 5 NDA 2450 '| Publicações literárias de que se recebam 2 exeme A pra | nlaras anrani ameaça renénitamanta.
+
+“UC é Puig À Máis, pus igualmente para a Provedoria da Assistência de Lisboa, a qual tomará dêles a-competente posse. .
+
+Paços do Govêrno da República. 17 de Janeiro de 1916. — O Ministro do Interior, Artur R. de Almeida Ric beiro. ee |

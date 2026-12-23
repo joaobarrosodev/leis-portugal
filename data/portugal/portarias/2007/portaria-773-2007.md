@@ -4,8 +4,8 @@ id: pt:dre:636195:por
 title: Portaria n.º 773/2007
 short_title: null
 summary: Extingue a zona de caça turística da Herdade da Casa Branca (processo n.º 117-DGRF) e concessiona, pelo período de
-  12 anos, a Olímpia dos Reis de Lencastre e Barros de Albuquerque Charrua a zona de caça turística da Herdade da Casa Branca,
-  englobando vários prédios rústicos sitos na freguesia de Montoito, município do Redondo (processo n.º 4646-DGRF)
+  12 anos, a [nome] a zona de caça turística da Herdade da Casa Branca, englobando vários prédios rústicos sitos na freguesia
+  de Montoito, município do Redondo (processo n.º 4646-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -115,7 +115,7 @@ Pela [Portaria n.º 1055/95](https://diariodarepublica.pt/dr/detalhe/portaria/10
 
 Veio agora aquela Associação solicitar a extinção desta zona de caça.
 
-Ao mesmo tempo, veio Olímpia dos Reis de Lencastre e Barros de Albuquerque Charrua requerer a inclusão destes terrenos numa zona de caça turística.
+Ao mesmo tempo, veio [nome] requerer a inclusão destes terrenos numa zona de caça turística.
 
 Assim:
 
@@ -127,7 +127,7 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º É extinta a zona de caça turística da Herdade da Casa Branca (processo n.º 117-DGRF).
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Olímpia dos Reis de Lencastre e Barros de Albuquerque Charrua, com o número de pessoa colectiva 135944210, com sede na Rua de Câmara Pestana, 45, 7160 Vila Viçosa, a zona de caça turística da Herdade da Casa Branca (processo n.º 4646-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Montoito, município do Redondo, com a área de 775 ha.
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de pessoa colectiva [número], com sede na [morada], a zona de caça turística da Herdade da Casa Branca (processo n.º 4646-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Montoito, município do Redondo, com a área de 775 ha.
 
 3.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

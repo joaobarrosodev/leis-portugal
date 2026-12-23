@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42893
 title: Autorização da CNPD n.º 2683/2012
 short_title: null
-summary: Ana Filipa de Araújo Alves Carneiro — estudo observacional para avaliar o risco de vulnerabilidade em doentes idosos
-  com cancro colo-retal…
+summary: '[nome] — estudo observacional para avaliar o risco de vulnerabilidade em doentes idosos com cancro colo-retal…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Filipa de Araújo Alves Carneiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 1393/2012
 AUTORIZAÇÃO N.° 2683 12012
 Do Pedido
-Ana Filipa de Araújo Alves Carneiro notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o risco de vulnerabilidade em doentes idosos com cancro colo-rectal.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o risco de vulnerabilidade em doentes idosos com cancro colo-rectal.
 A entidade encarregue do processamento da informação é a dCIDES: Departamento de
 Ciências da Informação e da Decisão em Saúde, Faculdade de Medicina da Universidade do
 Porto, com a qual a responsável pelo tratamento celebrará o contrato previsto no art. 14.° da
@@ -110,7 +109,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ana Filipa de Araújo Alves Carneiro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a vulnerabilidade em doentes idosos com cancro colo-rectal.
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade e sexo)
 classificação clínica (em forma/vulnerável/frágil), classificação

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26603-1936-362704
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26603-1936-362704
+  content_url: https://files.diariodarepublica.pt/1s/1936/05/11500/05330533.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7951d751a476300f6435f3af797ec6c0f79ab29fc779d3da0a3d47bdab37238c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:59Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26603
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/11500/05330533.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/11500/05330533.pdf)
+
+Usando da faculdade conferida pelos n.ºs 3.º e 4.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: :
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal da Sociedade de Beneficência Confraria das Almas de Quiaios, concelho da Figueira da Foz, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+1 secretário. . .....c..... 300800 lcapelão. .....cccc lc. 200800 1 lavandeira e engomadeira . . .... 20800 1 lavandeira da capela. . ...... 20800 1 Javandeira da carreta fúnebre . ... 20800 1 armador da capela.. . +. ...... 30800 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da. República, 18 de Maio de 1936. — AntÓNiO Oscar DE FRagoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa.
+
+DCD DO 7 DDD, ICT
+
+: MINISTÉRIO DA JUSTIÇA

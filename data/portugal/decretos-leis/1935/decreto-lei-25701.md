@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25701-1935-581791
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25701-1935-581791
+  content_url: https://files.diariodarepublica.pt/1s/1935/08/17600/11231124.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 37f97f28aaa79a9f4a62c12fe299e044a013f497d91ff734b49704237fd2e08b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:36Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 25701
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/08/17600/11231124.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/08/17600/11231124.pdf)
+
+Segundo o Estatuto do Trabalho Nacional, o ordenado ou salário, em princípio, tem limite mínimo, correspondente à necessidade de subsistência. E estabelece-se mais que o salário não está porém sujeito a regras absolutas, devendo como norma ser regulado, quer pelos contratos colectivos, quer pelos regimentos corporativos, em comnformidade com as necessidades normais da produção, das emprêsas e dos trabalhadores e também do rendimento do próprio trabalho. |
+
+Algumas vezes se tem verificado que os salários, em determinados ramos de actividade, descem abaixo do que deve ser considerado o seu limite mínimo, sem que se encontre outra explicação que não seja a concorrência de algumas emprêsas, que procuram, à custa do envilecontinuarem a competir em todos os casos. Semelhantes processos são evidentemente perniciosos à economia nacional, pois desequilibram as condições normais e justas das formas de exploração comercial ou industrial a que dizem respeito, perturbam o mercado nacional e representam abuso condenável em reduzirem os que estão ao seu serviço a salários insuficientes. O facto reveste-se de flagrante gravidade quando se trata de improvisações industriais, sem condições de futuro, que recrutam o seu pessoal nas massas rurais, desviando-as do trabalho da terra, para a breve trecho lhes criarem situação económica e social mais precária do que a anterior.
+
+Tem o Govêrno procurado até ao presente momento exercer acção indirecta junto das entidades patronais tendente a provocar a resolução dos problemas do trabalho pelos próprios interessados, de harmonia com os princípios de direito corporativo. Assim o permitem, com efeito, as disposições legais em vigor e assim o impõe a política de reintegração da iniciativa privada através de organismos corporativos, competentes e responsáveis.
+
+Prevê-se todavia que num ou noutro caso as soluções corporativas não venham a verificar-se com a urgência que as circunstâncias exijam. Se, a despeito das facilidades asseguradas pela lei, as entidades patronais revelarem menos interêsse pela sua organização ou tiverem dificuldade em provocar entendimentos colectivos destinados a regularizar o problema dos salários, e se por outro lado a política de envilecimento dêstes últimos ameaçar provocar a desordem na produção e a miséria das classes trabalhadoras, é evidente que o Govêrno deve intervir ou estar pelo menos habilitado com os poderes necessários para se substituir à iniciativa privada desde que esta falhe em absoluto.
+
+E êste o objectivo do presente decreto.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Sempre que se verifique a baixa sistemática dos salários como consequência de concorrência desregrada em qualquer ramo de comércio ou indústria, e aqueles desçam abaixo de uma taxa razoável, é o Sub-Secretário de Estado das Corporações autorizado a estabelecer salários mínimos.
+
+Art. 2.º Os salários mínimos serão fixados por despacho e depois da publicação dêste no Diário do Govêrno e de decorrido o prazo nêle fixado tornam-se obrigató-Tios para os ramos de actividade a que disserem respeito. !
+
+Art. 3.º Os salários mínimos não prejudicam salários mais elevados já adoptados à data do seu estabelecimento no respectivo ramo de actividade.
+
+Art. 4.º À não observância dos salários fixados de harmonia com êste decreto, bem como do disposto no. artigo anterior, fica sujeita ao mesmo regime de sanções previsto para os casos de infracção a que se refere o artigo 29.º do decreto-lei n.º 24:402, de 24 de Agosto de 1934.
+
+Art. 5.º A fiscalização dos salários mínimos competirá aos serviços de fiscalização do horário de trabalho do Instituto Nacional do Trabalho e Previdência.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 1 de Agosto de 1935.— AnTóNIO OSCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — Henrique Linhares de Lima— Manuel Rodrigues Júnior — Abilio Augusto Valdez de Passos e Sousa— Aníbal de Mesquita Guimarãis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

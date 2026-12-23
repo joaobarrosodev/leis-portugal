@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14233-1953-525789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14233-1953-525789
+  content_url: https://files.diariodarepublica.pt/1s/1953/01/01200/03450346.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:09:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd4610480497a076e72d7b570bf97d7247f3f363b4032dc1f1c2a6321c5f4339
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,174 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:09:16Z'
+  checked_at: '2026-12-23T14:49:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14233
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/01/01200/03450346.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/01/01200/03450346.pdf)
+
+Nos termos do artigo 170.º e § 1.º do Decreto-Lei n.º 35108, de 7 de Novembro de 1945, e do artigo 8.º do Decreto-Lei n.º 31 913, de 12 de Março de 1942: manda o Governo da República Portuguesa, pelo Ministro do Interior, que o pessoal do Instituto de Assistência Nacional aos Tuberculosos, suas delegações, subdelegações e estabelecimentos ou serviços dele dependentes que não esteja compreendido no quadro de direcção e chefia seja distribuído pelos seguintes mapas:
+
+MAPA I
+
+Instituto de Assistência Nacional aos Tuberculosos e
+
+Vencimento
+
+Número segundo
+
+M o artigo 12.º Cratifde do funcio- Categorias cação nários Decreto-Lei n.º 26 115
+
+Sede do Instituto a) Pessoal administrativo:
+
+Primeiros-oficiais
+
+Segundos-oficiais
+
+Terceiros-oficiais
+
+Escriturários de 1.º elasse . . ..
+
+Ajudante de tesoureiro em jddrnno!z
+
+Fiel ..cccclccc lc.
+
+Escriturários de 2.* classe . . ..
+
+Ajudantes de fiel +... .....
+
+Catalogadores +... cc.
+
+b) Pessoal técnico:
+
+Assistente-vacinador e leitor de filmes
+
+Farmacêutico-chefe .-. .....
+
+Farmacêutico de 2.º classe . . ..
+
+BND já Hipitl QU Ajudante técnico de radiologia .. t << ndo ui
+
+Primeiros-ajudantes de farmácia
+
+Segundos-ajudantes de farmácia
+
+Enfermeira vacinadora
+
+Auxiliares de farmácia de 1.º classe
+
+Auxiliares de farmácia de 2.º classe a 800 c) Pessoal auxiliar:
+
+Encarregado de obras . . .... 1.000$00 Roupeira-geral pai fred (95 fi Motoristas bia
+
+Ajudante da roupeira-geral
+
+Vencimento
+
+Número segundo, o de o artigo 12. G fancio- Categorias do ca nários Decroto-Lei n.º 26 115
+
+. 1)
+
+7 |Serventes. .. cc... (a) Y
+
+2 | Auxiliares de limpeza . . .... (a) Z d) Pessoal menor:
+
+1 | Continuo de 1.º classe . . ..... V
+
+2 | Contínuos de 2.> classe . ..... X
+
+1 |Guarda ..cccl.. cc. X
+
+1 | Telefonista +. .cccccc... X
+
+(a) Salário mensal.
+
+Nota. — Ao chefe do pessoal menor .seri abonada a gratificação mensal de 508. .
+
+MAPA TI
+
+Centros cirúrgicos
+
+Vencimento
+
+Número segundo a e o artigo 12. Gratif- .
+
+Categorias . do funcio- cação nários Decreto-Lei n.º 26 115
+
+1) Centro de cirurgia torácica da zona Sul a) Pessoal administrativo:
+
+Catalogadora .
+
+b) Pessoal clínico:
+
+Cirurgião . . cc... .
+
+Assistentes de eirurgia . +...
+
+Anestesista +... .cccc. cs.
+
+'Transfusionista-reanimador . . . 1.000$00 Ajudantes de cirurgia +... ... 800500 c) Pessoal de enfermagem:
+
+200800 Enfermeira-chefe . .......
+
+Enfermeiros de 1.º classe . ...
+
+bd deita
+
+Enfermeiras de 2.º classe . ...
+
+Auxiliares de enfermagem ....
+
+H) Centro de cirurgia torácica.
+
+da zona Norte a) Pessoal administrativo:
+
+ted Catalogadora ..
+
+b) Pessoal clínico:
+
+Assistente de cirurgia . . ....
+
+quis qui pi pes Anestesista ... cc... vim
+
+Transfusionista-reanimador . . 1.000$00 Ajudante de cirurgia. . .... 800300 c) Pessoal de enfermagem:
+
+Enfermeira-chefe . ....c.. 200800 Enfermeira de 1.º classe . . +...
+
+cen bica
+
+Enfermeiras de 2.º classe . . ...
+
+Auxiliares de enfermagem ....
+
+HI) Centro de cirurgia torácica da zona Centro a) Pessoal administrativo:
+
+Catalogadora .
+
+b) Pessoal clínico :
+
+Assistente de cirurgia . . . ...
+
+Anestesista +... cc... a Vie
+
+Transfusionista-reanimador . . .*. 1.000$00 Ajudante de cirurgia . +... 800300 c) Pessoal de enfermagem:
+
+Enfermeira de 1.º classe . + ....
+
+tinfermeira de 2.º classe. . ...
+
+Auxiliares de enfermagem ..
+
+Nota. — O pessoal que exerça as suas funções em regime de internamento tem direito a alimentação, mediante o desconto até 25 por cento do vencimento.

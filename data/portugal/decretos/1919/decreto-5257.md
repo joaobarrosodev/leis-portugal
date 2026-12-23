@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5257-1919-205449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5257-1919-205449
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/05400/04180419.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:00:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 091fa7dcd26d59c5e7cd615788c2240788ce17044417ac9f5c779c6e5317dc5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:00:24Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5257
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05400/04180419.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05400/04180419.pdf)
+
+Sendo. urgente providenciar para que'o Ministério do Comércio seja hahilitado com-os fundos necessários para pagamento dos encargos dos anos económicos findo e corrente, relativamente a materiais e jornais das obras de edifícios públicos, que excederam bastante as verbas previstas nos respectivos orçamentos, em virtude do grande número de operários a que o Estado se tem visto.na neces-' sidade de dar trabalho, em consequência da crise da constração civil existente em Lisboa, c sendo certo que ad Parlamento foi oportunamente apresentada uma proposta -de lei nesse sentido, que não chegou a ser apreciada por” o Congresso ter sido dissolvido: j
+
+Hei por bem decretar, sob proposta dos Ministros das Finanças e do Comércio, para valer como lei, o seguinte:
+
+Artigo 1.º E aberto no Ministério das Finánças, a favor do do Comércio, um crédito éspecial de 115.000$, . destinado a reforçar à vorba do capítulo 2.º, artigo 23.º, do orçamento. que vigorou para o.ano económico de 1917-1918, atribuída a «Construção, conservação, melhoramentos o reparação de edifícios públicos». :
+
+§ único. Para 8sse eféito e a fim de que aquela impor” tância seja incluída na respectiva dívida, é o Govêrno autorizado a abrir a conta da gerência de 1917-1918. -
+
+Art. 2.º É igualmente aberto no-Ministério das Finan- ças, a favor do do Comércio, um crédito especial de” 2:416.000$,; destinado a reforçar: igual: verba: do orçamento em' vigor para-o actual ano económico de 1918-
+
+§ único. Da importância deste crédito é, desde já, transferida a quantia de 150:000g "para 'o. artigo 17:º do capítulo, 2.º do mesmo orçamento, correspondente a. igual importância: que, por decreto dp '22 de Fevereiro último, foi dêste artigo transferida para a. verba de 1? DE MARÇO DE 1919'
+
+«Construção, reparação, melhoramentos e conservação de edifícios públicos». Vo o
+
+" Art. 3.º Fica revogada a legislação em contrário... "Determina-se portanto quê tódas as - autoridades, a quem o conhecimento e a execução dêste decreto com força do lei pertencer, o cumpram c façam cumprir e guardar tam inteiramente como nele se contêm: -
+
+"Os Ministros das Finanças e do Coméreio -o-façam puhlicar. Paços do Govêrna da República, 11 de Março do 1919.— João po Castro » CAsTRO SILVA: ANTUNES — José Relvas- Francisco Manuel Couceiro da Costa: António de Paiva Gomes — António Maria de Freitas Soares — Tito Aúgusto de' Morais — Júlio do Patrocínio Martins — José Carlos da Maia Domingos Leite Pereira =: Augusto Dias da Silva — Jorge de Vasconcelos, Nunes, . o Vs '

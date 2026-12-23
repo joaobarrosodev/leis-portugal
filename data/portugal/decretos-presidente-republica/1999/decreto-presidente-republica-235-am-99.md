@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380676:por
 title: Decreto do Presidente da República n.º 235-AM/99
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Fernando Moreira Monteiro
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Fernando Moreira Monteiro, de 35 anos de idade, no processo n.º 15/97 da 2.ª Secção da Vara Mista do Tribunal da Comarca do Funchal é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 35 anos de idade, no processo n.º [número] da 2.ª Secção da Vara Mista do Tribunal da Comarca do Funchal é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

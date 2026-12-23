@@ -142,7 +142,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos sitos na freguesia de Perais, município de Vila Velha de Ródão, com uma área de 510,9670 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a João Pires Lourenço, entidade equiparada a pessoa colectiva com o n.º 802354785 e com sede em Tostão, Vila Velha de Ródão, a zona de caça turística da Urgueira (processo n.º 2087 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede em Tostão, Vila Velha de Ródão, a zona de caça turística da Urgueira (processo n.º 2087 da Direcção-Geral das Florestas).
 
 3.º O processo mereceu ainda, da Direcção-Geral do Turismo, parecer favorável condicionado à apresentação de um projecto de arquitectura do pavilhão de caça, que deverá ser concretizado no prazo máximo de 2 meses após a data da publicação da presente portaria, e à concretização da obra no prazo máximo de 12 meses contados da data da publicação do projecto.
 

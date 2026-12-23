@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:104816
 title: Autorização da CNPD n.º 4933/2017
 short_title: null
-summary: 'António Pedro NUnes de Sousa Machado — Finalidade: Investigação clínica - Pretende-se apenas alterar o nome do estudo
-  de Projecto Panorama…'
+summary: '[nome] — Finalidade: Investigação clínica - Pretende-se apenas alterar o nome do estudo de Projecto Panorama…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Pedro NUnes de Sousa Machado'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -86,7 +85,7 @@ O responsável por esse tratamento vem agora novamente notificar o mesmo tratame
 Assim, porque é no interesse do responsável e por ele próprio requerido, a CNPD delibera revogar a Autorização n.º 6548/2016 nos termos do disposto no n.° 1 do artigo 173.° e do n.° 2 do artigo 167.°, ambos do Código do Procedimento Administrativo, aprovado pelo Decreto-
 Lei n.º 4/2015, de 7 de janeiro, e proceder à sua substituição pela presente autorização, nos seguintes termos:
 Pedido
-António Pedro Nunes de Sousa Machado notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização do "Estudo
 Panorama".
 A entidade encarregue do processamento da informação será a EventKey, com a qual o responsável pelo tratamento celebrará o contrato previsto no artigo 14.° da Lei n.° 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto (Lei da Proteção de Dados
@@ -153,7 +152,7 @@ O acesso aos dados identificados dos participantes deve ser feito no estrito cum
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea a) da LPDP), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e não é excessiva.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados Pessoais, com as condições e limites fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: António Pedro Nunes de Sousa Machado;
+Responsável pelo tratamento: [nome];
 Finalidade: "Estudo Panorama";
 Categorias de Dados pessoais tratados: idade, género, peso e altura, o grau de autonomia nas atividades da vida diária, se fuma ou consome álcool, se tem insuficiência renal, resultados de algumas análises de rotina e de exames complementares de diagnóstico específicos (espirometria, ecocardiograma, exames às veias e artérias dos membros inferiores), os critérios de diagnóstico utilizados no diagnóstico das doenças, o tempo de duração e a gravidade de cada uma delas, a existência de outras doenças associadas como
 Rua de São Bento, 148-3° • 1200-821 LISBOA

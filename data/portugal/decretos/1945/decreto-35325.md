@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35325-1945-463380
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35325-1945-463380
+  content_url: https://files.diariodarepublica.pt/1s/1945/12/28200/11521152.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:08:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8d49c9f5740ff2c5b29420a325bbcd387ab035bd611531d3b03407bcf6c1caf2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:08:27Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35325
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28200/11521152.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28200/11521152.pdf)
+
+Com fundamento no disposto no artigo 2.º do deereto-“lei n.º 24014, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito espeeial da quantia de 10:000.000$, destinado a reforçar a verba do n.º 2) do artigo 7.º, do eapítulo 1.º, do orçamento respeitante ao corrente ano económico do mencionado Ministério.
+
+Art. 2.º É adicionada a impertância de 10:000.000$ à verba do artigo 5.º «Imposto complementar», do capítulo 1.º, do orçamento das receitas do actual ano económico.
+
+Êste crédito foi registado na Direeção Geral da Contabilidado Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o & único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930,
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 19 de Dezembro de 1945. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata —Clotário Luiz Sugico Ribeiro Pinto,

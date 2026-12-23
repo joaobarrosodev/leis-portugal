@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7330
 title: Autorização da CNPD n.º 360/2005
 short_title: null
-summary: GONÇALO MARIA DE SOUSA PEREIRA FORJAZ DE LACERDA — Projecto de investigação, dados de saúde
+summary: '[nome] — Projecto de investigação, dados de saúde'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: GONÇALO MARIA DE SOUSA PEREIRA FORJAZ DE LACERDA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. 540/05
 AUTORIZAÇÃO N.º 360 OS
 I - Dos factos
-Gonçalo Maria de Sousa Pereira Forjaz de Lacerda, estudante de Medicina
+[nome], estudante de Medicina
 Veterinária, solicita à Comissão Nacional de Protecção de Dados autorização para efeitos de realização da sua tese de mestrado em Oncologia no Instituto de Ciências
 Biomédicas de Abel Salazar, para acederiaos dados doas doentes com cancro (anos 1998-2002) e constantes do vosso registo oncológico e/ou das notas de saída da
 Anatomia Patológica"
@@ -114,7 +114,7 @@ Nacional de Protecção de Dados autoriza a realização do tratamento de dados 
 Deve o requerente, no prazo 10 dias, enviar à CNPD o modelo de declaração de consentimento.
 *
 Nos termos do artigo 29° da Lei n.º 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Gonçalo Maria de Sousa Pereira Forjaz de Lacerda 2. Finalidade do tratamento: elaboração de um projecto de investigação.
+1. Responsável pelo tratamento: [nome] 2. Finalidade do tratamento: elaboração de um projecto de investigação.
 3. Categoria de Dados: os acima indicados.
 4. Comunicação de dados: não há.
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

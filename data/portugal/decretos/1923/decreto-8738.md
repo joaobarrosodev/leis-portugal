@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8738-1923-337842
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8738-1923-337842
+  content_url: https://files.diariodarepublica.pt/1s/1923/03/06200/03190320.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:37:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3e40210756d15dadedf32b2f3c6ad569f7b8e33dbd6bcc74f57102d39ad6b47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:37:49Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8738
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/06200/03190320.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/06200/03190320.pdf)
+
+Tendo-se verificado que têm pouca duração as chapas de ferro esmaltado a que se refere o artigo 2.º do decreto n.º 6:973, de 27 de Setembro de 1920 (Ordem do Exército n.º 10, 1.º sério, de 30 de Setembro): hei por bem, sob proposta dos Ministros do Interior e da Guerra, usando das atribuições fixadas no artigo 47.º da Constio E O tuição Política da República Portuguesa, decretar 0 seguinte:
+
+Artigo 1.º As chapas de identidade conterão, a segair às iniciais S. R., o número de ordem e o Ministério a que nertence o carro e serão em alumínio dos modelos n.º 1 o 2 do decreto n.º 6:973, respectivamente para automóveis e motocicletas.
+
+S 1.º Para os automóveis do pessoal as chapas serão com o fundo pintado de vermelho e para as viaturas de carga com o fundo pintado de verde.
+
+& 2.º Para as motocicletas as chapas serão com o fando pintado de vermelho.
+
+Art. 2.º O disposto neste diploma revoga as disposi-.£ões em contrário.
+
+Os Ministros do Interior e da Guerra o façam pablicar. Paços do Govêrno da República, 24 de Março de 1923. — António Josk DE ALMEIDA — António Maria da Silva — Fernando Augusto Freiria.

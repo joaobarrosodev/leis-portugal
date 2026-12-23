@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6594-1930-531222
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6594-1930-531222
+  content_url: https://files.diariodarepublica.pt/1s/1930/01/01100/00570057.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9d69aaec9d8bc52d76ab9c524180df0d651562da42af3d1822b734c2b858d135
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:14Z'
+  checked_at: '2026-12-23T14:49:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6594
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/01100/00570057.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/01100/00570057.pdf)
+
+Algumas dúvidas se têm suscitado com relação à percepção dos vencimentos a- que devem ter direito os “empregados do Estado quando também se achém investidos em funções administrativas, ao serviço dos corpos administrativos, por o decreto n.º 8:488, de 7 de Novembro de 1922, no seu artigo 1.º, no que respeita a acumulações, não ser claramente elucidativo.
+
+Neste sentido foi ouvida a Procuradoria Geral da República, que considerou os lugares do Estado e dos corpos administrativos separados o independentes, pagando-se por ambos ôles integralmente.
+
+Considerando que, como se verifica do n.º 3.º com referência ao n.º 2.º do artigo 1.º do decreto n.º 11:849, de 1 de Julho de 1926, os abonos que os funcionários em tais condições percebem por outros organismos, ineluindo os corpos administrativos, são levados em conta com a remuneração .paga pelo Estado e não podem exceder determinado limite, o que está dentro da lógica do parecer emitido por aquele corpo consultivo:
+
+Manda o Govêrno da República- Portuguesa, pelo Ministro do Interior, com fundamento no parecer em referência, declarar que, no caso em que haja acumulação dos dois lugares, o do Estado com o do corpo administrativo, serão ambos considerados separados e independentes, devendo ser pago ao funcionário integralmente, pelo corpo administrativo, o respectivo vencimento.
+
+Paços do Govêrno da República, 6 de Janeiro de 1930,— O Ministro do Interior, Artur Ivens Ferraz.

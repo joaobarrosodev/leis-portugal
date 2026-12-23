@@ -95,7 +95,7 @@ Em conformidade com o exposto decide-se solicitar ao Tribunal da Relação do Po
 
 a) Acórdão condenatório do Tribunal da Relação;
 
-b) Requerimento de interposição de recurso desse acórdão pelo réu Alípio Luís Lomba;
+b) Requerimento de interposição de recurso desse acórdão pelo réu [nome];
 
 c) Despacho de não recebimento desse recurso;
 

@@ -120,7 +120,7 @@ Ouvido o Conselho Cinegético Municipal de Castelo Branco:
 
 Manda o Governo, pelos Ministros do Turismo, da Agricultura, Pescas e Florestas e do Ambiente e do Ordenamento do Território, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por dois períodos iguais, a Manuel Cabaço Branco, com o número de identificação fiscal 108295125 e sede no Largo de D. Maria Pia, 66, 6000-560 Malpica do Tejo, a zona de caça turística do Monte Néo (processo n.º 3775-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Malpica do Tejo, município de Castelo Branco, com a área de 542 ha.
+1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por dois períodos iguais, a [nome], com o número de identificação fiscal [número] e sede no [morada], a zona de caça turística do Monte Néo (processo n.º 3775-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Malpica do Tejo, município de Castelo Branco, com a área de 542 ha.
 
 2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, apresentado em 17 de Setembro de 2002, à conclusão da obra no prazo de 12 meses a contar da data de notificação da aprovação do projecto e à verificação da conformidade da obra com o projecto aprovado.
 

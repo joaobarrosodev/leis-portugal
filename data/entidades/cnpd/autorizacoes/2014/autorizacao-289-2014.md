@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:60480
 title: Autorização da CNPD n.º 289/2014
 short_title: null
-summary: Andreia Filipa Coelho Cadete — Tese de Mestrado
+summary: '[nome] — Tese de Mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Andreia Filipa Coelho Cadete'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.9: 9155/2013 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 289 12014 1. Do Pedido
-Andreia Filipa Coelho Cadete, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo intervencional sobre a "Como ajudar uma criança com atraso psicomotor e de linguagem a interagir com os seus pares".
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo intervencional sobre a "Como ajudar uma criança com atraso psicomotor e de linguagem a interagir com os seus pares".
 O estudo pretende incluir uma criança de três anos, com atraso no desenvolvimento psicomotor e encefalopatia estática.
 A participação no estudo consistirá na entrevista à encarregada de educação, à docente, à técnica de intervenção precoce na infância e na observação da criança com as entrevistadas e com os pares. Recolhida a informação para caracterização da criança, a investigadora elaborará um plano de intervenção, cuja eficácia será posteriormente avaliada.
 A investigadora solicitará o consentimento informado aos representantes legais da menor à qual será aplicado o plano de intervenção e dos seus pares da turma, conservando a declaração de consentimento em local de acesso reservado.
@@ -119,7 +119,7 @@ Estando em causa o tratamento de dados pessoais sensíveis, como é o caso, a re
 Deste modo, e uma vez que apenas participará no estudo uma única criança, a investigadora deverá recolher os dados sem nunca mencionar o seu nome ou outros elementos que a identifiquem.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alinea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Andreia Filipa Coelho Cadete
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo intervencional sobre a "Como ajudar uma criança com atraso psicomotor e de linguagem a interagir com os seus pares".
 Categoria de Dados pessoais tratados:
 - da menor: observações da interação da menor com os seus pares e com a mãe/ técnica de intervenção precoce/educadora /irmão, quando e através de que meios a
@@ -143,7 +143,7 @@ Prazo de conservação dos dados: Os dados identificativos da menor deverão ser
 Lisboa, 7 de janeiro de 2014
 Luís Barroso (Relator), Ana Roque, Carlos Campos Lobo, Helena Delgado António,
 Vasco Almeida, Luís Paiva de Andrade
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:157002:por
 title: Decreto n.º 156/79
 short_title: null
-summary: Comuta a pena de um ano, dois meses e doze dias de prisão maior imposta em cúmulo jurídico a Carlos Alberto da Silva
-  Baptista
+summary: Comuta a pena de um ano, dois meses e doze dias de prisão maior imposta em cúmulo jurídico a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -89,7 +88,7 @@ de 29 de Dezembro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de um ano, dois meses e doze dias de prisão maior imposta em cúmulo jurídico a Carlos Alberto da Silva Baptista por Acórdão do 4.º Juízo Criminal de Lisboa de 19 de Junho de 1979 (processo n.º 49/68), que é substituída pela pena de sete meses de prisão.
+É comutada a pena de um ano, dois meses e doze dias de prisão maior imposta em cúmulo jurídico a [nome] por Acórdão do 4.º Juízo Criminal de Lisboa de 19 de Junho de 1979 (processo n.º [número], que é substituída pela pena de sete meses de prisão.
 
 Assinado em 22 de Dezembro de 1979.
 

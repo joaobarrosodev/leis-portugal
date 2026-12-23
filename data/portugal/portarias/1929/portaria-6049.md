@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6049-1929-354929
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6049-1929-354929
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/07100/07360737.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:25:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d4208676b05305c098234a117427c01331f303947a934da95ccef14f5ba8555e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:25:20Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6049
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/07100/07360737.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/07100/07360737.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, que à corporação encarregada do culto católico na freguesia de 8. Joaninho, concelho de Santa Comba Dão, distrito de Viseu, sejam entregues, em uso e administracão, a igreja paroquial e as capelas de S. Sebastião e da Senhora das Preces, com suas dependências e objectos do culto, e uma leira, que fazia parte do antigo passal, com 11:260 metros quadrados, bens estes oportunamente arrolados por efeito da lei de 20 de Abril de 1911, cuja entrega será feita pelas entidades a quem está actualmente confiada a sua guurda ou administração, com. intervenção do udministrador do concelho.
+
+A corporação cultual devclarará, no competente auto de entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça é dos Cultos um duplicado do referido auto de entrega, no prazo do três meses.
+
+Esta entrega caducará caso se dê a hipótese do artigo 18.º do decreto n.º 11:881, ou se deixarem de ser cumpridas as obrigações aqui consignadas, nos prazos marcados, que começam a decorrer desde a publicação deste diploma.
+
+Paços do Cievêrno da República, 27 de Março de 1929.— O Ministro da Justiça o dous Cultos, Jáúrio de Figueiredo.

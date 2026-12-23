@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:245076:por
 title: Decreto do Presidente da República n.º 99/89
 short_title: null
-summary: Revoga, por indulto, os 200 dias de prisão fixados em alternativa à pena de multa de 100000$00 aplicada a Anália
-  Nádia de Moura no processo n.º 3797/86 da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
+summary: Revoga, por indulto, os 200 dias de prisão fixados em alternativa à pena de multa de 100000$00 aplicada a [nome]
+  no processo n.º [número] da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-Os 200 dias de prisão fixados em alternativa à pena de multa de 100000$00 aplicada a Anália Nádia de Moura, de 43 anos de idade, no processo n.º 3797/86 da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa são revogados por indulto.
+Os 200 dias de prisão fixados em alternativa à pena de multa de 100000$00 aplicada a [nome], de 43 anos de idade, no processo n.º [número] da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa são revogados por indulto.
 
 Assinado em 22 de Dezembro de 1989.
 

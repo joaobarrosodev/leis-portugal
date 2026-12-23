@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:72055
 title: Autorização da CNPD n.º 11681/2014
 short_title: null
-summary: ANTÓNIO MANUEL COELHO GASPAR — Estudo sobre o "Condicionamento isquémico cardíaco remoto como terapêutica adjuvante
-  da angioplastia primária no enfarte agudo do miocárdio com supra de ST (estudo RIC-STEMI). Entregue em 21-08-2014 à Dra.
-  Raquel Figueiredo (Distribuição de 20-08-2014).
+summary: '[nome] — Estudo sobre o "Condicionamento isquémico cardíaco remoto como terapêutica adjuvante da angioplastia primária
+  no enfarte agudo do miocárdio com supra de ST (estudo RIC-STEMI). Entregue em 21-08-2014 à Dra. Raquel Figueiredo (Distribuição
+  de 20-08-2014).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO MANUEL COELHO GASPAR'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.° |168/ 12014
 I. Pedido
-António Manuel Coelho Gaspar notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre "Condicionamento isquémico cardíaco remoto como terapêutica adjuvante da angioplastia primária no Enfarte Agudo do Miocárdio com supra de ST (estudo RIC-
+[nome] notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre "Condicionamento isquémico cardíaco remoto como terapêutica adjuvante da angioplastia primária no Enfarte Agudo do Miocárdio com supra de ST (estudo RIC-
 STEMI)".
 O condicionamento isquémico cardíaco remoto (CICR) consiste numa intervenção que se traduz em introduzir curtos períodos de isquémia intercalados por períodos de reperfusão como proteção, à distância.
 Este estudo decorrerá no Serviço de Cardiologia do Hospital de Braga e pretende abranger todos os doentes maiores de 18 anos, diagnosticados com enfarte agido do miocárdio com supradesnivelamento do segmento ST (EAMcsST).
@@ -134,7 +134,7 @@ Dias úteis das 10 às 13 h
 Processo N.° 10988/2014 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: António Manuel Coelho Gaspar;;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre Condicionamento isquémico cardíaco remoto como terapêutica adjuvante da angioplastia primária no Enfarte Agudo do Miocárdio com supra de ST (estudo RIC-STEMI)".
 Categoria de Dados pessoais tratados: código do participante; idade; género; altura;
 peso; dados médicos relativos à doença; amostra de sangue e resultados laboratoriais.

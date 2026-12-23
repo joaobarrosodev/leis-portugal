@@ -90,7 +90,7 @@ Tendo-se verificado que na nota curricular publicada em anexo ao despacho acima 
 
 «Nota curricular
 
-Ana Maria Carvalho Simões Soares da Costa, natural de São Sebastião da Pedreira, em Lisboa, nascida a 22 de Janeiro de 1975, é licenciada em Direito pela Universidade Católica Portuguesa (1998), e pós-graduada em Ciências Jurídicas pela Universidade Católica Portuguesa (2001), em Estudos Avançados em Gestão Pública pelo Instituto Nacional de Administração (2005) e mestre em Administração Pública pelo Instituto Superior de Ciências do Trabalho e da Empresa (2010).
+Ana Maria Carvalho Simões Soares da Costa, natural de São Sebastião da Pedreira, em Lisboa, nascida a [data], é licenciada em Direito pela Universidade Católica Portuguesa (1998), e pós-graduada em Ciências Jurídicas pela Universidade Católica Portuguesa (2001), em Estudos Avançados em Gestão Pública pelo Instituto Nacional de Administração (2005) e mestre em Administração Pública pelo Instituto Superior de Ciências do Trabalho e da Empresa (2010).
 
 Ingressou na Administração Pública em 2001 na Direcção-Geral da Administração Extrajudicial do Ministério da Justiça, tendo transitado em 2005 para o Instituto Geográfico Português do Ministério do Ambiente e do Ordenamento do Território.
 

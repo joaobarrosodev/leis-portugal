@@ -123,7 +123,7 @@ Síntese curricular de Filipa Coelho Pires
 
 Nome: Filipa Coelho Pires.
 
-Data de nascimento: 17 de setembro de 1988.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

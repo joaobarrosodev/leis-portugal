@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3140-1917-268781
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3140-1917-268781
+  content_url: https://files.diariodarepublica.pt/1s/1917/05/07700/03490350.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e72fb9e48ffd4214af23cb246e970cd0b803da15c23ee0522f3a17bcd51d30c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:28Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3140
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/07700/03490350.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/07700/03490350.pdf)
+
+Atendendo a que o artigo 6.º da lei n.º 420, de 11 de Setembro de 1915, só estabelece a irrevogabilidade das concessões de bens arrolados, feitas pelo Ministério da, Justiça e dos Cultos, emquanto pelas entidades cessionárias forem cumpridas as respectivas cláusulas e con-dições; :
+
+Considerando que a Junta da freguesia do Macinhati de Seixa, do -concelho de Oliveira de Azeméis: distrito ' de Aveiro, não cumpriu as condições da cedência eteetuada pelo decreto n.º 1:051, de 17 de Novembro de 1914, publicado no Diário do Govêrno n.º 215, da mesma data, não aplicando o edifício do presbitério da mencionada, freguésia a escola primária, nem satisfazendo à renda anual de 35 que havia sido fixida; e
+
+Ouvida a Junta da freguesia cessionária, que confir-mou.o exposto e acrescentou ainda não ser o presbitério aproveitável para qualquer estabelecimento escolar, por insalubre e impróprio para êste fim, devido à falta de luz e deficiências de construção; :
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos da disposição da lei-citada: hei por bem revogar e dar por sem efeito o decreto n.º 1:051, de 17 de Novembro de 1914, publicado na 1.º série do Diário do Govêrno n.º 215, da mesma data, pelo que o edifício da residência paroquial da Macinhata de Seixa ficará de novo sob a administração, guarda e conservação da Comissão Central de Execução da Lei da Separação, em conformidade do artigo 111.º da citada lei.
+
+Paços do Govêrno da República, 17 de Maio de 1917. — BERNARDINO MACHADO — Alexandre Braga.

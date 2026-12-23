@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (6 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35911-1946-150125
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35911-1946-150125
+  content_url: https://files.diariodarepublica.pt/1s/1946/10/23800/09700975.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:29:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 16b91fd62434c9d67012c09546566857e667282473909d4f9ede210e7bf17662
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -100,18 +103,60 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:29:20Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35911
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/23800/09700975.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/23800/09700975.pdf)
+
+A Direcção Geral dos Serviços de Viação rege-se presentemente pelo decreto-lei n.º 23:948, de 1 de Junho de 1934, modificado, em parte, pelo decreto-lei n.º 26:117, de 283 de Novembro de 1935.
+
+Forçoso é, porém, reconhecer que a organização vigente dos seus serviços e os actuais quadros do seu pessoal não se adaptam já às condições do momento.
+
+À razão está em que o constante desenvolvimento, verificado desde então em matéria de transportes automóveis —e que, seguramente, se há-de acentuar cada vez mais com a progressiva normalização da situação criada pela guerra — trouxe aos serviços daquela Direcção Geral novos e apreciáveis encargos a que urge fazer face.
+
+Por outro lado, as crescentes exigências dos transportes públicos por estrada e a cooperação que àqueles serviços se impõe na realização prática da coordenação de transportes, em que o Gloverno se mostra empenhado, originam importantes problemas que demandam urgente e segura solução.
+
+Importa, assim, reformar a orgânica dos serviços de viação, dotando-os do pessoal indispensável e apetrechando-os dos meios necessários ao cabal desempenho da importante missão que lhes compete.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+CAPÍTULO IL
+
+Da organização
+
+SECÇÃO I
+
+Serviços de viação
+
+Artigo 1.º Os serviços de viação e trânsito funcionam, no continente e no distrito da Horta, na dependência do Ministério das Obras Públicas e Comunicações, que exerce a sua acção por intermédio da Direcção Geral dos Serviços de Viação, e, nos distritos autónomos do Funchal, Angra do Heroísmo e Ponta Delgada, na dependência das respectivas juntas gerais, sob a orientação técnica daquele organismo.
+
+SECÇÃO II
+
+Classificação dos serviços e quadros do pessoal
+
+Art. 2.º A Direcção Geral dos Serviços de Viação compreende os serviços seguintes:
+
+Serviços centrais.
+
+Serviços externos.
+
+Polícia de viação e trânsito.
+
+Art. 3.º Os serviços centrais constituem uma direcção de serviços, a qual compreende duas repartições. Cada uma das repartições abrange três secções, nos termos seguintes:
+
+I) Direcção dos Serviços Centrais:

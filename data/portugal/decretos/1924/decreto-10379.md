@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10379-1924-562021
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10379-1924-562021
+  content_url: https://files.diariodarepublica.pt/1s/1924/12/27500/18411841.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:01:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3cfee0d5272ecd5a68d83da7a96db21c549eb74d5a01823a73d9dee52d1b28c4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:01:30Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10379
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/27500/18411841.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/27500/18411841.pdf)
+
+Tendo-se reconhecido a necessidade de alterar algumas das disposições do regulamento sôbre substâncias explosivas, aprovado por decreto n.º 2:241, de 29 de Fevereiro de 1916 com o fim de permitir uma maior facilidade nos transportes e acondicionamento de explosivos, sem prejuízo da necessária segurança;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, ouvida a comissão dos explosivos:
+
+Hei por bem, sob proposta dos Ministros do Interior, das Finanças, da Guerra e do Trabalho, aprovar e mandar pôr em execução as seguintes alterações 'ao regulamento sôbre substâncias explosivas, de 29 de Fevereiro de 1916, que ficam fazendo parte integrante dêste decreto e baixam devidamente autenticadas pelo Ministro do Trabalho.
+
+Paços do Govêrno da República, 10 de Dezembro de 1924. — ManveL Terxerra Gomes — José Domingues dos Santos — Manuel Gregório Pestana Júnior — Helder Ar-mando dos Santos Ribeiro— João de Deus Ramos.
+
+Alterações ao regulamento sôbre substâncias explosivas de 29 de Fevereiro de 19146, a que se refere o decreto desta data:
+
+Arfigo 1.º É adicionado ao artigo 148.º do regulamento sôbre indústrias explosivas, de 29 de Fevereiro de 1916, um parágrafo com a seguinte redacção:
+
+8 2.º Os cunhetes contendo rastilhos não escorvados podem ter o pêso bruto de 100 quilogramas. O § único passa a & 1.º
+
+Art. 2.º O artigo 157.º do mesmo regulamento é altorado na redacção do seu último período pela seguinte forma:
+
+Artigo 157.º ... O pêso total de cada cunhete não deverá exceder 45 quilogramas, sendo de 10 quilogramas apenas a carga explosiva.
+
+Art. 3.º O artigo 159.º do mencionado regulamento passa a ter a seguinte redacção: ,
+
+Artigo 159.º O pêso total de cada um dos volu-“mes contendo explosivos, para os quais não está es- . pecificado o pêso máximo, nunca deverá ser superior a 30 quilogramas, sendo de 25 quilogramas o limite máximo da substância explosiva.
+
+Paços do Govêrno da República, 10 de Dezembro de 1924. — O Ministro do Trabalho, Jodo de Deus Ramos.

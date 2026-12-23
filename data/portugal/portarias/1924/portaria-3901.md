@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3901-1924-654290
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3901-1924-654290
+  content_url: https://files.diariodarepublica.pt/1s/1924/02/03200/02700270.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:10:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0c6e1a7f9cfcb688b4c3f69c9a7e98a85f04c217c77f9cb4236f0c9a3ac28abe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:10:31Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3901
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/02/03200/02700270.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/02/03200/02700270.pdf)
+
+Tendo as Associações de Socorros Mútuos União F'raternal de Previdência e A Económica, ambas com sede no Pôrto, representado no sentido de lhes ser homologada a sua fusão, deliberada pelas suas respectivas assembleas gerais de 19 e 18 de Novembro do ano findo, pela qual os sócios, bem como todo o activo e passivo da Associação de Soeorros Mútuos À Económica, passam para a Associação de Socorros Mútuos União Fraternal de Previdência, que continua regulando-se pelos estatutos aprovados por alvará de 26 de Fevereiro de 1921: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que seja homologada a fusão das Associações de Socorros Mútuos União Fraternal de Previdência o A Económica. -
+
+Paços do Govêrno da República, 12 de Fevereiro de 1924. — O Ministro do Trabalho, Júlio Ernesto de Lima Duque.

@@ -109,11 +109,11 @@ Por outro lado, também não foi praticado acto proibido por lei, uma vez que os
 
 Não tendo sido omitido acto imposto por lei, nem havendo sido praticado acto que a lei proíba, não se cometeu qualquer nulidade. E, por isso, há que desatender a reclamação por nulidade apresentada.
 
-4. O citado acórdão nº 156/2000 contém, porém, uma inexactidão que se ficou a dever a lapso manifesto, a qual, por isso, tem que ser corrigida. Consiste essa inexactidão em ter-se escrito, no ponto I.1. do aresto, que da decisão sumária reclamaram os recorrentes para a conferência, pois, como claramente consta da reclamação apresentada, o único que reclamou foi o recorrente Amílcar Neto Contente.
+4. O citado acórdão nº 156/2000 contém, porém, uma inexactidão que se ficou a dever a lapso manifesto, a qual, por isso, tem que ser corrigida. Consiste essa inexactidão em ter-se escrito, no ponto I.1. do aresto, que da decisão sumária reclamaram os recorrentes para a conferência, pois, como claramente consta da reclamação apresentada, o único que reclamou foi o recorrente [nome].
 
 Só uma tal inexactidão explica que, na alínea b) da parte decisória do mesmo aresto, se tenham condenado os recorrentes nas custas.
 
-Sendo um único o recorrente que reclamou da decisão sumária (dito Amílcar Contente Neto), só este tem que ser condenado nas custas.
+Sendo um único o recorrente que reclamou da decisão sumária (dito [nome]), só este tem que ser condenado nas custas.
 
 Há, por isso, que reformar nessa medida a decisão quanto a custas.
 

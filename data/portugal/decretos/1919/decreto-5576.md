@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5576-1919-271399
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5576-1919-271399
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09803/08610861.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:34:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a3a4d457932c2d86fd0a520b815ec774b55c8eada00e96af2c043907bf59d692
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:34:21Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5576
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09803/08610861.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09803/08610861.pdf)
+
+Sendo urgente providenciar quanto ao destino a dar a0s inúmeros presos que, acusados de vadiagem e reincidências em delitos comuns do penas correccionais, se encontram detidos nas prisões civis e militares de.Lisboa; e .
+
+Considerando quo o seu julgamento, cometido aos juízes de investigação criminal, agrava considerávelmente o serviço normal dêstes tribunais, já de si sobrecarregados com um excessivo movimento judicial:
+
+O Govêrno da República Portuguesa decreta, e eu - promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O julgamento dos acusados de vadiagem e reincidência em crimes de pena correccional terá lugar, pela forma sumária prevista na legislação vigente, perante o director da Policia de Investigação e seus adjuntos, que entre si dividirão o serviço, ouvindo, no acto da apresentação, os réus e os guardas e agentes da polícia que houverem de depor como testemunhas da acusacão e as que pelos réus forem produzidas em sua defesa.
+
+§ único. Poderá ser nomeado provisóriamente mais um adjunto ao director da Polícia de Investigação.
+
+Art. 2.º Êsto decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Determina-sc portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir o guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam publicar. Paços do Govêrno da República, 10 de Maio de 1919. — João Do CaxTO E CastrO SILVA AnTUNES— Domingos Leite Pereira— Antônio Jooquim Granjo— Amilcar da Silva Ramada Curio — António Maria Baptista — Vitor José de Deus de Macedo Pinto— Xavier da Silva Júnior — Júlio do' Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra —dJorge de Vasconcelos Nunes — Luis de Brito Guimarães.

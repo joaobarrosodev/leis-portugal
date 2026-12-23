@@ -98,7 +98,7 @@ Vejamos, então.
 
 2.2. Vejamos, então:
 
-Os expropriados C., D., E., B., F. e G. constituíram seus mandatários a Advogada recorrente e o Advogado António Ferreira, a quem conferiram poderes forenses gerais e, bem assim, poderes especiais para os representar “na tentativa de conciliação e demais actos ou conferências a realizar na acção especial de expropriação nº 2923/93, em curso na 3ª Secção do 3º Juízo do Tribunal Judicial da comarca de Almada, podendo decidir livremente o que achar necessário, quer mediante confissão, transacção ou desistência, quer outorgando, requerendo e assinando tudo o que for preciso aos indicados fins em qualquer tribunal ou repartição pública, podendo ainda receber precatórios cheques ou cheques de custas de parte a que se mostre ter direito”.
+Os expropriados C., D., E., B., F. e G. constituíram seus mandatários a Advogada recorrente e o Advogado [nome], a quem conferiram poderes forenses gerais e, bem assim, poderes especiais para os representar “na tentativa de conciliação e demais actos ou conferências a realizar na acção especial de expropriação nº 2923/93, em curso na 3ª Secção do 3º Juízo do Tribunal Judicial da comarca de Almada, podendo decidir livremente o que achar necessário, quer mediante confissão, transacção ou desistência, quer outorgando, requerendo e assinando tudo o que for preciso aos indicados fins em qualquer tribunal ou repartição pública, podendo ainda receber precatórios cheques ou cheques de custas de parte a que se mostre ter direito”.
 
 Posteriormente, porém, os mandantes foram aos autos revogar as procurações pelas quais conferiram tal mandato. Por isso, veio o mandato a ser julgado extinto, por revogação, por despacho do Juiz.
 

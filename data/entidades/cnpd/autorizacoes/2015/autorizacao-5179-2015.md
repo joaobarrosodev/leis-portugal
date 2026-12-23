@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:77896
 title: Autorização da CNPD n.º 5179/2015
 short_title: null
-summary: Ana Catarina Vaz Pinheiro de Furtado Faria — Estudo intitulado "Estado nutricional de doentes com Mucopolissacaridose".
+summary: '[nome] — Estudo intitulado "Estado nutricional de doentes com Mucopolissacaridose".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Catarina Vaz Pinheiro de Furtado Faria'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo N. 2786/2015 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° $ 79 12015 l. Pedido
-Ana Catarina Vaz Pinheiro de Furtado Faria notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado Estado nutricional de doentes com
 Mucopolissacaridose".
 Trata-se de investigação que pretende avaliar o benefício da suplementação proteica nas capacidades funcionais e na qualidade de vida das crianças e adolescentes com mucopolissacaridose.
@@ -136,7 +136,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição acima estabelecida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Catarina Vaz Pinheiro de Furtado Faria;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Estado nutricional de doentes com Mucopolissacaridose";
 Categoria de Dados pessoais tratados: género; data de nascimento; sinais vitais; peso;
 altura; resultado de testes de resistência; questionário de frequência alimentar;

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:75524
 title: Autorização da CNPD n.º 2890/2015
 short_title: null
-summary: Sofia Lisandra Mendonça Vieira — Estudo com o tema "Vinculação aos pais e professores e impacto no desenvolvimento
-  vocacional e académico de crianças e adolescentes.
+summary: '[nome] — Estudo com o tema "Vinculação aos pais e professores e impacto no desenvolvimento vocacional e académico
+  de crianças e adolescentes.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sofia Lisandra Mendonça Vieira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 2890 12015
 I. Pedido
-Sofia Lisandra Mendonça Vieira, no âmbito do Doutoramento em Psicologia da
+[nome], no âmbito do Doutoramento em Psicologia da
 Educação, Desenvolvimento e Aconselhamento pela Universidade de Coimbra notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo com o tema "Vinculação aos
 Pais e Professores e impacto no desenvolvimento vocacional e académico de crianças e adolescentes".
 Trata-se de projeto de investigação cujo principal objetivo consiste em averiguar em que medida é que o contexto familiar, nomeadamente a vinculação aos pais, influencia o desenvolvimento da carreira de crianças e jovens, bem como analisar de que modo as relações entre alunos e professores poderão influenciar o desenvolvimento vocacional e académico dos estudantes.
@@ -120,7 +120,7 @@ Estando em causa o tratamento de dados pessoais sensíveis, como é o caso, o re
 A informação tratada é recolhida de forma lícita (artigo 5.°, n.° 1 alínea a) da LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e a informação recolhida não é excessiva.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Sofia Lisandra Mendonça Vieira;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo "Vinculação aos Pais e Professores e impacto no desenvolvimento vocacional e académico de crianças e adolescentes".
 Categoria de dados pessoais tratados: código de participante; agrupamento escolar;
 sexo; idade; ano de escolaridade; local de residência (zona urbana/rural); profissão dos pais; habilitações literárias dos pais; questionário sobre o rendimento escolar;

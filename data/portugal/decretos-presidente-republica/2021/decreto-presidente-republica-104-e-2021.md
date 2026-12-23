@@ -4,7 +4,7 @@ id: pt:dre:176412627:por
 title: Decreto do Presidente da República n.º 104-E/2021
 short_title: null
 summary: É indultada parcialmente de 3 meses na pena de 5 anos e 3 meses de prisão e pena acessória de expulsão do território
-  nacional, aplicada a Silmara Vitória Martins Ribeiro, por razões humanitárias
+  nacional, aplicada a [nome], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada parcialmente de 3 meses na pena de 5 anos e 3 meses de prisão e pena acessória de expulsão do território nacional, aplicada a Silmara Vitória Martins Ribeiro, por razões humanitárias.
+É indultada parcialmente de 3 meses na pena de 5 anos e 3 meses de prisão e pena acessória de expulsão do território nacional, aplicada a [nome], por razões humanitárias.
 
 Assinado em 22 de dezembro de 2021.
 

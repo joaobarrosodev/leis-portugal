@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9106-1923-320572
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9106-1923-320572
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/19300/10151015.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:23:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 29e0a62900ecb3d3c113eb94a5b88da79f3feee6a7ece12a652b2b4c24601df1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:23:25Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9106
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/19300/10151015.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/19300/10151015.pdf)
+
+Atendendo ao que representou a Companhia de Mocambique: hei por bem decretar o seguinte:
+
+Artigo 1.º O artigo 1.º do decreto n.º 4:956, de 7 de Novembro de 1918, passa a ter a seguinte redacção:
+
+«Na cidade da Beira e seus arrabaldes os estabelecimentos do comércio abrirão às seis horas e fecharão às dezóito, com interrupção das onze e meia às treze, em todos os dias úteis da semana, com excepção dos sábados, em que os referidos estabelecimentos fecharão às onze e meiao. '
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Para ser publicado no «Boletim Oficial» da provincia de Moçambique.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 7 de: Setembro de 1923. — ANTÓNIO JOSÉ DE ALMEIDA — Alfredo Rodrigues Gaspar.
+
+COCOSECSSSCOPIALICE VOS LOSS DSO

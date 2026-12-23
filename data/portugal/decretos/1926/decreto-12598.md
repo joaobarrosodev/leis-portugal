@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12598-1926-161957
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12598-1926-161957
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/24700/17911792.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:00:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9704f96c26c1b666fed9c98240908ac0ead704602a3bfa80a66c0b671fc3768f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:00:20Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12598
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/24700/17911792.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/24700/17911792.pdf)
+
+Os serviços da Provedoria da Assistência Pública não têm correspondido ao que era lícito dêles esperar, estando longe de ser modelar o seu funcionamento.
+
+Empregando numeroso pessoal, absorve assim uma parcela importante dos fundos destinados à assistência, que melhor aplicação terão certamente em mais largamente se dotarem os diversos estabelecimentos, permitindo-lhes melhorarem os seus serviços e admitirem maior número de internados.
+
+“As dependências ocupadas pela Provedoria, junto do Asilo de José Estêvão, muito necessárias e convenientes são a êste Ásilo para que possa aumentar a sua lotação, tornando assim possível estender a um maior número de crianças os benefícios da assistência.
+
+Por outro lado não há inconveniente que cada estabelecimento se administre por si próprio desde que essa administração seja sujeita a certas regras, como se prescrove no decreto que proponho, e que seja devidamente fiscalizada, como penso estabelecer na reorganização geral dos serviços de assistência, e então, aí, com — a ——e— e mma error seat erre tee ima ea rms o necessário desenvolvimento. Esta independência na administração, quero crer, será proficua; cada qual procurará pôr em acção toda a sua iniciativa, estabelecer-se há uma certa emulação entre as direcções dos diferentes estabelecimentos, e daqui resultará, tenho essa convicção, uma apreciável melhoria nos serviços e uma não menos notável economia nas despesas.
+
+Demais a medida que submeto à vossa apreciação não é um expediente de ocasião nem providência isolada, integra-se no plano geral da reorganização da Assistência Pública, que se está elaborando, constituindo, por assim dizer, o primeiro passo para a sua execução.
+
+Nestes termos tenho a honra de propor-vos a promulgação do decreto que abaixo segue, e que, segundo espero, merecerá a vossa aprovação.
+
+Paços do Govêrno da República, 30 de Outubro de 1926. — O Ministro das Finanças, Jodo José Sinel de Cordes.

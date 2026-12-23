@@ -102,7 +102,7 @@ Nota curricular de Elsa Cristina Pinto Barbosa Gomes da Cruz Deus Vieira
 
 Dados pessoais
 
-Elsa Cristina Pinto Barbosa Gomes da Cruz Deus Vieira, nascida em 9 de Outubro de 1970, no concelho de Lisboa, casada e residente em Lisboa.
+Elsa Cristina Pinto Barbosa Gomes da Cruz Deus Vieira, nascida em [data], no concelho de Lisboa, casada e residente em Lisboa.
 
 Habilitações académicas
 

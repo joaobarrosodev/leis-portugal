@@ -132,7 +132,7 @@ Presidência do Conselho de Ministros, 17 de janeiro de 2019. - O Primeiro-Minis
 
 ## ANEXO — Nota curricular
 
-Márcia Raquel Inácio Roque, nascida em 28 de junho de 1974 em Sintra.
+Márcia Raquel Inácio Roque, nascida em [data] em Sintra.
 
 Licenciou-se em Economia na Universidade de Évora em 1997.
 

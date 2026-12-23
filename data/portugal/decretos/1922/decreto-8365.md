@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8365-1922-166578
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8365-1922-166578
+  content_url: https://files.diariodarepublica.pt/1s/1922/09/18200/09500950.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:09:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 08705aaff5ddeee83a6ff35db0253a457d954990e9d374bd256118e05d79bd8e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:09:28Z'
+  checked_at: '2026-12-23T14:46:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8365
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/18200/09500950.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/18200/09500950.pdf)
+
+Reeonhecendo-se que no ano ceonómico de 1921-1922 à receita arrecadada proveniente da percentagem sóbro os emolumentos de carceragem nas Cadeias Civis de Lisboa, com aplicação a «Material e diversas despesas» do . Arquivo de Identificação, nos termos do artigo 99.º do regulamento de 16 de Novembro de 1899, se elevou a 1,3458379, quando a respectiva dotação orçamental é apenas de 7254, havendo assim um excesso de receita arrecadada sôbre a orçada de 620579, e carecendo-se da quantia de 194890 para solução de encargos daquela natnreza do mesmo Arquivo, no referido ano económico: hei por bem decretar, sob proposta do Ministro da Justiva é dos Cultos, e tendo ouvido o Conselho de XMinistros, com fundamento no artigo 8.º do decreto com fôrça de lei n.º 5:519, de 8 de Maio de 1919, que seja aberto no Ministério das Finanças, a favor do Ministério da Justiça e dos Cultos, um crédito especial da quantia do 194890, destinada a reforçar a verba consignada no capítulo 8.º, artigo 28.º, do orçamento do referido Ministêrio da Justiça e dos Cultos no ano económico de 1921-1922 para «Material e diversas despesas» do Arquivo de Identificação, devendo igual importância ser inscrita no orçamento das receitas no artigo 153.º, capítulo 9.º — Arquivo de Identificação — Receita nos termos do artigo 99.º do regulamento de 16 de Novembro de 1899.
+
+Este cródito foi registado na Direcção Geral da Contabilidade Públiea, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de harmonia com a alinea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919. .
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govôêrno da República, 29 de Julho de 1922.— AnTÓNIO José DE AL-MEIDA — António Maria da Silva — João Catanho de Me-* neses — Albano Augusto de Portugal Durão— António Aavier Correia Barreto — Vítor Hugo de Ázeredo Coutinho — José Maria Vilhena Barbosa de Magalhães — FEduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro. '

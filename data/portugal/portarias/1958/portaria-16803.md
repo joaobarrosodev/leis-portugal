@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16803-1958-351725
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16803-1958-351725
+  content_url: https://files.diariodarepublica.pt/1s/1958/08/16900/07380738.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:20:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 26d120708ea87eef4beddcf1f63025db45bf47c4b5861ddfeab06e446aa274a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:20:48Z'
+  checked_at: '2026-12-23T14:49:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16803
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/16900/07380738.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/16900/07380738.pdf)
+
+Um número relativamente elevado de oficiais de cir-culação aérea da Direcção-Geral da Aeronáutica Civil será provido, nos termos legais, nos quadros do pessoal técnico-auxiliar dos serviços da aeronáutica civil de Angola e Moçambique.
+
+Dados os graves inconvenientes que a saída de tais funcionários trará para a indispensável eficiência dos serviços de contróle do tráfego aéreo, há que providenciar pela sua oportuna substituição por novas unidades devidamente habilitadas.
+
+Como, porém, a delicadeza e complexidade das funções dos oficiais de circulação aérea exigem que a sua admissão seja precedida, nos termos do regulamento em . vigor, de concurso de provas públicas — necessâària- mente moroso, por incluir um curso especial de preparação «dos concorrentes e um estágio nas posições técnicas de serviço —, as unidades que ingressarem nos citados serviços ultramarinos só poderão ser substituídas, sem demoras incomportáveis,. pelas que foram preparadas no último concurso de admissão realizado.
+
+Para tal fim é, contudo, necessário prorrogar a validade deste concurso pelo prazo de um ano.
+
+Nestes termos:
+
+Manda o Governo da República Portuguesa, pelo Ministro. das Comunicações, que:
+
+A validade do concurso de admissão de oficiais de circulação aérea de 3.º classe, aberto por aviso publicado no Diário do Governo n.º 123, 2.º série, de 26 de Maio de 1955, e cuja lista de classificação dos concorrentes foi publicada no Diário do Governo n.º 186, 2.º série, de 7 de Agosto de 1956, seja prorrogada até 7 de Agosto de 1959.
+
+Ministério das Comunicações, 4 de Agosto de 1958. — O Ministro das Comunicações, Manuel Gomes de Araújo.

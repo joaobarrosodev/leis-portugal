@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21823-1932-599293
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21823-1932-599293
+  content_url: https://files.diariodarepublica.pt/1s/1932/11/25800/21342135.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:55:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 75b0ec4ae51355b63ed79d5f2772b013a8895fe5eefee981d062b4340ef93acb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:55:11Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21823
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/25800/21342135.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/25800/21342135.pdf)
+
+Normas especiais atinentes: à consecução do maior rendimento possível das obras dos portos nacionais devem regular a acção dos respectivos empreiteiros nas suas relações com o Estado é com as autarquias locais.
+
+Em obediência a êste critério publicaram-se já os decretos n.º* 18:225 e 19:464, que dizem respeito às relações com o Estado, e publica-se agora 9 presente, quo se refere às autarquias locais.
+
+Considerando que se torna necessário remover todos os embaraços de natureza burocrática e fiscal que se oponham qu dificultem a realização das obras dos portos nas condições existentes à data da. abertura dos concursos e nos prazos fizados nqs respectivos contratos ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1,º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições ;
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Sem prejuizo do disposto no decreto n.º 19:464, as emprêsas adjadicatárias das empreitadas dos portos de Lisboa (8.º secção), Douro, Leixões, Sotúbal, Vila Real de Santo António, Aveiro e Viana do Castelo são isentas do pagamento de quaisquer impostos, taxas ou licenças que os corpos administrativos imponham, dentro das suas respectivas circunscrições, posteriormente às datas das aberturas de concurso para a execução das respectivas empreitadas. .
+
+§ único. Ficam suspensos os impostos, taxas ou licenças aplicados às referidas emprêsas por virtude de deliberações tomadas posteriormente às datas das aberturas dos concursos e contra as quais haja reclamação não definitivamente julgada, bem como os processos por transgressão das sobreditas deliberações.
+
+Art. 2.º De acôrdo entre os serviços encarregados da fiscalização superior das empreitadas é os corpos administrativos, e com aprovação do (Govêrno, fixar-se-ão zonas de trabalhos, dentro das quais as emprêsas empreiteiras poderão proceder a quaisquer trabalhos ou obras independentemente de autorização dos municiios.
+
+P Art. 3.º Sempre que os corpos administrativos tomem quaiquer deliberações que possam afectar as ditas emprêsas, elas só lhes serão aplicáveis com autorização especial do Govêrno.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça
+
+ImrrEnsa NACIONAL LIsBoA de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 27 de Outubro de 1932. — ANTÔNIO Óscar DE Fragoso CarMoNA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimarãis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues ponieiro — Gustavo Cordeiro Ramos — Sebastião Garcia amires.

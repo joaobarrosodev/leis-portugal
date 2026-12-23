@@ -93,7 +93,7 @@ Nota biográfica
 
 1 - Dados pessoais: Ana Sara de Melo dos Santos Baptista
 
-Data de nascimento: 05/07/1974.
+Data de nascimento: [data].
 
 Naturalidade: Lisboa.
 

@@ -126,7 +126,7 @@ Presidência do Conselho de Ministros, 4 de abril de 2019. - O Primeiro-Ministro
 
 ## ANEXO — Notas curriculares
 
-Iria Cristina Martins Manangão Velez, nascida a 21 de dezembro de 1966.
+Iria Cristina Martins Manangão Velez, nascida a [data].
 
 Mestre em Gestão de Empresas 2017/2018, ISCTE Business School.
 
@@ -154,7 +154,7 @@ Entre 1988 e 1997 exerceu funções como enfermeira, em vários hospitais.
 
 Patrícia Isabel Silvestre Ataíde
 
-Data de Nascimento: 31 de maio de 1976
+Data de Nascimento: [data]
 
 Naturalidade: Lagoa - Algarve
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21292
 title: Autorização da CNPD n.º 314/2010
 short_title: null
-summary: JOSÉ DA ROCHA MONTEIRO, HERDEIROS - OURIVESARIA MONTEIRO — Videovigilância - Loja
+summary: '[nome], HERDEIROS - OURIVESARIA [nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ DA ROCHA MONTEIRO, HERDEIROS - OURIVESARIA MONTEIRO'
+- 'Entidade: [nome], HERDEIROS - OURIVESARIA [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 6906/09
 AUTORIZAÇÃON.° 314 12010
-Ourivesaria Monteiro - José da Rocha Monteiro, Herdeiros veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Miguel
+[nome], Herdeiros veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Bombarda, n.º185 A, no Barreiro.
 A responsável pelo tratamento declara que não existe comissão de trabalhadores no estabelecimento.
 Pretende-se colocar 4 câmaras que abrangem as seguintes áreas: cofre, entrada da loja, balcão de atendimento e vitrines de exposição de artigos.
@@ -110,8 +110,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo Tratamento - Ourivesaria Monteiro - José da Rocha
-Monteiro, Herdeiros 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo Tratamento - [nome], Herdeiros 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres:

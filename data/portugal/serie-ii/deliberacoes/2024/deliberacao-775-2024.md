@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Alexandra Manuela Gouveia Gomes;
 
-Data de nascimento: 14/09/1977.
+Data de nascimento: [data].
 
 2 - Habilitações Literárias:
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:426506:por
 title: Decreto do Presidente da República n.º 60-A1/93
 short_title: null
-summary: Reduz, por indulto, em quatro anos e quatro meses de prisão a pena residual de prisão aplicada a José António Sousa
-  Moreira no processo n.º 310/91 da 2.ª Secção do 2.º Juízo do Tribunal de Círculo do Barreiro
+summary: Reduz, por indulto, em quatro anos e quatro meses de prisão a pena residual de prisão aplicada a [nome] no processo
+  n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal de Círculo do Barreiro
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a José António Sousa Moreira, de 36 anos de idade, no processo n.º 310/91 da 2.ª Secção do 2.º Juízo do Tribunal de Círculo do Barreiro é reduzida, por indulto, em quatro anos e quatro meses de prisão.
+A pena residual de prisão aplicada a [nome], de 36 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal de Círculo do Barreiro é reduzida, por indulto, em quatro anos e quatro meses de prisão.
 
 Assinado em 22 de Dezembro de 1993.
 

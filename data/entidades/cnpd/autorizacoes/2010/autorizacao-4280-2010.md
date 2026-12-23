@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25466
 title: Autorização da CNPD n.º 4280/2010
 short_title: null
-summary: FERNANDO AUGUSTO GONÇALVES MORAIS — Videovigilância - Instalações - Quinta do Arieiro - São João de Ver
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO AUGUSTO GONÇALVES MORAIS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. n° 4514/09 4280
 AUTORIZAÇÃO N.°
 /2010
-Fernando Augusto Gonçalves Morais veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na Quinta do Arieiro,
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na [morada]
 Rua 5, n.º87, em São João de Ver.
 O sistema é constituído por 4 câmaras que abrangem a frente e as traseiras da moradia. O responsável pelo tratamento declarou que as câmaras «devido ao seu posicionamento, só efectuam a captação de uma parte da via pública».
 Através da deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -103,7 +103,7 @@ Em face da finalidade, o tratamento deve apresentar-se como adequado, pertinente
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 No entanto, não se autoriza a recolha de imagens na via pública, já que, tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade dos transeuntes. Assim sendo, as câmaras que captam imagens da passagem de peões e viaturas que circulem na via devem ser recolocadas de forma a não captarem a via pública mas apenas o portão de acesso à residência.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Fernando Augusto Gonçalves Morais 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98
 Rua de São Bento, 148-3° • 1200-821 LISBOA

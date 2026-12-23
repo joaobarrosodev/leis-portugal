@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19708-1931-526437
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19708-1931-526437
+  content_url: https://files.diariodarepublica.pt/1s/1931/05/10600/08250825.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:09:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9b00af149d6b1c65962151149a0af7f973e8213fb2c30b0bbda98fa4baaf3010
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:09:19Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19708
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/10600/08250825.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/10600/08250825.pdf)
+
+Considerando que um reduzido número de cônsules de 4.º classé e vice-cônsules enviados de Portugal, por ser conveniente confiar a estrangeiros a gerência dos respectivos postos, têm já longos anos de serviço ao Estado e. sofreram, em consegiência da aplicação do decreto com. força de lei n.º 17:822, de 31 de Dezembro de 1929, e da nova tabela de emolumentos consulares, apreciada por decreto com fôrça de lei n:º 18:998, de 31 de Outubro de 1930, grande redução dos seus proventos, dos quais, além da manutenção própria, têm de custear as despesas “das respectivas chancelarias ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte : Artigo 1.º São estabelecidos os seguintes subsídios anuais aos postos consulares de 4.º classe e vice-consulares abaixo designados, emquanto nêles se conservarem os funcionários actualmente providos:
+
+Consulados de 4.º classe em:
+
+Aalesund. +. cc. 774800
+
+Newport. . . cc cc. 90800
+
+Ruão ..cc2ccc cs 6073850
+
+Swansea. . cc cc... 468800 1.989$50
+
+Vice-consulados em:
+
+Port Talbot. . . +... +. 364850
+
+Southampton . «+... 517350
+
+Hull... 0... 0. + 1111850
+
+Filadélfia. ...... .. 594500 92. 58THBO
+
+4.527$00. Art. 2.º Com relação ao ano económico de 1930-1931 o encargo que fica autorizado no artigo 1.º do presente decreto com fôrça de lei será. satisfeito pelas disponibilidades da verba consignada a despesas diversas dos consulados no capítulo 4.º do artigo 35.º do orçamento.
+
+Art. 3:º Fica revogada a legislação em contrário. . Determina-se portanto a todas as autoridades a quem o conhecimento e execução.do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar. tam inteiramente: como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 7 dé Maio de 1931. — ANTÓNIO OscaR vE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes: Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Fernando Augusto Branco —João Antunes Quimarâães — Armindo Rodrigues Monteirô — Gustavo Cordeiro Ramos — Henrique. Linhares de Lima.

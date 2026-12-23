@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17249-1959-433179
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17249-1959-433179
+  content_url: https://files.diariodarepublica.pt/1s/1959/07/14800/07420742.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:26:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 066f10c2cd1ed7edd4f60cf56046614e070bc761c9239a30980f10316d8b3a57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:26:07Z'
+  checked_at: '2026-12-23T14:49:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17249
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/14800/07420742.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/14800/07420742.pdf)
+
+Nos termos do artigo 25.º do Decreto-Lei n.º 38 884, de 28 de Agosto de 1952:
+
+Manda o Governo da República Portuguesa, pelos Ministros das Finanças e da Saúde e Assistência, aprovar o seguinte quadro do pessoal para a Escola de Enfermagem de S. João de Deus, de Évora:
+
+Número , :
+
+do Categoria Vencimento Gratifilugares . cação
+
+500300 500500 Monitora-chefe (4) . . ......
+
+RAnRNRHAp- Monitora (0). . . cc...
+
+Auxiliares de monitora (a) ... dino
+
+Escriturário de 1.º classe. .....
+
+Escriturário de 2.º: classe. +...
+
+Continuo de 2.º classe . , ....
+
+(a) Com direito a habitação e alimentação.
+
+Notas
+
+1) Este quadro considera-se em vigor desde o dia 1 do mês seguinte ao da sua publicação. -
+
+2) No prazo de vinte dias far-se-á, por despacho ministerial, a distribuição do pessoal actualmente ao serviço pelos lugares previstos neste quadro que correspondam, quanto possível, aos que presentemente desempenha,
+
+Ministérios das Finanças e da Saúde e Assistência, 1 de Julho de 1959. — O Ministro das Finanças, António Munuel Pinto Barbosa. — O Ministro da Saúde e Assistência, Henrique de Miranda Vasconcelos Martins de Carvalho.

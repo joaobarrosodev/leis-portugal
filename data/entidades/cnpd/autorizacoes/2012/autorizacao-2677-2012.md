@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:42886
 title: Autorização da CNPD n.º 2677/2012
 short_title: null
-summary: 'Teresa Paula Gameiro Pompeu Mendes — estudo observacional sobre a "adaptação familiar nos condições crónicas de
-  saúde pediátricas: a perspetiva dos pais…'
+summary: '[nome] — estudo observacional sobre a "adaptação familiar nos condições crónicas de saúde pediátricas: a perspetiva
+  dos pais…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Teresa Paula Gameiro Pompeu Mendes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Proc. N.°: 1015/2012
 AUTORIZAÇÃO N.° 26 77 12012
 Do Pedido
-Teresa Paula Gameiro Pompeu Mendes notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a "Adaptação familiar nas condições crónicas de saúde pediátricas: a perspectiva dos pais".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre a "Adaptação familiar nas condições crónicas de saúde pediátricas: a perspectiva dos pais".
 Serão incluídos no estudo trezentas famílias com um elemento com idade inferior a dezoito anos, a quem tenha sido diagnosticada condição crónica de saúde de índole física (asma, diabetes, epilepsia, problemas cardíacos e problemas renais) e que se encontre matriculado num dos agrupamentos de escolas pertencentes à DREC e à DREN (Pombal, Ourém, Leiria,
 Ansião, Obidos, Gaia e Espinho).
 Os directores das escolas/agrupamentos designarão pessoas de referência dentro das escolas, que procederão ao inventário das crianças com doenças crónicas e contactarão os pais das mesmas, inquirindo-os sobre o seu interesse e disponibilidades em participarem neste estudo.
@@ -121,7 +121,7 @@ da informação, as quais deverão ser mantidas em local apenas acessível ao ad
 Independentemente das medidas de segurança adoptadas pelo responsável pelo tratamento, é a este que cabe garantir o resultado da efectiva segurança da informação.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n° 2 do artigo 7°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.° ° da Lei de Protecção de Dados, autoriza-se o tratamento, nos seguintes termos e com as seguintes condições:
-Responsável pelo tratamento: Teresa Paula Gameiro Pompeu Mendes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Adaptação familiar nas condições crónicas de saúde pediátricas: a perspectiva dos paisi
 Categoria de Dados pessoais tratados:
 - pessoa que preenche o questionário: código de participante, dados sócio-demográficos (seu distrito de residência, estado civil, escolaridade, profissão, situação profissional, pessoas que vivem no agregado familiar), resposta ao questionário de gestão familiar, escala de orientação para a comparação social, escala de ambiente familiar, escala de ansiedade e depressão hospitalar, questionário de personalidade;

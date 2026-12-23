@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3105-1922-569337
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3105-1922-569337
+  content_url: https://files.diariodarepublica.pt/1s/1922/03/04400/01900190.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 91762d3b18370e0c5615a8e7ee02dfe18aadd075f46f1faae4a530c5d83d5d2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:44Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3105
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/04400/01900190.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/04400/01900190.pdf)
+
+Tendo 4 Mundial, Companhia de Seguros, com sede em Lisboa, Rua Garrett, n.º 95, requerido a substituição de 622 acções da Companhia Colonial do Buzi, ao portador, com os numeros constantes da guia para depósito n,º 285, depósito n.º 73, de 21 de Janeiro de 1922, à cotação de 56450 cada uma, deduzida de 25 por cento ou seja à cotação para efeito do depósito de 42837(5) cada uma, o que perfaz a quantia de 26.357$25 de reservas matemáticas para garantia de pensões de desastres no trabalho, por bilhetes do Tesouro represen- , tando esta última importância: manda o Govêrno da República Portuguesa que seja autorizada a conversão re- querida pela A Mundial, levantando esta Companhia as referidas acções da Companhia Colonial do Buzi e depositando em seu lugar bilhetes do Tesouro na importância de 27.000$. - .
+
+Paços do Govêrno da República, 4 de' Março de 1922. — O Ministro do Trabalho, Vasco Borges.

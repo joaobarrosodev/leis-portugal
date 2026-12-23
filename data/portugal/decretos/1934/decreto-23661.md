@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23661-1934-672166
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23661-1934-672166
+  content_url: https://files.diariodarepublica.pt/1s/1934/03/05700/03380338.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:13:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f60d9824b5ec4510bc61a96f1baed7ef1db38b83c2e45be679bac5d2ffa55738
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:13:12Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23661
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/03/05700/03380338.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/03/05700/03380338.pdf)
+
+Reconhecendo-se que o decreto n.º 11:089, de 17 de Setembro de 1925, não atendeu a todas as situações le-“ gítimas adquiridas sob o antigo regime das Escolas de Belas Artes do País; e ouvida a secção do ensino artistico do Conselho Superior de Instrução Pública:
+
+Usando da facnldade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinto:
+
+Artigo único. Os artigos 2.º e 6.º do decreto n.º 11:089, de 17 de Setembro de 1925, passam a ter a seguinte redacção:
+
+Artigo 2.º As Escolas de Belas Artes de Lisboa e Pôrto passarão, sem dependência de novas provas escolares, o diploma de arquitecto:
+
+a) Aos alunos que tenham obtido aprovação em todas as cadeiras professadas no curso de arquitectura eivil das referidas Escolas, anteriormente à reforma do ensino artístico de 26 de Maio de 1911, que tenham exercido a profissão de arquitecto com honorabilidade e proficiência;
+
+b) Aos alunos das mesmas Escolas que, sob o domiínio da citada reforma, tenham completado os seus estudos e obtido a sua carta de curso, desde que apresentem atestados, passados por arquitectos idóneos, sob a sua honra e responsabilidade, de terem feito com assiduidade e aproveitamento o tirocínio profissional durante dois anos, pelo menos, em obras do Estado ou particulares;
+
+c) Aos alunos das referidas Escolas que, por concurso oficial, tenham ido, como pensionistas do Estado na classe de arquitectura civil, aperfeiçoar os seus estudos aos centros de alta cultura artística do estrangeiro e ali campriram as condições impostas c que, além disso, mostrem ter adquirido suficiente experiência profissional;
+
+d) Aos alunos das mesmas citadas Escolas que, a expensas suas e sem carácter oficial, tonham ido aperfeiçoar os seus estudos aos centros de alta cultura artística do estrangeiro e ali tenham obtido o respectivo diploma como remate dos seus estudos de arquitectura, mediante pareccr da secção do onsino artístico do Conselho Superior de Instrução Pública, que apreciará os programas dos referidos estudos e a competência profissional já demonstrada.
+
+Artigo 6.º À transgressão do disposto no artigo 1.º ficará sujeita à sanção estabelecida no artigo 236.º, § 2.º, do Código Penal.
+
+Poblique se e cumpra-so como nêle se contém.
+
+Paços do Govêrno da República, 10 de Março de 1934. — Axtvóxio Óscar DE Fragoso CARMONA — Manuel Rodrigues Júnior — Alexandre Alberto de Sousa Pinto.
+
+ImpRENGA NACIONAL DE LISBOA

@@ -115,7 +115,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 28 de novembro de 2
 
 Nome: Daniela Cristina Pinto Ribeiro Luís
 
-Data de nascimento: 15/11/1988
+Data de nascimento: [data]
 
 Naturalidade: São Tomé de Covelas, Baião, Portugal
 

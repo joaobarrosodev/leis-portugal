@@ -103,7 +103,7 @@ D - Conforme consta a fls. 12 e 13 dos autos as mercadorias viajaram sempre acom
 
 E - Ainda que se considerasse que tinha havido exportação, a apresentação da guia na estância aduaneira no acto de entrada no território aduaneiro nacional/comunitário sanaria qualquer irregularidade porquanto, da conjugação da citada guia carimbada pela Alfândega com o disposto no artigo 317°-A, 230° e 795° das Disposições gerais de Aplicação tornaria a posição processual dos arguidos em estrito cumprimento do legislado em vigor no que à exportação diz respeito e afastaria a existência de crime de contrabando de exportação.
 
-F - Todas as peças encontradas com o arguido Paulo Jorge eram mercadoria comunitária e nacional com excepção de dois relógios suíços que foram regularizados no seguimento deste processo (cfr. pág. 238 e 245).
+F - Todas as peças encontradas com o arguido [nome] eram mercadoria comunitária e nacional com excepção de dois relógios suíços que foram regularizados no seguimento deste processo (cfr. pág. 238 e 245).
 
 G - Não se encontra fundamentada e viola o princípio da proporcionalidade a aplicação da pena acessória.
 

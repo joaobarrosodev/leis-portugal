@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10418
 title: Autorização da CNPD n.º 4/2000
 short_title: null
-summary: FRANCISCO MANUEL BERGSTROM MONTEIRO BARBOSA — Gestão de psicofármacos, gestão de contas-correntes
+summary: '[nome] — Gestão de psicofármacos, gestão de contas-correntes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FRANCISCO MANUEL BERGSTROM MONTEIRO BARBOSA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,8 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. N.º 417/99
 AUTORIZAÇÃO N.°4 12000
-A Farmácia Cândido Barbosa, com direcção técnica do Dr. Francisco Manuel
-Bergströn Monteiro Barbosa, veio pedir a legalização do seu ficheiro de gestão psicofármacos e de gestão de contas-correntes.
+A Farmácia [nome], com direcção técnica do Dr. [nome]
+[nome], veio pedir a legalização do seu ficheiro de gestão psicofármacos e de gestão de contas-correntes.
 A - Gestão de psicotrópicos
 I. O Direito:
 Além das disposições gerais previstas na Lei da Protecção de Dados Pessoais (Lei n.º 67/98, de 26 de Outubro), a Lei de Autorização n.º 27/92, de 31 de Agosto, o Decreto-
@@ -104,7 +104,7 @@ Decreto-Lei n.° 15/93 e disposições regulamentares);
 INFARMED, o qual tem poderes de controlo de receituário" (art. 18.º do Decreto-Lei n.º 15/93 e art. 27.° e 29.° do Decreto Regulamentar n.° 61/94).
 3. "Não será admissível o acesso destes dados a outras entidades".
 III. O caso em apreço:
-O tratamento pretendido pela Farmácia Cândido Barbosa respeita os princípios relativos ao tratamento que foram enunciados: é feito para cumprimento de disposição legal, sendo os dados comunicados, também por força da lei, ao INFARMED, única entidade a que podem ser transmitidos.
+O tratamento pretendido pela Farmácia [nome] respeita os princípios relativos ao tratamento que foram enunciados: é feito para cumprimento de disposição legal, sendo os dados comunicados, também por força da lei, ao INFARMED, única entidade a que podem ser transmitidos.
 Para cumprimento do art. 15.º da Lei n.º 67/98, de 26 de Outubro, o sistema foi dotado de medidas de segurança que impedem o acesso de pessoa não autorizada às instalações utilizadas para tratamento de dados, tendo sido igualmente estabelecidos procedimentos técnicos que negam a introdução de dados, cópia ou consulta de dados por pessoas não autorizadas (salvo em relação a cópias de backup), assim como passwords de acesso e de identificação dos utilizadores do sistema informático.
 Relembre-se, ainda, que o farmacêutico e os profissionais de farmácia estão obrigados ao sigilo profissional não podendo divulgar ou comunicar a terceiros qualquer facto que tenha chegado ao seu conhecimento "em razão e no exercício da
 Rua de São Bento, 148 - 3.° — 1200 - 821 LISBOA — Telefone: 213 928 400 Fax: 213 976 832
@@ -114,8 +114,8 @@ Internet: http://www.cnpd.pt
 6→
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS sua profissão", em particular quanto às "doenças dos seus clientes ou os factos a eles referentes" (art. 23.º e 24.º do DL 48547, de 27 de Agosto de 1968) e vinculados à obrigação de sigilo estabelecida no artigo 17.° da Lei 67/98, de 26 de Outubro.
-Em face do exposto, autoriza-se a Farmácia Cândido Barbosa a proceder ao tratamento de dados relativos à dispensa de estupefacientes e produtos psicotrópicos, nos termos seguintes:
-1. Responsável do ficheiro: Francisco Manuel Bergströn Monteiro Barbosa, director técnico da Farmácia Cândido Barbosa.
+Em face do exposto, autoriza-se a Farmácia [nome] a proceder ao tratamento de dados relativos à dispensa de estupefacientes e produtos psicotrópicos, nos termos seguintes:
+1. Responsável do ficheiro: [nome].
 2. Categorias de dados tratados: Os determinados por lei (art. 16.° n.º 3 do
 Decreto-Lei n.º 15/93, de 22 de Janeiro): nome e endereço do médico prescrevente, o seu número de inscrição na respectiva Ordem; o nome, morada, sexo, idade, número de bilhete de identidade ou cédula pessoal do doente ou do proprietário do animal a que se destina, bem como o nome genérico ou comercial do medicamento, a dosagem, a quantidade global, a posologia e tempo do tratamento.
 3. Finalidades a que se destinam os dados: Cumprimento da legislação quanto à cedência de medicamentos psicotrópicos e estupefacientes ao doente ambulatório.
@@ -175,7 +175,7 @@ Internet: http://www.cnpd.pt
 7
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-No entanto, se a Farmácia Cândido Barbosa tratar apenas dados para facturação (contas-correntes) como o nome do cliente, a morada, o telefone e o valor dos débitos, sem indicação/especificação do medicamento consumido, esta Comissão considera o seu tratamento legitimado, mesmo sem o consentimento do seu titular.
+No entanto, se a Farmácia [nome] tratar apenas dados para facturação (contas-correntes) como o nome do cliente, a morada, o telefone e o valor dos débitos, sem indicação/especificação do medicamento consumido, esta Comissão considera o seu tratamento legitimado, mesmo sem o consentimento do seu titular.
 Lisboa, 1 de Fevereiro de 2000
 Cateinajimente Castos
 Catarina Sarmento e Castro (Relatora)

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75781
 title: Autorização da CNPD n.º 3145/2015
 short_title: null
-summary: Luís Alberto Martins de Figueiredo — Autorização Luís Alberto Martins de Figueiredo
+summary: '[nome] — Autorização [nome]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Luís Alberto Martins de Figueiredo'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 4686/ 2015
 AUTORIZAÇÃO N.º 3145/ 2015
-Luís Alberto Martins de Figueiredo notificou um tratamento de dados pessoais com a finalidade de medicina preventiva no âmbito do controlo do consumo de substâncias psicoativas.
+[nome] notificou um tratamento de dados pessoais com a finalidade de medicina preventiva no âmbito do controlo do consumo de substâncias psicoativas.
 Foi declarado:
  Ser objeto de controlo o consumo de álcool ;
  Que adota regulamento interno relativo ao controlo de consumo de substâncias psicoativas, o qual está em conformidade com a Deliberação da Comissão Nacional de
@@ -95,13 +95,13 @@ Funções Públicas ou no Código do Trabalho; o consumo em si não constitui in
 1 Disponível em http://www.cnpd.pt/bin/orientacoes/20_890_2010.pdf
 
 Assim, com os limites fixados e com os fundamentos constantes na Deliberação n.º 890/2010, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Luís Alberto Martins de Figueiredo
+Responsável [nome]
 Finalidade Medicina preventiva no âmbito do controlo de:
 Alcoolemia
 Categoria de dados pessoais tratados
 - Dados relacionados com o controlo de consumo (resultados dos exames, plano terapêutico, substâncias alvo de controlo, circunstâncias da aplicação dos testes, dados de identificação dos profissional de saúde envolvidos na deteção, frequência do controlo e respetiva fundamentação, data de realização do controlo e eventuais resultados de contraprova por organismo credenciado);
 Forma de exercício do direito de acesso
-O direito de acesso é exercido junto do médico do serviço de medicina no trabalho, por intermédio de médico escolhido pelo titular dos dados e mediante solicitação ao responsável no seguinte endereço/contacto:E.N.109, Cacia 3801-653 Aveiro
+O direito de acesso é exercido junto do médico do serviço de medicina no trabalho, por intermédio de médico escolhido pelo titular dos dados e mediante solicitação ao responsável no seguinte endereço/contacto:[morada]
 Comunicação de Dados Não há
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há

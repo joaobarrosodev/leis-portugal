@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32048
 title: Autorização da CNPD n.º 5376/2011
 short_title: null
-summary: Rosa Maria Pinto dos Santos Ribeiro — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rosa Maria Pinto dos Santos Ribeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 4615/2011
 AUTORIZAÇÃO N.° 53 76 12011
-Rosa Maria Pinto dos Santos Ribeiro notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação de resultados em doentes operados (Estudo EUSOS).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação de resultados em doentes operados (Estudo EUSOS).
 Serão incluídos no estudo os doentes operados a cirurgia não cardíaca nos centros participantes. O médico anestesista, na visita pré-operatória ou o médico intensivista solicitarão consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos pelo médico anestesiologista durante a cirurgia e pelo médico intensisvista durante a permanência do doente na Unidade de Cuidados Intensivos, num caderno de recolha de dados em papel.
 No "caderno de recolha de dados" não há identificação nominal do titular, sendo aposto um código de participante no estudo. A chave desta codificação só pode ser conhecida do médico assistente.
@@ -99,7 +99,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Rosa Maria Pinto dos Santos Ribeiro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação de resultados em doentes operados (Estudo
 EUSOS).
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade, sexo, peso e altura), co-morbilidades, resultados de exames laboratoriais, risco anestésico, técnica anestésica realizada, cirurgia realizada, duração da cirurgia, monitorização anestésico-cirúrgica, seguimento de pós operatório nas primeiras 24h, duração do internamento hospitalar e mortalidade hospitalar.

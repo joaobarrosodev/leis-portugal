@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41733-1958-352685
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41733-1958-352685
+  content_url: https://files.diariodarepublica.pt/1s/1958/07/15100/06300630.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:05:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2c821e5431240cdb9a8cc0211bf90bffcefaae1ff2f5195c0257968dc036d79f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:05:25Z'
+  checked_at: '2026-12-23T14:49:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41733
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/15100/06300630.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/15100/06300630.pdf)
+
+Considerando que, por haverem sido concedidas pelo Decreto-Lei n.º 41 673, de 11 de Junho do corrente ano, determinadas facilidades aos indivíduos residentes no ultramar quando importam definitivamente na metrópole os veículos automóveis matriculados nas províncias ultramarinas de que são detentores, se reconhece a conveniência de publicar, para terem execução nas diversas províncias ultramarinas, idênticas providências legislativas para os veículos automóveis de matrícula metropolitana quando sejam importados nelas também definitivamente;
+
+Convindo providenciar com urgência no sentido de os automobilistas metropolitanos poderem aproveitar imediatamente nas províncias ultramarinas de idêntico regime aduaneiro ao que consta daquele decreto-lei;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É livre a importação nas províncias ultramarinas dos veículos automóveis especificados no artigo 23.º do Decreto n.º 29 278, de 23 de Dezembro de 1988, de cujo livrete conste a matrícula da metrópole exigida no artigo 44.º do Código da Estrada.
+
+§ 1.º Contudo, será devida a diferença se os direitos e mais imposições pagos nas alfândegas metropolitanas pela importação dos veículos se mostrarem inferiores ao total dos direitos e outras imposições aduaneiras, a contar no bilhete de despacho de importação na província ultramarina, não incluindo na de Angola o imposto para o Fundo de Fomento,
+
+§ 2.º O mesmo regime é aplicável aos veículos automóveis carroçados na metrópole para o transporte de passageiros, mas não aos auto-ónibus com lotação superior a nove lugares, que beneficiem da tributação a que se referem os artigos 2.º e 8.º do Decreto n.º 40908, de 17 de Dezembro de 1956.
+
+Art. 2.º Fica revogado o artigo 5.º do Decreto n.º 38 348, de 27 de Julho de 1951.
+
+. Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 14 de Julho de 1958. — Francisco Hrcino Craveiro Lopes — António de Oliveira Salazar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas, excepto no da de Macau. — K. Ventura,

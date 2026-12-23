@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16735-1929-355677
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16735-1929-355677
+  content_url: https://files.diariodarepublica.pt/1s/1929/04/08500/09630964.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:09:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a150a632d3af909dbb3a8dc9bc2b189660cf66bd3991022b30809a065c24b02f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:09:44Z'
+  checked_at: '2026-12-23T14:48:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16735
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/04/08500/09630964.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/04/08500/09630964.pdf)
+
+Tendo os sismos de 1926 produzido grandes estragos nos edifícios da Ilha do Faial, e especialmente nos da cidado da Horta; a ponto de o facto ser considerado como uma calamidade pública;
+
+Considerando que o Govêrno da República so apressou desde as primeiras horas a socorrer as populações sinistradas pelos abalos, auxiliando-as na reconstrução das suas habitações, auxílio ôste que ainda perdura e no. qual o Estado tem já despendido verba bastante avaltada; ,
+
+Considerando que o auxílio é prestado com todo o caráctor de generalidade, por isso que todos os prédios foram mais ou menos prejudicados ;
+
+possível a despesa que o Estado ainda tem a fazer com as reparações e reconstruções a realizar ;
+
+Considerando que os prédios contíguos têm em regra paredes comuas, cuja estabilidade interessa ao mesmo tempo aos dois prédios, não se podendo assim distinguir sob tal ponto de vista onde acaba a propriedade de um e começa a do outro vizinho;
+
+Considerando que perante os sacrifícios que o Estado está fazendo para o bem geral do Faial não é razoável que alguns proprietários de prédios oponham resistência ao andamento económico das obras, não consentindo que do seu lado se toque na parede comum com o vizinho quando é necessário estabilizar a casa dêste;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinto:
+
+Artigo 1.º Emquanto durarem na Ilha do Faial as obras, auxiliadas pelo Estado, de reparação e reconstrusão dos prédios sinistrados pelos sismos de 1926 ficam todos os proprietários de prédios urbanos obrigados a consentir que a comissão administrativa do Govérno Civil da Horta proceda às obras que pela respectiva repartição de engenharia forem julgadas necessárias nas paredes comuns, para, com a máxima economia, ser estabilizado o prédio vizinho.
+
+§ único. Declaradas pela Repartição de Engenharia do Govêrno Civil da Horta necessárias obras nas paredes comuns para segurança de qualquer dos prédios não há direito de oposição a que as obras se executem.
+
+Art. 2.º Os prejuízos causados no interior das casas dos proprietários a que alude o artigo anterior, por motivo das obras a realizar nas paredes comuns, serão reparadas por conta da referida comissão administrativa.
+
+Art. 3.º As disposições do presente decreto deixarão de ser executórias a partir da ocasião em que a comissão administrativa do Govêrno Civil da Horta, ou entidade que a venha a substitnir, der por findos os seus trabalhos.
+
+Art. 4.º Este decreto entra imediatamente em vigor é revoga à legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como hêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 31 de Março de 1929, — AnTóNIO
+
+SCAR DE FRAGOSO CARMONA— José Vicente de; Freitas — Mário de Figueiredo — António de Oliveira Salazar — Júlio Ernesto de Morais Sarmento— Anibal de Mesquita Guimarães — Manuel Carlos Quintão AMeireles— José Bacelar Bebiano — Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo.

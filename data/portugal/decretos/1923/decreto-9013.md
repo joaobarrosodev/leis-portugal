@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9013-1923-317500
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9013-1923-317500
+  content_url: https://files.diariodarepublica.pt/1s/1923/07/16200/08290829.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:17:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c09f173e19ccd96b5cc35b51b9cb87957fe6d8584817f422143986fc93be5f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:17:52Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9013
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/16200/08290829.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/16200/08290829.pdf)
+
+Sob proposta dos Ministros das Finanças o da Agricultura, com fundamento no & 4.º do artigo 39.º do decreto n.º 7:027, de 15 de Outubro de 1920: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+São transferidas as quantias de 508 e 399839 das verbas de 285.427$83 e de 11:554.896$, inscritas, respectivamente, no capítulo 2.º, artigo 6.º, e no capítulo 16.º, artigo 40.º, do orçamento do Ministério da Agricultura aprovado para o ano económico de 1922-1923, para o orçamento do Ministério das Finanças aprovado para O aludido ano econômico, devendo a importância de 508 reforçar a verba inscrita no capítulo 8.º, artigo 31-€, sob a rubrica «Pessoal transferido do Ministério da Agricultura», e a de 399489 a verba inscrita no capítulo 22.º, artigo 91.º, sob a rubrica «Subvenções diforenciais, ajudas de custo e diversos abonos»i
+
+O Presidente do Ministério e Ministro do Interior o os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Julho de 1923. — ANTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva — António Abranches Ferrão — Vitorino Máximo de Carvalho Guimarães — Domingos Leite Pereira —- João Teixeira de Queiroz Vaz Guedes -— Alfredo Rodrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraira — Abel Fontoura da Costa. . ,
+
+ED DADA, ADOOS 1 . MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

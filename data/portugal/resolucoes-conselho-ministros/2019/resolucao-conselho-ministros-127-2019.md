@@ -130,7 +130,7 @@ Presidência do Conselho de Ministros, 25 de julho de 2019. - Pelo Primeiro-Mini
 
 ## ANEXO — Notas curriculares
 
-Jorge Manuel Gomes de Sousa Marques, Nacionalidade Portuguesa, data de nascimento a 2 de maio de 1975.
+Jorge Manuel Gomes de Sousa Marques, Nacionalidade Portuguesa, data de nascimento a [data].
 
 Formação Académica:
 
@@ -154,7 +154,7 @@ Em janeiro de 2018 conclui as provas de procedimento concursal nacional de habil
 
 Maria de Fátima Gonçalves Francisco Faria
 
-Data de nascimento 12-03-1964
+Data de nascimento [data]
 
 Experiência profissional:
 

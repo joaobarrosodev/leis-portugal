@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9568-1924-652372
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9568-1924-652372
+  content_url: https://files.diariodarepublica.pt/1s/1924/04/07400/05010501.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:52:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 228c93d857e4ef6aa564edb9e26b589c24a78ae6d1d4419483f96ac0187405e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:52:56Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9568
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/07400/05010501.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/07400/05010501.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos e nos termos do artigo 104.º da lei de 20 de Abril de 1911: hei por bem decretar que à Junta de Freguesia de Gueral, concelho de Barcelos, distrito de Braga, sejam cedidos, a título definitivo, para construção de um edificio escolar, jardim e recreio dos alunos, as ruínas do antigo presbitério da mesma freguesia e terreno anexo, mediante o preço ou indemnização única, para os efeitos do citado artigo, de 3008, que serão pagos à Comissão Central de Execução da Lei da Separação, por intermédio da comissão sua delegada no concelho de Barcelos, logo após a publicação deste decreto que, será declarado "sem efeito, sem que a entidade cessionária tenha direito a restituição ou indemnização, se aos bens cedidos fôr dada aplicação diversa da indicada ou se as obras de construção não forem começadas no prazo de dois anos.
+
+O Ministro da Justiça e dos Cultos assim o tenha enteudido e faça executar. Paços do Governo da República, 3 de Abril de 1924. ManugL TeixgIRA GOMES — José Domingues dos Santos.

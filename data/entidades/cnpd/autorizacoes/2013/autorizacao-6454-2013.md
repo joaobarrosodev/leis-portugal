@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57336
 title: Autorização da CNPD n.º 6454/2013
 short_title: null
-summary: MARIA TERESA CÚCIO COLAÇO — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA TERESA CÚCIO COLAÇO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 5300/09 | k
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 645l/2013
-Maria TeresaCúcio Colaço veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua 1.° de Maio, 63, 7200-363 Reguengos de Monsaraz.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na área comercial, zona de exposição de produto, entrada, balcão e cofre.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
@@ -87,7 +87,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (').
 Considera-se, por isso, legítimo o tratamento - (artigo 7.° n.º 2 e 28.°, n.° 1 alínea a) da
 LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo Tratamento - Maria TeresaCúcio Colaço.
+1. Responsável pelo Tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin!
 legis/juris/decisões/sindicato.pdf

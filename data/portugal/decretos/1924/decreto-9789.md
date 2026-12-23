@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9789-1924-544104
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9789-1924-544104
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/12900/08210821.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:36:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d5e28e9773679535415ad424f5bbe6b987c599bee17e48da34c0aad474da8180
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:36:00Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9789
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12900/08210821.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12900/08210821.pdf)
+
+* Não designando o regulamento da produção: e do comércio dos vinhos da Madeira, aprovado pelo decreto n.º 218, de 13 de Novembro de 1913, qual a forma como deve ser permitida a entr, ada, na respectiva região aos, vinhos de pasto-de procedência nacional;
+
+E sendo notório que a exportação de vinhos'de pasto do continente para a Ilha da Madeira tem aumentado:
+
+considerâvelmente-todos os anos, o quê leva a, crer: que a maior parto .dêstes vinhos se-não destinam ao consumo
+
+PDAS SSL D SILLA PAP td , local, mas sim .a lotar com os vinhos goncrosus da Madeira; .
+
+E tendo em atenção que ste facto tem dado origem à constantes reclamações dos interessados na dofesa do bom nome daqueles afamados vinhos generosos;
+
+Sob proposta do:Ministro da Agricultura:
+
+. Hei por bem, no uso da faculdade quo me confore o n.º 3.º do artigo 47.º da Constituição Política da Repáblica Portuguesa, decretar o seguinte:
+
+A entrada” de vinhos de pasto de qualquer procedência na região vinícola da Madeira sómente é permitida quando engarrafados e destinados ao consumo local. "O Presidente do Ministério e Ministro das Finanças e -o Ministro da Agricultura assim o tenham entendido é Taçam executar. Paços do Governo da República, 11 de Junho de 1924, —MaxuxL Terxema Gones — Álvaro Xavier de Castro — Joaquim António de Melo e Castro Ribeiro.
+
+z PA ar lar

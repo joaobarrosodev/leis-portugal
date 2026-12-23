@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9587-1924-652147
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9587-1924-652147
+  content_url: https://files.diariodarepublica.pt/1s/1924/04/08100/05250525.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:52:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fe182b9dc943d813bf287a29ca060fae8e79d0635b85d2820015944b4ab172ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:52:10Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9587
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/08100/05250525.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/04/08100/05250525.pdf)
+
+Convindo actualizar as receitas emolumentares, em muitos casos nada relacionados com a actual desvalorização da moeda; e
+
+Considerando. que o Estado pode participar desta receita :
+
+Hei por bem, ouvido o Conselho de Ministros, e tendo em vista o artigo 1.º da lei n.º 1:545, de 7 de Fevereiro de 1924, nos termos do n.º 3.º:do artigo 47.º da Constituição Politica da República Portuguesa, decretar o seguinte :-
+
+Artigo 1.º E fixado em 1005 o emolumento a que se refere o artigo 58.º do decreto n.º 5:886, de 19 de Junho de 1919.:
+
+Art. 2.º E fixado em 58 o emolumento a que se refere o § único do artigo 6%.º do decreto a que alude o artigo anterior,
+
+Art. 3.º Constitui receita do Estado metade dos emolumentos referidos nos artigos anteriores.
+
+Art. 4.º A metade a que se refere o artigo anterior é paga por fixação de estampilha administrativa:
+
+a) No caso do artigo 1.º, no talão do recibo que será entregue à Companhia a que o navio pertencer ou ao comandante dêsse navio:
+
+db) No caso do artigo 2.º, na lista dê embarque ou de trânsito.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças e o Ministro do Interior assim o tenha entendido e façam executar. Paços do Govêrno da República, 12 de Abril de 1924. — ManveL TEixEIRA GOMES — .llvaro Navier de Castro — Alfredo Ernesto de Sá Cardoso.
+
+CRT DL CDS CD e

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15069-1928-646931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15069-1928-646931
+  content_url: https://files.diariodarepublica.pt/1s/1928/02/04500/03670368.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:42:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c34716c2c8324d03efb30c16c48e9af18cd644989ed94675788019840f14e080
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:42:12Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15069
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/04500/03670368.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/04500/03670368.pdf)
+
+Considerando que por decreto n.º 14:866, de 3 de Janeiro do corrente ano, foi declarado de interêsse geral e e Sn aaa snananos adicionado ao plano decretado por decreto de 19 do Agosto do 1907 o caminho de ferro em leito próprio de via de 1 motro do Entroncamento a Rio Maior, por Tôrres Novas, Alcanena, Aleanede, ce ramal de Alquoidão do Mato à Mendiga, a entestar no caminho de ferro mineiro do Lena; .
+
+Considerando que pelo artigo 2.º do mesmo decreto foi classificado e considerado de interêsse geral nos termos dc artigo 2.º, 8 3.º, do decreto n.º 13:829 e utilizável pelo tráfego geral. nos termos dos decretos n.º 9:044 e 11:852 o caminho de ferro minciro da Martingança à Batalha, prolongado por Porto de Mós à Mendiga;
+
+Considerando que pelo artigo 3.º do mesmo decreto n.º 14:866 a linha mineira do Lena prolongada por Pôrto de Mós até a Mendiga foi tomada para núcleo das linhas do Entroncamento a Rio Maior, mineira do Lena, Tomar à Nazaré e quaisquer outras de via de 1 metro que venham a ser classificadas entro as linhas do norto e oeste, nos termos do decreto n.º 13:829, de 17 de Junho do 1927;
+
+Em conformidade com o § único do artigo 58.º do decreto n.º 13:829, e com os parecores do 21 de Outubro de 1926 e 21 de Janeiro de 1928 do Conselho Superior de Caminhos de Ferro;
+
+Usando da faeuldado que me confere o n.º 2.º do axtigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1926, sob proposta dos Ministros do todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º & o Govêrno antorizado a conceder à The Match and Tobacco Timber Supply Cº as linhas a que se refero o decreto n.º 14:866, medianto contrato a celebrar em conformidade com a legislação em vigor.
+
+Art. 2.º Fica revogada a legislação em contrário. "Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tórça de lei pertencer o cumpram c façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas: as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 14 de Fevereiro de 1928.— AntTÓNIO ÓsCAR DE Fragoso Carmona — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa -— Agnelo Portela— António Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa — Artur Ivens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa..

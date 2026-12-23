@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:74578
 title: Autorização da CNPD n.º 1943/2015
 short_title: null
-summary: Judite Alves Lopes Pinheiro — Estudo observacional subordinado ao tema "Vamos Acordar a Bela Adormecida - Promoção
-  da Igualdade de Género no Pré- Escolar".
+summary: '[nome] — Estudo observacional subordinado ao tema "Vamos Acordar a Bela Adormecida - Promoção da Igualdade de Género
+  no Pré- Escolar".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Judite Alves Lopes Pinheiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 1943 12015
 L.
 Pedido
-Judite Alves Lopes Pinheiro notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito da sua tese de doutoramento, um tratamento de dados pessoais com a finalidade de realizar um estudo observacional subordinado ao temai Vamos
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito da sua tese de doutoramento, um tratamento de dados pessoais com a finalidade de realizar um estudo observacional subordinado ao temai Vamos
 Acordar a Bela Adormecida - Promoção da Igualdade de Género no Pré-Escolari.
 A amostra será constituída por 16 crianças de 4 a 6 anos, de ambos os sexos, do
 Jardim de Infância Quintã do Loureiro, Agrupamento de Escolas Rio Novo do Príncipe (Cacia, Aveiro).
@@ -119,7 +119,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7°, do n.º 1 do artigo 27°, da alínea a) do n.º 1 do artigo 28° e do artigo 30°, todos da LPD, e da Lei n.º 12/2005, de 26 de janeiro, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Judite Alves Lopes Pinheiro.
+Responsável pelo tratamento: [nome].
 Finalidade: estudo observacional "Vamos Acordar a Bela Adormecida - Promoção da
 Igualdade de Género no Pré-Escolar".
 Categoria de dados pessoais tratados: imagem e voz das crianças e dos respetivos encarregados de educação.

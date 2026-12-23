@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7241-1921-362489
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7241-1921-362489
+  content_url: https://files.diariodarepublica.pt/1s/1921/01/01400/00360036.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9532448a7e5065f071160a1cba20780e9be511db2de6350fb7f13a604312a84d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:17Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7241
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01400/00360036.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01400/00360036.pdf)
+
+Sob proposta do Ministro do Trabalho, usando da faculdade concedida no artigo 2.º do decreto n.º 5:782, de 10 de Maio de 1919, que autoriza o Govêrno a abrir créditos especiais para atenuar a crise de trabalho, com dispensa no artigo 4.º da lei de 29 de Abril de 1913: hei por bem decretar, tendo ouvido o Conselho de Ministtos, que no Ministério das Finanças seja aberto, a fa-
+
+DAARAAAnNANARA. vor do Ministério do Trabalho, um crédito especial de 150.000$, quantia A e reforçará a verba descrita no artigo 33.º, capítulo 15.º, do orçamento da despesa extraordinária do último dos referidos Ministérios para 1920-1921, sob a rubrica «Subsídios o despesas de pessoal, material e outras relativas à crise de trabalho».
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto. n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de harmonia cora as disposições da alínea a) do n.º 2.º do artigo 10.º do decreto-lei n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar.
+
+Paços do Govêrno da República, 21 de Janeiro de 1921. — Axróxio José DE ALMEIDA — Liberato Damião Ribeiro Pinto — Artur Alberto Camacho Lopes Cardoso — Francisco Pinto da Cunha Leal — Alvaro Xavier de Castro — Júlio do Patrocinio Martins — Domingos Leite Pereira — António Joaquim Ferreira da Fonseca —. António de Paiva Gomes — Augusto Pereira Nobre — José Domingues dos Santos — João Gonçalves,

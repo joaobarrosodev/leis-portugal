@@ -106,7 +106,7 @@ Nota curricular
 
 António José Luz Teixeira de Almeida.
 
-Nascimento: 23 de fevereiro de 1968.
+Nascimento: [data].
 
 Habilitações académicas:
 

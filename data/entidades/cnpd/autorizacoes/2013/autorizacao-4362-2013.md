@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:54717
 title: Autorização da CNPD n.º 4362/2013
 short_title: null
-summary: Frederico Duarte Lopes — Estudo observacional sobre a independência de mobilidade das crianças e jovens
+summary: '[nome] — Estudo observacional sobre a independência de mobilidade das crianças e jovens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Frederico Duarte Lopes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° Q362 12013
 I. Do Pedido
-Frederico Duarte Lopes, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a independência de mobilidade das crianças e jovens.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a independência de mobilidade das crianças e jovens.
 O objetivo do estudo é caracterizar a autonomia das crianças na cidade de Lisboa, descrever as experiências significativas no seu envolvimento urbano, mapear os padrões de jogo/interação/comportamento/mobilidade da criança e identificar as características físicas do ambiente urbano.
 O estudo pretende incluir aproximadamente novecentos alunos, que frequentem o 6.° e o 7.° anos de escolaridade em escolas de Lisboa que queiram participar.
 A participação no estudo consistirá no preenchimento de um questionário online pelas crianças, em contexto escolar, e de um questionário em papel pelos encarregados de educação.
@@ -136,7 +136,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo), salvo a localização exata no mapa dos lugares onde os menores circulam e habitam.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) pretende autorizar o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Frederico Duarte Lopes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a independência de mobilidade das crianças e jovens.
 Categoria de Dados pessoais tratados:
 - dos alunos: código de participante, dados demográficos (género, idade), tens bicicleta, a família tem carro, meio de transporte para a escola, com quem vai para a escola e com quem regressa a casa e se no caminho entre a casa e a escola há alguma coisa que o incomoda ou que mete medo, o que os assusta nos lugares onde

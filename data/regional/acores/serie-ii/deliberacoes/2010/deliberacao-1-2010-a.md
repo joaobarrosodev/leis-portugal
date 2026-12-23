@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1401832:por
 title: Deliberação n.º 1/2010/A
 short_title: null
-summary: Nomeação do técnico especialista de 1.ª classe da carreira de técnico de diagnóstico e terapêutica Jonas de Sousa
-  Gomes
+summary: Nomeação do técnico especialista de 1.ª classe da carreira de técnico de diagnóstico e terapêutica [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -87,7 +87,7 @@ validation:
 
 # Deliberação n.º 1/2010/A
 
-Por deliberação do Conselho de Administração do Centro de Saúde da Praia da Vitória de 08 de Fevereiro de 2010, Jonas de Sousa Gomes foi nomeado procedendo de concurso na categoria de Técnico Especialista de 1.ª Classe, carreira de Técnico de Diagnóstico e Terapêutica - Fisioterapeuta, do Quadro Regional da Ilha Terceira, afecto ao Centro de Saúde da Praia da Vitória.
+Por deliberação do Conselho de Administração do Centro de Saúde da Praia da Vitória de 08 de Fevereiro de 2010, [nome] foi nomeado procedendo de concurso na categoria de Técnico Especialista de 1.ª Classe, carreira de Técnico de Diagnóstico e Terapêutica - Fisioterapeuta, do Quadro Regional da Ilha Terceira, afecto ao Centro de Saúde da Praia da Vitória.
 
 Não é objecto de fiscalização prévia do Tribunal de Contas, por força da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.
 

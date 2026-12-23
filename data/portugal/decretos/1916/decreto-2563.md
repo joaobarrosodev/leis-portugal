@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2563-1916-268665
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2563-1916-268665
+  content_url: https://files.diariodarepublica.pt/1s/1916/08/16200/07850786.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6aa71000bad972d842a42f67921cf723a15f7bb611d0680b889c31181c881e9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:21Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2563
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/16200/07850786.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/16200/07850786.pdf)
+
+" Atendendo ao que me representou o Ministro da Guerra sôbre a necessidade de ser em parte altorado o disposto no artigo 13.º do regulamento de mobilização (parte 11) e usando das autorizações. concedidas pelas leis n.º 373, de 2 de Setembro de 1915, e n.º 491, de 12 de Março de 1916; hei por bem decretar o seguinte:
+
+Artigo 1.º O artigo 18.º do regulamento de mobilizacão (parte 111), aprovado por decreto de 18 de Dezembro de 1915, e seus parágrafos passam a ser substituídos pelo seguinte:
+
+«Militares que, por exercerem certos cargos, são dispensados de se apresentar imediutumento em caso de mobilizaçao extraordinária, — Wicam sujeitos às leis e regulamentos militares, em caso de mobilização extraordinária, mas são dispensados de se apresontarem imediatamente nas unidades, os militares que, três meses antes da otdem da mobilização, estiverem registados nos comandos das unidades a que pertencem, como alistados nos corpos de bombeiros municipais, como patrões ou tripulantes dos barcos salva-vidas das estações do Instituto de Socorrso a Náufragos, empregados nas linhas de caminhos de ferro que não façam parte das tropas de caminhos de ferro ou das brigadas de caminhos de ferro, nos telégrafos, faróis, semaforos, correios, capitanias dos portos, estabelecimentos produtores do exército, ou como pertencentes a sociedades de socorros a feridos em campanha, autorizadas a acompanhar o exército.
+
+«8 1.º Para que os militares em tais condições possam ser dispensados nos 'termos do disposto no presente artigo, deverão us antoridades e funcionários, que superintendam em tais serviços, fazer as necessárias participações aos comandantes das respectivas unidades logo que os referidos militares sejam nomeados ou admitidos para aqueles serviços.
+
+“8 2.º Nas unidades conservar-se há sempre em dia a relação dêstes militares e estarão separadas, em pastas especiais, as respectivas fólhas de matricula.
+
+«8 3.º Todo o pessoal das brigadas de caminhos de ferro ficará sujeito ao regime militar desde a data da publicação do decreto-de mobilização, considerando-se imediatamente constituídas as brigadas, sem que o pessoal interrompa o desempenho das suas funções ferro-viárias ; os militares pertencentes às companhias 'de sapadores de caminhos de ferro, quando pela inspecção do serviço militar de caminhos de ferro, sob proposta das companhias e direcções de caminhos de ferro, não tenham sido préviamente considerados indispensáveis ao serviço daquelas companhias e direcções, apresontar-se hão, conforme: lhes fôr determinado pela ordem de mobilização, na companhia de sapadores de caminhos do ferro.
+
+a rap me ee eme crer
+
+«§ 4.º Os militares pertencentes à companhia de sapadores de caminhos de ferro, emquanto forem julgados indispensáveis ao serviço das companhias e direcções de caminhos de ferro e nas condições do parágrafo anterior, serão transferidos para as brigadas de caminhos de ferro».
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 12 de Agosto de 1916. — BERNARDINO MA-CHADO — António José de Almeida — Brás Mousinho de Albuquerque — Luis de Mesquita Carvalho — Afonso Costa — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José Fernandes Costa — Joaquim Pedro Martins — António Maria da Silva.

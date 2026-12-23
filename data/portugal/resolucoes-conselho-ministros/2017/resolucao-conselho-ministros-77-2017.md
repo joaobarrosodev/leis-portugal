@@ -209,7 +209,7 @@ Nacionalidade - Portuguesa.
 
 Residência - Ponte da Barca.
 
-Data de nascimento - 23 de maio de 1955.
+Data de nascimento - [data].
 
 29 de agosto de 2014 - Vogal Executivo do Conselho de Administração da Unidade Local de Saúde do Alto Minho, EPE - Diretor Clínico.
 
@@ -249,7 +249,7 @@ De 2009 a 2010 - Paces Team - Programa de Formação em Gestão, Liderança e Go
 
 Maria Cristina Pinto Brás Roque
 
-Nascida a 6 de fevereiro de 1960, na cidade da Figueira da Foz, completou a Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Coimbra, em 1984, com classificação final de Bom com Distinção com 16 valores.
+Nascida a [data], na cidade da Figueira da Foz, completou a Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Coimbra, em 1984, com classificação final de Bom com Distinção com 16 valores.
 
 Em 1991, concluiu o Internato Complementar de Medicina Interna nos Hospitais da Universidade de Coimbra, com classificação final de Muito Bom com Distinção (18,9 valores) e, em 1992, submeteu-se ao Exame de Especialidade de Medicina Interna pela Ordem dos Médicos, tendo sido aprovada por Unanimidade e Distinção.
 
@@ -275,7 +275,7 @@ Coordena o Centro de Ensaios Clínicos e Centro de Investigação Académica da 
 
 Maria Manuela Mota Duarte
 
-Nascida a 9 de novembro de 1969, em Lomba da Fazenda, São Miguel, Açores.
+Nascida a [data], em Lomba da Fazenda, São Miguel, Açores.
 
 Licenciatura em Direito, pela Faculdade de Direito da Universidade de Coimbra em 1996.
 
@@ -295,7 +295,7 @@ Atualmente com áreas de responsabilidade atribuídas do Gabinete Jurídico, Ser
 
 Rui Pedro Teixeira Ferreira da Silva
 
-Nasceu a 4 de setembro de 1973, no Porto.
+Nasceu a [data], no Porto.
 
 Experiência Profissional:
 

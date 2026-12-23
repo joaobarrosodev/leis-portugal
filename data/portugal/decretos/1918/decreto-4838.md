@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4838-1918-177376
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4838-1918-177376
+  content_url: https://files.diariodarepublica.pt/1s/1918/09/20900/17301730.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:24:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a8edbe61b9d03e3c950ccc39c3d0a75220be70fa12fce7f555219b84804803d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:24:18Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4838
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/20900/17301730.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/20900/17301730.pdf)
+
+Considerando a grande importância que neste país, rico em águas minero-medicinais como os que mais o são, pode e deve vir a ter a indústria hidromineral, como factor da economia nacional, quer exportando águas, quer atraindo estrangeiros, quer fixando nacionais que, mais exigentes em comodidades e atractivos, a águas estrangeiras recorrem; o
+
+Considerando, consequentemente, a necessidade que há para tal fim de se rever atenta e ponderadamente a respectiva legislação para que dela se removam escolhos e nela se introduzam os possíveis estímulos e facilidades ;
+
+Considerando as razões aduzidas por algumas emprêsas concessionárias de águas minero-medicinais contra a acção depressiva que sôbre a sua economia exercerão tanto o imposto estatuífdo pelo artigo 158.º do decreto n.º 4:641, de 13 de Julho findo, como o estabelecido pelo, decreto n.º 4:487, de 24 de Junho último:
+
+Hei por bem decretar .o seguinte :
+
+Artigo 1.º Será nomeada pela Secretaria de Estado do
+
+. Trabalho uma comissão em que estarão representados o,
+
+Conselho Superior de Minas e Serviços Geológicos, a Direcção Geral de Minas e Serviços Geológicos, a Direcção Geral de Saúde, a Repartição do Turismo, a Sociedade de Propaganda de Portugal e as emprêsas concessionárias de águas mínero-medicinais, para fazer o estudo das nascentes de águas minerais do país, das questões sôbre elas pendentes e rever a vigente legislação reguladora de exploração destas águas, e propor as alterações que nela convenha introduzir a bem do desenvolvimento da indústriá, a fim de serem submetidas à apreciação do
+
+Parlamento na sua próxima; sessão.
+
+Art. 2.º Fica suspensa até ulterior deliberação, sôbre a matéria do artigo anterior, a execução do artigo 158.º do decreto n.º 4:641, de 13 de Julho findo, que organizou à Secretaria de Estado do Trabalho e bem assim a do decreto n.º 4:481, de 24 de Junho último.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Secretário de Estado do Trabalho assim o tenha entendido e faça executar. Paços do Govêrno da República,
+
+23 de Setembro de 1918. — Simónro Pais — Henrique
+
+Forbes de Bessa. .
+
+ADA RALANARSDAALPARANNES PIADA Areas

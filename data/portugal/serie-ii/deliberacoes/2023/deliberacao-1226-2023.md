@@ -120,7 +120,7 @@ Dados pessoais:
 
 Nome: Sónia Catarina Ferreira Duarte de Carvalho.
 
-Data de nascimento: 10 de maio de 1977.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

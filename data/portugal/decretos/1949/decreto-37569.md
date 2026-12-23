@@ -23,9 +23,21 @@ publication:
   pages: 703 - 703
   pdf_url: https://files.diariodarepublica.pt/1s/1949/10/21500/07030703.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: imediatamente
+  method: clausula
+  article: art-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +56,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37569-1949-265750
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37569-1949-265750
+  content_url: https://files.diariodarepublica.pt/1s/1949/10/21500/07030703.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:20:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ce165f13379876f5a9b90301e8a08d8757c92e7ddf7298e6aedf8d5e1791b72a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +81,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:20:25Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37569
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/10/21500/07030703.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/10/21500/07030703.pdf)
+
+Usando da faculdade que me confere o n.º 3.º do artigo 81.º da Constituição, hei por bem decretar o seguinte:
+
+Artigo 1.º É fixado o dia 13 de Novembro do corrente ano para a eleição geral dos Deputados à Assembleia Nacional.
+
+Art. 2.º Este diploma aplica-se a todo o território da República e entra em vigor imediatamente.
+
+Publique-se.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Governo da República, 3 de Outubro de 1949. — Axróxio Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Augusto Cancella de Abreu — Teófilo Duarte.
+
+MINISTÉRIOS DO INTERIOR E DAS COLÓNIAS
+
+Decroto-L.ei n.º 37:570
+
+Dada a conveniência de reunir e coordenar disposições legais em matéria eleitoral actualmente dispersas por numerosos diplomas ;
+
+Verificada, por outro lado, a necessidade de rever e simplificar algumas dessas disposições, de modo a evitar frequentes dúvidas a que têm dado lugar;

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:84397
 title: Autorização da CNPD n.º 11273/2015
 short_title: null
-summary: Maria Sofia Cabral Parreira Beja da Costa de Mello — Estudo intitulado "Avaliação da Efectividade de um Modelo de
-  Intervenção em Literacia em Saúde e Mudança Comportamental, para Melhorar os Resultados em Saúde dos Doentes com Hipertensão,
-  pelos Cuidados de Saúde Primários".
+summary: '[nome] — Estudo intitulado "Avaliação da Efectividade de um Modelo de Intervenção em Literacia em Saúde e Mudança
+  Comportamental, para Melhorar os Resultados em Saúde dos Doentes com Hipertensão, pelos Cuidados de Saúde Primários".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Sofia Cabral Parreira Beja da Costa de Mello'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 11273 12015
 I. Pedido
-Maria Sofia Cabral Parreira Beja da Costa de Mello, no âmbito de Doutoramento em saúde Pública, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado
+[nome], no âmbito de Doutoramento em saúde Pública, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado
 Avaliação da Efectividade de um Modelo de Intervenção em Literacia em Saúde e
 Mudança Comportamental, para Melhorar os Resultados em Saúde dos Doentes com
 Hipertensão, pelos Cuidados de Saúde Primários".
@@ -138,7 +137,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7., n.º1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que tundamentam esta decisão, e ainda com a condição acima referida, a CNPD autoriza o tratamento de dados supra referido, consignando o seguinte:
-Responsável pelo tratamento: Maria Sofia Cabral Parreira Beja da Costa de Mello;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Avaliação da Efectividade de um Modelo de Intervenção em Literacia em Saúde e Mudança Comportamental, para Melhorar os Resultados em
 Saúde dos Doentes com Hipertensão, pelos Cuidados de Saúde Primários";
 Categoria de Dados pessoais tratados: código de participante; estado geral de saúde;

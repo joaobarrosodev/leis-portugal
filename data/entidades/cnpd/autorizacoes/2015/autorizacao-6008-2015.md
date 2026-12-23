@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:78799
 title: Autorização da CNPD n.º 6008/2015
 short_title: null
-summary: 'Nuno Silva Marques — Estudo HIPER: Estudo Multicêntrico de Miocardiopatia HIPERtrófica".'
+summary: '[nome] — Estudo HIPER: Estudo Multicêntrico de Miocardiopatia HIPERtrófica".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Nuno Silva Marques'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo N° 461/2015 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 6008 12015 1. Pedido
-Nuno Silva Marques notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de elaborar o iEstudo HIPER:
 estudo Multicêntrico de Miocardiopatia HIPERtrófica".
 O objetivo deste estudo consiste em avaliar retrospetivamente as características epidemiológicas, avaliação diagnóstica, características clínicas e a evolução da miocardiopatia hipertrófica (MCH) durante o período de seguimento desde o diagnóstico até à inclusão no estudo.
@@ -136,7 +136,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição acima fixada, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Nuno Silva Marques;
+Responsável pelo tratamento: [nome];
 Finalidade: "Estudo HIPER: estudo Multicêntrico de Miocardiopatia HIPERtrófica";
 Categoria de Dados pessoais tratados: código de participante, data de nascimento;
 género; data do diagnóstico; sintomas; características da doença; antecedentes pessoais; existência de testes genéticos e quais; antecedentes familiares; resultados de exames, data da morte.

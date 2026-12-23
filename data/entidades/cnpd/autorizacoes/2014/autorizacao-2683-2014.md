@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:62944
 title: Autorização da CNPD n.º 2683/2014
 short_title: null
-summary: MARIA VIRGÍNIA CARVALHO F. M. FERNANDES — Video
+summary: '[nome] — Video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA VIRGÍNIA CARVALHO F. M. FERNANDES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 2863/2009 | 1
 AUTORIZAÇÃO N.° 268312014
-Maria Virgínia Carvalho F.M. Fernandes notificou um tratamento de videovigilância a realizar nas suas instalações (Pastelaria Mioto - Rua 25 de Abril, Loja G/H, 8670
+[nome] notificou um tratamento de videovigilância a realizar nas suas instalações (Pastelaria Mioto - Rua 25 de Abril, Loja G/H, 8670
 Aljezur).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende a responsável a colocação de 4 câmaras que abrangem o balcão de atendimento ao público, zona de exposição de produtos e zonas de mesas.
@@ -91,7 +91,7 @@ Verifica-se que a utilização do sistema agora notificado se destina a assegura
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta parcialmente adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.º 1, alínea c), da Lei n.º 67/98, de 26 de outubro - LPD).
 Todavia, não se autoriza a recolha de imagens na zona de mesas, já que tal permite a recolha uma intromissão desproporcionada na liberdade de movimentos e na privacidade de quem acede àqueles locais, envolvendo uma restrição do direito à reserva da intimidade da vida privada nos termos do artigo 26.° da CRP.
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nas seguintes condições:
-1. Responsável pelo tratamento - Maria Virgínia Carvalho F.M. Fernandes.
+1. Responsável pelo tratamento - [nome].
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 www.cnpd.pt 21 393 00 39

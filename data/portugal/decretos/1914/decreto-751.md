@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/751-1914-486327
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/751-1914-486327
+  content_url: https://files.diariodarepublica.pt/1s/1914/08/14000/06600660.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:29:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 65831cd2403db0de9ddcc8d1b891fe74bbe42f4e798c49af3fe2df19b6eb526f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:29:30Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 751
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/14000/06600660.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/08/14000/06600660.pdf)
+
+Atendendo a que o Conselho Superior Técnico reco:
+
+nheceu a utilidade pública da inclusão no regime florestal parcial dum novo polígono na Serra da Estrêla, para a conveniento correcção o arborização da parte superior da vertente do Rio Zézere;
+
+Tendo em vista o disposto no capítulo 111 do decreto de 24 de Dezembro de 1903 e o preceituado no artigo 14.º dêsse mesmo decreto; c
+
+Sob proposta do Ministro do Fomento:
+
+Hei por bem determinar que se proceda ao levantamento na escala de 1:500$ dus terrenos camarários, já
+
+EN SNI MMA NANA AM na posse do Estado, e dos pertencentes à particulares compreendidos no poligono cuja linha de contôrno vai abaixo designada e que, tendo 'sido dado cumprimento ao disposto nos artigos 12.º e 13.º do citado regulamento de 24 de Dezembro de 1903, se dê execução ao determinado no artigo 14.:º do mesmo regulamento. -
+
+Os limites do polígono a que êste decreto se refere "são: uma linha de contôrno que, partindo do ribeiro das lameiras em direcção à pirâmide geodésica do Curral do - Martins, origem da ribeira da Candeeira, correndo depois sucessivamente em direcção à pirâmide da Estrêla, dali à do: Pais Branco ea do Curral da Nave para fe-' char na; Ribeira das Canelas, mede cêrca de 3:150 hecta-, res, e nela se contêm as nascentes de rio Zézcre e seus afluentes. .
+
+O Ministro do Fomento assim o tenha entendido e faça executar. Dado nos Paços de Govvrno da República, e publicado em 12 de Agosto de 191 4.= Manuel de Arviaga-= João Maria de Almeida Lima.

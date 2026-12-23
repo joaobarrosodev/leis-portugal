@@ -91,7 +91,7 @@ I – RELATÓRIO
 
 Para tanto, dirigiu requerimento ao presidente da Câmara Municipal da Ribeira Grande, com o seguinte teor:
 
-«Eu, Carlos Eduardo Correia Pacheco, com o Cartão de Cidadão n.º 12634519 e o n.º de eleitor 3719 inscrito na freguesia de Matriz – Ribeira Grande, venho, ao abrigo do n.º 5 do artigo 48.º da LEALRAA, uma vez que V. Ex.ª não respondeu no prazo legal à reclamação em relação à composição das mesas da assembleia de voto da freguesia da Matriz, solicitar que remeta, de acordo com os mecanismos previstos na Lei, o seguinte recurso para o Tribunal Constitucional.
+«Eu, Carlos Eduardo Correia Pacheco, com o Cartão de Cidadão n.º [número] e o n.º de eleitor 3719 inscrito na freguesia de Matriz – Ribeira Grande, venho, ao abrigo do n.º 5 do artigo 48.º da LEALRAA, uma vez que V. Ex.ª não respondeu no prazo legal à reclamação em relação à composição das mesas da assembleia de voto da freguesia da Matriz, solicitar que remeta, de acordo com os mecanismos previstos na Lei, o seguinte recurso para o Tribunal Constitucional.
 
 Em anexo junto os seguintes documentos:
 
@@ -101,7 +101,7 @@ Cópia da reclamação feita junto do Presidente da Câmara Municipal da Ribeira
 
 E, conjuntamente, apresentou requerimento dirigido ao «Tribunal Constitucional», nos seguintes termos:
 
-«Eu, Carlos Eduardo Correia Pacheco, com o Cartão de Cidadão n.º 12634519 e o n.º de eleitor 3719 inscrito na freguesia de Matriz - Ribeira Grande, venho, ao abrigo do n.º 5 do artigo 48.° da LEALRAA, uma vez que o Presidente da Câmara Municipal da Ribeira Grande não respondeu no prazo legal, recorrer para o Tribunal Constitucional a fim de solicitar anulação da composição das mesas da assembleia de voto, urna vez que o processo foi absolutamente irregular. Os fundamentos são os seguintes:
+«Eu, Carlos Eduardo Correia Pacheco, com o Cartão de Cidadão n.º [número] e o n.º de eleitor 3719 inscrito na freguesia de Matriz - Ribeira Grande, venho, ao abrigo do n.º 5 do artigo 48.° da LEALRAA, uma vez que o Presidente da Câmara Municipal da Ribeira Grande não respondeu no prazo legal, recorrer para o Tribunal Constitucional a fim de solicitar anulação da composição das mesas da assembleia de voto, urna vez que o processo foi absolutamente irregular. Os fundamentos são os seguintes:
 
 No dia 8 do mês de setembro de 2012, reuniram-se no edifício da Junta de Freguesia da Matriz - Ribeira Grande, pelas 17h00, os delegados da Plataforma de Cidadania, do CDS-PP, do PSD e a Presidente da Junta de Freguesia acima referida, a Sra. Maria de Lurdes Teixeira Moreira Alfinete.
 
@@ -167,7 +167,7 @@ Nada mais havendo a tratar, deu-se por encerrada a reunião da qual foi lavrada 
 
 5.5. Em 21 de Setembro de 2012, no período da manhã, deu entrada na Câmara Municipal da Ribeira Grande reclamação, apresentada pelo recorrente Carlos Eduardo Correia Pacheco, nos seguintes termos:
 
-«Eu, Carlos Eduardo Correia Pacheco, com o Cartão de Cidadão n.° 12634519 e o n.° de eleitor 3719 inscrito na freguesia de Matriz - Ribeira Grande, venho apresentar a seguinte reclamação:
+«Eu, Carlos Eduardo Correia Pacheco, com o Cartão de Cidadão n.° [número] e o n.° de eleitor 3719 inscrito na freguesia de Matriz - Ribeira Grande, venho apresentar a seguinte reclamação:
 
 No dia 18 do mês de setembro de 2012, reuniram-se no edifício da Junta de Freguesia da Matriz - Ribeira Grande, pelas 17h00, os delegados da Plataforma de Cidadania, do CDS-PP, do PSD e a Presidente da Junta de Freguesia acima referida, a Sra. Maria de Lurdes Teixeira Moreira Alfinete.
 

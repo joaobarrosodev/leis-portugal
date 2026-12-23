@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31139-1941-415802
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31139-1941-415802
+  content_url: https://files.diariodarepublica.pt/1s/1941/02/03700/01830184.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:14:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a6518fa50938ba76045c401f7e80fb7bc8a6fcc5e6e11fc0d78084657b279525
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:14:02Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31139
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/02/03700/01830184.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/02/03700/01830184.pdf)
+
+Considerando que o exercício da actividade mutualista exige a estrita observância do disposto nos decretos n.º 19:281 e 20:944, de 29 de Janeiro de 1931 e 27 de Fevereiro de 1992, respectivamente;
+
+Considerando que a Associação de Socorros Mútnos União Portuguesa, com sede em Lisboa e estatutos aprovados por alvará de 16 de Janeiro de 1935, por incúria dos seus associados, tem sofismado a lei, tacitamente consentindo que interêsses estranhos ao meio se sirvanr da associação para fins não determinados nos estatutos ;
+
+Tendo em atenção o disposto no artigo 63.º do decreto n.º 19:281, de 29 de Janeiro de 1981, e a penalidade no mesmo prevista;
+
+Tsando da faculdade conferida pelo nº 4.º do ar-—m— 1110 00[D—— tigo 109.º da Constituição, o CGrovêrno decreta o seguinte:
+
+Artigo único. É retirada a aprovação dos estatutos à Associação de Socorros Mútuos União Portuguesa, com sede em Lisboa.
+
+Publique-se.
+
+Paços do Govêrno da República, 14 de Fevereiro de 1941. — António Óscar DE Fragoso Carmona — António de Oliveira Salazar.

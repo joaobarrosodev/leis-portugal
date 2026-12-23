@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12917-1949-264936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12917-1949-264936
+  content_url: https://files.diariodarepublica.pt/1s/1949/08/17800/05760576.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:12:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1ab1404e25a81c799836f12351b595010136cf0f764046f7a474415800df2940
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:12:53Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12917
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/08/17800/05760576.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/08/17800/05760576.pdf)
+
+Considerando ser conveniente estender à colónia de Angola o regime especial que na legislação metropolitana foi adoptado para a tributação dos assalariados em imposto profissional, pois as circunstâncias não são diferentes;
+
+Considerando que, tendo-se adoptado na Reforma Tributária da colónia de Angola (Decreto n.º 37:215, de 16 de Dezembro de 1948) a taxa geral de 10 por cento para a contribuição industrial, parece razoável estender igual tratamento à contribuição industrial devida pelos. organismos corporativos da colónia;
+
+Considerando que no espírito da mesma Reforma Tributária — dominada como é pela preocupação de evitar duplicações de imposto — está incluido o princípio. expresso na legislação metropolitana, de que as sociedades não devem pagar imposto complementar pelas participações sociais que auferirem de outras sociedades, precisamente porque estas já são passíveis deste imposto, mas convindo tornar explícita esta doutrina, a fim de evitar dúvidas ou dificuldades de interpretação que de outro modo poderiam surgir:
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 91.º da Carta Orgânica do Império Colonial Português:
+
+1.º O disposto no artigo 3.º e seus $$ 1.º a 3.º do Decreto-Lei n.º 33:735, de 26 de Junho de 1944, é aplicável na colónia de Angola, com referência aos artigos 12.º e 13.º do Decreto n.º 37:215, de 16 de Dezembro de 1948, aos assalariados cujos proventos não excedem . Àgs. 130,00 diários, continuando sujeitos à tributação fixada neste último decreto os assalariados cujos proventos diários excedam aquele limite.
+
+2.º E fixada em 10 por cento na colónia de Angola a taxa da contribuição industrial dos organismos corporativos do comércio, indústria e agricultura, estabelecida pela Portaria n.º 11:881, de 10 de Maio de 1947.
+
+3.º São aplicáveis à colónia de Angola as disposições do n.º 5.º do artigo 2.º do Decreto-Lei n.º 35:594, de 13 de Abril de 1946, e do n.º 5.º do artigo 4.º do Decreto n.º 36:420, de 17 de Julho de 1947, sómente para o efeito de não serem englobados nos rendimentos de pessoas colectivas, sujeitos a imposto complementar, os lucros ou dividendos por elas auferidos de outras sotiedades de que façam parte.
+
+Para ser publicado no « Boletim Oficial» da colómia de Angola. t Ministério das Colónias, 12 de Agosto de 1949. — O Ministro das Colónius, Teófilo Duarte.

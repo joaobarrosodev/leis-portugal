@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16076-1956-299052
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16076-1956-299052
+  content_url: https://files.diariodarepublica.pt/1s/1956/12/27000/18981899.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:39:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e68f49e6fa15edf3ec874a9e2d8891397675bd26910f5da501fae5ed21ec289
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:39:20Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16076
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/27000/18981899.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/27000/18981899.pdf)
+
+Considerando que o elevado número de draga-minas existentes aconselha, para sua melhor utilização, não só quanto ao ponto de vista operacional, como também sob os aspectos administrativo e logístico, o seu agrupamento numa flotilha com comando e conselho administrativo próprios ; .
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, o seguinte:
+
+1.º Que, com os draga-minas oportunamente designados, seja constituída a flotilha de draga-minas, integrada na Força Naval da Metrópole ;
+
+2.º Que o comando da flotilha seja exercido por um capitão-de-mar-e-guerra;
+
+3.º Que o cargo de chefe de estado-maior da flotilha seja exercido por um capitão-de-fragata ou capitão-tenente ;
+
+4.º Que na flotilha seja constituído um conselho administrativo, tendo como presidente o comandante da flotilha, como vogal o oficial de marinha que se lhe seguir em antiguidade e como secretário-tesoureiro o chefe da contabilidade da flotilha ;
+
+5.º Que para fins operacionais a flotilha possa ser dividida, por ordem do chefe do Estado-Maior da Armada, em esquadrilhas sob o comando do comandante mais antigo dos navios que as constituírem ;
+
+6.º Que os navios que destaquem da flotilha para ficarem sob as ordens dos comandos das defesas marítimas fiquem sob o contrôle operacional dos mesmos, podendo ainda, sempre que necessário e conveniente, ficar também deles dependentes logística e administrativamente.
+
+Ministério da Marinha, 13 de Dezembro de 1956. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

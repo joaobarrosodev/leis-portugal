@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10644-1944-273593
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10644-1944-273593
+  content_url: https://files.diariodarepublica.pt/1s/1944/04/07900/03790379.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:22:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b6180e74681c2640700564b84c7baf34b0789074a2eca0ff112d347ff485791b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:22:22Z'
+  checked_at: '2026-12-23T14:49:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10644
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/04/07900/03790379.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/04/07900/03790379.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, nos termos e para os efeitos dos artigos 699.º e 700.º do Regulamento das Alfândegas, aprovado pelo decreto n.º 31:730, de 15 de Dezembro de 1941, que se observem, em aditamento e complemento da portaria n.º 10:560, de 80 de Dezembro de 1943, e do plano de uniformes por ela aprovado, as disposições seguintes:
+
+1.º É prorrogado por sessenta dias o prazo fixado na alínea a) da portaria n.º 10:560, de 80 de Dezembro de 1943, para início do uso de uniformes pelo pessoal aduaneiro, nos casos em que o Regulamento das AHândegas o considera obrigatório;
+
+2.º Ao plano de uniformes do pessoal dos serviços aduaneiros é aditado o seguinte:
+
+Quadro do tráfego
+
+Ajudantes e chefes.
+
+O casaco, calça e boné, de pano azul ferrete, podem ser substituídos por uniforme de cotim militar com as mesmas características e distintivos previstos para o de pano azul.
+
+Quadro do serviço fluvial e marítimo
+
+Chefes.
+
+Os fatos de pano azul ferrete e de cotim branco podem ser substituídos, mesmo em serviço fora das embarcações, pelo uniforme de cotim militar previsto no plano de uniformes para uso a bordo.
+
+Ministério das Finanças, 15 de Abril de 1944. — O Ministro das Finanças, João Pinto da Costa Leite.

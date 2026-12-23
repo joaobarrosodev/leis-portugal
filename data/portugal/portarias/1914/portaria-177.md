@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/177-1914-665478
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/177-1914-665478
+  content_url: https://files.diariodarepublica.pt/1s/1914/06/09900/03810381.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:18:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d8c8d6b4831085067b6d10a93ba75fc98f86f72d0e01a73e68fddaac9f58de7e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:18:39Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 177
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/09900/03810381.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/09900/03810381.pdf)
+
+Tendo-se suscitado dúvidas sôbre a forma como deve ser feito o provimento das escolas priniárias municipais da província de Angola;
+
+Atendendo ao que representou o governador geral da mesma província sôbre a necessidade de se estabelecer. doutrina sôbre o assunto, para evitar controversias futuras; RR .
+
+Considerando que, pelo regulamento do ensino primário en Angola, aprovado por decreto de 9 de Maio do 1906, o ensino é oficial ou particular, sendo apenas considerado particular o que é ministrado em estabelecimentos não sujeitos à administração do Estado ou à sua tutela; ; e =
+
+Considerando, pois, que sendo as corporações municipais instituições: tuteladas do Estado,,o ensino por clas mantido 'não pode deixar de ser considerado oficial:
+
+Manda v Govêrno da República Portuguesa declarar, que o provimento das escolas primárias mantidas pelas corporações municipais da província de Angola deve ser feito de harmonia com o disposto no decreto com fôrça de lei, de 17 de Agosto de 1901, que regula o provimento das escolas oficiais, do Estado.
+
+Dada nos Paços do Govêrno da República, e publi cada em 17 de Junho de 1914.=0 Ministro das Colónias, Alfredo Augusto Lisboa de Lima.

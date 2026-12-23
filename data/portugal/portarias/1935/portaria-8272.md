@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8272-1935-537598
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8272-1935-537598
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/26000/16481649.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e3d56dcb9a4cb4d807e2391641fc84998325fc973d8956f2c6bf7012d89dc8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:34Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8272
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26000/16481649.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26000/16481649.pdf)
+
+Em 4 do corrente mês encontravam-se alguns condenados cumprindo prisão correccional — por conversão de multa e do imposto de justiça, não pagos —, os quais para beneficiarem da aplicação do decreto-lei n.º 25:895, daquela data, nesse mesmo dia satisfizeram o pagamento do resto das multas em dívida, entrando logo no cumprimento da prisão correspondente ao imposto.
+
+Em consequência, muitos tribunais mandaram imediatamente restituir à liberdade os reclusos que nestas condições se encontravam, ao abrigo do citado decreto.
+
+Mas, não havendo uniforme entendimento nos julgados, apesar da manifesta intenção do legislador, torna-se necessário providenciar de modo a não haver decisões divergentes com desprestigio da justiça.
+
+Usando da faculdade conferida pelo artigo 2.º do decreto-lei n.º 25:895, de 4 do corrente mês, manda o Govêrno da República Portuguesa, pelo Ministro da Justiça, o seguinte:
+
+a) Que sejam imediatamente postos em liberdade todos os réus que, até ao dia 4 de Outubro de 1935, inclusive, pagaram as multas em que tinham sido condenados, e que, por consequência, nesse mesmo dia entraram no cumprimento da prisão correccional, imposta em substituição do imposto de justiça, salvo se deverem continuar detidos por qualquer outro motivo legal;
+
+b) Os delegados do Procurador da República recorrerão oficiosamente dos despachos que não ordenaram a libertação dos presos, em conformidade com o decreto n.º 25:895 e com a presente portaria.
+
+Ministério da Justiça, 9 de Novembro de 1935. — O Ministro da Justiça, Manuel Rodrigues Júnior.

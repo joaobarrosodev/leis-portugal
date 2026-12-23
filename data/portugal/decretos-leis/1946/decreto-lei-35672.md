@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35672-1946-158243
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35672-1946-158243
+  content_url: https://files.diariodarepublica.pt/1s/1946/05/11700/04440444.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:34:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9adc4acb734e1207aa6acd7939042fb15eb1ca11bf493a06b9c3a3829bbb242b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:34:50Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35672
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/11700/04440444.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/05/11700/04440444.pdf)
+
+Pelo decreto-lei n.º 31:271, de 17 de Maio de 1941, foi fixado em 30.000$ o limite máximo dentro do qual a Direcção Geral dos Serviços Florestais e Aqnícolas pode executar as obras das casas de guarda das matas nacionais e pequenas construções necessárias à exploração agrícola de propriedades do Estado, a cargo do Ministério da Economia.
+
+Considerando, porém, que o aumento verificado do custo dos materiais e doe mão-de-obra aconselha a revisão de tal limite;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Enquanto se mantiverem as actuais circunstâncias é ampliado para 60.000$ o limite fixado à Direcção Geral dos Serviços Florestais e Aquícolas pela alínea 5) do artigo 4.º do decreto-lei n.º 31:271, observando-se, porém, as demais formalidades prescritas.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 29 de Maio de 1946. — ANTÓNIO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferretru — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Cueiro da Matta — Clotário Luiz Supico Ribeiro Pinto. |

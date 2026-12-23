@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8092-1935-373184
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8092-1935-373184
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/09700/05700570.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:48:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9a885e8080e6bc43b5ee393a7817073790a80bd91ddc722771d33ade3ea916ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:48:24Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8092
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/09700/05700570.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/09700/05700570.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mi-nistro das Colónias, nos termos do artigo 91.º da Carta Orgânica do, Império Colonial Português, que para poder pagar-se na metrópole por conta das colónias as importâncias de tratamento hospitalar nos hospitais militares, hospitais civis e casas de saúde seja aplicada aos oficiais e praças do activo e reformados dos extintos quadros do ultramar que residam ou prestem serviço na metrópole, quando em tratamento nos hospitais militares, nos hospitais civis e casas de saúde, u doutrina dos artigos 212.º eo 216.º do regulamento geral do serviço de saúde do exército (decreto de 11 de Novembro de 1909) e das determinações do Ministério da Gmerra insertas no Boletim Militar das Colónias u.º 3, de 1926, a p. 310, e no Boletim Militar das Colónias n.º 8, de 1928, a p. 540.
+
+Ministério das Colónias, 29 de Abril de 1935.— O Ministro das Colónias, Armindo Rodrigues Monteiro.

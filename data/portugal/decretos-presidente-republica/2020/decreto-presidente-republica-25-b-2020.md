@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:133528478:por
 title: Decreto do Presidente da República n.º 25-B/2020
 short_title: null
-summary: É indultado do remanescente da pena de dois anos e seis meses de prisão, aplicada a Artur Marinho no âmbito do processo
-  n.º 1347/07.0TAPFR, por razões humanitárias
+summary: É indultado do remanescente da pena de dois anos e seis meses de prisão, aplicada a Artur [nome] no âmbito do processo
+  n.º [número], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -96,7 +96,7 @@ de 12 de maio
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição e do artigo 3.º da [Lei n.º 9/2020](https://diariodarepublica.pt/dr/detalhe/lei/9-2020-131338919), de 10 de abril, o seguinte:
 
-É indultado do remanescente da pena de dois anos e seis meses de prisão, aplicada a Artur Marinho no âmbito do processo n.º 1347/07.0TAPFR, por razões humanitárias.
+É indultado do remanescente da pena de dois anos e seis meses de prisão, aplicada a Artur [nome] no âmbito do processo n.º [número], por razões humanitárias.
 
 Assinado em 8 de maio de 2020.
 

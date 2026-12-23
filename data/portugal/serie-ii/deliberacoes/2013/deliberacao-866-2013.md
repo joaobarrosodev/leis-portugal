@@ -94,7 +94,7 @@ Identificação:
 
 Nome: Paulo António Clemente Rodrigues
 
-Data de Nascimento: 28 de agosto de 1966
+Data de Nascimento: [data]
 
 Naturalidade: Sé Nova, Coimbra
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7325
 title: Autorização da CNPD n.º 366/2005
 short_title: null
-summary: ANTÓNIO ALEXANDRE PIRES — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO ALEXANDRE PIRES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 745/02
-AUTORIZAÇÃO Nº366/2005 1. António Alexandre Pires, veio notificar o tratamento de videovigilância em funcionamento na sua propriedade.
+AUTORIZAÇÃO Nº366/2005 1. [nome], veio notificar o tratamento de videovigilância em funcionamento na sua propriedade.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n°. 1 al. c) da Lei 67/98, de 26 de
 Outubro), condições de legitimidade (artigos 7.° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.

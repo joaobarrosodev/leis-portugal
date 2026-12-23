@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10780-1925-212814
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10780-1925-212814
+  content_url: https://files.diariodarepublica.pt/1s/1925/05/11000/05580558.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:23:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f1b49a759bb1ddf29a4ebdb7fdfd72ef46ec1ef58433580924144ddb7913e18
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:23:52Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10780
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/11000/05580558.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/11000/05580558.pdf)
+
+Sendo de inadiável necessidade organizar a Escola de Aviação Naval, a que se referem os decretos n.º* 3:395 e 3:604, respectivamente de 28 de Setembro e 26 de Novembro de 1917, e n.º 3:743 e 3:518, de 5 de Janeiro e 2 de Fevereiro de 1918, de modo a poder obter-se no país, pela forma mais económica, pessoal especializado em aviação naval, e .
+
+Considerando que é de toda a justiça prestar homenagem a quem, pelo seu saber, pelas suas óptimas observações e perfeitos métoios de cálculo, muito concorreu, com risco da própria vida, para que 0 raid Lisboa-Rio de Janeiro fôsse feito com precisão tal que admirou o mundo inteiro:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar que seja criada no Centro de Aveiro uma escola de aviação naval, que se intitulará Escola de Áviação Naval Almirante Gago Coutinho, e que provisoriamente funcionará .em Lisboa emquanto no referido Centro de Aveiro se não realizarem as obras indispensáveis ao mencionado fim.
+
+Paços do Govêrno da República, 20 de Maio de 1925. — ManueL Teixeira Comes — Fernando Augusto Pereira da Silva. -

@@ -145,7 +145,7 @@ Nota curricular
 
 Nome: Vera Cordeiro Pereira de Sousa Eiró Diniz Vieira.
 
-Data de nascimento: 21 de abril de 1978.
+Data de nascimento: [data].
 
 Habilitações Académicas e Formação Complementar mais relevante:
 
@@ -165,7 +165,7 @@ Nota curricular
 
 Nome: Miguel Nuno Ramos Nunes.
 
-Data de nascimento: 20 de abril de 1970.
+Data de nascimento: [data].
 
 Habilitações Académicas e Formação Complementar mais relevante:
 

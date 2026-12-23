@@ -149,7 +149,7 @@ def partir(pedido: str) -> Decomposicao | None:
     if not llm_disponivel():
         return None
     try:
-        escrita = provedores.escrever(instrucoes_partir(), pedido, max_tokens=4000, esforco="medium")
+        escrita = provedores.escrever(instrucoes_partir(), pedido, max_tokens=8000, esforco="medium")
     except provedores.ErroIA:
         return None
     return None if escrita.recusou else decomposicao(extrair_json(escrita.texto))

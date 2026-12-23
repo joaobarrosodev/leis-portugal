@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28157-1937-434996
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28157-1937-434996
+  content_url: https://files.diariodarepublica.pt/1s/1937/11/26500/12011201.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:34:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f92b56e9d71848185b0cd1a9a5de160f4d43460591382f2afde8437f806d19b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:34:45Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28157
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/26500/12011201.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/26500/12011201.pdf)
+
+Considerando que se torna necessário adjudicar à firma A Construtora Moderna, Limitada, o fornecimento de uma embarcação, com motor Diesel, para os serviços marítimos, pela importância total de 442.000$;
+
+Considerando que uma das cláusulas da minuta do contrato a celebrar entre o Govêrno Português e a firma adjudicatária é o modo de pagamento ;
+
+Considerando que pelas cláusulas do respectivo con- . trato de fornecimento os encargos contraidos deverão ser satisfeitos durante os anos de 1937 a 1939, sendo no primeiro ano 20 por cento da importância total e nos anos subsegiientes 70 por cento e 1Ô por cento;
+
+Considerando que no n.º 3) do artigo 81.º, capitulo 4.º, do orçamento do Ministério da Marinha para o ano económico de 1937 está inscrita a verba de 800.000$ para ocorrer ao pagamento da importância total da, referida embarcação, de que apenas será paga a quantia de 88.400$; -
+
+Com fundamento nas disposições da alínea a) do artigo 30.º do decreto n.º 22:257, de 25 de Fevereiro de 1933, e do artigo 4.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o Ministério da Marinha, por intermédio da Direcção das Construções Navais, a celebrar com a firma À Construtora Moderna, Limitada, o contrato para o fornecimento de uma embarcação, com motor Diesel, para os serviços marítimos.
+
+Art. 2.º Fica autorizado o Ministério da Marinha a inscrever nos seus orçamentos para os anos económicos de 1938 e 1939, respectivamente, as quantias de 309.400$ e 44.200$, destinadas ao pagamento das seguintes prestações, nos termos das cláusulas do referido contrato:
+
+No ano de 1938 as segunda, terceira e quarta e no ano económico de 1939 a quinta.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Novembro de 1937. — AxTÓxIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Suluzar — Manuel Ortins de Bettencourt.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6694
 title: Autorização da CNPD n.º 735/2005
 short_title: null
-summary: JOÃO ANTÓNIO CARAPINHA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO ANTÓNIO CARAPINHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 1323/2005
-AUTORIZAÇÃO N.° 735 12005 1. João António Carapinha veio notificar o tratamento de videovigilância em funcionamento na cafetaria de que é proprietário. São abrangidas pela captação de imagens as áreas do balcão, caixa registadora, sala de mesas e copa..
+AUTORIZAÇÃO N.° 735 12005 1. [nome] veio notificar o tratamento de videovigilância em funcionamento na cafetaria de que é proprietário. São abrangidas pela captação de imagens as áreas do balcão, caixa registadora, sala de mesas e copa..
 Os trabalhadores assinam declaração no sentido de que têm conhecimento da existência do sistema de videovigilância e de que não se opõem à sua colocação.
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.

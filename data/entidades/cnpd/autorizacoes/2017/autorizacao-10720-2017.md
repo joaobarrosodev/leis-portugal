@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:110497
 title: Autorização da CNPD n.º 10720/2017
 short_title: null
-summary: JUNMAO CHEN — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JUNMAO CHEN'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 15696/ 2017
 AUTORIZAÇÃO N.º 10720/ 2017
-JUNMAO CHEN, proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação FASHION PHONE e endereço CascaisVilla
-Shopping, Loja 2.19 2750-786 Cascais
+[nome], proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação FASHION PHONE e endereço [morada]
 O sistema é composto por 3 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Área de venda/ Zonas das caixas registadoras/
 Há visualização das imagens em tempo real.
@@ -94,7 +93,7 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da LPD. O artigo 31.º da Lei n.º 34/2013, de 16 de maio, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável JUNMAO CHEN
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso

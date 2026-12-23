@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38203-1951-330843
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38203-1951-330843
+  content_url: https://files.diariodarepublica.pt/1s/1951/03/05000/02020202.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:34:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a033d6e7794492c7248374844eb0c60da0a74443917d9c6e4c274f6eef3629ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,68 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:34:39Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38203
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/05000/02020202.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/05000/02020202.pdf)
+
+Acentuando-se a falta de moeda subsidiária na colónia de S. Tomé e Principe;
+
+Atendendo ao solicitado pelo Governo da mesma colónia ;
+
+Tendo em vista o disposto no artigo 10.º da Carta
+
+Orgânica do Império Colonial Português e nos termos do seu & 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do
+
+Acto Colonial, o Ministro das Colônias decreta e eu promulgo o seguinte: .
+
+Artigo 1.º É autorizada a emissão de moedas metálicas do valor facial de 108, 58, 2850, 15 e 450, destinadas à colónia de S. Tomé e Príncipe.
+
+§ 1.º O montante da emissão é de 962.000$, cunhando-se 40:000 moedas de 108, 72:000 de 54, 64:000 de
+
+2850, 18:000 de 18 e 48:000 de 850.
+
+8 2.º As moedas de 108, 58 e 2850 serão de prata e as de 15 e 950 de alpaca.
+
+ImpBensa NACIONAL DE LISBOA
+
+Art. 2.º As moedas de prata serio serrilhadas e terão de um lado os distintivos aprovados para a Ordem do Império Colonial, com a legenda «República Portuguesa» e a era, e do outro as armas da colónia de S. Tomé e Príncipe, com a legenda «S. Tomé e Principe» e a designação do valor.
+
+Art. 3.º As moedas de alpaca terão no anverso as armas da colónia de S. Tomé e Principe, com a legenda «S. Tomé e Príncipe» e a designação da era, e no reverso a legenda «República Portuguesa», com a designação do valor.
+
+Art. 4.º As moedas terão as seguintes características :
+
+O e er N Titulo Peso
+
+Valor nto neo diagr , Tolo. | 128! | moi - Escudos pia Legal rância Gramas sâneia
+
+10300 | 30 7209/ 30% | 12,5 | 50 5800 | 25 8509) 5% | 7 17 2850 | 20 850% 59% | 35 | 7% 13500 | 26,8 |619/ Cu, 199/, Nº, 209 Zn | 150] 8 [1,5% 850 | 228 |610% Cu, 199 Ni, 200 Zn | 1,50] 45 | 1,59% Art. 5.º A medida que as moedas forem sendo recebidas, o Governo da colónia de S. Tomé e Principe pô-las-á imediatamente à disposição do Banco Nacional Ultramarino contra a entrega de notas do correspondente valor nominal ou comunicação de que a respectiva importância foi creditada ao mesmo Governo.
+
+S§ único. A data em que as novas moedas deverão ' entrar em circulação será fixada por meio de portaria no Boletim Oficial da colónia.
+
+Art. 6.º Na Repartição Central dos Serviços de Fa- a zenda e Contabilidade da colónia de S. Tomé e Principe será aberta uma conta de operações de tesouraria, sob a epigrafe «Cunhagem de moeda divisionária», pela qual serio sutisfeitos todos os encargos resultantes do custo, fretes, despachos, seguros e outras despesas de amoedação, tendo como contrapartida as quantias recebidas do Banco Nacional Ultramarino de harmonia com o artigo antecedente. '
+
+§ 1.º Esta conta será encerrada logo que todas as des: pesas hajam sido liquidadas e pagas e o saldo apurado entrará nos cofres da colónia, a título de receita eventual.
+
+8 2.º O Ministério das Colónias deverá ser informado, dentro de sessenta dias e com a necessária pormenorização, do encerramento dessa conta e seus resultados.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colóma de S. Tomé e Principe.
+
+Paços do Governo da República, 13 de Março de 1951. — Axtônio Oscar DE FRAçgoso CARMONA — Antómio de Oliveira Salazar — Manuel Maria Sarmento Rodrigues.

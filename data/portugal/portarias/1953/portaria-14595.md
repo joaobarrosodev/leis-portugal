@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14595-1953-649328
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14595-1953-649328
+  content_url: https://files.diariodarepublica.pt/1s/1953/11/24300/13571357.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:01:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e2dc7d003211fb5e164125d4710b4f01fb1631dc3f1ca35e6f77b034f68cb0be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:01:38Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14595
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/11/24300/13571357.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/11/24300/13571357.pdf)
+
+Sendo necessário dotar a missão hidrográfica de Angola o 8. Tomé com um navio especialmente destinado ao serviço da brigada de estudo de portos, e sendo conveniente utilizar o navio patrulheiro Salvador Correia | nessa função: manda o Governo da República Portuguesa, pelos Ministros da Marinha e do Ultramar, o seguinte:
+
+O navio patrulheiro Salvador Correia, aumentado ao efectivo dos navios da Armada pela Portaria n.º 12 540, de 3 de Setembro de 1948, do Ministério da Marinha, e aumentado, depois, ao efectivo da marinha privativa da província de Angola, nos termos da Portaria n.º 12590, de 13 de Outubro de 1948, do Ministério das Colónias, é, pela presente portaria, abatido ao cfectivo da marinha privativa do Angola, a partir do dia 1 de Outubro do corrente ano, regressando exclusivamente ao efectivo dos navios da Armada, com a designação de navio oceanográfico Salvador Correia.
+
+O navio, com a sua guarnição militar e o material existente à data da entrega, fica dado ao serviço da missão hidrográfica de Angola e S. Tomé, para ser utilizado na sua brigada de estudo de portos ou outros fins similares. .
+
+Ministérios da Marinha e do Ultramar, 3 de Novembro de 1953.— O Ministro da Marinha, Américo Deus lodrigues Thomaz. — O Ministro do Ultramar, Munuel Maria Sarmento Rodrigues.
+
+Para ser publicada no Boletim Oficial de Angola e 8. Tomé. — M. M. Surmento Rodrigues.

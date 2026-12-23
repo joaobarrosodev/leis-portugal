@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2434-1920-345949
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2434-1920-345949
+  content_url: https://files.diariodarepublica.pt/1s/1920/09/18300/11421142.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 94b81c30cb7cee77c2891b3b206e1c144f53c7aca42749cf9e586603562b9c7c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:45Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2434
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/18300/11421142.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/18300/11421142.pdf)
+
+'Tendo sido, pelo decreto n.º 6:700, de 23 de Junho do corrente ano, fixadas as localidades onde devem ser construídos novos edifícios escolares, bem como os edifícios escolares em construção cujas conclusões se tornam mais urgentes, e sendo reconhecida a necessidade de atender à construção e conclusão de outros edifícios escolares: manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que aos mapas n.º 1 6 2, anexos ao citado decreto n.º 6:700, de 23 de Junho do corrente ano, sejam aditados os mapas n.º 1-A e 2-4, apensos a esta portaria.
+
+Paços do Governo da República, 14 de Setembro de 1920.— O Ministro da Instração Pública, Artur Octávio do Rego Chagas.
+
+MAPA N.º 1-A
+
+Distritos Concrihos Fregnestas Lugares Coimbra. . | Miranda do Cor- | Miranda do Cor-
+
+NO. cc. VO. cc. Espinho. Faro . .|Silves. .:2.. Alcantarilha . Armação de
+
+Pera.
+
+» » 8. Bartolomeu de essines. . . | AMO o » | Loulé teca. + - id » Tevira (ssdo). . - -
+
+Santarôm | Tomar. .... Será ..... -
+
+MAPA N.º 2-A
+
+Distritos Concelhos Freguesias Lugares Faro . . | Silves... ... S. Bartolomeu de
+
+Messines. .. -
+
+Pôrto. . .) Vila Nova de
+
+Gaia . .. .| Crestoma. ... -
+
+Santarém..; Tomar (escola - -
+
+| feminina). . .'
+
+Paços do Govêrno da República, 14 de Setembro de 1920. — O Ministro da Instrução Pública, Artur Octávio do Rego Chagas.

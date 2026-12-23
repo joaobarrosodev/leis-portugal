@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50042
 title: Autorização da CNPD n.º 9891/2012
 short_title: null
-summary: João Luis Fernandes Carmo — estudo observacional sobre o " impacto dos vídeojogos ativos na atividade física em ceianças".
+summary: '[nome] — estudo observacional sobre o " impacto dos vídeojogos ativos na atividade física em ceianças".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João Luis Fernandes Carmo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 9891
 /2012
 I. Do Pedido
-João Luís Fernandes Carmo notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre o "Impacto dos vídeo jogos ativos na atividade física em crianças".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre o "Impacto dos vídeo jogos ativos na atividade física em crianças".
 Serão incluídos no estudo crianças com excesso de peso, com idades compreendidas entre os dez e os doze anos, que frequentem a Escola EB 2,3 Diamantina Negrão (Albufeira). Os participantes no estudo serão divididos nos grupos experimental e de controlo, aos quais será realizada uma randomização estratificada.
 O estudo terá a duração de quatro semanas e consistirá na disponibilização de uma consola de videojogos comercial, com uma tecnologia que replica em tempo real os movimentos do utilizador. Será criado um gabinete na escola, onde as crianças incluídas no grupo experimental realizarão as atividades propostas.
 Aos participantes no estudo será pedido que respondam a alguns questionários sobre o estilo de vida, alimentação, prática de exercício físico e caraterização demográfica, bem como que utilizem um acelerómetro durante quatro semanas, que efetuem medições antropométricas e que utilizem a consola de videojogos em horário definido.
@@ -117,7 +117,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS legais representantes. Os próprios menores devem ser ouvidos, e prestar o seu consentimento atendendo à sua idade e maturidade. O estudo deve ter em conta o superior interesse da criança.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n°2 do artigo 7.°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.° da Lei n.º 67/98, de 26 de Outubro, consignando-se o seguinte:
-Responsável pelo tratamento: João Luís Fernandes Carmo
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o "Impacto dos vídeo jogos ativos na atividade física em crianças".
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (idade, género, habilitações académicas dos pais, profissão dos pais, n.° de carros dos pais), medições antropométricas, registo de atividade física diária, prática de exercício físico, questionário sobre o impacto do peso na qualidade de vida, questionário de qualidade de vida em idade pediátrica, questionário do comportamento sedentário no adolescente, questionário de comportamento alimentar, questionário de motivação para a atividade física, aptidão cardio-respiratória, registo diário do uso de vídeo jogos ativos e inquérito de satisfação dos encarregados de educação com o estudo.
 Entidades a quem podem ser comunicados: Não há.
@@ -137,7 +137,7 @@ DE PROTECÇAO DE DADOS
 Dos termos e condições fixados na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 18 de Dezembro de 2012
 Ana Roque, Helena Delgado António (Relatora), Carlos Campos Lobo, Luís Barroso,
-Luis Paiva de Andrade, Vasco Almeida
+[nome] Paiva de Andrade, Vasco Almeida
 Itice
 Filipa Calvão (a Presidente da CNPD)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

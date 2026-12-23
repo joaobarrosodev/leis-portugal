@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3339-1917-498165
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3339-1917-498165
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/15200/07810781.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:40:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7bcece0aafe04bf7b924e6865e76dd9679e4b5aca358def25924461ad5f0ba22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:40:31Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3339
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15200/07810781.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15200/07810781.pdf)
+
+Considerando que no decreto n.º 2:543, de 31 de Julho de 1916, que criou a missão de combate contra a propagaçião da hipnose na província de Angola, não foram estabelecidas providências sanitárias para a execução dos respectivos trabalhos ;
+
+Atendendo a que, para serem convenientemente executados e na sua máxima plenitude, se torna necessário instituirem-se multas a aplicar aos transgressores das disposições que vierem a ser adoptadas; ..
+
+Ouvido o Conselho de Ministros 6 usando da faculdade conferida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa :
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º Às providências sanitárias indispensáveis à execugio do decreto n.º 2:543, de 31 de Julho de 1916, que criou a missão de combate contra a propagação da hipnose em Angola, serio convenientemente reguladas em portaria do Ctovernador Geral, sob proposta do chefe da missão.
+
+§ único. Neste diploma se instituirão as multas a aplicar aos que transgredirem as disposições regulamentares,
+
+Art. 2.º Os transgressores de qualquer das referidas disposições incorrerão em multa de 108 até 1008, que lkes será aplicada em processo de polícia correceional, a requerimento do Ministério Público, se a não pagarem voluntáriamente na administração do concelho, no prazo de oito dias a contar da data da intimação. :
+
+Art. 3.º Os proprietários e, na sua falta, os seus procuradores, administradores ou representantes são responsáveis pela execução das medidas profiláticas que vierem a ser adoptadas.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Governo da República, 6 de Setembro de 1917.-— BekxaRDINO MACHADO — Ernesto Jardim

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:82460
 title: Autorização da CNPD n.º 9430/2015
 short_title: null
-summary: Emília de Carvalho Coutinho — Estudo intitulado "Enfermagem transcultural no cuidar em Obstetrícia. Da relação ao
-  poder Mediação Intercultural."…
+summary: '[nome] — Estudo intitulado "Enfermagem transcultural no cuidar em Obstetrícia. Da relação ao poder Mediação Intercultural."…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Emília de Carvalho Coutinho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ PrOcessO N. 8881/2015 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 9430 12015 1. Pedido
-Emília de Carvalho Coutinho notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Enfermagem transcultural no cuidar em Obstetrícia. Da relação ao poder da
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Enfermagem transcultural no cuidar em Obstetrícia. Da relação ao poder da
 Mediação Intercultural".
 O estudo tem como objetivos compreender os contextos vividos pelas clientes e enfermeiros no âmbito da enfermagem transcultural em obstetrícia; compreender o que pensam e dizem os enfermeiros e as clientes acerca do cuidar e ser cuidado e identificar contextos de mediação intercultural no cuidar em obstetrícia.
 A participação no estudo consistirá no preenchimento de um questionário de caracterização e na realização de entrevistas a mulheres puérperas durante o internamento no hospital/maternidade após o parto e a enfermeiros do respetivo serviço. As entrevistas serão objeto de gravação em formato áudio, sendo solicitado consentimento específico para as mesmas.
@@ -118,7 +117,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Emília de Carvalho Coutinho;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "Enfermagem transcultural no cuidar em Obstetrícia. Da relação ao poder da Mediação Intercultural";
 Categoria de Dados pessoais tratados: voz; Instituição; sua nacionalidade; idade;
 estado civil; religião; habilitações literárias; formação profissional; profissão atual;

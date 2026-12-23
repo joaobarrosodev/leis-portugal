@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57954
 title: Autorização da CNPD n.º 7409/2013
 short_title: null
-summary: Maria José de Oliveira Santos — Trabalho de investigação no àmbito de tese de doutoramento. Formulário de Notificação
-  Geral
+summary: '[nome] — Trabalho de investigação no àmbito de tese de doutoramento. Formulário de Notificação Geral'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria José de Oliveira Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 7409
 /2013
 I. Do Pedido
-Maria José de Oliveira Santos, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional e intervencional sobre a saúde sexual e reprodutiva em estudantes do ensino superior e a eficácia de um programa de intervenção.
 O estudo está divido em duas fases, sendo a primeira caracterizada por uma vertente quantitativa, através da aplicação de questionários anónimos a estudantes das escolas da Universidade de Trás-os-Montes e Alto Douro, e por uma vertente qualitativa, pela constituição de três focus groups de doze estudantes universitários que voluntariamente se ofereçam para colaborar nesta investigação. Já a segunda fase do estudo visa testar a eficácia de uma intervenção formativa e implica a aplicação de questionários sobre os conhecimentos sobre a saúde sexual e reprodutiva e comportamentos adotados a um grupo experimental e a um grupo de controlo, antes e após a implementação do programa de intervenção.
 Os questionários recolhem informação sociodemográfica, escala de avaliação do nível de conhecimentos em saúde sexual e reprodutiva, escala de atitudes face à saúde sexual e reprodutiva, escala de autoeficácia geral, escala de autoeficácia no uso do preservativo, escala de procura de sensações sexuais e escala de satisfação com o suporte sexual.
@@ -124,7 +123,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 Alerta-se a responsável pelo tratamento para a necessidade de incluir na declaração de consentimento informado um contacto para o exercício do direito de acesso e de oposição dos participantes no estudo, bem como a consagração expressa da possibilidade de desistência da colaboração no estudo, nos termos dos artigos 10.°, 11.° e 12.° da LPD.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria José de Oliveira Santos
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

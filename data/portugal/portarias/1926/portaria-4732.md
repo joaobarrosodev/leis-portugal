@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4732-1926-161753
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4732-1926-161753
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/23100/16381638.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d89964385686ed3490b47b7c6b585e8d2f5180b66997945138235188e0cac2c1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:50Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4732
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23100/16381638.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23100/16381638.pdf)
+
+Sendo necessário estabelecer normas para assegurar os direitos dos alunos das escolas primárias superiores abrangidos pelas disposições da lei n.º 1:369, de 21 de Setembro de 1922; i
+
+Considerando que as escolas primárias superiores foram extintas pelo decreto n.º 11:730, de 15 de Junho de 1926:
+
+Manda o Govêrno da República Portuguesa observar o seguinte:
+
+1.º Os alunos das escolas primárias superiores que tenham direito a fazer exame na segunda época, ao abrigo do disposto no artigo 1.º da lei n.º 1:369, de 21 de Setembro de 1922, devem apresentar o respectivo requerimento na secretaria de qualquer das escolas normais primárias até 31 de Outubro decorrente;
+
+- 2.º Os requerimentos serão dirigidos ao director e instruídos com a certidão de matrícula nz 3.º classe de qualquer escola primária superior no ano lectivo de 1925-1926;
+
+3.º" Os exames serão feitos nas escolas normais primárias até 15 de Novembro próximo pelos professores destas escolas.
+
+Paços do Govêrno da República, 16 de Outubro 'de 1926. — O Ministro da Instrução Pública, Artur Ricardo Jorge.
+
+, COD MAD DDSDDDDDADRORKADD

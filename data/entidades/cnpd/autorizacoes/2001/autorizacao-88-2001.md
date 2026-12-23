@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10118
 title: Autorização da CNPD n.º 88/2001
 short_title: null
-summary: JOÃO CARLOS MOREIRA SANTOS — Videovigilância, supermercados
+summary: '[nome] — Videovigilância, supermercados'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO CARLOS MOREIRA SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -107,7 +107,7 @@ Continente, sito no lugar Casal do Monte - Regufe 4480 Vila do Conde.
 7. Transferências de dados para países terceiros: Não há.
 8. Prazo de conservação: 30 dias
 Lisboa, 15 de Maio de 2001
-João Paulo Simões de Almeida (relator)
+[nome] Paulo Simões de Almeida (relator)
 Luís José Durão Barroso len
 Amadeu Francisco Ribeiro Guerra
 Catarinafumento Cashos

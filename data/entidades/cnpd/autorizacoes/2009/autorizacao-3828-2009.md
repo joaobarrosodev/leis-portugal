@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18588
 title: Autorização da CNPD n.º 3828/2009
 short_title: null
-summary: MARIA ARLETE DAS NEVES CASACA D. BENTO (FARMÁCIA FLAMMITE) — Videovigilância - Instalações
+summary: '[nome] (FARMÁCIA FLAMMITE) — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ARLETE DAS NEVES CASACA D. BENTO (FARMÁCIA FLAMMITE)'
+- 'Entidade: [nome] (FARMÁCIA FLAMMITE)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Proc. n.° 8961/08
 AUTORIZAÇÃO N.° 3828 12009
 L. O Pedido
-Maria Arlete das Neves Casaca Duarte Bento veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Praça Sá da bandeira, 4-5, em
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Santarém ('Farmácia Flamma Vitae').
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 7 câmaras que abrangem as seguintes áreas: armazém, zona de atendimento do público, entrada e área de serviço nocturno.
@@ -107,7 +107,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 II. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.° 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Arlete das Neves Casaca Duarte Bento 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3°
 • 1200-821 LISBOA 21 393 00 39
 Tel: 213 928400

@@ -87,7 +87,7 @@ Acordam na 2ª Secção do Tribunal Constitucional:
 
 I. Relatório:
 
-BLANDINA DE JESUS RAMALHO LUÍS requereu, no Tribunal do Trabalho de Leiria, execução contra a JUNTA DE FREGUESIA DE BENEDITA para pagamento da quantia de 126.577$00.
+[nome] requereu, no Tribunal do Trabalho de Leiria, execução contra a JUNTA DE FREGUESIA DE BENEDITA para pagamento da quantia de 126.577$00.
 
 Foi, então, expedida, carta precatória pelo Juiz de Direito do Tribunal de Trabalho de Leiria, dirigida ao Juiz de Direito do Tribunal Judicial de Alcobaça, a fim de se proceder à penhora.
 

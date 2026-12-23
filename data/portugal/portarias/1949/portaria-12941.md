@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12941-1949-265531
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12941-1949-265531
+  content_url: https://files.diariodarepublica.pt/1s/1949/09/19900/06650666.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:13:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4e9b27acf5ad0db7ce60add21b7b02519fe6cdf817a28c5bc861c017cc642557
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:13:03Z'
+  checked_at: '2026-12-23T14:49:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12941
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/09/19900/06650666.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/09/19900/06650666.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, fixar para o navio oceanográfico e de estudos de pesca Baldaque da Silva a seguinte lotação:
+
+Oficiais
+
+Capitão-tenente ou primeiro-tenente (comandante). +... 2... cc... toa Primeiro ou segundo-tenente (imediato).
+
+Segundo-tenente ou subtenente auxiliar o
+
+(cond.) +... .cccctccc cs.
+
+Sargentos e praças do Corpo de Marinheiros da Armada t.* brigada
+
+Primeiro ou segundo-sargento artilheiro 1 4
+
+2.º brigada
+
+Primeiros ou segundos-sargentos condutores de máquinas +. . . «cc cce.
+
+Cabo fogueiro +. ....cc cc...
+
+Primeiros-marinheiros fogueiros. +...
+
+Segundos-marinheiros fogueiros (a) . .. DO hai GO GO fa td O Primeiros-grumetes fogueiros (a) . .
+
+Cabo radiotelegrafista. +... .. cc.
+
+Primeiro ou segundo-marinheiro torpedeiro l4
+
+3.º brigada
+
+Primeiro ou segundo-sargento de manobra
+
+Primeiro ou segundo-sargento enfermeiro
+
+Primeiros ou segundos-marinheiros de ma-
+
+-nobra (1) +. cc cc cera. ha ÀV Go já ta ty a Primeiro ou segundo-despenseiro . ...
+
+Primeiro ou segundo-cozinheiro (a) . ..
+
+Primeiros ou segundos-criados (a). . ..
+
+Segundos-grumetes (4). . . cc...
+
+Total. .....,..32 (1) Dos marinheiros de manobra um deve ser sinaleiro.
+
+(a) Nas colónias este pessoai será substituído por pessoal indigeua.
+
+Nota — O pessoal que constitui a lotação deste navio será da escolha do comandante, mediante entendimento com a Superintendência dos Serviços da Armada e Corpo de Marinheiros da Armada.
+
+Ministério da Marinha, 10 de Setembro de 1949. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

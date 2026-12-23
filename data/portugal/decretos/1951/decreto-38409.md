@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38409-1951-584028
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38409-1951-584028
+  content_url: https://files.diariodarepublica.pt/1s/1951/09/18100/07840784.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:22:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4a2d7001cdb67bcd71655899453d9a142fe57d4eed4b70a944c5c01010859b28
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:22:33Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38409
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/09/18100/07840784.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/09/18100/07840784.pdf)
+
+Considerando que foi adjudicada à firma Martins, L.º2, a empreitada de obras a realizar no 1.º andar do edificio do Governo Civil do distrito autónomo de Angra do Heroismo ;
+
+Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de quinhentos e cinquenta dias, que abrange parte do ano económico de 1951, ano de 1952 e parte do de 1953;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto n.º 27:563, de 13 de Março de 19837;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o | Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral dos Edificios e Menumentos Nacionais a celebrar contrato com a firma Martins, L.ºº, para a execução da empreitada de obras a realizar no 1.º andar do edifício do Governo Civil do distrito autónomo de Angra do Heroismo, pela importância de 569.05085.
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Direcção-Geral dos Edifícios e Monumentos Nacionais despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 90.000$ no corrente ano, 8360.0008 em 1952 e 119.050$, “Ou O que se apurar como saldo, no ano de 1953.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 5 de Setembro de 1951. — Francisco Hieixo Cravemo Lopes — António de Oliveira Salazar — Artur Águedo de Oliveira — José Frederico do Casal Ribeiro Ulrich.

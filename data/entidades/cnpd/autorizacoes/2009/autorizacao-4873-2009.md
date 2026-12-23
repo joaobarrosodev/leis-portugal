@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:19949
 title: Autorização da CNPD n.º 4873/2009
 short_title: null
-summary: AURÉLIO DAS NEVES JACINTO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: AURÉLIO DAS NEVES JACINTO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 Processo n.'
 Autorização n.º 4873/2009
-I - Pedido 1. Aurélio das Neves Jacinto veio notificar, junto da Comissão Nacional de
+[nome] veio notificar, junto da Comissão Nacional de
 Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar no seu estabelecimento comercial. (Fornos - Trouxemil)
 2. Pretende-se a colocação de 5 câmaras na zona da entrada, recepção/ bengaleiro e nos acessos às instalações.
 3. Não existe Comissão de Trabalhadores.
@@ -130,7 +130,7 @@ III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.° 2, e 28.°, n.º 1, alínea a), da Lei n.° 67/98 e
 Decreto-Lei n.° 101/2008, de 16 de Junho) - devendo ser observadas as seguintes condições:
 A.
-Responsável pelo tratamento - Aurélio das Neves Jacinto.
+Responsável pelo tratamento - [nome].
 Finalidade - Protecção de pessoas e bens.
 C. Categoria de dados pessoais tratados: imagens e som.
 D. Transmissão de dados pessoais: Os dados só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

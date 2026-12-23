@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2413-b-1916-305186
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2413-b-1916-305186
+  content_url: https://files.diariodarepublica.pt/1s/1916/05/10501/504B504B.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:11:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9697d36c9f8908e1857bb080cef4e17a3f685a620f9ae506b64675ddc70960ac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:11:59Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2413-B
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/10501/504B504B.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/10501/504B504B.pdf)
+
+Sob proposta do Ministro da Guerra, com fundamento na lei n.º 524, de 5 de Maio do corrente ano, usando da, faculdade que ao Governo confere q n.º 1.º do artigo 34.º da lei de 9 de setembro de 1908, guardadas as prescrições do n.º 2.º, alinea a) do deereto com fórça de lei de
+
+11 de Abril de 1911, e tendo ouvido o Conselho de Ministros: hei por bem decretar que no Ministério das Finanças seja aberto e devidamente registado na Direcção
+
+Geral da Contabilidade Pública, a favor do Ministério da
+
+Guerra, um crédito especial da quantia de 286866, destinado ao pagamento de vencimentos, até 30 de Junho próximo futuro, ao Sub-Secretário de Estado dos Negócios da Guerra,
+
+PLLDIALLDAL DAL LNODADA DL PSD AO PDA
+
+Esta importância será inscrita no orçamento do Ministério da Guerra pará o actual ano económico, no artigo 1.º-A; capítulo 1.º, sob a rubrica «Sub-Secretário de Estado», devendo anular-se igual importância de 286566 na epigrafe «Escolas de Repetição», descrita no artigo 18.º do mesmo capítulo e do mesmo orçamento, ficando assim cumprido o disposto no artigo 4.º da lei de 29 de Abril de 1913.
+
+O presente decreto foi registado na Direcção Geral da Contabilidade Pública e visado pelo Conselho Superior da Administração Financeira do Estado.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Maio de 1916. — Bernardino Machado — Antônio José de Almeida — António Pereira Reis — Luis de Mesquita Carvalho — Afonso Costa — José Mendes Ribeiro Norton de Matos— Vitor Ilugo de Azevedo Coutinho — Augusto Luis Vieira 8oares — Francisco José Fernandes Costa — Joaquim Pedro Martins — António Maria da Silva.

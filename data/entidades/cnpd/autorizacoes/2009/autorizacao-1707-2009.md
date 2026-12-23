@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15630
 title: Autorização da CNPD n.º 1707/2009
 short_title: null
-summary: ARLINDO CARLOS JORGE FERREIRA / DANCETERIA SPORTÁGUA — Videovigilância - Instalações
+summary: '[nome] / DANCETERIA SPORTÁGUA — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ARLINDO CARLOS JORGE FERREIRA / DANCETERIA SPORTÁGUA'
+- 'Entidade: [nome] / DANCETERIA SPORTÁGUA'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 3439/08
 Autorização n.° 1707/2009
-I - Pedido 1. Arlindo Carlos Jorge Ferreira veio notificar, junto da Comissão Nacional de Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar na Danceteria Sportágua. (Av. Monsenhor Manuel Bastos nº2 -
+[nome] veio notificar, junto da Comissão Nacional de Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar na Danceteria Sportágua. (Av. Monsenhor Manuel Bastos nº2 -
 Peniche)
 2. Pretende-se a colocação de4 câmaras na sala de convívio, sala de dança, pista dança, porta de emergência, balcões, entrada sala de dança, corredor acesso à sala de dança e acesso às instalações.
 3. Não existe Comissão de Trabalhadores.
@@ -129,7 +129,7 @@ DE PROTECÇAO DE DADOS 14. Face às disposições citadas, entende a CNPD que o 
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98 e
 Decreto-Lei n.º 101/2008, de 16 de Junho) - devendo ser observadas as seguintes condições:
-A. Responsável pelo tratamento - Arlindo Carlos Jorge Ferreira.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Categoria de dados pessoais tratados: imagens e som.
 D. Transmissão de dados pessoais: Os dados só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

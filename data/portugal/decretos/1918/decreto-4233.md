@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: not_in_force
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4233-1918-168005
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4233-1918-168005
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/10100/06810682.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:11:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 42e9779f302e0bae0bdfd7a2d908a1f307d000fb953d77133024c53c8b67ddc7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:11:58Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4233
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10100/06810682.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10100/06810682.pdf)
+
+Tornando-se necessário reorganizar a. Secretaria da Presidência da República, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte.:
+
+Ártigo 1.º A Secretaria da Presidência da República passa a-ser constituída por um secretário geral, como chefê, e pelos adjuntos que forem julgados necessários.
+
+& único. Para o serviço de expediente haverá dois terceiros oficiais destacados do quadro do pessoal dos Ministérios.
+
+Art. 2.º Os lugares dos indivíduos.a que se refere o § único do artigo anteridr serão providos pelo Ministro. das Finanças, mediante proposta do secretário geral.
+
+Art. 3.º O secretário geral não sendo funcionário pãblico "terá o vencimento fixado no artigo 5.º do decreto. de 4 de Junho de 1913, e sendo funcionário civil ou militar receberá os vencimentos de categoria ou sôldo e gra- tificação de patente, acrescidos da diferença até a importância fixada no mesmo decreto.
+
+Art. 4.º Os restantes funcionários perecberão os vencimentos quo lhes" competirem, segundo as suas categorias ou patentes, pelos Ministórios a que pertençem. |.
+
+Art. 5.º Junto do Presidente da República haverá dois oficiais às ordens e dois ajudantes de campo.
+
+Art. 6.º Para abonos ao pessoal da secretaria, oficiais às ordens e ajudantes de campo, será fixada no orçamento do Ministério das Finanças a quantia de 6.000$.
+
+Art. 7.º Fica revogada a legislação em contrário. Determina-se portanto qne todas as autoridades, a quem o conhecimento c à execução do presente decreto com força de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 7 de Maio de 1918. — Sipónio Pars — Ilenrigue Forbes de Bessa — Martinho Nobre de Melo — Francisco Xatvier Esteves — José Carlos da Mai« — João Tumagnini de Sousa Barbosa — José .Mfredo Mendes de Mugalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — . intónio Muria de .Izevedo Muchado Santos.
+
+CESOCOSS DE LDSOSO SS SOCO CSCSOACS. LO DO»

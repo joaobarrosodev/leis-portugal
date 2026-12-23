@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1087-1914-485023
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1087-1914-485023
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/22000/12841284.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:25:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ca8779c212cae0b06b843761828c7f7695b417d48e578a713573507811971baa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:25:53Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1087
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/22000/12841284.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/22000/12841284.pdf)
+
+Atendendo ao que propôs o governador geral da província de Angola: e
+
+Considerando que as exigências do serviço naquela província impõem que soja provido o lugar do director das obras públicas ;
+
+"Tendo ouvido o Consclho de Ministros; e
+
+Usando da faculdade conferida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa ;
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar 0 seguinte :
+
+Artigo 1.º Fica autorizado o Clovêrno a provoro lugar do director das obras públicas da províntia de Angola, em harmonia com o § único do artigo 5.º do regulamento orgânico da referida direcção, aprovado pelo docreto n.º 695, de 29 de Julho último.
+
+Art. 2.º O vencimento do referido lugar será de 9008 do categoria e de 3.300$ de excrcício. .
+
+Art. 3.º Fica revogada a legislação emcontrário.
+
+O Ministro das Colónias assim o tenha entendido e Tuga executar. Dado nos Paços do Clovôrno da República, o publicado em 24 de Novembro de 1914.== Manuel de Arriaga == Alfredo Augusto Lisboa de Lima,

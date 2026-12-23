@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5477-1919-203832
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5477-1919-203832
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/09000/07190719.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:53:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6bd19d29a9b4ddadaf67814afd79b4b82a1b7457d41c4b2f0b44e628a3967cc1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:53:41Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5477
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/09000/07190719.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/09000/07190719.pdf)
+
+Tendo-se reconhecido ser insuficiente o número de. oito segundos oficiais fixado no quadro do pessoal de Ministério da Instrução Pública, estabelecido no ar-: tigo' 7.º do-decreto com força de lei n.º 5:207, dé 13 de Margo último, pois que, tendo aumentado pela organiza» ção estabelecida naquele decreto o número de repartições, foi reduzido o número de segundos oficiais, que pela anterior organização do Ministério era de dez segundos oficiais : o,
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, o eu promulgo, para valer como lei, o seguinte :
+
+“Artigo 1.º É fixado em dez o número de segundos ofciais de que se.compõe o quadro do pessoal do Ministério da Instrução Pública, sendo reduzido a vinte o número de terceiros oficiais do mesmo ' quadro.
+
+“Art. 2.º É extensiva ao provimento dos lugares cria-. dos por este decreto a disposição do artigo 10.º do -deereto com força de lei n.º 5:267, de 13 de Março último:
+
+Art. 3.º Este decreto entra imediatamente em vigor e revoga à legislação em contrário. 0. "o
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar Paços do Govêrno da República, 30 de Abril do 1914,— João po Canto E CASTRO SILVA ANTUNES — Domingos Leite Pereira -— António Joaquim Granjo-— Amilcar dá Silva Ramada Curto — António Maria Baptista-— Vitor José de Deus de Macedo Pinto — Xavier da. Silva Júnior — Júlio do Patrocênio Martins — João Lopes Soares — Leonardo José Coimbra -— Augusto Dias da Silva—orge de Vasconcelos Nunes —Luis de Brito Guimardes.

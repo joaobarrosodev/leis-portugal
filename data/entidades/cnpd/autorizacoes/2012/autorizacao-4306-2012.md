@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44562
 title: Autorização da CNPD n.º 4306/2012
 short_title: null
-summary: Maria Alexandra Silva Valente de Almeida Resende — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Alexandra Silva Valente de Almeida Resende'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 2710/2012
 AUTORIZAÇÃO N.° 1306 12012 1. Do Pedido
-Maria Alexandra Silva Valente de Almeida Resende notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar se o momento do início da analgesia do neuroeixo na fase latente influencia a duração e o tipo de parto e se contribui para a satisfação das parturientes.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar se o momento do início da analgesia do neuroeixo na fase latente influencia a duração e o tipo de parto e se contribui para a satisfação das parturientes.
 O estudo será dividido em duas fases, consistindo a primeira numa consulta e recolha de informação dos processos clínicos das parturientes primiparas submetidas a indução do trabalho de parto entre 2008 e 2010 na Maternidade do Hospital de Santa Maria.
 A responsável pelo tratamento não pretende recolher o consentimento informado das participantes na primeira fase do estudo.
 A segunda fase será composta por um inquérito telefónico a aproximadamente duzentas parturientes primiparas, cujo parto tenha tido lugar em 2010. As potenciais participantes no estudo serão convidadas a colaborar no estudo por carta enviada pelo Hospital de Santa Maria, da qual constará um envelope pré-pago para a devolução do consentimento informado assinado. Os entrevistadores serão médicos internos de Anestesiologia do hospital participante.
@@ -121,7 +121,7 @@ III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Maria Alexandra Silva Valente de Almeida Resende
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar se o momento do início da analgesia do neuroeixo na fase latente influencia a duração e o tipo de parto e se contribui para a satisfação das parturientes.
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade, peso, altura, IMC, escolaridade), gravidez planeada, curso de preparação para o parto, acompanhante durante o parto, problemas durante a gravidez, semanas de gestação, início da analgensia, tipo de parto, motivo da cesariana, peso do recém-nascido, indice de Apgar, resposta ao questionário sobre dores no parto e e a sua experiência com a analgesia
 Entidades a quem podem ser comunicados: Não há.
@@ -131,7 +131,7 @@ Transferências de dados para países terceiros: Não há
 Prazo de conservação: A chave de codificação dos dados do titular deve ser destruída um mês após a defesa da Tese.
 Dos termos e condições fixados na Deliberação n.° 227/ 2007 e na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 14 de Maio de 2012
-Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado António (Relatora), Carlos
+Ana Roque, Luís Paiva de Andrade, Vasco [nome], Helena Delgado António (Relatora), Carlos
 Campos Lobo, Luís Barroso
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

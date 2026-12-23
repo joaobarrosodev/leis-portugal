@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10228-1942-339657
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10228-1942-339657
+  content_url: https://files.diariodarepublica.pt/1s/1942/10/24400/12601260.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:07:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 126efc1f8d886c51039bf8cd4d62cbe3b8fd8347888471e08620bf98994d2c47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:07:22Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10228
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/24400/12601260.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/24400/12601260.pdf)
+
+Considerando que com a anormalidade resultante do actual estado de emergência tornaram-se mais frequentes as remessas de valores e que estas atingem, por vezes, somas muito elevadas, convindo por isso condicionar a aceitação a despacho e o seguimento a destino de tais remessas:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do artigo 2.º do decreto-lei n.º 27:665, de 24 de Abril de 1937, que ao artigo 33.º da tarifa geral em vigor, aprovada pelo decreto-lei n.º 12:863, de 7 de Dezembro do 1926, seja adicionado um novo parágrafo, do teor seguinto: .
+
+§ 3.º As remessas de valor superior a 500.000$ só podem ser aceites a transporte mediante ajuste prévio.
+
+E que seja substituída pela que se segue à actual redacção do artigo 39.º da mesma tarifa:
+
+Artigo 39.º As emprêsas têm o direito de efectuar o transporte destas remessas pelos combóios que julgarem mais convenientes para à segurança do transporte, não se obrigando a fazer seguir no mesmo combóio mais do que uma remessa de valo-' res.
+
+O seguimento destas remessas não pode, no entanto, ser protelado além de quarenta e oito horas. Ministério das Obras Públicas e Comunicações, 21 de Outubro de 1942. -- O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.

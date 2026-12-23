@@ -113,7 +113,7 @@ I - Dados pessoais:
 
 Nome: Maria João dos Santos Maia Lopes.
 
-Data de nascimento: 24.11.1971.
+Data de nascimento: [data].
 
 Membro da Ordem dos Engenheiros n.º 82424, Categoria Efetivo, Nível de Qualificação E2.
 

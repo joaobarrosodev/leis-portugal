@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/lei/36-1913-590943
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/lei/36-1913-590943
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/16000/25842584.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 36d7cc25d81e6a8dbb9a682f91ffd8c981a2d2003e043cf7649e14c20aff5b7b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:34Z'
+  checked_at: '2026-12-23T14:46:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Lei n.º 36
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16000/25842584.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16000/25842584.pdf)
+
+Em nome da Nação, o Congresso da República decreta, e eu promulgo, a lei seguinte :
+
+Artigo 1.º O capítulo nr da lei do recrutamonto, de 2 de Março de 1911, é substituído pelo seguinto:”
+
+«Artigo 52.º Os mancebos dos 16 sos 20 anos, isto é, antes de atingirem a idade legal para a prestação efectiva do serviço militar, podem alistar-se como voluntários, desde que possuam aptidão física para o serviço militar, e apresentem a necessária autorização.
+
+§ 1.º Os imancebos que saibam Jer, escrever o contar correctamente, podem escolher a arma ou sorviço e a unidade em que tem de servir, desde que satisfaçam às condições gerais exigidas para o-serviço na dita arma ou serviço. . .
+
+§ 2.º Os voluntários, nos termos do § 1.º, ficam obriga-“dos a servir durante um ano, pelo menos, nos quadros do pessoal permanente, e ao tempo e óbrigações fixadas para O serviço nas tropas activas, de reserva 6 territo-TAIS. .
+
+$.3.º Os mancêbos que declarem querer servir como clarins, corneteiros ou ferradores podem, tambêm, alistar-se como voluntários, embora não saibam ler, escrever 6 contar. , -
+
+§ 4.º Os voluntários, nos termos do § 8.º, ficam obrigados a servir durante dois anos, pelo menos, nos quadros “do pessoal permanente e aq tempo e obrigações fixadas para o serviço nas tropas activas, de reserva e territoriais, o podem fazer o alistamento em qualquer época, do ano.
+
+Artigo 53.º O número de voluntários em cada unidade é anualmento determinado pelo Ministério da Guerra, em “harmonia com o quadro orgânico do respectivo núclco permanente». : .
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra a faça imprimir, publicar e correr. Dada nos Paços do Govêrno da República, e publicada em 11 de Julho de 1913.== Manuel de Árriaga= João Pereira Bastos.
+
+prmaemar ampmtmçm

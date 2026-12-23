@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5009-1918-182585
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5009-1918-182585
+  content_url: https://files.diariodarepublica.pt/1s/1918/11/25900/20402040.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:27:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1251472587a572e78b0a5f78a04ee0d4e033729c91c7603ec6a4d64631f36e88
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:27:44Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5009
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/25900/20402040.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/25900/20402040.pdf)
+
+- Hei por bem decretar, sob proposta do Secretário de Estado das Finanças, com fundamento no decreto n.º 4:990, de 14 de Novembro de 1918, e no n.º 3.º do artigo 34.º da terceira das cartas de lei de 9 de Setembro de 1908, de harmonia com o disposto no § único do artigo 4.º da lei de 29 de Abril de 1913 e tendo-se cumprido o preceituado no artigo 1.º do decreto n.º 4:291, de 21 de Maio de 1918, o seguinte:
+
+1 aberto na Secrotaria de Estado das Finanças, e a seu favor, um crédito especial da quântia de 5:250.000$, correspondente aos encargos, no 1.º e 2.º semestres do actual ano económico, da emissão de 250:000.000$ em titulos do fundo consolidado de 3 por cento, autorizada pelo citado decreto n.º 4:990, a adicionar à verba de 13:963.965$41 descrita no capítulo 1.º, artigo 1.º, do orgamento da despesa da dita Secretaria de Estado para 1918-1919.
+
+|. Este crédito foi registado na Direcção Geral da Contabilidado Pública, nos termos do artigo 1.º do decreto n.º 2, do 15 do Dezembro de 1894, e examinado e visado pelo Conselho Superior da Administração Financeira do Estado, nos da alinea «) do n.º 2.º do artigo 13.º do regimonto do mesmo Conselho, do 17 de Agosto de 1915. oO Secretário de Estado das Finanças o faça publicar. Paços do Govêrno da República, 30 de Novembro de 1918. — Smmóxio Pais— João Tamagnini de Sousa Barbosa.

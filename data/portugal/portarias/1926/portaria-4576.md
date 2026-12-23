@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4576-1926-208841
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4576-1926-208841
+  content_url: https://files.diariodarepublica.pt/1s/1926/02/02900/01190119.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:30:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 64c88d7a21a406d3be1f4da152e93ef763e5f10fd60ea5f83f35969a5e8b9e4d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:30:19Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4576
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/02/02900/01190119.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/02/02900/01190119.pdf)
+
+Tendo o diploma legislativo colonial n.º 10 (decreto), de 2 de Abril de 1924, revogado, no artigo 14.º, o artigo 29.º do decreto n.º 7:132, de 18 de Novembro de 1920, o qual dispunha sôbre a substituição do auditor fiscal nos Conselhos de Finanças e Tribunal Administrativo, Fiscal e de Contas, e regulado, no artigo 13.º, a substituição do mencionado funcionário apenas no Conselho de Finanças, deixando de expressamente se referir à sua substituição no Tribunal Administrativo, Fiscal e de Contas: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, esclarecer que o disposto no artigo 13.º do diploma legislativo colonial n.º 10 (decreto), de 2 de Abril de 1924, é aplicável também à substituição do auditor fiscal do Tribunal Administrativo, Fiscal e de Contas.
+
+Paços do Govêrno da República, 8 de Fevereiro de 1926. — O Ministro das Colónias, Ernesto Maria Vieira da Rocha.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42107-1959-591910
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42107-1959-591910
+  content_url: https://files.diariodarepublica.pt/1s/1959/01/01400/00510051.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:38:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a5d6b24a1ad46cfb638032d3ea7f6d513f88750f00d46d87373882308ade11a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:38:41Z'
+  checked_at: '2026-12-23T14:49:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42107
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/01/01400/00510051.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/01/01400/00510051.pdf)
+
+Visto o disposto no n.º 183.º do artigo 4.º é 8 único do artigo 3.º da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 31 665, de 22 de Novembro de 1941;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, q Governo decreta e eu promulgo o seguinte:
+
+Artigo único. As taxas específicas de 570 e 820 por unidade mediante as quais é cobrado o imposto do pescado respectivamente para as lagostas e caudas de lagostas, nos termos dos Decretos n.º 25 3831, de 15 de Maio de 1935, e 40 293, de 27 de Agosto de 1955, são substituídas pela taxa ad valorem de 7 por cento.
+
+Publique-se e campra-se como nele se contém.
+
+Paços do Governo da República, 17 de Janeiro de 1959. — Américo Deus RoprIGuEs THOMAZ — António de Oliveira Salazar — Antônio Manuel Pinto Barbosa.

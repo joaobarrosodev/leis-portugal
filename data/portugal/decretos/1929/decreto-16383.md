@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16383-1929-356507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16383-1929-356507
+  content_url: https://files.diariodarepublica.pt/1s/1929/01/01400/01270127.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:11:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 492308c4ce725ac568403e8cb277a7d7ace417162e49820db65fec9854340995
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:11:55Z'
+  checked_at: '2026-12-23T14:48:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16383
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01400/01270127.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01400/01270127.pdf)
+
+Tendo o decreto n.º 15:963, de 18 de Setembro úl.. timo, regulamentado algumas disposições do decreto com tôrça do lei 0.º 15:590, de 16 de Junho anterior, que organizou os serviços de rogisto e identificação polidecreto n.º 15:963, a inspecção e fiscalização de tais serviços, torna-se preciso que a êste funcionário, não inclnído na tabela anexa ao decreto com fórça de lei n.º 13:310, do 22 de Março do 1927, sejam fixadas as ajudas de custo a que tem direito quando em exercício das suas funções de inspecção e fiscalização.
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Presidente do Ministério e Ministro do Interior:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Ao director do Pósto Antropométrico da Polícia de Lisboa, quando no exereício das funções de inspecção e fiscalização dos serviços de registo e identificação policial, que lhe são cometidos pelo artigo 10.º do decreto n.º 15:963, é fixada a quantia diária de 405 como ajuda de custo. .
+
+8 único. A despesa a quo se refere êste artigo será satisfeita pelas fôrças da receita emolumentar cobrada nos termos do artigo 9.º do citado decreto.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 15 de Janeiro de 1929. — António Ós-' CAR DE Fragoso CARMONA — José Vicente de Freitas.

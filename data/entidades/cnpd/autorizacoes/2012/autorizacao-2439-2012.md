@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42713
 title: Autorização da CNPD n.º 2439/2012
 short_title: null
-summary: MARIA DE FÁTIMA CALVÁRIO DUARTE PEREIRA — Videovigilância - Instalações - Avª Cova dos Vidros - Quinta do Conde
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE FÁTIMA CALVÁRIO DUARTE PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 7801/08
-AUTORIZAÇÃO N.º 2439/2012 1 - O Pedido 1. Maria de Fátima Calvário Duarte Pereira veio notificar os tratamentos de videovigilância. (Av. Cova dos Vidros, Lote 1, 2970-333 Quinta Conde)
+AUTORIZAÇÃO N.º 2439/2012 1 [nome] veio notificar os tratamentos de videovigilância. ([morada])
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no balcão e caixa na parte da churrasqueira e zona de caixa e sala (zona de messas) do restaurante.
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -125,7 +125,7 @@ LINHA PRIVACIDADE
 Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
-DE PROTECÇÃO DE DADOS 1. Responsável pelo tratamento - Maria de Fátima Calvário Duarte Pereira.
+DE PROTECÇÃO DE DADOS 1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:114399465:por
 title: Decreto do Presidente da República n.º 155-F/2017
 short_title: null
-summary: É indultado o remanescente da pena acessória de inibição de conduzir veículos aplicada a Paulo Sérgio Oliveira Santos
-  no âmbito do Proc.º n.º 315/09.2GDOAZ
+summary: É indultado o remanescente da pena acessória de inibição de conduzir veículos aplicada a [nome] no âmbito do Proc.º
+  n.º [número]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado o remanescente da pena acessória de inibição de conduzir veículos aplicada a Paulo Sérgio Oliveira Santos no âmbito do Proc.º n.º 315/09.2GDOAZ.
+É indultado o remanescente da pena acessória de inibição de conduzir veículos aplicada a [nome] no âmbito do Proc.º n.º [número].
 
 Assinado em 22 de dezembro de 2017.
 

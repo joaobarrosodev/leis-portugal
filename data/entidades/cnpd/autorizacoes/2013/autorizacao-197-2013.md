@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:50432
 title: Autorização da CNPD n.º 197/2013
 short_title: null
-summary: Maria Irene de Oliveira Monteiro Jesus (Irene Rebelo) — Estudo observacional para identificação de biomarcadores
-  preditivos de patologias associadas à gravidez.
+summary: '[nome] ([nome] Rebelo) — Estudo observacional para identificação de biomarcadores preditivos de patologias associadas
+  à gravidez.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Irene de Oliveira Monteiro Jesus (Irene Rebelo)'
+- 'Entidade: [nome] ([nome] Rebelo)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° / 97 12013
 I. Do Pedido
-Maria Irene de Oliveira Monteiro Jesus notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para identificação de biomarcadores preditivos de patologias associadas à gravidez.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para identificação de biomarcadores preditivos de patologias associadas à gravidez.
 Serão incluídas no estudo mulheres grávidas, a receber acompanhamento no Centro
 Hospitalar do Porto.
 A participação no estudo consiste na recolha de informações do processo clínico pela médica assistente aquando das avaliações de rotina relativas ao rastreio bioquímico e cinco/sete meses após essa data, bem como na recolha de uma amostra de sangue para realização de análises laboratoriais.
@@ -140,7 +140,7 @@ Proc. N.: 11657/2012 | 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Termos do tratamento:
-Responsável pelo tratamento: Maria Irene de Oliveira Monteiro Jesus
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para identificação de biomarcadores preditivos de patologias associadas à gravidez.
 Categoria de Dados pessoais tratados: código da participante, dados demográficos (idade, raça, peso, altura), idade e raça do pai do bebé, idade gestacional, n.° de gravidezes, n.° de partos, antecedentes pessoais de hipertensão, hipertensão gestacional, pré-eclampsia, diabetes, diabetes gestacional, alterações na tiroide, antecedentes clínicos familiares, rastreio bioquímico, interrupção da gravidez, diagnóstico clínico, patologias durante a gravidez, dados do parto e do bebé (sexo, peso, comprimento e índice Apgar).
 Entidades a quem podem ser comunicados: Faculdade de Farmácia da Universidade do Porto, onde será constituído o biobanco.

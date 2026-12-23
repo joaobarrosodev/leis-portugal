@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12478-1948-385796
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12478-1948-385796
+  content_url: https://files.diariodarepublica.pt/1s/1948/07/15500/06200620.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:55:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 650bdaf98c7b7600e64228c1f5366d9d911e09a792b4cba595327b793db3d2d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:55:04Z'
+  checked_at: '2026-12-23T14:49:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12478
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/07/15500/06200620.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/07/15500/06200620.pdf)
+
+Tendo-se reconhecido haver conveniência em tórnar extensivo aos contentores particulares que estejam matriculados em empresas estrangeiras o regime previsto no § único do artigo 2.º do regulamento anexo à Portaria n.º 11:507, de 7 de Outubro de 1946, para os contentores que sejam de propriedade destas empresas, pelas facilidades que proporcionará no câmbio de contentores no tráfego internacional:
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, que a redacção do S únicó do artigo 2.º do Regulamento para a admissão à circulação e exploração na rede ferroviária nacional de contentores recomendados e condições técnicas a que estes devem satisfazer, aprovado pela Portaria n.º 11:507, de 7 de Outubro de 1916, seja alterada como segne:
+
+S único. Sem prejuízo de serem considerados «recomendados», é dispensada a verificação e con-sequente comprovação por aposição de qualquer sinal para os contentores que sejam propriedade de empresas ferroviárias estrangeiras ou de propriedade particular matriculados nestas empresas é que satisfaçam os requisitos ditados pelo organismo internacional competente a que tenha aderido qualquer das empresas ferroviárias nacionais.
+
+Ministério das Comunicações, 6 de Julho de 1948.—-O Ministro das Comunicações, Manuel Gomes de Arwijo.

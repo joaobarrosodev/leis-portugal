@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:21768
 title: Autorização da CNPD n.º 760/2010
 short_title: null
-summary: JOSÉ MANUEL PEREIRA DIAS CASTRO LOPES — Estudo clinico "Qualidade de vida e custos em doentes com Herpes Zóster ou
-  Nevralgia Pós- Hérpica seguidos em Unidades de Dor em Portugal" realizado pelo Centro Nacional de Observação em Dor e pela
-  Faculdade de Medicina da Universaidade do Porto…
+summary: '[nome] — Estudo clinico "Qualidade de vida e custos em doentes com Herpes Zóster ou Nevralgia Pós- Hérpica seguidos
+  em Unidades de Dor em Portugal" realizado pelo Centro Nacional de Observação em Dor e pela Faculdade de Medicina da Universaidade
+  do Porto…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL PEREIRA DIAS CASTRO LOPES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 960/2010
 AUTORIZAÇÃO N.° 760/2010
-José Manuel Dias Castro Lopes notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo multicêntrico, observacional para avaliar a "Qualidade de Vida e Custos em Doentes com Hérpes Zóster ou Nevralgia Pós-Hérpica seguidos em Unidades de
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo multicêntrico, observacional para avaliar a "Qualidade de Vida e Custos em Doentes com Hérpes Zóster ou Nevralgia Pós-Hérpica seguidos em Unidades de
 Dor em Portugal".
 Serão incluídos no estudo 75 doentes, 50 dos quais com idade igual ou superior a 50 anos, com diagnóstico de zona ou NPH em tratamento numa das Unidades de Dor Crónica envolvidas no estudo. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
@@ -97,7 +97,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, nos termos do artigo 28°, n.º1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: José Manuel Dias Castro Lopes
+Responsável pelo tratamento: [nome]
 Finalidade: estudo multicêntrico, observacional para avaliar a "Qualidade de Vida e Custos em
 Doentes com Hérpes Zóster ou Nevralgia Pós-Hérpica seguidos em Unidades de Dor em
 Portugal".

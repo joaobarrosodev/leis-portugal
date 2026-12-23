@@ -101,7 +101,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Fernando do Nascimento Rodrigues Calado, nascido a 18 de Abril de 1951.
+Fernando do Nascimento Rodrigues Calado, nascido a [data].
 
 Licenciado em Filosofia, pela Faculdade de Letras da Universidade do Porto.
 

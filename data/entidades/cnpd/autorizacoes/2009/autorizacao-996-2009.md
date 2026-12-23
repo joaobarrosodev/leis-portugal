@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:14919
 title: Autorização da CNPD n.º 996/2009
 short_title: null
-summary: FERNANDO MANUEL DA SILVA CRUZ FERNANDES CANHÃO — Estudo Clínico - Estudo de follow-up internacional multicêntrico
-  Observacional e prolongado de doentes com doença de Fabry…
+summary: '[nome] — Estudo Clínico - Estudo de follow-up internacional multicêntrico Observacional e prolongado de doentes
+  com doença de Fabry…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO MANUEL DA SILVA CRUZ FERNANDES CANHÃO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 10448/08
 AUTORIZAÇÃO N.º996/2009
-Fernando Manuel da Silva Cruz Fernandes Canhão, na qualidade de representante da
+[nome], na qualidade de representante da
 Shire Human Genetic Therapies, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo de avaliação da utilização de Replagal na Doença de Fabry.
 Serão incluídos no estudo os doentes com diagnóstico da Doença de Fabry, que consintam em participar no estudo. Os participantes serão recrutados nas consultas dos hospitais aderentes.
 Serão recolhidos os seguintes dados: Código do doente, sexo, data de nascimento, etnia, história familiar da Doença de Fabry, diagnóstico prévio, história clínica, investigações laboratoriais, medicação concomitante, tratamentos, eventos adversos e qualidade de vida.
@@ -107,7 +107,7 @@ O fundamento de legitimidade será o consentimento expresso do titular dos dados
 O texto informativo deve ser alterado de forma a cumprir o disposto no art.° 10 da
 LPD.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Fernando Manuel da Silva Cruz Fernandes Canhão, na qualidade de representante da Shire Human Genetic Therapies
+Responsável pelo tratamento: [nome], na qualidade de representante da Shire Human Genetic Therapies
 Finalidade: estudo de avaliação da utilização de Replaga/ na Doença de Fabry.
 Categoria de Dados pessoais tratados: Código do doente, sexo, data de nascimento, etnia, história familiar da Doença de Fabry, diagnóstico prévio, história clínica, investigações laboratoriais, medicação concomitante, tratamentos, eventos adversos e qualidade de vida.
 Entidades a quem podem ser comunicados: Não há.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52538
 title: Autorização da CNPD n.º 2285/2013
 short_title: null
-summary: JOSÉ RODRIGUEZ CASTRO — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ RODRIGUEZ CASTRO'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 3005/ 2013
 AUTORIZAÇÃO N.º 2285/ 2013
-JOSÉ RODRIGUEZ CASTRO, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estacionamento com a designação e endereço RUA DA VERÓNICA, 94-A 1170-387 LISBOA
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estacionamento com a designação e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Zonas internas de circulação.
 Há visualização das imagens em tempo real.
@@ -94,12 +94,11 @@ Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitim
 
 destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável JOSÉ RODRIGUEZ CASTRO
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: RUA DA VERÓNICA, 94-A 1170-387
-LISBOA
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

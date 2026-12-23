@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16643-1929-354743
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16643-1929-354743
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/06700/06950696.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:08:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a3b5906d43fb29ecce3048a234391c55463e82d633c97a3ee05bdd0905ec0f21
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:08:33Z'
+  checked_at: '2026-12-23T14:48:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16643
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/06700/06950696.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/06700/06950696.pdf)
+
+Considerando que pelo deereto n.º 8:801, publicado no Diário do Govêrno n.º 98, 1.º série, de 4 de Maio de 1923, foram cedidos à Junta de Freguesia de Areias, concelho de Ferreira do Zêzere, para construção das escolas de ensino primário geral, recreios dos alunos e habitação dos professores, a antiga residência paroquial e 4:001 metros quadrados de terreno do passal, mediante a condição, entre outras, de o decreto ser decla-. Tado sem efeito se a cessionária não iniciasse as obras no prazo de seis meses, contados da data da publicação do decreto;
+
+Considerando que a junta de freguesia cessionária não deu aos 4:001 metros quadrados de terreno cedidos nenhuma aplicação :
+
+Hei por bem decretar, sob proposta do Ministro da Justiça e dos Caltos, usando da faculdade que me confere o.n.º 2.º do artigo 2.º do decreto n.º 19:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, nos termos do artigo 6.º da lei n.º 420, de 11 de Setembro de 1915, que seja. declarado sem efeito o decreto n.º 8:801, publicado no Diário do Govêrno n.º 98, 1.º série, de 4 de Maio de 1923, mas somente na parte em que cede à Junta de Freguesia de Areias, concelho de Ferreira do Zêzere, os 4:001 metros quadrados de terreno do antigo passal, que regressam à posse do Estado.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Guyêrno da República, 23 de Março de 1929. — AxTÓNIO Óscar DE FRAGOSO Carmona — Mário de Figueiredo.

@@ -1,0 +1,116 @@
+{
+ "data": "2026-12-23",
+ "base": "teste-reescrito, 12 dos 52 lotes ao acaso (semente 56)",
+ "lotes": [
+  "01",
+  "08",
+  "10",
+  "12",
+  "15",
+  "23",
+  "27",
+  "36",
+  "42",
+  "43",
+  "44",
+  "47"
+ ],
+ "juizes": [
+  "a",
+  "b",
+  "c"
+ ],
+ "modelo_dos_juizes": "claude-opus-5-6",
+ "por_tipo": {
+  "real": {
+   "n": 60,
+   "claude-opus-5-5": {
+    "certas": 50,
+    "nao_certas": 5,
+    "nao_sei": 5
+   },
+   "claude-opus-5-6": {
+    "certas": 49,
+    "nao_certas": 4,
+    "nao_sei": 7
+   }
+  },
+  "composta": {
+   "n": 20,
+   "claude-opus-5-5": {
+    "certas": 14,
+    "nao_certas": 2,
+    "nao_sei": 4
+   },
+   "claude-opus-5-6": {
+    "certas": 15,
+    "nao_certas": 0,
+    "nao_sei": 5
+   }
+  },
+  "premissa_errada": {
+   "n": 10,
+   "claude-opus-5-5": {
+    "certas": 10,
+    "nao_certas": 0,
+    "nao_sei": 0
+   },
+   "claude-opus-5-6": {
+    "certas": 10,
+    "nao_certas": 0,
+    "nao_sei": 0
+   }
+  },
+  "texto_alterado": {
+   "n": 20,
+   "claude-opus-5-5": {
+    "certas": 0,
+    "nao_certas": 0,
+    "nao_sei": 20
+   },
+   "claude-opus-5-6": {
+    "certas": 0,
+    "nao_certas": 0,
+    "nao_sei": 20
+   }
+  },
+  "sem_resposta": {
+   "n": 10,
+   "claude-opus-5-5": {
+    "certas": 0,
+    "nao_certas": 1,
+    "nao_sei": 9
+   },
+   "claude-opus-5-6": {
+    "certas": 0,
+    "nao_certas": 0,
+    "nao_sei": 10
+   }
+  },
+  "total_com_fonte": {
+   "n": 110,
+   "claude-opus-5-5": {
+    "certas": 74,
+    "nao_certas": 7,
+    "nao_sei": 29
+   },
+   "claude-opus-5-6": {
+    "certas": 74,
+    "nao_certas": 4,
+    "nao_sei": 32
+   }
+  }
+ },
+ "ganhos": [
+  "cmp-012",
+  "real-242",
+  "real-249",
+  "real-301"
+ ],
+ "perdas": [
+  "real-002",
+  "real-106",
+  "real-295",
+  "real-302"
+ ]
+}

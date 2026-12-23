@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:47568
 title: Autorização da CNPD n.º 7454/2012
 short_title: null
-summary: José Carlos Pereira dos Santos — Estudo observacional sobre a promoção da saúde mental e prevenção de comportamentos
-  da esfera suicidária ( projeto + contigo).
+summary: '[nome] — Estudo observacional sobre a promoção da saúde mental e prevenção de comportamentos da esfera suicidária
+  ( projeto + contigo).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Carlos Pereira dos Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 7454 12012
 I. Do Pedido
-José Carlos Pereira dos Santos notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a promoção da saúde mental e prevenção de comportamentos da esfera suicidária (Projeto + contig®).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a promoção da saúde mental e prevenção de comportamentos da esfera suicidária (Projeto + contig®).
 O estudo consiste na aplicação de instrumentos psicométricos com incidência no auto-conceito, coping e depressão aos alunos de turmas do 3.° Ciclo do Ensino Básico e do
 Secundário de escolas públicas do concelho de Coimbra, cujos centros de saúde ou as próprias escolas solicitem a intervenção do projeto.
 Um e seis meses após a aplicação da intervenção na sala de aula, serão novamente aplicados inquéritos para avaliar a sua eficácia.
@@ -117,7 +117,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7°, da alínea a) do nº1 do art. 28.° e do n.° 1 do art. 30.° da Lei n.° 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: José Carlos Pereira dos Santos
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a promoção da saúde mental e prevenção de comportamentos da esfera suicidária (Projeto + contigo).
 Categoria de Dados pessoais tratados: código de participante, idade, sexo, escola, ano de escolaridade, escala de bem-estar, escala de coping, escala de depressão e escala de auto-conceito e reavaliação das mesmas, um e seis meses após a intervenção.
 Entidades a quem podem ser comunicados: Não há.

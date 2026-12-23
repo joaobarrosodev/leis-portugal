@@ -183,7 +183,7 @@ E diz-se “também nesta parte” porque no que concerne à segunda inconstituc
 
 Termos em que se requer a apreciação da presente reclamação com a prolação de decisão superior que ordene a admissão do recurso de inconstitucio­nalidade interpretativa interposto e ulteriores termos até final, sob pena de se estar cerceando ao recorrente o pleno direito à defesa em violação das regras constitucionais e das convenções internacionais sobre direitos fundamentais do ser humano”.
 
-O assistente Francisco Vicente Coelho Júnior respondeu à reclamação, pronunciando-se pelo seu indeferimento.
+O assistente [nome] respondeu à reclamação, pronunciando-se pelo seu indeferimento.
 
 Neste Tribunal foram os autos com vista ao Ministério Público, que se pronunciou sobre a reclamação apresentada nos seguintes termos:
 

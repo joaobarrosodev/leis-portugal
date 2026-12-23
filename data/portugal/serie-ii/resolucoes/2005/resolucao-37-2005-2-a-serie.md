@@ -135,7 +135,7 @@ Dados pessoais:
 
 Nome - Maria do Carmo Carvalho Mendes de Vasconcelos;
 
-Data de nascimento - 4 de Agosto de 1949;
+Data de nascimento - [data];
 
 Naturalidade - Lisboa.
 

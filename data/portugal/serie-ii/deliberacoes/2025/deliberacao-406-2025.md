@@ -121,7 +121,7 @@ I - Dados de Identificação
 
 Nome: Tatiana Isabel Silva Penedo Alexandre.
 
-Data de nascimento: 3 de agosto de 1982.
+Data de nascimento: [data].
 
 II - Habilitações Académicas e formação complementar mais relevante:
 

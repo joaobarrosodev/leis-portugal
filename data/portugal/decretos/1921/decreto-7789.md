@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7789-1921-573736
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7789-1921-573736
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/22500/13281328.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:12:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bcb5b34a81c229f4e4447bcb13415c96d03a5997d98503a69e39ddc9621dc156
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:12:46Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7789
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22500/13281328.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22500/13281328.pdf)
+
+Tendo em atenção o que ao Conselho de Administração do Pórto de Lisboa foi exposto pelo pessoal assalariado e operário da mesma Administração acêrea do agravamento das dificeis condições de vida: hei por bem decretar, sob proposta do Ministro. do Comércio e Comunicações, o seguinte :
+
+Artigo 1.º Os salários e subvenções do pessoal assalariado e operário da Administração do Pôrto de Lisboa, correspondentes ao serviço efectivo de oito horas, serão os constantes do artigo 115.º do decreto n.º 6:955, de 22 de Setembro de 1920, e da tabela anexa ao mesmo decreto, e ainda do artigo 1.º do decreto n.º 7:113, de 13 de Novembro do mesmo ano, aumentados respectivamente de 805 e 820.
+
+Art. 2.º O abono dos salários e subvenções a que se refere o artigo antecedente será feito a partir de 1 de Setembro do ano findo.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Novembro de 1921.— António José DE ÀLuEIDA — António Pires de Carvalho.

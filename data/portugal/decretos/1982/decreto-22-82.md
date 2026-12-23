@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:600907:por
 title: Decreto n.º 22/82
 short_title: null
-summary: Reduz, por comutação, a pena de prisão maior aplicada a Otílio António Jacinto
+summary: Reduz, por comutação, a pena de prisão maior aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -91,7 +91,7 @@ de 26 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-A pena de prisão maior aplicada a Otílio António Jacinto pelo Acórdão de 26 de Setembro de 1979 do Tribunal da Relação de Évora, proferida no processo de querela n.º 2293/78, 3.ª Secção do Tribunal Judicial de Faro, é reduzida, por comutação e após o benefício do perdão concedido pela [Lei n.º 3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068), de 13 de Março, em 4 anos de prisão maior.
+A pena de prisão maior aplicada a [nome] pelo Acórdão de 26 de Setembro de 1979 do Tribunal da Relação de Évora, proferida no processo de querela n.º [número], 3.ª Secção do Tribunal Judicial de Faro, é reduzida, por comutação e após o benefício do perdão concedido pela [Lei n.º 3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068), de 13 de Março, em 4 anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1981.
 

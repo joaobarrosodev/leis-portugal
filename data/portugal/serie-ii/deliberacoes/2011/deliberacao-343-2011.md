@@ -129,7 +129,7 @@ I - Dados pessoais
 
 Nome - Henrique Luís Meneses Vieira de Araújo
 
-Data de nascimento - 26 de Agosto de 1952
+Data de nascimento - [data]
 
 II - Habilitações literárias
 

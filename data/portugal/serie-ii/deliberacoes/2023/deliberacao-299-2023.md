@@ -113,7 +113,7 @@ I - Dados Pessoais:
 
 Nome: Paulo Jorge Teixeira Paiva.
 
-Data de nascimento: 30/10/1971.
+Data de nascimento: [data].
 
 II - Habilitações Académicas:
 

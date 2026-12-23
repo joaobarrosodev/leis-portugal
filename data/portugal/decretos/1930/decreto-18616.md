@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18616-1930-224215
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18616-1930-224215
+  content_url: https://files.diariodarepublica.pt/1s/1930/07/16200/13921392.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:34:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f996cff6cb978b44cf5ac800bd1822e7288088d24e2d0f0d39a32235f42784c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:34:22Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18616
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16200/13921392.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16200/13921392.pdf)
+
+Considerando que aparecem fregientemente requerimentos pedindo vencimentos com referência a vários anos econômicos anteriores ;
+
+Considerando que o decreto n.º 18:381, de 24 de Maio de 1980, no § 2.º do seu artigo 11.º, exige a aposição de uma estampilha do imposto do sêlo da taxa de 208 em requerimentos solicitando, depois de 14 de Agosto próximo futuro, vencimentos relativos ao ano económico de 1929-1930 ;
+
+Considerando que com mais razão deve ser exigida tal obrigação em requerimentos pedindo vencimentos de anos económicos ainda mais atrasados ;
+
+Considerando que é necessário restringir o direito de pedir abonos atrasados, em vista de a sua liguidação ser por vezes bastante complicada, havendo ainda em muitos casos impossibilidade em obter informações seguras que baseiem a mesma liquidação ;
+
+Considerando ainda que todos os interessados devem andar sempre a par das leis reguladoras de vencimentos, não podendo admitir-se atrasados, que algumas vezes vão a quatro e cinco anos;
+
+“Em vista do exposto ;
+
+Usando da faculdade que me confere o ts” 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, O seguinte:
+
+Artigo 1.º Todos os requerimentos pedindo vencimentos ou diferenças de vencimentos com referência a qualquer ano económico anterior terão colada uma estampilha do imposto do sêlo da taxa de 209, devidamente inutilizada pelo seu signatário.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça -de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Goyêrno da República, em 15 de Julho de 1930. — AnTÓNIO ÓsCAR DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luts Maria Lopes da Fonseca — Antônio de Oliveira Salazar — João Namorado de Aguiar — Luis Antônio de Magalhães Correia — Fernando Augusto Branco — Jodo Antunes Guimardes — Gustavo Cordeiro Ramos — Henrique Linhares de Lima,
+
+<> KITE DOEESOIOA DOADO «o

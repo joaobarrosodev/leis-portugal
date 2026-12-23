@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21958-1932-597352
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21958-1932-597352
+  content_url: https://files.diariodarepublica.pt/1s/1932/12/28800/24162416.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:51:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f1857c5f685c02452915328f0d6830c2e61e0d4d65fff02955bb111419db3eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:51:20Z'
+  checked_at: '2026-12-23T14:48:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21958
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/28800/24162416.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/28800/24162416.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928: hei por bem, sob proposta do Ministro do Interior e de harmonia com o artigo 438.º do Código Administrativo de 1896, aprovar o quadro do pessoal-da Santa Casa da Misericórdia de Castelo Branco, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+1 chefe da secretaria . . ... 240800 1 director clínico. . . . . cc... 3.600$00 92 médicos assistentes, cada um com. 2.400$00 1 enfermeiro. +... cc. cc. 180800 7 enfermeiras religiosas, cada uma com 600800 1 parteira. . cc. 49880 1 capelão . +... cc... 120800 -“Isacristão. +... cc cc cc. «480800
+
+1 cozinheira . ...ccc cc... 720800 1 ajudante de cozinheira. . +. .... 600800 5 criados da enfermaria, cada um com 600800 9 lavandeiras, cada uma com. . +. .« . 1.500$00 l porteiro... . cc. c cc... 600800 lhortelão. +... cc... 840800 1 criado para transporte de água . 720800 O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Novembro de 1932. — AnróxIO Oscar DE FRAGosO CARmMoNA — Albino Soares Pinto dos Reis Júnior.

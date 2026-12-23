@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1665-1915-409937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1665-1915-409937
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/11500/05520552.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:08:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0534daa37233de62cde4966d393cf973ce58f622c4476e31c14cbfc8983d7288
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:08:02Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1665
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/11500/05520552.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/11500/05520552.pdf)
+
+Tendo-se. reconhecido serem insuficientes as. verbas consignadas-à alimentação dos alunos do Instituto Feminino de Educação e Trabalho e aos-alunos do Instituto, Profissional dos Pupilos do Exército de Torra e Mar, no desenvolvimento da. despesa. do. Ministério da. Guerra, pelo artigo 36.º do capítulo 2.º para o ano econômico corrento ;
+
+E tendo-se verificado haver disponibilidade na verba destinada às-cscolas de repetição, pelo artigo 38.º do. mesmo capitulo do citado desenvolvimento de despesa:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, sob proposta do Ministro da Querra, usando da taculdade concedida no n.º 5.º do artigo 25.º da lei do 9 de Setembro de 1908; decretar que seja transferida do artigo 38.º do capítulo 2.º para o artigo 36.º do mesmo capítulo, do orçamento acima indicado, a quantia de 1.000$ a qual irá reforçar a verba de cada uma das epigrafes à alimentação dos alunos daqueles institntos, com 5005
+
+O Presento decroto sorá publicado no Diário do Govêrno, imediatamente depois de registado na Direce: er Contabilidade Pública. o * Direcção Geral o
+
+Os Ministros de todas as Repartições assim.o tenham entendido c façam executar. Dado nos Paços do Govêrno da República, em 14, é publicado em 17 de-Junho de 1915. — Joaquim Teófilo Braya — José de Castro — Paulo José Falcão — Tomé José de Barros Queiroz — Francisco Teixeira de. Queiroz — Manuel- Joaquim Rodrigues Monteiro — José Jorge Pereira. “o
+
+(Foi registado na Direcção Geral da Contabilidade Páblica). ——enee

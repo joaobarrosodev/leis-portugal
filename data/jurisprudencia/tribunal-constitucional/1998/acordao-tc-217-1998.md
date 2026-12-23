@@ -105,7 +105,7 @@ O presente recurso não é manifestamente infundado"(...).
 
 No Supremo Tribunal de Justiça, o Conselheiro-Relator não admitiu o recurso, em despacho de 10 de Abril de 1997:
 
-"O arguido Álvaro Martins da Silva interpôs, a fls. 620/621, recurso para o Tribunal Constitucional do acordão deste Supremo Tribunal de Justiça de 5/3/97, nesta data publicado.
+"O arguido [nome] interpôs, a fls. 620/621, recurso para o Tribunal Constitucional do acordão deste Supremo Tribunal de Justiça de 5/3/97, nesta data publicado.
 
 O prazo para tal recurso é de oito dias (artº 75º da Lei nº 28/82, de 15 de Novembro), pelo que, interposto em 20 de Março de 1997, está fora de prazo.
 
@@ -113,7 +113,7 @@ De resto o recurso sempre teria de ser considerado inadmissível por naquele que
 
 Este despacho foi depois confirmado em conferência naquele Supremo Tribunal, por acordão de 9 de Julho de 1997.
 
-Álvaro Martins da Silva vem agora deduzir reclamação do despacho que lhe não admitiu o recurso. Com os seguintes fundamentos:
+[nome] vem agora deduzir reclamação do despacho que lhe não admitiu o recurso. Com os seguintes fundamentos:
 
 "(...) 1. A tempestividade do recurso.
 

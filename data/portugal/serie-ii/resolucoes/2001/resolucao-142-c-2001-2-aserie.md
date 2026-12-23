@@ -118,7 +118,7 @@ Dados pessoais:
 
 Nome: António Manuel da Silva Osório;
 
-Data de nascimento: 9 de Março de 1954;
+Data de nascimento: [data];
 
 Naturalidade: Miragaia, Porto.
 
@@ -126,7 +126,7 @@ Filiação: Amael Carlos Osório e Flora Alves Pereira da Silva;
 
 Estado civil: separado de facto;
 
-Residência: Rua do Dr. Afonso Cordeiro, 205, 9.º, direito, 4450 Matosinhos.
+Residência: [morada].
 
 Categoria profissional - assistente da Faculdade de Economia do Porto.
 

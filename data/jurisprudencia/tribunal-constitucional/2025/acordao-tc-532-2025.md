@@ -87,7 +87,7 @@ Acordam, em Conferência, na 1.ª Secção do Tribunal Constitucional
 
 I – A Causa
 
-1. A., S.A., intentou contra B. (a ora reclamante) e C. um procedimento especial de despejo. A requerida Ana Palhinha deduziu oposição.
+1. A., S.A., intentou contra B. (a ora reclamante) e C. um procedimento especial de despejo. A requerida [nome] deduziu oposição.
 
 1.1. Por sentença de 25/07/2023, declarou-se o contrato de arrendamento cessado em 30/11/2022 e foram os requeridos condenados a entregar o locado à requerente.
 

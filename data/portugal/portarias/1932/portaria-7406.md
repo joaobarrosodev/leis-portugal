@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7406-1932-563208
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7406-1932-563208
+  content_url: https://files.diariodarepublica.pt/1s/1932/08/19900/17851785.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:42:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6fea738bcd4efeb8585b289195a99d476790f06bf2c7062378d2fbaaa90b3f6f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:42:43Z'
+  checked_at: '2026-12-23T14:48:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7406
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/08/19900/17851785.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/08/19900/17851785.pdf)
+
+Tendo em vista o parecer da secção de heráldica da Associação dos Arqueólogos Portugueses o atendendo ao que representou a comissão administrativa da Câmara Municipal de Paços de Ferreira: manda o Govêrno da República Portnguesa, pelo Ministro do Interior, que a constituição heráldica da bandeira, armas e sôlo daquele - municipio seja a seguinte:
+
+De negro, semeado de 18 espigas de milho (5, 4, 5, 4) de ouro, folhadas de verde, e carregado de uma cruz vermelha do Templo, coroa mural do quatro tôrres de prata. Bandeira, cordões e borlas de amarelo e de verde. Fita branca com letras pretas. Haste e lança douradas.
+
+Paços do Govêrno da República, 24 de Agosto de 1932.— O Ministro do Interior, Albino Soares Pinto dos Reis Júnior.
+
+COSTS DADO CASS

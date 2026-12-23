@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23610
 title: Autorização da CNPD n.º 2754/2010
 short_title: null
-summary: MARIA LUÍSA DO NASCIMENTO COUTINHO CARDOSO — Videovigilância - Instalações - Farmácia E. Falcão
+summary: '[nome] — Videovigilância - Instalações - Farmácia E. Falcão'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA LUÍSA DO NASCIMENTO COUTINHO CARDOSO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 552/10
 AUTORIZAÇÃO N.° 2754 /2010
 I. O Pedido
-Maria Luísa do Nascimento Coutinho Cardoso veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua do Moinho do Vento, 231, em Leça da Palmeira ('Farmácia E. Falcão').
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]).
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 4 câmaras que abrangem a zona de atendimento ao público, caixa de pagamento, acesso a escritório e armazém.
 II. Análise
@@ -105,7 +105,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho (*).
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Luísa do Nascimento Coutinho Cardoso 2. Finalidade - Protecção de pessoas e bens (†) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens (†) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39
 Tel: 213 928 400
 Fax: 213976832

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:86850
 title: Autorização da CNPD n.º 842/2016
 short_title: null
-summary: Maria Beatriz Ferreira Leite de Oliveira Pereira — Estudo
+summary: '[nome] — Estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Beatriz Ferreira Leite de Oliveira Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 847 12016
 I. Pedido
-Maria Beatriz Ferreira Leite de Oliveira Pereira notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Desenvolvimento Motor e Características
 Empreendedoras em Crianças. Que relação?".
 Trata-se de investigação destinada a verificar e analisar a relação entre o desenvolvimento motor da criança e as suas características empreendedoras.
@@ -121,7 +121,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Beatriz Ferreira Leite de Oliveira Pereira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Desenvolvimento Motor e Caracteristicas
 Empreendedoras em Crianças. Que relação?";
 Categoria de Dados pessoais tratados: voz;

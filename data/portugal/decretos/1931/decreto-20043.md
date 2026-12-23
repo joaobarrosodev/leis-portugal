@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20043-1931-530588
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20043-1931-530588
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/15700/14391439.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:17:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2cb65cd2f4cb5ba767a45c8eeeb1756c7a61c4de2f5fa4d23c716598c1039a5d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:17:18Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20043
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15700/14391439.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/15700/14391439.pdf)
+
+Tornando-se necessário regulamentar 'o' decreto n.º 5:787-H, de 10 de Maio de 1919, na parte que criou o lugar de ajudante de tesoureiro da Imprensa Nacional de Lisboa;
+
+Usando “da faculdade que me confere o n. º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto nistro do Interior:
+
+Hei por bem decretar que a nomeação do ajudante de tosoureiro da Imprensa Nacional de Lisboa, ao qual ficam cometidas as seguintes atribuições, seja da competência do Govêrno:
+
+1.º Substituir o tesoureiro nos seus impedimentos; 2.º Efectuar, quando pelo tesoureiro lhe for determinado, transferências de fundos e cobranças, que serão foitas sob sua intoira responsabilidade até entregar os respectivos valores ao tesoureiro, com guia passada pela Secretaria;
+
+3.º Ser claviculário do cofre nos impedimentos do tesoureiro, superiores a oito dias, e assumir as respectivas funções com as correspondentes responsabilidades, ficando abrangido no que dispõem os artigos 6.º e 7.º e seus SS únicos, 9.º e seguintes, no que à tesouraria disserem respeito, bem como pelos n.ºº 1.º a 8.º do artigo 81.º é pelo artigo 32.º do actual regulamento da Imprensa Nacional de Lisboa.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 9 de Julho de 1931. — António ÓSCAR DE FRAGOSO CARMONA — António Lopes Mateus. .

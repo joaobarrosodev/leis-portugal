@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14688
 title: Autorização da CNPD n.º 798/2009
 short_title: null
-summary: RUI JOAQUIM DOS SANTOS CRISTÓVÃO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RUI JOAQUIM DOS SANTOS CRISTÓVÃO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ DE PROTECÇAO DE DADOS
 Processo n.º 3941/07
 AUTORIZAÇÃO N.° 798/2009
 I - Pedido 1.
-Rui Joaquim dos Santos Cristóvão, armeiro veio notificar junto da Comissão
-Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, R. D. Maria I, nº9 A, Queluz.
+[nome], armeiro veio notificar junto da Comissão
+Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, [morada], Queluz.
 2. Pretende-se a colocação de 3 câmaras na área comercial, entrada da loja, armazém geral, armazém e casa forte.
 3. A entidade declara que não existe comissão de trabalhadores.
 4.
@@ -116,7 +116,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 II1 - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.º 6 e 117.°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12., n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Rui Joaquim dos Santos Cristóvão.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.

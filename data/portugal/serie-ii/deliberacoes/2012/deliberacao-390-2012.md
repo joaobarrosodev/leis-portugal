@@ -120,7 +120,7 @@ I - Elementos de identificação:
 
 Nome: Hugo Daniel da Costa Arraiolos de Oliveira.
 
-Data de Nascimento: 9 de outubro de 1976.
+Data de Nascimento: [data].
 
 II - Formação académica: Licenciatura em Direito, na vertente de ciências jurídico-políticas, pela Universidade Autónoma de Lisboa, em 1999; Pós-Graduação em Direito da União Europeia, pela Universidade Autónoma de Lisboa, em 2002; Pós-Graduação em Legística e Ciência da Legislação, pela Faculdade de Direito da Universidade de Lisboa.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2033-1919-349475
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2033-1919-349475
+  content_url: https://files.diariodarepublica.pt/1s/1919/10/21300/21622162.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:17:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 02c36dec397c2a20970844c035b9be3697aac9d25ecd3eee2c66ec6d4235d1b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:17:17Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2033
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/21300/21622162.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/21300/21622162.pdf)
+
+Tendo-se tornado desmedida e abusiva, por parte das regedorias, a aplicação das disposições do artigo 249.º do Código. do Registo Civil, no tocante às certificações dos óbitos :
+
+Considerando:
+
+—que a faculdade concedida aos regodores de passarem atestados de óbito está restrita por sua natureza aos casos em que «absolutamente não possa fazer-so a intervenção profissional» competente ;
+
+— que as certidões de óbito têm de ser passadas por facultativo legalmente habilitado na conformidade das leis sanitárias, salvo. o caso excepcional de impossibilidade absoluta consignada na lei do” registo civil;
+
+—que pouco a pouco se foi generalizando a prática Gos atestados regedoriais a ponto tal que has próprias vilas ou cidades das cabeças dos concelhos e na. sede dos partidos a autoridade dispensa as certidões médicas;
+
+—que semelhante prática significa um retrocesso o à negação das normas civilizadas da polícia mortuária que entre nós começaram a ser introduzidas há mais de um século ;
+
+—que podem assim passar despercebidos crimes, compromotendo-so a segurança pública e a defesa social;
+
+—que se lesa a vigilância higiénica que a lei comete aos médicos sanitários e a todos os clínicos em geral, e se anima a prática do exercício ilegal da medicina;
+
+—que emfim se suprime a estatística das causas da morto, tornando-se inapresentáveis as nossas estatísticas perante os estranhos, e anulando os balanços demográficos por doenças, que são o padrão da civilização duma sociedade e dum povo:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que os regedores só passem atestados de óbito no caso extrêmo e comprovado de absolutamente se não poder recorrer à intervenção profissional, como está claramente estabelecido no citado artigo 249.º do Código do Registo Civil, ficando sujeitos às cominasões legais pela continuação do abuso em que têm incorrido, e devendo as autoridades administrativas e sanitárias vigiar a execução desta determinação. .
+
+Paços do Govêrno da República, 20 de Outubro de 1919.— C Ministro do Trabalho, José Domingues dos Santos. -
+
+AMPARAR ASAS DALAI DIS ID DES AD +

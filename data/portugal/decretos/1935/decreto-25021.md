@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25021-1935-375590
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25021-1935-375590
+  content_url: https://files.diariodarepublica.pt/1s/1935/02/03100/02540254.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:42:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e84a4cab794e0663f8d05d3d7df18616390737dc07106d37b93052c83650c79a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:42:19Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25021
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/03100/02540254.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/03100/02540254.pdf)
+
+Visto o disposto no n.º 6.º do artigo 1.º do decreto n.º 4:560, de 8 de Julho de 1918;
+
+Usando da faculdado conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêruo decreta c eu promulgo o seguinte :
+
+Artigo 1.º É criado na pauta de importação o artigo seguinte com a respectiva nota:
+
+Artigo 761-A — Material para caminhos de ferro aéreos:
+
+Pauta minima Quilograma g02 Pauta máxima +... cc... Quilograma 804 Nota. — Compreende es cabos, os postes, os veiculos, quer de carga quer de passageiros, e todos os seus pertences. São excluídos dêste artigo os aparelhos e máquinas de qualquer espécie destinados à produção de fôrça motriz.
+
+Art. 2.º São inseridas no índice remissivo da pauta de importação as rubricas seguintes :
+
+Cabos de metal para caminhos de ferro aéreos— artigo TGI-A. Material para caminhos de ferro- aéreos — artigo T61-A. Material para transportadores aéreos — artigo TGL-A.
+
+Transportadores aéreos — artigo 761-A.
+
+Publique-se e cumpra-se como nêie se contém.
+
+Paços do Govêrno dá República, 8 de Fevereiro de 1935. Axróxio Oscar DE Fragoso CARMONA — Antómio de Oliveira Salazar.

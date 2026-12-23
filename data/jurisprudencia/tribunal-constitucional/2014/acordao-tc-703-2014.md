@@ -169,7 +169,7 @@ Constata-se, portanto, que independentemente das dúvidas quanto à natureza do 
 
 3. Da decisão proferida pelo Tribunal “a quo” foi interposto o competente recurso pelo arguido A., cujas conclusões, neste particular, eram do seguinte teor:
 
-A) Ao contrário do decidido, o reconhecimento em qualquer momento processual mesmo que em sede de julgamento por imposição do n.º 7 do artigo 147.º do CPPenal, não pode, por exigências formais garantísticas, ser substituída por prova testemunhal., pelo que postergados que se mostram in casu tais requisitos legais, padece de nulidade e sem qualquer efeito probatório, o reconhecimento ou identificação do arguido ora recorrente feito pela testemunha Rui David Sequeira Maldonado e objeto de valoração pelo Tribunal “a quo”, nulidade esta que desde já se invoca com todas as consequências legais;
+A) Ao contrário do decidido, o reconhecimento em qualquer momento processual mesmo que em sede de julgamento por imposição do n.º 7 do artigo 147.º do CPPenal, não pode, por exigências formais garantísticas, ser substituída por prova testemunhal., pelo que postergados que se mostram in casu tais requisitos legais, padece de nulidade e sem qualquer efeito probatório, o reconhecimento ou identificação do arguido ora recorrente feito pela testemunha [nome] e objeto de valoração pelo Tribunal “a quo”, nulidade esta que desde já se invoca com todas as consequências legais;
 
 B) Resulta do auto de notícia que o arguido ora recorrente, não chegou a ser pessoalmente identificado ou detido e que a sua identificação surgiu de forma indireta melhor dizendo suportada em factos indiciários.
 
@@ -197,7 +197,7 @@ Melhor dizendo, o entendimento normativo do artigo 147.º, n.º 7 do C. P. Penal
 
 Não fazendo tais factos parte do elenco dos factos provados ou não provados, carece de objeto a valoração crítica sobre eles, formulada, pelo Tribunal “a quo”, padecendo a sentença da nulidade prevista no artigo 379.º/1 alínea c) C. P. Penal, por omissão de pronúncia.
 
-2. ao contrário do decidido, o reconhecimento em qualquer momento processual mesmo que em sede de julgamento por imposição do n.º 7 do artigo 147.º C P Penal, não pode, por exigências formais e garantísticas, ser substituída por prova testemunhal, pelo que postergados que se mostram in casu tais requisitos legais, padece de nulidade e sem qualquer efeito probatório, o reconhecimento ou identificação do arguido ora recorrente feito pela testemunha Rui David Sequeira Maldonado e objeto de valoração pelo Tribunal “a quo”, nulidade esta que desde já se invoca com todas as consequências legais;
+2. ao contrário do decidido, o reconhecimento em qualquer momento processual mesmo que em sede de julgamento por imposição do n.º 7 do artigo 147.º C P Penal, não pode, por exigências formais e garantísticas, ser substituída por prova testemunhal, pelo que postergados que se mostram in casu tais requisitos legais, padece de nulidade e sem qualquer efeito probatório, o reconhecimento ou identificação do arguido ora recorrente feito pela testemunha [nome] e objeto de valoração pelo Tribunal “a quo”, nulidade esta que desde já se invoca com todas as consequências legais;
 
 3. resulta do auto de notícia que o arguido ora recorrente não chegou a ser pessoalmente identificado ou detido e que a sua identificação surgiu de forma indireta melhor dizendo suportada em factos indiciários.
 

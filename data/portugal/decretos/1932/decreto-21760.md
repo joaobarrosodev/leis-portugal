@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21760-1932-599154
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21760-1932-599154
+  content_url: https://files.diariodarepublica.pt/1s/1932/10/24900/20652066.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:54:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 40f29b990fb68c32dbcb8cedc0fbdc220a6565a3402ad35def5f016114e9b420
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:54:55Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21760
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/24900/20652066.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/24900/20652066.pdf)
+
+Considerando a necessidado de pôr côbro a alguns abusos que se têm verificado na execução do diploma sôbre assistôncia a funcionários civis tuberculosos;
+
+Considerando que, sendo insuficiente a verba orça-mental para aquele fim, importa, a bem dos interêôsses da generalidade do funcionalismo, evitar, as situações irregulnres em que alguns se encontram sem vantagem para a própria saúdo;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º 1) abolido o regime de subsídio a que se refere o & único do artigo 2.º do decreto n.º 14:192, de 12 de Agosto de 1927, não podendo ser pago qualquer subsídio aos funcionários que à data dêste decreto se julguem com direito a êle dosde quo não provem não haver lugar em hospitais ou sanatórios para o sea internamento nó período a que respeita a sua pretensão, em harmonia com o § 1.º do artigo 1.º do citado decreto. -
+
+§ único. O director geral de assistência poderá entretanto estabelecer subsídios àqueles doentes que, além de portadores de tuberculose, sofram de doonças mentais impeditivas do scu internamento em hospitais ou sanatórios destinados ao tratamento da primeira daquelas doenças, quando nito seja possível interná-los em estabolecimentos destinados ao tratamento das outras.
+
+Art. 2.º Serão imediatamonte submetidos às rospectivas juntas módicas os funcionários considerados em rogime de tratamento no sou domicílio ou estação climática, a fim do serem internados em hospital ou sanatório nacional, so não forem dados em condições do retomar o serviço, sendo demitidos os que se recusem ao internamento.
+
+Art. 8.º À nenhum funcionário internado em hospital ou sanatório por conta da Assistência aos Funcionários Civis Tuberculosos e aos quais a junta médica proponha alta poderá ser concedido mais de um mês de licença antes da sua apresentação ao serviço.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 24 de Outubro de 1932. — ANTÓNIO ÓsCAR pE Fragoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimaráis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro -— Gustavo Cordeiro amos — Sebastião Garcia Ramires.

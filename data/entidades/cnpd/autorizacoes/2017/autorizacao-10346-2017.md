@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:110198
 title: Autorização da CNPD n.º 10346/2017
 short_title: null
-summary: Rita Adriana Simões Ralha Laranjeira — Estudo de investigação de Doutoramento
+summary: '[nome] — Estudo de investigação de Doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rita Adriana Simões Ralha Laranjeira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 10346/2017
 I. Pedido
-Rita Adriana Simões Ralha Laranjeira, no âmbito de Tese de Doutoramento em Estudos da
+[nome], no âmbito de Tese de Doutoramento em Estudos da
 Criança na área despecialização em Educação Especial - Intervenção Precoce, pelo Instituto de Educação da Universidade do Minho, notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados com a finalidade de realização do estudo "Perceções de Profissionais de Intervenção Precoce e de Pais acerca da Utilização do Ages & Stages
 Questionnaire (ASQ-PT)".
@@ -113,7 +113,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 d
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Rita Adriana Simões Ralha Laranjeira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Perceções de Profissionais de Intervenção Precoce e de Pais acerca da Utilização do Ages & Stages Questionnaire (ASQ-PT)";
 Categoria de Dados pessoais tratados:
 Dos profissionais: formação de base e complementar; tempo de serviço; tempo de serviço na

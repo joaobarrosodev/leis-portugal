@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107142
 title: Autorização da CNPD n.º 7239/2017
 short_title: null
-summary: Ana Luísa Fernandes Queirós de Castro — Prescrição medicamentosa eletrónica
+summary: '[nome] — Prescrição medicamentosa eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Luísa Fernandes Queirós de Castro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n.° 3993/2016 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7239 12017
-Ana Luísa Fernandes Queirós de Castro com o NIPC 236982591, notificou à Comissão
+[nome] com o NIPC 236982591, notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de prescrição eletrónica de medicamentos.
 O n.º 4 do artigo 7.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015 de 24 de agosto (LPDP), admite o tratamento de dados de saúde quando for necessário para efeitos de medicina preventiva, diagnóstico médico, prestação de cuidados ou tratamentos médicos ou para gestão dos serviços de saúde, desde que o tratamento desses dados seja efetuado por profissional de saúde sujeito a sigilo médico ou por outra pessoa obrigada a segredo profissional de saúde e desde que estejam garantidas medidas de segurança da informação.
 Deste modo, quando os dados pessoais são processados para estas finalidades e naquelas condições há legitimidade para efetuar o seu tratamento.
@@ -121,7 +121,7 @@ c) A separação lógica entre dados administrativos e dados de saúde (cf. arti
 d) Devem ser adotadas medidas de segurança que impeçam o acesso à informação a pessoas não autorizadas. A informação de saúde deverá ser de acesso restrito aos médicos ou, sob a sua direção e controlo, a outros profissionais de saúde obrigados a segredo profissional (cf. artigo 7.° n.º 4 da LPDP). Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 Quanto à conservação dos dados de prescrição, independentemente do prazo indicado pelo requerente deverá ser respeitado o prazo máximo de 30 dias ou 6 meses, consoante se aplique o n.° 1, 2 ou 3 do artigo° 13.° da Portaria.
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.º da LPDP a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Ana Luísa Fernandes Queirós de Castro
+Responsável: [nome]
 Finalidade: prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: Número da receita; Local de prescrição ou respetivo código; Identificação do médico prescritor incluindo o número de cédula profissional e, se for o caso, a especialidade; Nome e número de utente; Entidade financeira responsável e número de beneficiário, acordo internacional e sigla do país, quando aplicável; Regime especial de comparticipação de medicamentos, nos termos previstos nos n.ºs 8 e 9 do artigo 6.°, se aplicável; Denominação comum internacional da substância ativa; Dosagem, forma farmacêutica, dimensão da embalagem, número de embalagens; Se aplicável, designação comercial do medicamento; Se e consoante aplicável a informação nos termos previstos do n.º 4 do artigo 6.° ou n.º 4 do artigo 7.°; Código nacional de prescrição eletrónica de
 Rua de São Bento, 148-3° • 1200-821 LISBOA

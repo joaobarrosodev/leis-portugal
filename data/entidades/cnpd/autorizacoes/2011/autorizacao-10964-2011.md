@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:37632
 title: Autorização da CNPD n.º 10964/2011
 short_title: null
-summary: CÉLIA ASSUNÇÃO DOS SANTOS — Videovigilância - Instalações - Rua Travanca - Travanca
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CÉLIA ASSUNÇÃO DOS SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 3697/10
 AUTORIZAÇÃO N.° 10964/2011
 I. O Pedido
-Célia Assunção dos Santos veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Travanca de Cima, 545 em Travanca.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada].
 A empresa declara que não existe comissão de trabalhadores.
 O sistema é constituído por 6 câmaras que abrangem as seguintes áreas: caixa registadora, corredores de exposição de produtos e área de pronto-a-vestir.
 II. Análise
@@ -103,7 +103,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Célia Assunção dos Santos 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a (*) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a (*) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

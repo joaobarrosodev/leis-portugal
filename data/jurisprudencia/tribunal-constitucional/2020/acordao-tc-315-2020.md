@@ -105,9 +105,9 @@ No caso em apreço tendo a notificação do Acórdão sido expedida, como sobred
 
 Iniciando-se a 10.12.2019 o prazo de 10 dias para o recurso a interpor para o Tribunal Constitucional.
 
-Ora, tendo os preditos recursos sido interpostos a 22.01.2020 - arguidos Augusto Sousa Fialho, Sara Isabel Gouveia Ramos e Florbela Sardinha Sousa; a 23.01.2020 - arguida Vitorina Maria Sardinha; e a 16.02.2020, respetivamente, por extemporâneos se devem ter os recursos interpostos.
+Ora, tendo os preditos recursos sido interpostos a 22.01.2020 - arguidos [nome], Sara Isabel Gouveia Ramos e Florbela Sardinha Sousa; a 23.01.2020 - arguida [nome]; e a 16.02.2020, respetivamente, por extemporâneos se devem ter os recursos interpostos.
 
-Razões são - e sem curar de outras delongas ou considerandos- para que se não admitam os recursos interpostos pelos arguidos Augusto Sousa Fialho, Sara Isabel Gouveia Ramos e Florbela Sardinha Sousa, Vitorina Maria Sardinha e A.».
+Razões são - e sem curar de outras delongas ou considerandos- para que se não admitam os recursos interpostos pelos arguidos [nome], Sara Isabel Gouveia Ramos e Florbela Sardinha Sousa, [nome] e A.».
 
 4. Notificada deste despacho que não admite o recurso, a aqui reclamante apresentou reclamação, nos termos do n.º 4 do artigo 76.º da LTC.
 

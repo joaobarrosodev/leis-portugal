@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 74/2003 (2.ª série)
 
-Edital n.º 74/2003 (2.ª série). - Para os legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 3 de Janeiro de 2003, é dada sem efeito a suspensão do Dr. José António Figueiredo, edital n.º 1443/2002, publicado no Diário da República, 2.ª série, n.º 260, de 11 de Novembro de 2002, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 74/2003 (2.ª série). - Para os legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 3 de Janeiro de 2003, é dada sem efeito a suspensão do Dr. [nome], edital n.º 1443/2002, publicado no Diário da República, 2.ª série, n.º 260, de 11 de Novembro de 2002, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 3 de Janeiro de 2003. - O Bastonário, José Miguel Júdice.

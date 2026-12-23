@@ -101,7 +101,7 @@ Síntese Curricular
 
 Abílio Martins Ferreira
 
-Nascido em 30 de maio de 1959.
+Nascido em [data].
 
 Natural de Lisboa.
 

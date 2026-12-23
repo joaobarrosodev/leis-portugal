@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11116-1945-466621
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11116-1945-466621
+  content_url: https://files.diariodarepublica.pt/1s/1945/09/21200/07660766.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:46:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 734452bd6dced65e7972f8538ba51ee0dbfe1aa114964d77880f9ea0827d2afb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:46:08Z'
+  checked_at: '2026-12-23T14:49:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11116
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/21200/07660766.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/21200/07660766.pdf)
+
+, Atendendo ao regnerido pela Emprêsa Química de Adubos e Produtos Anticriptogâmicos, sociedade anónima de responsabilidade limitada, com sede e fábrica gm Landim, concelho de Vila Nova do Famalicão, nos termos do disposto no & 1.º do artigo 13.º do regulamento dos serviços fiscais de importação, fabrico, preparação e venda de adubos agrícolas, aprovado pelo decreto n.º 21:204, do 4 de Maio de 1932: manda o Govêrno da República Portuguesa, pelo Ministro da Economia, que seja incluído na tabela dos adubos químicos elementares, anexa ao artigo 3.º do regulamento aprovado pelo decreto n.º 21:204, o seguinte adubo :
+
+, Minimo
+
+Estado do assimilação
+
+Nome o designação de percôntagens
+
+Elementos comercial dos dos dos fortilizadores elementos adubos simples : . fertilizadores elomontos fertilizadores Fosfato natural| Anidrido fos- Ácido fosfórico 16 moido «EKA».| fórico[P,05).| insolúvel.
+
+Ministério da Economia, 21 de Setembro de 1945. — Pelo Ministro da Economia, Albano da Câmara Pimentel Homem de Melo, Sub Secrotário de Estado da Agricultura.

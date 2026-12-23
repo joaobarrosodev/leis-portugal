@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40527-1956-305999
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40527-1956-305999
+  content_url: https://files.diariodarepublica.pt/1s/1956/02/03000/02170217.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:12:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15a21792fe403b0c323b65bda23d79be46a2bda80aca01833564f88397bddf06
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:12:26Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40527
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/02/03000/02170217.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/02/03000/02170217.pdf)
+
+Atendendo a que nas zonas de jogo dos Estoris e de Espinho deixaram de subsistir as causas que influfam desfavorávelmente nos resultados de exploração dos jogos de fortuna ou azar e determinaram a publicação do Decreto n.º 38 150, de 12 de Janeiro de 1951;
+
+Tendo em vista o disposto no § 2.º do artigo 18.º do Decreto-Lei n.º 36 889, de 29 de Maio de 1948; -
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta é eu promulgo o seguinte:
+
+Artigo 1.º Para cálculo do imposto a pagar pelas concessionárias da exploração dos jogos de fortuna ou azar das zonas dos Estoris e de Espinho serão os lucros brutos das bancas computados em 17 por cento da média do capital em giro a que se refere a alínea a) do artigo 18.º do Decreto-Lei n.º 36 889, de 29 de Maio de 1948.
+
+Art. 2.º O disposto neste diploma aplica-se aos impostos a liquidar a partir do mês corrente inclusive.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Fevereiro de 1956. — Fraxcrsco Hrcixu Craveiro LOPES — António de Oliveira Salazar — Joaquim Trigo de Negreiros — António Manuel Pinto Barbosa.

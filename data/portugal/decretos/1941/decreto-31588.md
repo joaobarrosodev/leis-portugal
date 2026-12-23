@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31588-1941-369609
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31588-1941-369609
+  content_url: https://files.diariodarepublica.pt/1s/1941/10/24500/09210922.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:36:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 585097b7c7d96b0911b03edc6c78768f2a1d53d115f4302629011f6446eb5b80
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:36:51Z'
+  checked_at: '2026-12-23T14:48:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31588
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/10/24500/09210922.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/10/24500/09210922.pdf)
+
+Atendendo ao que, em face das actuais circunstâncias, foi proposto por alguns governadores coloniais ;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 4.º do § 1.º do artigo 10.º- da Carta Orgânica do Império Colonial Português e nos termos do § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo o seguinto:
+
+Artigo 1.º Em caso de justificada urgência, ao parecer do Tribunal Administrativo, Fiscal e de Contas a que se refere o § 2.º do artigo 34.º do decreto n.º 17:881, do 11 de Janeiro de 1930, é aplicável o disposto no decreto n.º 19:010, de 1 de Novembro de 1930. Quando, porém, a urgência de cada caso não se compadeça com esta tormalidado e a sua importância não seja superior a 500.000$ nas colónias de govêrno geral e a 200.000$ nas restantes colónias ou importâncias equivalentes, ao câmbio do dia, em moeda local, o citado parecer do referido tribunal pode ser dispensado por despacho expresso do respectivo governador geral ou de colónia e sob a responsabilidade civil e criminal do director dos serviços de Fazenda da colónia.
+
+§ único. Sempre que o parecer do Tribunal Adminisí trativo, Fiscal e de Contas fôr dispensado, nos termos da segunda parte do corpo dêste artigo, o respectivo processo, completo, original ou por cópia antêntica, será enviado pelo primeiro correio ao Ministério das Colônias, para efeito de exame e apuramento de responsabilidade, se a houver.
+
+Art. 2.º Fica provisdriamente suspensa a publicação no Boletim Oficiol das colónias dos documentos referidos nos n.º 1.º a 4.º dos artigos 48.º e 50.º e no artigo 51.º do decreto n.º 17:881, de 11 de Janeiro de 1930, mas os mesmos documentos, originais ou por cópia autêntica, constituindo um processo com o Boletim Oficial onde as portarias e os diplomas legislativos respectivos forem publicados, serão enviados ao Ministério das Colónias pelo primeiro correio, para efeito de exame e apuramento de responsabilidade das entidades informadoras, se a houver.
+
+§ único. No preâmbulo das portarias e diplomas legislativos referidos no corpo dêste artigo é obrigatória a citação da autorização ministerial respectiva com a indicação da sua data, natureza e forma de comunicação à colónia.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Govêrno da República, 20 de Outubro de 1941. — AxtTóNIO ÓsCAR DE FRAGOSO CARMONA — 4ntónio de Oliveira Salazar — Francisco José Vieira Machado.
+
+POGOLDOOCSS OS OCO OO OCO OO

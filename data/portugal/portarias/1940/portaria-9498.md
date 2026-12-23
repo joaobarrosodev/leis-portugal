@@ -34,7 +34,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:611689:por'
     detail: Revogada pelo(a) Decreto-Lei n.º 44/89 - Diário da República n.º 31/1989, Série I de 1989-02-06
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -53,13 +56,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9498-1940-195614
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9498-1940-195614
+  content_url: https://files.diariodarepublica.pt/1s/1940/04/07800/04570457.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:17:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2d0cf2441e0438a890af288bd3f450f74b25508f1c39a387a4ac49fe067d95e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:17:58Z'
+  checked_at: '2026-12-23T14:49:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9498
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/04/07800/04570457.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/04/07800/04570457.pdf)
+
+Considerando que pela portaria de 18 de Setembro de 1903 não é permitido que os cacaus, chocolates e respeetivas pastas contenham qualquer percentagem de cascas; mas
+
+Considerando que em muitos cacaus e no estado actua! da nossa indústria é quási praticamente impossível ex-* purgá-los da casca que os reveste;
+
+Considerando ainda que os registos laboratoriais fazem coneluir que se torna aceitável a revisão do disposto na citada portaria, admitindo-se uma certa existência de casca, sem que por ôsse facto aqueles alimentos se devam considerar avariados ou falsificados;
+
+Considerando mais que o estudo a que se está procedendo para uma fixação definitiva das bases de apreciação deve ainda ser demorado; e
+
+Considerando, por último, que se reconhece oportuna e urgente uma regulamentação provisória, a fim de evitar prejuízos a que a citada portaria pode dar origem:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Agricultura, que se considerem. os referidos produtos, seja qual fôr a designação com que sejam veadidos, armazenados, transportados ou expostos à venda:
+
+a) Normais — os que contenham até 3 por cento de casca;
+
+b) Alterados — os que contenham casca de 3 por cento a à por cento;
+
+c) Falsificados — os que contenham mais de 5 por cento de casca.
+
+Ministério da Agricultura, 4 de Abril de 1940. —. O Ministro da Agricultura, Rajael da Silva Neves Duque.
+
+———D0C»-— — l1.' Repartição da Direcção Geral da Contabilidade Pública
+
+Para os devidos efeitos se publica que a transferência de verba referente à Direcção Geral dos Serviços Agrícolas, publicada no Diário do Govêrno n.º 66, de 20 de Março corrente, no artigo 19.º onde se anula no n.º 1 «Remunerações aos tirocinantes» deverá ler-se: n.º 2 «Remunerações ao pessoal técnico e aduaneiro que presta serviço nos termos do decreto-lei n.º 25:915, de 7 de Outubro de 1935».
+
+11.º Repartição da Direcção Geral da Contabilidade Pública, 27 de Março de 1940. — O Chefe da Repartição, Luiz de Albuquerque Bettencourt.

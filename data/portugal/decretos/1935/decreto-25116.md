@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25116-1935-379924
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25116-1935-379924
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/05700/03650366.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:47:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3bf7b9e24bd7a81ce95f5f6f4172e8e708e8256e16e5018f87baad29069c7c12
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:47:32Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25116
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05700/03650366.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05700/03650366.pdf)
+
+Os sindicatos nacionais, criados ao abrigo do decretolei n.º 23:050, de 28 de Setembro de 1933, são organismos informados pelo novo direito corporativo e como tais devem reflectir em todos os aspectos da sua vida associativa princípios e normas de conduta que concorram para o prestígio e progresso da sua função social.
+
+Assim, devem ser sistomâticamente eliminados os vicios eleitorais comuns noutras formas de associação, à sombra dos quais elementos apenas transitoriamente in. teressados na vida das colectividades ou sócios improvisados sómente para efeito de voto podem perturbar e prejudicar gravemente o desenvolvimento regular das mesmas ou impedilas até de conseguirem os seus naturais objectivos.
+
+Os sindicatos nacionais só devem ter nas suas direeções indivíduos que tenham dado provas de espírito associativo e devoção pela vida da colectividade, o mesmo devendo acontecer relativamente àqueles que os elegerem, ou seja aos sócios com direito a voto.
+
+Nesta orientação e para evitar os vícios acima citados, que tanto têm concorrido para deseducar o espírito associativo de algumas classes, e ainda porque era regra prudente ua vida de muitas das extintas associações de classe impor tais reservas, determina-se que só podem ser eleitos para os cargos sociais dos sindicatos nacionais 6 exercer direito de voto os indivíduos que tenham pago regularmente as suas cotas há mais de um ano.
+
+Considerou-se também conveniente sujeitar a esta regra a eleição da primeira direcção dos sindicatos Dacionais para substituição das respectivas direcções ou comissões organizadoras e estabeloceu-se ainda que as direcções cessantes continuarão no desempenho das-suas funções até que as que lhes sucedam possam legalmente entrar em exercicio.
+
+Nestes termos :
+
+Usando da faculdade conferida, pelo n.º 8.º do artigo 108.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Só são elegíveis para os cargos sociais dos sindicatos nacionais e só podem exercer o direito de voto para efeito de eleições nas respectivas assembleas gerais os sócios que tenham pago as suas cotas, de harmonia rei, reter eme re com as disposições estatutárias, durante os doze meses antecedentes.
+
+Art. 2.º S6 podem tomar parte na eleição da primeira direcção de um sindicato nacional depois de êste se encontrar legalmente constituido os sócios nas condições do artigo 1.º
+
+Art. 3.º Até ser publicada no Boletim do Instituto Nacional do Trabalho e Previdência a sanção a que se refero o & 5.º do artigo 15.º do decreto-lei n.º 23:050, de 28 de Setembro de 1933, continuam no desempenho das suas funções as direcções anteriores. .
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do CGovérno da República, 12 de Março de 1935. — AnróxiIO Óscar DE Fragoso CARMONA — Antómio de Oliveira Salazar.

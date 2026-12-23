@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37772-1950-658740
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37772-1950-658740
+  content_url: https://files.diariodarepublica.pt/1s/1950/03/04200/01560156.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:03:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 34c0e0b167363da5fab78389aae701e5da5b517609696c460f78e46554d164f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:03:22Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37772
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/03/04200/01560156.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/03/04200/01560156.pdf)
+
+Podendo levantar-se dúvidas, depois da publicação do Decreto n.º 34:107, de 13 de Novembro de 1944, sobre se os vogais substitutos do Conselho Superior de Disciplina das Colónias, quando chamados à efectividade, nos termos do artigo 157.º da Reforma do Ministério, aprovada pelo Decreto n.º 26:180, de 7 de Janeiro de 1936, exercem tais funções por acumulação ou se o fazem por substituição, deixando de exercer temporariamente os cargos que porventura desempenhem ;
+
+Considerando que a situação de acumulação é a que tem sido seguida e reconhecida como mais conveniente para o regular andamento dos serviços, visto em regra a efectividade daqueles vogais substitutos ser transitória e só em casos excepcionais haver verba disponível para - os abonos que lhes caberiam pela substituição ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. É interpretado o artigo 157.º da Reforma do Ministério das Colónias, aprovada pelo Decreto n.º 26:180, de 7 de Janeiro de 1936, no sentido de que os vogais substitutos do Conselho Superior de Disciplina das Colônias, quando chamados à efectividade, acumulam as respectivas funções com as dos cargos que porventura exerçam, nos termos do artigo 6.º, alinea b), do Decreto n.º 34:107, de 13 de Novembro de 1944,
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 1 de Março do 1950. — Axróxio Oscar DE Fragoso CARMONA — António de Oliveira Sulazar - - Teófilo Duarte.
+
+Junta das Missões Geográficas e de Investigações
+
+Coloniais |

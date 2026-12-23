@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1292-1918-404130
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1292-1918-404130
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/07400/03750375.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e60ba091ce9d78da606ef8a191e67875686682f328e1fac719c280707df69c42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:03Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1292
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07400/03750375.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07400/03750375.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que as comissões administrativas de juntas gerais e câmaras municipais e os administradores de concelho procedam desde já à revisão dos processos de nomeações interinas e a sua conversão em definitivas “feita ao abrigo do artigo 50.º da lei n.º 621, de 23 de Junho de 1916, a fim de se averiguar:
+
+«) Quais, dos respectivos lugares, os que foram criados sem necessidade, ou, embora existontes, eram todavia dispensáveis ao respectivo serviço; .
+
+b) Quais, daqueles lugares, os de secretaria de administração de concelho providos sem préviamente ter sido ouvida a respectiva câmara municipal, qu a respeito de cujo provimento esta tenha emitido parecer contrário;
+
+c) Quais os providos com ofensa de direitos a terceiro devidamente comprovados e reclamados no respectivo processo, ou acêrca de cujas nomeações interinas houvesse pendente reclamação uu recurso;
+
+d) Quais os providos em contravenção do disposto no § único do referido artigo 50.º da lei n.º 621. -
+
+Esta revisão efectuar-se hã dentro do prazo de trinta dias, a contar da data da publicação da presente portaria, e os resultados obtidos serão comunicados ao Ministério do Interior dentro dos dez dias imediatos ao termo daquele prazo.
+
+Paços do Govêrno da República, 8 de Abril de 1918. — O Ministro do Interior, Henrique Forbes de Bessa.

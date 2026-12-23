@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2857-1916-261488
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2857-1916-261488
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/24200/10951095.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:16:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1eeaf678e97f661ad75b1fbc1da2518f62c5fc5179a448f49bce43bc7612e87e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:16:26Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2857
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24200/10951095.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24200/10951095.pdf)
+
+Atendendo ao que representou o governador geral do Estado da Índia sobre a vantagem de permitir aos guardas de 2.º classe do antigo corpo de fiscalização do abcari o alfândegas, graduados em primeiros cabos e adidos na guarda fiscal do mesmo Estado, a admissão aos coneursos para 0s lugares de segundos aspirantes do quadro aduaneiro, nas mesmas condições em que o eram aos guardas de 1.º classe;
+
+Considerando que é um princípio de justiça proporcionar a esta classe de serventuários do Estado os meios de melhorar a sua situação, quando provem, nos concursos a que forem sujeitos, que estão em condições de bem desempenhar as funções do cargo de segundo aspirante;
+
+Ouvido o Conselho Colonial e o Conselho de Ministros, e usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portnquesa :
+
+Hei por bem. sob proposta do Ministro das Colónias, decretar o seguinte: .
+
+Artigo 1.º É garantida aos guardas de 2.º classe do antigo corpo do fiscalização do abcari e alfandegas, graduados em primeiros cabos e adidos na guarda fiscal! do Estado da Índia, que optaram pelos vencimentos como civis, a admissão aos concursos para os lugares de segundos aspirantes do quadro aduaneiro do mesmo Estado, sem a apresentação dos documentos de habilitações que, nas: mesmas condições, eram dispensados de apresentar os guardas de 1.º classe, tambêm do mencionado corpo de fiscalização.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e faça executar. Paços do Govêrno da República, 29 de Novembro de 1916. —BersarpINO MACHADO — António José de Almeida.
+
+Por ter saido com incorreeções no Diário do Govêrno n.º 228, . la série, de 11 do corrente mês, novamente se publica o seguinte:

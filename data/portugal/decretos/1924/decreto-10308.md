@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10308-1924-560456
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10308-1924-560456
+  content_url: https://files.diariodarepublica.pt/1s/1924/11/25800/17221723.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:57:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5fa121527a6e1f86dd53d7a963492c6c6717352105513b012ac963461b9729b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:57:59Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10308
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25800/17221723.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25800/17221723.pdf)
+
+“Tendo .em vista o desenvolvimento industrial e comercial de Vila Real de Santo António, que concorre largamente para o progresso económico do país com as suas numerosas fábricas, cujos produtos colocados no estrangeiro nos trazem larga cópia de cambiais ; .
+
+Tendo em consideração que. compete ao Estado fo-mentar por todos os meios ao seu alcance, e especialmente pelo ensino técnico, 6sse desenvolvimento industrial e comercial; .
+
+Considerando as disposições dos artigos 162.º e 234.º do decreto com fórça de lei n.º 5:029, de 1 de Dezembro de 1918;
+
+Usando da faculdade que me confere o n.º 8.º do are tigo.47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 1.º É criada em Vila Real de Santo António uma escola de artes e oficios, tendo anexa uma aula comercial e as disciplinas de língua pátria e francesa.
+
+Art. 2.º O quadro do pessoal docente da escola a que se refere o artigo 1.º será constituído por:
+
+1 professor de desenho geral 6- especializado.
+
+“1 professor de língua pátria-o francesa.
+
+18 DECNOVEMBRODE 1924
+
+1 professor da aula comercial.
+
+1 mestre do carpintaria.
+
+1 mestre de serralharia mecânica.
+
+1 mestre de torneiro de metais.
+
+§ único. Um dos professores, designado pelo Govêrno, exererrá as funções de director da Escola e das oficinas.
+
+Art. 3.º A Escola de Vila Real de Santo Antônio será instalada em edifício que a Câmara Municipal daquela localidade lhe destine.
+
+Art. 4.º (transitório). O pessoal docente a que se refere o artigo 2.º só será nomeado quando a Escola possuir o edificio onde possa ser alojada.
+
+Art. 5.º (transitório). Emquanto não houver no orçamento do Ministério -do Coméreio e Comunicações verba destinada ao custeio da escola a que se refere o artigo 1.º serão as despesas do material e pessoal abonadas pelo fundo para melhoramentos do ensino industrial e comercial, nos termos do decreto n.º 10:060, de 10 de Setembro de 1924.
+
+Art. 6.º Ficam revogadas as disposições em contrário.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça execntar. Paços do Govêrno da República, 18 de Novembro de 1924. — ManvEL TErLxEIRA Gomes — Henrique Sátiro Lopes Pires Monteiro. DEDICADOS DEDE

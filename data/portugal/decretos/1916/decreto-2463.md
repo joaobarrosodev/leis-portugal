@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2463-1916-269807
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2463-1916-269807
+  content_url: https://files.diariodarepublica.pt/1s/1916/06/12500/06130613.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:30:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 684d44e0bcf29e72cd998745085519aa5ed75124dc4b60a23ea5dbdf3bed3c2f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:30:29Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2463
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/12500/06130613.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/12500/06130613.pdf)
+
+- Sendo insuficiente a dotação consignada no capítulo 3.º, artigo 10.º, do orçamento vigente do Ministério do Interior para ocorrer ao pagamento de gratificações de readmissão, subsídio para pensões a praças reformadas e ajudas de custo ao pessoal da guarda nacional republicana o apurando-so a existência de disponibilidades na dotação destinada a vencimentos do pessoal da dita guarda, no artigo 7.º do mesmo capítulo: hei por bem, tendo ouvido o Conselho de Ministros, sob proposta do Ministro do Interior, e usando da facenldade concedida ao Govêrno no n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, decretar que do mencionado artigo 7.º seja transferida para o referido artigo 10.º a quantia de 14.000$, destinada a reforçar as seguintes verbas: para gratificações de readmissão com 11.110$, para pensões a praças reformadas com 2.000$ e para ajudas de custo com 8908.
+
+O presente decreto será publicado no Diário do Govêrno depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 22 de Junho de 1916. — Bernardino Machado — António José de Almeida — Brás Mousinho de Albuquerque-— Luis de Mesquita Carvalho — José Mendes Ribeiro Norton de Matos — Vitor Elugo de Azevedo Coutinho — Francisco José Fernandes Costa — Joaquim Pedro Martins — António Maria da Silva.

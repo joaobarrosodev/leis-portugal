@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12721-1926-161336
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12721-1926-161336
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/26400/20562056.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:58:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2bb4f013d226504df106d1c0abe73ba97a63514d501ffb772488b04d584bed46
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:58:35Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12721
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26400/20562056.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26400/20562056.pdf)
+
+Considerando que a Junta do Crédito Público tem ainda por satisfazer despesas de impressos, material é diversas respeitantes a anos económicos findos :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º É reforçada com a importância de 140.500$ a verba de 4:861.695$61 inscrita no capítulo 21.º, artigo 98.º, do orçamento do Ministério das Finanças para o áno económico de 1926-1927, a fim de se ocorrer ao dagamento de impressos e diversas despesas da Junta do Crédito Público relativas aos anos económicos abaixo indicados:
+
+1920-1991. ...... Cerro crer. 28.000$00 1921-1922. . .. cce ea 22.000$00 1992-1993. . 2. llccl cce aaa 26.000$00 1923-1924. ...cllcccccc cc cre. 37.477$50 192119295, , lc... c cc cera 23.563$00 1920-1921 a 1924-1925. +. cc cce. . 3459850
+
+Total . cc cre... - 140.500$00 anulando-se, por desnecessária, igual quantia, na soma de 201.271$72, com que foi reforçada pelo decreto n.º 12:482, de 13 de Outubro de 1926, a verba de 120.000$ inscrita no capítulo 13.º, artigo 57.º, da proposta orçamental do Ministério das Finanças para o ano económico de 1925-1926.
+
+Art. 2.º Fica revugada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 22 de Novembro de 1926. — António Óscar * de Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge— Felisberto Alves Pedrosa.
+
+DESCON KCODDDOT

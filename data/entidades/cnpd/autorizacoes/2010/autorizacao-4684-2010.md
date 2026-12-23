@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26000
 title: Autorização da CNPD n.º 4684/2010
 short_title: null
-summary: JOSÉ MANUEL DUARTE TAVARES — Medicina Preventiva - Prestação de cuidados ou tratamentos médicos
+summary: '[nome] — Medicina Preventiva - Prestação de cuidados ou tratamentos médicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL DUARTE TAVARES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc 4386/10
 Autorização n° 04684
 /2010
-I.RELATÓRIO 1. José Manuel Duarte Tavares, médico sedeado em Travessa do Miradouro 6
+[nome], médico sedeado em Travessa do Miradouro 6
 - 10ºEsq - Alfragide, vem proceder à notificação do tratamento que tem como finalidade a gestão dos processos relativos aos seus pacientes.
 2.Foram prestados esclarecimentos que se entenderam necessários e pertinentes.
 II.DOS FACTOS
@@ -137,7 +137,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 IV.DECISÃO
 Em presença do exposto, decide-se considerar como legítimo, com as restrições supra-referidas, o tratamento notificado e consequentemente se autoriza parcialmente o mesmo, de acordo com o plasmado nos normativos combinados dos art°s 7/nº4, 9°, 23/n°1 al.b), 28° e 30° da Lei n°67/98 de 26 de Outubro e nas seguintes condições:
-1.Responsável: José Manuel Duarte Tavares;
+1.Responsável: [nome];
 2. Finalidade: Gestão dos processos relativos aos pacientes;
 3.Categorias dos dados: Dados de identificação/administrativos - nome, contactos, NIF, número de cartão de identificação, número de beneficiário, profissão, titulo académico (facultativo), data de nascimento e sexo;
 Dados de saúde - história clínica, consultas, patologias, medicação, exames efectuados;

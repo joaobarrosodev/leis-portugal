@@ -6,8 +6,9 @@ A escolha vem do ambiente (a aplicação define-o no seu próprio processo, a pa
 - `RAG_MODELO`: o modelo; por omissão, o de `PROVEDORES[...]["modelo"]`;
 - a chave na variável de cada provedor (`ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GEMINI_API_KEY`).
 
-**A qualidade publicada (cerca de 95% de respostas certas, `rag/README.md`) foi medida só com o
-Claude Opus 5.5.** Com outro provedor ou modelo, as instruções, o formato da resposta e o modo
+**A qualidade publicada (cerca de 95% de respostas certas, `rag/README.md`) foi medida com o Claude
+Opus 5.5.** O Opus 5.6, o modelo por omissão desde 23/12/2026, foi comparado com ele em 120 perguntas e
+não ficou pior. Com outro provedor ou modelo, as instruções, o formato da resposta e o modo
 estrito são os mesmos, mas a qualidade não foi medida: `aviso_medicao()` diz isso em cada resposta.
 
 Os nomes dos modelos da OpenAI e da Gemini vêm da documentação oficial de 12/11/2026; mudam com
@@ -21,15 +22,17 @@ import os
 from dataclasses import dataclass
 
 
-MEDIDO = ("claude", "claude-opus-5-5")
+MEDIDO = ("claude", "claude-opus-5-6")  # o modelo por omissão
+# Os que têm respostas medidas: o 5.5 nos resultados publicados, o 5.6 comparado com ele em 120 perguntas.
+MEDIDOS = {MEDIDO, ("claude", "claude-opus-5-5")}
 
 PROVEDORES: dict[str, dict] = {
     "claude": {
         "nome": "Claude (Anthropic)",
         "variavel": "ANTHROPIC_API_KEY",
         "pacote": "anthropic",
-        "modelo": "claude-opus-5-5",
-        "modelos": ["claude-opus-5-5", "claude-sonnet-5-5"],
+        "modelo": "claude-opus-5-6",
+        "modelos": ["claude-opus-5-6", "claude-opus-5-5", "claude-sonnet-5-5", "claude-sonnet-5-6"],
         "chaves": "https://platform.claude.com/settings/keys",
         "conta": "https://platform.claude.com/",
     },
@@ -101,8 +104,8 @@ def descricao() -> str:
 
 
 def aviso_medicao() -> str | None:
-    """Quando não é o modelo medido, o aviso de que a qualidade publicada não se aplica."""
-    if (provedor(), modelo()) == MEDIDO:
+    """Quando não é um dos modelos medidos, o aviso de que a qualidade publicada não se aplica."""
+    if (provedor(), modelo()) in MEDIDOS:
         return None
     return (
         f"Respondido por {descricao()}. Os resultados publicados (cerca de 95% de respostas certas) "
@@ -133,6 +136,9 @@ def _claude(sistema, mensagem, max_tokens, esforco) -> Escrita:
     )
     if resposta.stop_reason == "refusal":
         return Escrita("", recusou=True)
+    if resposta.stop_reason == "max_tokens":
+        # O raciocínio, que nestes modelos não se desliga, conta para o limite: o texto vem cortado ou vazio.
+        raise ErroIA("A resposta do Claude ficou cortada por atingir o limite de tamanho. Tenta outra vez.")
     return Escrita("".join(b.text for b in resposta.content if b.type == "text"))
 
 
@@ -197,6 +203,11 @@ def _mensagem_de_erro(nome: str, e: Exception) -> str:
     estado = getattr(e, "status_code", None) or getattr(e, "code", None) or getattr(getattr(e, "response", None), "status_code", None)
     texto = str(e).lower()
     ia = PROVEDORES[nome]["nome"]
+    if "retention" in texto:
+        return (
+            f"A tua conta da {ia} não aceita guardar os pedidos durante 30 dias, e este modelo exige-o. "
+            "Escolhe o claude-opus-5-5 nas Definições, ou muda a retenção na conta."
+        )
     if estado in (401, 403) or "api key" in texto or "authentication" in texto or "x-api-key" in texto:
         return f"A chave da {ia} não é válida (ou foi apagada). Confirma que a copiaste toda."
     if estado == 404 or "not found" in texto or "does not exist" in texto:

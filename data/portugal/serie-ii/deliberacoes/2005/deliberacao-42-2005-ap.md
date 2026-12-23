@@ -94,7 +94,7 @@ Deliberação n.º 42/2005 - AP. - Por deliberação de sessão de 2 de Março d
 
 Patrícia Alexandra Pereira da Silva - 15 de Março de 2004.
 
-Vera Cristina Correia Saraiva Nascimento - 5 de Março de 2004.
+Vera Cristina Correia Saraiva Nascimento - [data].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

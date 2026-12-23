@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16434-1957-253818
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16434-1957-253818
+  content_url: https://files.diariodarepublica.pt/1s/1957/10/23100/09760976.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:03:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 12286e9ab378910951facea2fca41c613adb260a8d394b8c2c26b7f417558da4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,70 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:03:42Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16434
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/10/23100/09760976.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/10/23100/09760976.pdf)
+
+Manda o Governo da República Portuguesa, pelo
+
+Ministro do Ultramar, nos termos do artigo 19.º do
+
+Decreto de 20 de Setembro de 1906 e da Portaria n.º 16 267, de 23 de Abril do ano corrente, e em harmonia com o disposto na base x1 da Lei Orgânica do
+
+Ultramar Português, conceder ao Entreposto Comercial de Moçambique uma licença de exclusivo de pesquisas para-minérios radioactivos e afins numa área da província de Moçambique cujos limites, bem como termos e condições, são os definidos nos seguintes números:
+
+1.º A licença é válida para a porção de território limitada a:
+
+Norte, por uma linha recta partindo do rio Revubué, próximo da povoação indígena Joaquim, para oeste até à povoação indígena Chibaron-
+
+. gondo (cerca de 2500 m além do rio Chimaze);
+
+TMNPRENSA NACIONAL DE Lissoa
+
+Leste, pelo rio Revubué, desde as proximidades da povoação indígena Joaquim até à sua confluência com o Zambeze;
+
+Sul, pelo rio Zambeze, desde a confluência do Revubué até Tete e estrada Tete-Chicoa até ao monte Kavalansia;
+
+Oeste, por uma linha recta partindo do monte Kavalansia em direcção ao norte até à povoação indígena Chibarongondo.
+
+Da área assim definida é excluída a parte em que esta se sobrepõe à concessão mineira outorgada a The Central Mining & Investment Corporation, Ltd.
+
+2.º À concessão abrange exclusivamente minerais radioactivos e afins;
+
+3.º À concessão de pesquisas durará três anos, a contar da portaria;
+
+4.º Dentro de seis meses os direitos resultantes da licença deverão ser transferidos para uma sociedade anónima a constituir, cujos estatutos serão submetidos a aprovação;
+
+5.º No caso de serem descobertos jazigos econômicamente exploráveis, a província, se quiser, poderá ingressar na sociedade, recebendo gratuitamente metade do capital;
+
+6.º À sociedade estará aberta a todos os concessionários ou manifestantes de. .jazigos de radioactivos ou afins da área que para ela queiram entrar com os seus direitos mineiros;
+
+7.º À área será a delimitada no requerimento, excluindo, porém, todos os direitos resultantes de manifestos ou concessões anteriores, e será aumentada à medida que nela ingressem os titulares destes, nos termos do número anterior;
+
+8.º Durante os três anos será feita a pesquisa completa da área segundo os métodos mais modernos e consoante planos de pesquisas aprovados pelos serviços provinciais, ouvida a Junta de Energia Nuclear;
+
+9.º No prazo de sessenta dias, a contar da data da publicação desta portaria, o Entreposto Comercial de Moçambique terá de depositar nos cofres do Estado, como caução, a quantia de 1:000.000$, reembolsável nos termos da alínea !) do artigo 19.º do Decreto de 20 de Setembro de 1906. .
+
+Este depósito poderá ser substituído por garantia "bancária de igual valor, aceite nos termos legais;
+
+10.º À exportação será permitida livremente nas quantidades necessárias para: pagamento das despesas de pesquisa e de exploração, amortização do capital investido e garantia de juro a fixar;
+
+11.º À prioridade de compra pertence sempre ao Estado, ao preço médio corrente das cotações internacionais, ou ao preço dos contratos celebrados pela empresa, se este for mais baixo.
+
+Ministério do Ultramar, 12 de Outubro -de 1957.— O Ministro do Ultramar, Raul Jorge Rodrigues Ventura.
+
+Para ser publicada no Boletim Oficial de Mocambique. — R. Ventura.

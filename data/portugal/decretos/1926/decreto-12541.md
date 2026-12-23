@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12541-1926-161555
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12541-1926-161555
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/23900/16991700.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:59:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 267dbd0b47605aab5b5f210a00edd7cb1a0dd6cbe84c98fa6074f8a1d83f2048
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:59:10Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12541
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23900/16991700.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23900/16991700.pdf)
+
+Atondendo à representação firmada por mais de dois terços dos eleitores da povoação de Dominguizo, em que pedem a sua desanexação da freguesia de Tortosendo, do concelho da Covilhã, e tendo em consideração as informações oficiais a que se mandou proceder, e das quais resulta que a referida povoação tem mais de 800 habitantes, número minimo estabelecido no artigo 3.º da lei n.º 621, de 23 de Junho de 1916, e que estão satisfeitas as mais condições prescritas por êste artigo :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º E desanexada da freguesia de Tortosendo do concelho da Covilhã, a povoação de Dominguizo que de ora avante fica constituindo uma freguesia com a denominação de «freguesia de Dominguizo».
+
+Art. 2.º Dentro de um mês, a contar da publicação dêste decreto, as comissões administrativas das respeetivas juntas de freguesia procederão à fixação dos limites das mesmas, enviando ao governador civil uma planta em duplicado do traçado da linha divisória para ser aprovado pelo Govêrno.
+
+Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 22 de Outubro de 1926. — António Oscar de Fragoso Carmona — Manuel Rodrigues Júnior-— João José Sinel de Cordes — Jaime Afreixo —- António Maria de Bettencourt Rodrigues — Abilio Augusto Valdes de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa,

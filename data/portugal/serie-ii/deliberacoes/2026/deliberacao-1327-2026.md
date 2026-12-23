@@ -114,7 +114,7 @@ Notas curriculares
 
 Ana Isabel Correia Torres
 
-Nascida em 22 de setembro de 1973.
+Nascida em [data].
 
 Licenciada em Sociologia - variante Política, Administrativa e Autárquica pela Universidade Autónoma de Lisboa, 1997;
 
@@ -144,7 +144,7 @@ Socióloga na Fundação Habitação e Sociedade no projeto “Operação Integr
 
 Conceição Isabel Eugénio da Silva
 
-Nascida em 10 de dezembro de 1968.
+Nascida em [data].
 
 Licenciada em Gestão de Recursos Humanos, em 1994, possui Pós-Graduação em Gestão de Recursos Humanos pelo ISEG, tendo ainda frequentado o Mestrado na mesma área, em 2014.
 
@@ -166,7 +166,7 @@ O seu percurso profissional evidencia uma experiência continuada, desde 1996, n
 
 Maria Helena Amador Rodrigues Cruz
 
-Nascida a 14 de setembro de 1968.
+Nascida a [data].
 
 Licenciatura em Gestão de Recursos Humanos - Universidade de Lisboa, Instituto Superior de Ciências Sociais e Políticas, 2016.
 
@@ -196,7 +196,7 @@ De 1990 a 1997 - Técnica Administrativa no Centro de Emprego de Cascais.
 
 Sandra Filipa da Silva Monteiro Pinto Alves
 
-Nascida em 29 de novembro de 1975.
+Nascida em [data].
 
 Licenciada em Gestão e Administração Pública, com especialização em Gestão de Recursos Humanos, pelo Instituto Superior de Ciências Sociais e Políticas (da Universidade Técnica de Lisboa), em 1997.
 

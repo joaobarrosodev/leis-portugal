@@ -227,17 +227,17 @@ Seguidamente foi declarada vencedora do Acto Eleitoral a Lista A composta pelos 
 
 Para a Junta de Freguesia:
 
-José Miguens Louro Hilário, Presidente da Junta de Freguesia, cidadão eleitor n.º 361 da Freguesia de São Simão portador do BI/CC nº 14041073 emitido pelo Arquivo de Identificação de Portalegre em 24/09/2001, de profissão reformado, data de nascimento 19/12/1941, natural de Pé da Serra e residente na freguesia de São Simão.
+José Miguens Louro Hilário, Presidente da Junta de Freguesia, cidadão eleitor n.º 361 da Freguesia de São Simão portador do BI/CC nº [número] emitido pelo Arquivo de Identificação de Portalegre em 24/09/2001, de profissão reformado, data de nascimento [data], natural de Pé da Serra e residente na freguesia de São Simão.
 
-Joaquim da Graça Martins Valente, Vogal da Junta de Freguesia, cidadão eleitor n.º 339 da Freguesia de São São portador do BI/CC nº 2181124 emitido pelo Arquivo de Identificação de Portalegre em 13/03/2001, de profissão reformado da EDP, data de nascimento 27/02/1934, natural de Pé da Serra e residente na freguesia de São Simão.
+Joaquim da Graça Martins Valente, Vogal da Junta de Freguesia, cidadão eleitor n.º 339 da Freguesia de São São portador do BI/CC nº 2181124 emitido pelo Arquivo de Identificação de Portalegre em 13/03/2001, de profissão reformado da EDP, data de nascimento [data], natural de Pé da Serra e residente na freguesia de São Simão.
 
-Júlio da Cruz Carrilho de Almeida, Vogal da Junta de Freguesia, cidadão eleitor n.º 292 da Freguesia de São Simão portador do BI/CC nº 6960472 emitido pelo Arquivo de Identificação de Portalegre em 23/03/2005, de profissão funcionário administrativo, data de nascimento 07/10/1964, natural de São Simão - Nisa e residente na freguesia de São Simão.
+Júlio da Cruz Carrilho de Almeida, Vogal da Junta de Freguesia, cidadão eleitor n.º 292 da Freguesia de São Simão portador do BI/CC nº 6960472 emitido pelo Arquivo de Identificação de Portalegre em 23/03/2005, de profissão funcionário administrativo, data de nascimento [data], natural de São Simão - Nisa e residente na freguesia de São Simão.
 
-Esmeralda da Cruz Carrilho de Almeida, Presidente do Plenário, cidadão eleitor n.º 287 da Freguesia de São Simão portador do BI/CC nº 6246708 emitido pelo Arquivo de Identificação de Portalegre em 12/11/2003, de profissão médica veterinária, data de nascimento 24/03/1962, natural de São Simão - Nisa e residente na freguesia de Espírito Santo.
+Esmeralda da Cruz Carrilho de Almeida, Presidente do Plenário, cidadão eleitor n.º 287 da Freguesia de São Simão portador do BI/CC nº 6246708 emitido pelo Arquivo de Identificação de Portalegre em 12/11/2003, de profissão médica veterinária, data de nascimento [data], natural de São Simão - Nisa e residente na freguesia de Espírito Santo.
 
-João José Miguens Carrilho, 1.º Secretário do Plenário, cidadão eleitor n.º 340 da Freguesia de São Simão portador do BI/CC nº 11382776 emitido pelo Arquivo de Identificação de Lisboa em 14/10/2004, de profissão carteiro, data de nascimento 05/11/1970, natural de Pé de Serra e residente na freguesia de Corroios - Seixal.
+João José Miguens Carrilho, 1.º Secretário do Plenário, cidadão eleitor n.º 340 da Freguesia de São Simão portador do BI/CC nº [número] emitido pelo Arquivo de Identificação de Lisboa em 14/10/2004, de profissão carteiro, data de nascimento [data], natural de Pé de Serra e residente na freguesia de Corroios - Seixal.
 
-António de Almeida da Cruz Valente, 2.º Secretário do Plenário, cidadão eleitor n.º 364 da Freguesia de São Simão portador do BI/CC nº 2310132 emitido pelo Arquivo de Identificação de Portalegre em 08/03/2005, de profissão aposentado, data de nascimento 06/11/1939, natural de Pé de Serra e residente na freguesia de São Simão.
+António de Almeida da Cruz Valente, 2.º Secretário do Plenário, cidadão eleitor n.º 364 da Freguesia de São Simão portador do BI/CC nº 2310132 emitido pelo Arquivo de Identificação de Portalegre em 08/03/2005, de profissão aposentado, data de nascimento [data], natural de Pé de Serra e residente na freguesia de São Simão.
 
 Verificada a conformidade formal do processo eleitoral, com a identidade dos eleitos, o Senhor Júlio da Cruz Carrilho de Almeida, Presidente da Assembleia de Freguesia, declarou-os investidos nas suas funções, do que, para constar se lavrou a presente Acta que eu João José Miguens Carrilho 1.º Secretário da Mesa da Assembleia de Freguesia, redigi e subscrevo e que vai ser assinada pelos membros da Mesa da Assembleia de Freguesia e pelos eleitos.
 

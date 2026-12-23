@@ -205,7 +205,7 @@ O candidato em causa é cidadão de nacionalidade portuguesa, natural de país e
 
 7º
 
-A nacionalidade portuguesa consta indicada no cartão de cidadão n.º 13477903 7 ZZ2 titulado por esse candidato, indicado na sua declaração de candidatura, tendo posteriormente sido junta fotocópia autenticada com a Reclamação apresentada.
+A nacionalidade portuguesa consta indicada no cartão de cidadão n.º [número] titulado por esse candidato, indicado na sua declaração de candidatura, tendo posteriormente sido junta fotocópia autenticada com a Reclamação apresentada.
 
 8º
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10276-1924-559793
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10276-1924-559793
+  content_url: https://files.diariodarepublica.pt/1s/1924/11/25200/16541655.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:56:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2e26614e39c1963d2f5d999ebd8f71014129187ef8362d1d97ba00c32aa03f99
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:56:13Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10276
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25200/16541655.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25200/16541655.pdf)
+
+“Tendo:em atenção o grande desenvolvimento, tanto na indústria como no comércio, que se tem operado na vila de Barcelos, e atendendo à urgente necessidade de intensificar o ensino industrial e comercial, aproveitando tanto quanto possível o. pessoal adido das escolas primárias superiores ;
+
+Tendo em vista o disposto nos artigos 162.º e 284.º do decreto com fórça de lei n.º 5:029, de 1 de Dezembro de 1918;
+
+Usando da faculdade que me confere o n.º 3.º do ar-“10 DE NOVEMBRO DE 1924 te eee Sm e OE MEI Ota arm e o eme tigo 47.º da Constituição Política da República Portu-guesa:
+
+Hei por bem, sob proposta dos Ministros do Comér-“cio e Comunicacões e da Instrução Pública, decretar o seguinte :
+
+Artigo 1.º É criada na vila de Barcelos, distrito de Braga, ums escola industrial e comercial, que ministrará numa secção industrial o ensino da cerâmica e de trabalhos femininos e numa secção comercial o ensino das escolas comerciais.
+
+Art. 2.º À escola industrial e comercial de Barcelos terá o seguinte quadro de pessoal docente: .

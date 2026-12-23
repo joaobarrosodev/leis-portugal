@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:30962681:por
 title: Resolução n.º 93/87
 short_title: null
-summary: "Autoriza a celebração entre a Região Autónoma dos Açores e o Arquitecto Alberto Pires Florêncio Soeiro, do contrato\
-  \ para a elaboração do \"Projecto para recuperação do imóvel destinado às instalações do Serviço Regional de Estatistica\
-  \ dos Açores, em Angra do Heroísmo - Ilha Terceira.\0"
+summary: Autoriza a celebração entre a Região Autónoma dos Açores e o Arquitecto [nome], do contrato para a elaboração do
+  "Projecto para recuperação do imóvel destinado às instalações do Serviço Regional de Estatistica dos Açores, em Angra do
+  Heroísmo - Ilha Terceira.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4463-1918-170569
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4463-1918-170569
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/14000/09640965.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d220923be2f6c13a1124f497312004e87df5f223a951ecdb9e585a3b0c473142
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -97,18 +100,90 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:39Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4463
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14000/09640965.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14000/09640965.pdf)
+
+Considerando que a classe do professorado primário constitui a grande maioria do professorado português, e que, por essa extensão, pela da população escular que dirige e pela idade desta, da maior receptividade, é das classes de mais determinante influência na sociedade portuguesa ; .
+
+Cabendo. ao Estado bonrar os mais desinteressados obreiros do seu progresso e proporcionar-lhes vantagens de bem-estar que lhes assegurem disposição moral idónea para o grato cumprimento da sua missão, para que se requerem, como indispensáveis dotes, paciência, tranquilidade espiritual e docilidade; .
+
+Sendo poderoso factor do bem-estar, que o Estado sem cessar deseja proporcionar aos professores primários, a garantia duma educação moral e profissional escrupulosa aos seus filhos órfãos mais necessitados e assistência carinhosa, solícita, durante os seus primeiros passos ao ingressarem na vida prática, no exercício das suas profissões:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e en promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º 1 criado, sob a directa dependência da Secretaria de Estado da Instrucio Pública e com sede em Lisboa, e sucursais em Coimbra e Pôrto, um internato de educação moral e profissional para os filhos dos professores primários, denominado Instituto do Professorado Primário.
+
+Art. 2.º O Instituto visa aos fios seguintes: manter um internato onde se faça à educação preparatória, escolar e post-escolar dos filhos dos professores primários, nomeadamente a educaçio normalista; manter cursos práticos anexos à educação normalista para aperfeiçoamento e complemento dela, ou destinados avs alunos que não tenham aptidões pura o exercício do magistório; procurar colocação oficial ou particular condigna aos alunos, quando terminarem os seus cursos; dar 0s meios indispensáveis para a primeira instalação dos “alunos quando sejam colocados, como transporte, mobiliário e enxoval.
+
+Art. 3.º O intervato dura dos seis aos dezanove anos, sob regime de coeducação até os doze anos, dividido em duas secções — masculina e feminina — depois dessa idade.
+
+§ único. O internato puderá ser prorrogado até os vinto e um anos, quando assim seja necessário para completar algum curso profissional.
+
+Art. 4.º E garintida aos alunos do internato a preferência nos casos seguintes e em igualdade de circunstâncias com outros candidatos estranhos ao Instituto:
+
+a) Na matricula nas Escolas Normais Primárias ;
+
+b) Nas pensões de que trata a lei n.º.233 e decreto n.º 2:213;.
+
+e) No provimento das vagas que se derem no corpo docente e muis pessoal do Instituto ;
+
+d) No provimento das vagas de professores das Escolas Normais;
+
+e) No provimênto das vagas de enipregados públicos,. a cujo concurso possam ser. admitidos nos termos da legislação especial. ,
+
+Art, 5.º No Instituto serão ministrados os sefuintes cursos:
+
+a) Instrução primária;
+
+bd) De habilitação ao exame de admissão às Escolas Normais Primárias ;
+
+e) De economia doméstica: e puericultuia ;
+
+- &) De prática e correspondência comercial em lingua francesa e inglesa ;
+
+e) Comercial;
+
+f) De empregado postal e de telegrafista;
+
+9) De enfermagem;
+
+h) Preparatório de farmacopeia.
+
+De todos estes cursos o Instituto passará diploma, com validade oficial.
+
+Art. 6.º Os alunos dividir-se hão em duas categorias: pensionistas, isentos dê todo o pagamento é dispensados de quaisquer emolumentos ou solus, ainda nos documentos oficiais; 6 porcionistas, os que pagarem uma mensalidade variável com a situação económica de suas fsanilias, segundo tabela especial consignada no regulamento.
+
+Art. 7.º As condições de admissão dos alúnos pensionistas e dos porcionístas serão as fixadas no regulamento.
+
+Art. 8.º A direcção do Instituto é exercida por um director é uma sub-directora nomeados pelo Govêrno, que preferirá, sempre que seja possível, um casal.
+
+Art. 9.º O pesspal docente, o médico, o pessoal da secretaria e o pessoal menor, são de livre escolha do Secretário dé Estado da Instrução Pública, de acôrdô com a direcção do Instituto e sempre justificada no respectivo processo de nomeação.
+
+- 10.º O Instituto tem autonomia administrativa, segundo as normas que regulam a autonomia administrativa dos liceus,
+
+§ único. No regulamento do. Instituto serão encorporadas essas normas € fixadas outras que se tornem necessárias pela, índole diversa do estabelecimento.
+
+Art, 11.º Os assuntos de ordem técnica o pedagógicu que respeitem ao Instituto e que não sejam da exclusiva compotôncia do director são geridos pela 1.º Ropartição de Instrução Primária e Normal, da Secretaria de Estado da Instrução Pública.
+
+Art. 12.º Trinta dias depois da data da publicação deste decroto 0 Governo fará publicar o regulamento intorno do Instituto e, de harmonia com a organização dos cursos, divisão dos serviços e distribuição das fuoções, serão fixadas por lei especial a verba necessária para & instalação, a dotação orçamental para despesas ordinárias oa tabela dos vencimentos do pessoal e o número dos alunos admitidos à matrícula no' primeiro ano.
+
+Art. 13.º Fica revogada a legislação em contrário. Detormina-se portanto que todas as autoridades, à quem o conhecimento é execução do presente decreto com fôrça de lei pertencer, o cumpram é façam cumprir e guardar tam inteiramento como nole se contêm.
+
+O Secretário de Estado da Instrução Pública o faça ublicar. Paços do Govêrno da República, 23 de Junho de 1918. —Srpônxio Pais — Jodo Tumagnini de Sousa Barbosa — Alberto Osório de Castro — Amilcar de Castro Abreu e Mota— José Carlos da, Maia — Joaquim do Espirito Santo Lima — Joaquim Mendes do Amaral — Alegandre José Botélho de Vasconcelos e Sá-— José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira.
+
+o ra EEE x ooo ta MA viole

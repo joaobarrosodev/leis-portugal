@@ -85,7 +85,7 @@ Relator: Conselheiro Martins da Fonseca
 
 Acordam no Tribunal Constitucional:
 
-Nestes autos de recurso de constitucionalidade em que é recorrente o Ministério Público e recorrido A., residente no lugar de Aguiar, São Cosme, Gondomar, julga-se válida, em conformidade com o disposto no artigo 681.º do Código de Processo Civil, analogicamente aplicável, a desistência do recurso constante do documento de fls. 17.
+Nestes autos de recurso de constitucionalidade em que é recorrente o Ministério Público e recorrido A., residente no [morada] com o disposto no artigo 681.º do Código de Processo Civil, analogicamente aplicável, a desistência do recurso constante do documento de fls. 17.
 
 Lisboa, 10 de Julho de 1987
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23076-1933-327576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23076-1933-327576
+  content_url: https://files.diariodarepublica.pt/1s/1933/10/22500/17031703.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:31:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 029bb65634fcf098843b3e6468cd25561831abcd03e172f1378437197f7d9c6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:31:30Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23076
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/22500/17031703.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/22500/17031703.pdf)
+
+Atendendo às solicitações dirigidas ao Govêrno;
+
+Ouvida a repartição competente ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta, e eu promulgo, o seguinte:
+
+Artigo 1.º O prazo para entrega das declarações de moagem destinada a farinação de cereais, a que se refere o artigo 1.º do decreto n.º 22:464, de 10 de Abril de 1933, terminará decorridos quinze dias, a contar da data da publicação dêste decreto.
+
+Art. 2.º Ficam suspensos até-terminar o prazo a que se refere o artigo 1.º os processos instaurados até ao presente por falta de declaração.
+
+Art. 3.º Findo o prázo estabelecido no artigo 1.º dêste decreto serão arquivados os autos e processos, a que se refere o artigo 2.º, de que tenha sido recebida declaração ao findar o novo prazo, e será aplicado o artigo 4.º do citado decreto n.º 22:464 aos donos, rendeiros, meeiros e parceiros das moagens que não tenham feito declarações, respondendo cada um pela totalidade da multa.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 3 de Outubro de 1933. — António Oscar DE Fragoso CARMONA — Antónto de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira — Leovigildo Queimado Franco de Sousa.
+
+Tupagnsa NacionNaL DE LigBoA

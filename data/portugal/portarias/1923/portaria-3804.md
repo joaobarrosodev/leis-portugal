@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3804-1923-373047
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3804-1923-373047
+  content_url: https://files.diariodarepublica.pt/1s/1923/11/23400/12781278.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:48:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1893d9993eeba4bd5a83b3779764f153e72bb25bb7e2693acc4dc731fcf8112f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:48:16Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3804
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23400/12781278.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23400/12781278.pdf)
+
+“Tendo sido requerida à necessária antorização para a venda é utilização no território da República Portúguesa das balanças automáticas Dayton, fabricadas por The Dayton Seale Company, Dayton, Ohio, Estados Unidos da América do Norte;
+
+Reconhecendo-se a vantagem e garantia que advém do emprêgo de tais instrumentos de pesar pela sua fácil leitura em mostradores que ficam patentes ao público;
+
+De conformidade com o disposto no artigo 11.º do decreto de 1 de Julho de 1911 e dos artigos 6.º e 7.º do decreto n.º 9:051, de 11 de Agosto de 1923:
+
+| Manda o Govêrno da República Portuguesa, pelo Mi: nistro do Trabalho :
+
+1.º Conceder sutorização para serem utilizadas em transseções comerciais no território da República Portugúesa as balanças automáticas Dayton, construídas por The Dayton Scale Company, Dayton, Ohio, Estados Unidos da América do Norte, não devendo, porém, empregar-se para pesagens inferiores a 5 gramas.
+
+“2.º Encarregar da aferição de tais balanças os engenheiros chefes das Circunscrições Industriais, ou seus delegados técnicos, devendo as correcções ser feitas por meio da tara que estes instrumentos possuem no resertório de um dos pratos e por meio do contrapêso que está ligado ao veio dos cutelos dos ponteiros que giram sôbre os mostradores e devendo marcar-se a aferição por meio dos punções com o escudo da República e com a letra adoptada em cada ano para as aferições.
+
+3.º Conceder para estas balanças as mesmas tolerâncias que estão estabelecidas para os pésos que elas são capazes de pesar.
+
+4.º Estabelecer a taxa de aforição de 105 quando esta operação se fizer nas sedes das Circunscrições Industriais, o 208, acrescida das ajudas de custo e transportes estabelecidos nos serviços do Estado, quando a aferição fôr feita nos estabelecimentos.
+
+5.º Sujeitar estas balanças a todas as demais disposições legais estabelecidas para as balanças em geral.
+
+6.º Dar às taxas consignadas -no. n.º 4.º desta porta» ria o destino do artigo 12.º do decreto n.º 9:051, de 11 de Agosto de 1923.
+
+- Pagos"do Govêrno da República, 5 de Novembro de 1923. — O Ministro do Trabalho, Alberto da Cunha Rocha Saraiva. ea

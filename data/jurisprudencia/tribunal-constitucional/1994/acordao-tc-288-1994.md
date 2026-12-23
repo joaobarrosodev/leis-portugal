@@ -91,7 +91,7 @@ I
 
 - o B., na pena de seis anos e seis meses de prisão e Esc. 100.000$00 de multa, além da pena acessória de expulsão do território nacional pelo período de dez anos, por força do referido artº 34º, números 1 e 2, do D.L. nº 430/83, como autor de um crime de um crime de tráfico de estupefacientes, previsto e punível pelas mencionadas disposições.
 
-2. Do acórdão condenatório recorreu para o Supremo Tribunal de Justiça o arguido António Furtado, defendendo, na motivação de recurso, a revogação da pena de expulsão do território nacional determinada na decisão judicial impugnada.
+2. Do acórdão condenatório recorreu para o Supremo Tribunal de Justiça o arguido [nome], defendendo, na motivação de recurso, a revogação da pena de expulsão do território nacional determinada na decisão judicial impugnada.
 
 Naquele Alto Tribunal, o Representante do Ministério Público, no parecer que emitiu ao abrigo do artº 434º do Código de Processo Penal, sustentou que a interpretação e aplicação feita quanto à norma constante do nº 2 do artº 34º do D.L. nº 430/83 foi inconstitucional, por violar o disposto nos artigos 30º, nº 4 e 32º, nº 5, da Constituição.
 
@@ -121,7 +121,7 @@ Na verdade, em todos eles se entendeu (aliás na esteira de muitos outros Acórd
 
 3. No fundo - e como parece claramente resultar do raciocínio expendido no mais recente dos mencionados arestos - para se alcançar o juízo de inconstitucionalidade quanto à concreta aplicação dessa sorte de preceitos da lei ordinária, o que haverá de saber é se existem direitos civis, profissionais ou políticos que possam ser atingidos por essa mesma aplicação, pois que, na hipótese de tais direitos inexistirem, não se poderá dizer que dela resulte a respectiva privação.
 
-4. Sendo isto assim, haveria, no caso ora sujeito à sindicância deste Tribunal, que saber qual a concreta aplicação que o Supremo Tribunal a quo fez da norma ínsita no nº 2 do artº 34º do D.L. nº 430/83, isto é, se o arguido António Pinto Soares Furtado tinha, ou não, de modo efectivo, o «direito» de permanência ou de estabelecimento - nomeadamente de fixar residência - em Portugal, direito esse que o Diploma Básico não confere, sem mais, aos estrangeiros (cfr. Gomes Canotilho e Vital Moreira, Constituição da República Portuguesa Anotada, 3ª edição revista, 210).
+4. Sendo isto assim, haveria, no caso ora sujeito à sindicância deste Tribunal, que saber qual a concreta aplicação que o Supremo Tribunal a quo fez da norma ínsita no nº 2 do artº 34º do D.L. nº 430/83, isto é, se o arguido [nome] tinha, ou não, de modo efectivo, o «direito» de permanência ou de estabelecimento - nomeadamente de fixar residência - em Portugal, direito esse que o Diploma Básico não confere, sem mais, aos estrangeiros (cfr. Gomes Canotilho e Vital Moreira, Constituição da República Portuguesa Anotada, 3ª edição revista, 210).
 
 4.1. Simplesmente, não fornecem os autos elementos bastantes para este Tribunal poder afirmar se, na realidade, o cidadão em causa era detentor de um tal «direito» (como, por exemplo sucedeu nas hipóteses tratadas nos Acórdão n.ºs 434/93 - cfr. ponto 5, parte final - e 459/93 - cfr. ponto 3., sexto período), motivo pelo qual falecem dados de facto que permitam, abalizadamente, saber qual a aplicação concreta da norma em apreço que foi feita no acórdão ora impugnado.
 

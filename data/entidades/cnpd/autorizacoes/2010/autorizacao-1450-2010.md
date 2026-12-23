@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22484
 title: Autorização da CNPD n.º 1450/2010
 short_title: null
-summary: Ana Margarida Leitão Moreira — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Margarida Leitão Moreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 715/2010
 AUTORIZAÇAO N.° 14SC
 /2010
-Ana Margarida Leitão Moreira, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional de avaliação da curso de normalidade da histeresis ocular na população portuguesa, em função da idade, comprimento axial do olho, Keratrometria médica, espessura central da córnea, refracção ocular e pressão arterial.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional de avaliação da curso de normalidade da histeresis ocular na população portuguesa, em função da idade, comprimento axial do olho, Keratrometria médica, espessura central da córnea, refracção ocular e pressão arterial.
 Serão incluídos no estudo os indivíduos entre os 14 e 70 anos de idade que frequentem a consulta de rotina de oftalmologia nos centros participantes. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
 No caderno de recolha de dados não há identificação nominal do titular, sendo aposto um código de doente. A chave desta codificação só pode ser conhecida do médico assistente.
@@ -101,7 +101,7 @@ DE PROTECÇAO DE DADOS refracção ocular, comprimento axial e espessura central
 O fundamento de legitimidade é o consentimento expresso do titular dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impõe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo. O estudo deve ter em conta o superior interesse da criança.
 Assim, nos termos do artigo 28°, n.º1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Ana Margarida Leitão Moreira
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional de avaliação da curso de normalidade da histeresis ocular na população portuguesa, em função da idade, comprimento axial do olho, Keratrometria médica, espessura central da córnea, refracção ocular e pressão arterial.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade e sexo), cirurgia oftalmológica, tratamento oftalmológico, anti-hipertensor ocular, corticosteróide,
 AINE's, lentes de contacto, pressão arterial, pressão intra-ocular, histeresis, pressão intra-ocular corrigida, Keratrometria, espessura central da cónea, comprimento axial da córnea, retracção ocular.

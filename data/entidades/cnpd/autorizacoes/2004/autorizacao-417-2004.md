@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14583
 title: Autorização da CNPD n.º 417/2004
 short_title: null
-summary: VICTOR MANUEL DIAS JORGE - MÉDICO (ADESÃO AO NETMÉDICO) — Contra-ordenação por falta de notificação de tratamento
-  de videovigilância
+summary: '[nome] - MÉDICO (ADESÃO AO NETMÉDICO) — Contra-ordenação por falta de notificação de tratamento de videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VICTOR MANUEL DIAS JORGE - MÉDICO (ADESÃO AO NETMÉDICO)'
+- 'Entidade: [nome] - MÉDICO (ADESÃO AO NETMÉDICO)'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

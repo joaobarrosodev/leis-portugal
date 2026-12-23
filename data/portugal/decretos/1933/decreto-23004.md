@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23004-1933-319493
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23004-1933-319493
+  content_url: https://files.diariodarepublica.pt/1s/1933/08/19600/15901591.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:21:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 99e96b0a7f7472d4a3327fa2003f8af47db659d6d8430b1f335270cc0832c3bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:21:40Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23004
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/08/19600/15901591.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/08/19600/15901591.pdf)
+
+Devendo, nos termos da última parte do & 2.º do artigo 1.º do decreto-lei n.º 22:186, de 13 de Fevereiro de 1933, transitar para o actual ano económico os saldos das dotações para obras de cdifícios públicos mandadas incluir no orçamento que vigorou para o ano económico de 1982-1933 de conta do empréstimo de 115:000.000$ autorizado para a conclusão da construção dos referidos edifícios pelo 3.º do artigo 31.º do decreto-lei n.º 21;426, de 30 de Junho de 1932, e artigo 1.º do decreto n.º 22:186, acima referido;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição e com fundamento na última parto do § 2.º do artigo 1.º do decreto-lei n.º 22:186, de 13 de Fevereiro de 1933, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Do orçamento do Ministério das Obras Públicas e Comunicações que vigorou para o ano económico de 1932-1933 são transferidos para o orçamento do mesmo Ministério actualmente em vigor os saldos das dotações destinadas à conclusão de edificios públicos, a que se referem o decreto-lei n.º 22:186, de 13 de Fevereiro de 1933, e a relação publicada no Diário do Govêrno, 2.º sério, de 25 de Maio de 19383, constantes do mapa junto, que, baixando assinado pelo Ministro das Obras Públicas e Comunicações, fica fazendo parte integrante dêste decreto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Agosto de 1933. — AnTÓNIO ÓscaR DE FRAGOSO CARMONA — António de Oliveira Salazar - Duarte Pacheco. -
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

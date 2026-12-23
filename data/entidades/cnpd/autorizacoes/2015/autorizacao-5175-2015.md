@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:77892
 title: Autorização da CNPD n.º 5175/2015
 short_title: null
-summary: Ana Heloísa da Silva Ribeiro — Estudo intitulado "Hipotensão Ortostática - qual a relação com a lesão de órgão alvo
-  no indivíduo idoso hipertenso?".
+summary: '[nome] — Estudo intitulado "Hipotensão Ortostática - qual a relação com a lesão de órgão alvo no indivíduo idoso
+  hipertenso?".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Heloísa da Silva Ribeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Processo N.º 17530/2014| 1 / p
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 5/15 12015 1. Pedido
-Ana Heloísa da Silva Ribeiro notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Hipotensão Ortostática - qual a relação com a lesão de órgão alvo no indivíduo idoso hipertenso?".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Hipotensão Ortostática - qual a relação com a lesão de órgão alvo no indivíduo idoso hipertenso?".
 Com este projeto a responsável pretende caracterizar uma população idosa do ponto de vista da presença de hipotensão ortostática, hipotensão noturna, da sua relação com o consumo de sal, bem como da sua relação com lesão de órgão alvo, nomeadamente lesão vascular, renal, e cardíaca.
 Serão participantes no estudo idosos de ambos os sexos, com idade superior a 65 anos, avaliados em consulta pela responsável, no Centro Hospitalar de Entre o Douro e Vouga.
 A participação no estudo consistirá na recolha dos dados pela responsável, médica assistente, no âmbito do acompanhamento clínico habitual da doença.
@@ -130,7 +130,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Heloísa da Silva Ribeiro;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Hipotensão Ortostática - qual a relação com a lesão de órgão alvo no indivíduo idoso hipertenso?";
 Categoria de Dados pessoais tratados: código do participante; sexo, idade, peso, altura, indice de massa corporal, presença de fatores de risco cardiovascular (dislipidemia, Diabetes mellitus e tabagismo actual e passado); presença/ausência de
 HBP em indivíduos do sexo masculino; colesterol total, LDL-c e HDL-c; tensão arterial sistólica e diastólica, pressão de pulso e frequência cardíaca (em posição sentado e após 1 e 3 minutos de ortostatismo); perfil tensional em MAPA, presença de HO documentada e média tensional noturna; cumprimento de terapêutica anti-hipertensora (número total de fármacos e frequência absoluta e relativa de cada classe farmacológica: Antagonistas dos receptores da Angiotensina, Inibidores da Enzima

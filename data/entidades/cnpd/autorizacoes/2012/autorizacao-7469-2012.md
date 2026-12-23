@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:47665
 title: Autorização da CNPD n.º 7469/2012
 short_title: null
-summary: Fernando de Azevedo Mascarenhas — Prescrição eletrónica
+summary: '[nome] — Prescrição eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fernando de Azevedo Mascarenhas'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -80,7 +80,7 @@ COMIssio NACIONAL
 DEPROTECçiO DEDADOS
 AUTORIZAÇÃO N° "/-ftG ~ /2012
 I. Pedido de autorização
-Fernando de Azevedo Mascarenhas notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico, utilizando a aplicação da WinGCS - Gestão de Cuidados de Saúde, Lda., de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico, utilizando a aplicação da WinGCS - Gestão de Cuidados de Saúde, Lda., de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão de consultas d) Faturação.
@@ -158,7 +158,7 @@ III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - d.n.o2 e 4 do artigo 7.°, aI. a)
 do n.o 1 do 28.°, aI. b) do n.o 1 do art. 23.° e art. 30° da Lei n.O67/98 - com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: Fernando de Azevedo Mascarenhas 2. Categorias de dados pessoais tratados: n.Ode processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.Ode
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: n.Ode processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.Ode
 SI/Passaporte/Carta de Condução, NIF, n.ode utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico,
 MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos
 Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de faturação.

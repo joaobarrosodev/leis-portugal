@@ -115,7 +115,7 @@ Nota Curricular
 
 Nome: Vlademiro Jorge Fortes Duarte
 
-Data de nascimento: 05/07/1982
+Data de nascimento: [data]
 
 Formação académica:
 

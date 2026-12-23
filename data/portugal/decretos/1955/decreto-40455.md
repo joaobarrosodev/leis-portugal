@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40455-1955-248817
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40455-1955-248817
+  content_url: https://files.diariodarepublica.pt/1s/1955/12/28100/12971298.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bae80dc77df81cae0fffd2b80509183d4051169298a1a2952f4782686f4d60b8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:48Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40455
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/12/28100/12971298.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/12/28100/12971298.pdf)
+
+Considerando que foi adjudicada à Empresa de Empreitadas de Electricidade, L.?, a empreitada complementar de execução das instalações eléctricas do novo edifício da Faculdade de Medicina da Cidade Universitária de Coimbra;
+
+Considerando que para a execução de tais trabalhos está fixado o prazo de sessenta dias, que abrange parte do ano económico de 1955 e parte do de 1956;
+
+Tendo em vista o § único do artigo 4.º do Decreto n.º 27563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do ar tigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Comissão Administrativa do Plano de Obras da Cidade Universitária de Coimbra a celebrar contrato adicional com a Empresa de Empreitadas de Electricidade, L.º?, para a empreitada complementar de execução das instalações eléctricas do novo edifício da Faculdade de Medicina da Cidade Universitária do Coimbra, pela importância de 4471.7008.
+
+Art. 2.º Seja qual for o valor dos trabalhos a realizar, não poderá a Comissão Administrativa do Plano de Obras da Cidade Universitária de Coimbra despender com pagamentos relativos aos trabalhos executados, por virtude do contrato adicional, mais de 322.121$80 no corrente ano e 125.578$20, ou o que se apurar como saldo, no . ano de 1956.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Dezembro de 1955. — Fraxcisco Higino CraveIRO LOPES — António de Oliveira Salazar — António Manuel Pinto Barbosa — Eduardo de Arantes e Oliveira.

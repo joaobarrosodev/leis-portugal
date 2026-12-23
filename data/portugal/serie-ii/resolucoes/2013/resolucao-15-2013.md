@@ -163,7 +163,7 @@ Dados Pessoais:
 
 Luís Manuel Flores de Carvalho
 
-Nascido a 20.10.63 em Angola
+Nascido a [data] em Angola
 
 Habilitações Académicas:
 
@@ -201,7 +201,7 @@ Dados Pessoais:
 
 Filipe António Alves da Silva
 
-Nascido a 13 de janeiro de 1954
+Nascido a [data]
 
 Habilitações Académicas:
 
@@ -229,7 +229,7 @@ Dados Pessoais:
 
 Montezuma Boaventura Guimarães Dumangane
 
-Nascido em 2 de setembro de 1971
+Nascido em [data]
 
 Habilitações Académicas:
 

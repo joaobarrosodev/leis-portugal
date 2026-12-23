@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:108059
 title: Autorização da CNPD n.º 8179/2017
 short_title: null
-summary: João Miguel Pereira Fernandes — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João Miguel Pereira Fernandes'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 12085/ 2017
 AUTORIZAÇÃO N.º 8179/ 2017
-João Miguel Pereira Fernandes, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no endereço Travessa das Fontaínhas, n.º 1, 2º andar 1100-248 Lisboa
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Áreas comuns/ Zonas internas de circulação.
 Há visualização das imagens em tempo real.
@@ -91,11 +91,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 1 Disponível em www.cnpd.pt/bin/orientacoes/principiosvideo.htm
 
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável João Miguel Pereira Fernandes
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Travessa das Fontaínhas, n.º 1, 2º andar 1100-248 Lisboa
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

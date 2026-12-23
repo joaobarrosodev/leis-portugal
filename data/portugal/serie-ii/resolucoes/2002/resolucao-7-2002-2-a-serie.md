@@ -125,7 +125,7 @@ Curriculum vitae
 
 Nome: Joaquim Rafael Costa de Oliveira Moura.
 
-Data de Nascimento: 11 de Novembro de 1955.
+Data de Nascimento: [data].
 
 Habilitações Literárias:
 
@@ -165,7 +165,7 @@ Curriculum vitae
 
 Nome: Paulo Alexandre Marmeleiro de Sousa.
 
-Data de Nascimento: 23 de Dezembro de 1963.
+Data de Nascimento: [data].
 
 Habilitações Literárias:
 
@@ -199,7 +199,7 @@ Curriculum vitae
 
 Nome: Armando Jorge Crespo Duarte Vitorino.
 
-Data de nascimento: 14 de Junho de 1955.
+Data de nascimento: [data].
 
 Habilitações Literárias:
 

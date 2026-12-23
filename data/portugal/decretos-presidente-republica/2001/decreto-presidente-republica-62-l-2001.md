@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:374042:por
 title: Decreto do Presidente da República n.º 62-L/2001
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Manuel Santos Vieira Tavares
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Manuel Santos Vieira Tavares, de 36 anos de idade, no processo n.º 559/99.3TBPTB do 1.º Juízo do Tribunal Judicial da Comarca de Portimão é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 36 anos de idade, no processo n.º [número] do 1.º Juízo do Tribunal Judicial da Comarca de Portimão é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

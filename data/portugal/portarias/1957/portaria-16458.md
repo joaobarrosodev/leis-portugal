@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16458-1957-253252
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16458-1957-253252
+  content_url: https://files.diariodarepublica.pt/1s/1957/11/25000/10471047.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:03:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 165249c4d4ddb55e385a309de9b38b0b1d80e8e9b4bd8889d46b4a152d96a1c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:03:07Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16458
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/25000/10471047.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/25000/10471047.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional, que, nos termos do § 4.º do artigo 48.º do Decreto-Lei n.º 40 949, de 28 de Dezembro de 1956, os conselhos administrativos das unidades e estabelecimentos militares da Força Aérea a seguir indicados sejam autorizados a sacar, em conta do capítulo 3.º do orçamento ordinário do Ministério das Finanças em vigor, as importâncias que lhes vão designadas :
+
+Artigo 102.º, n.º 3), alínea a):
+
+Base aérea n.º 6. . ... cc... 107870 Artigo 102.º, n.º 3), alinea 5):
+
+Base aérea n.º 1. ..... 829400
+
+Base aérea n.º 6. .... - 64.426$80
+
+Aeródromo-base n.º 2 . 107390 65.363$70 Artigo 107.º, n.º 1):
+
+Base adrean.º 6. ..... 14.596$70
+
+Aeródromo-base n.º 2 785800 15.381$70 Presidência do Conselho, 5 de Novembro de 1957. — Pelo Ministro da Defesa Nacional, Kaulza Oliveira de Arriaga, Subsecretário de Estado da Aeronáutica.
+
+MINISTÉRIOS DO INTERIOR E DAS FINANÇAS

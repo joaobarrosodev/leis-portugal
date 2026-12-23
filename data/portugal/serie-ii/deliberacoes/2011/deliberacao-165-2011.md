@@ -105,7 +105,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Vítor Manuel Morado Silva, nascido a 3 de Julho de 1961.
+Vítor Manuel Morado Silva, nascido a [data].
 
 Licenciado em Engenharia Mecânica, pelo Instituto Superior de Engenharia de Coimbra.
 

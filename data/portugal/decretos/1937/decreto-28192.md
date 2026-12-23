@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28192-1937-434842
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28192-1937-434842
+  content_url: https://files.diariodarepublica.pt/1s/1937/11/26800/12231223.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:34:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 448bae7cb6888544f568f934691841fd776ffd464a9089ebee4149c9f04fb675
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:34:40Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28192
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/26800/12231223.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/26800/12231223.pdf)
+
+Ao abrigo do disposto no artigo 2.º do regulamento das indústrias insalubres, incómodas, perigosas ou tóxicas, aprovado pelo decreto n.º 8:364, de 25 de Agosto de 1922, e tendo sido ouvidos os Conselhos Superiores de Higiene e da Indústria :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Na tabela 1 anexa ao regulamento- das indústrias insalubres, incómodas, perigosas ou tóxicas, aprovado pelo decreto n.º 8:364, de 25 de Agosto de 1922, são introduzidas as seguintes alterações:
+
+1.º — Eliminação da rubrica «Niquelagem. V. Galvanoplastia — 2.º classe — Cheiro e perigo de incên-
+
+2.3 — Substituição da rubrica «Oleados, encerados, tecidos ou feltros envernizados (fabricação de) — 1.º classe — Idem», por «Oleados, encerados, teci-* dos ou feltros envernizados (fabricação de) — 2.º classe — Cheiro e perigo de incêndio» ;
+
+3.º: — Substituição da rubrica «Galvanoplastia (oficinas de) — 3.º classe — Emanações nocivas e inquinação das águas», por «Metalização electrolítica, (oficinas de)», com a mesma classe é inconvenientes. Publique-se e cumpra-se como nêle se contém.
+
+E Paços do Govêrnó da República, 17 de Novembro de 1937. — AxtóxIO OSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Pedro Teotónio Pereira.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30378-1940-194229
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30378-1940-194229
+  content_url: https://files.diariodarepublica.pt/1s/1940/04/08500/05100510.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 43fa7baf980475ef6287b15eb72b29d5c72e5611063311ab7abcad158a7aa78d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:30Z'
+  checked_at: '2026-12-23T14:48:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30378
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/04/08500/05100510.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/04/08500/05100510.pdf)
+
+Convindo alterar no orçamento de despesa da Admimnistração Geral do Pôxto de Lisboa actualmente em vigor a redacção da rubrica do n.º 3) do artigo 3.º, referente a gratificações por serviços de mergulhador, de maneira a abranger também as gratificações por serviços de reboque especial, de assistência ou de salvamento mencionadas no artigo 13.º do regulamento de tarifas do mesmo pôrto, anexo ao decreto m.º 24:831, de 31 de Dezembro de 1934;
+
+Tendo em vista o disposto no § único do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É alterada a redacção da dotação do n.º 3) «Cratificações por serviços de mergulhador» do artigo 3.º «Remunerações acidentais» do orçamento privativo de despesas da Administração Geral do Pôrto de Lisboa em vigor no actual ano económico, a qual ficará com a designação de «Grratificações por serviços de mergulhador e de reboque especial, de assistência ou de salvamento».
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 de Abril de "1940. — AntTónxIO ÓSCAR DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

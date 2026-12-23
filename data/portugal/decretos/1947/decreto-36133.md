@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36133-1947-413789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36133-1947-413789
+  content_url: https://files.diariodarepublica.pt/1s/1947/02/02800/00830083.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:11:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2016c4880d9978b078f3271f5b6e1f015a2e13028197c4eab80b14164e66cf26
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:11:44Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36133
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/02/02800/00830083.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/02/02800/00830083.pdf)
+
+Tendo o governador da colónia de Cabo Verde exposto ao Governo da metrópole a necessidade urgente de obter fundos para impulsionar o desenvolvimento dos meios de produção agrícola do arquipélago ;
+
+Reconhecendo-se que só por meio do recurso ao crédito é possível obter o dinheiro indispensável para o fim em vista;
+
+Atendendo à conveniência de se aproveitar uma parte do empréstimo a contrair para a amortização total do saldo do empréstimo de 15:000.000$ contraído pela referida colónia na Caixa Geral de Depósitos, Crédito e Previdência em 1934;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu § 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colônias decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o governo da colónia de Cabo Verde a contrair no Banco Nacional Ultramarino um empréstimo da importância de 10:000.000$, moeda metropolitana, à taxa de juro de 3 por cento ao ano, amortizável em doze anuidades.
+
+único. A primeira anuidade será paga em 30 de Junho de 1948 e as restantes em igual data dos anos seguintes.
+
+Art. 2.º Do empréstimo referido no artigo anterior será utilizada a quantia que for necessária para liquidacão total do saldo do empréstimo de 15:000.000$ contraído pela colónia de Cabo Verde na Caixa Geral de Depósitos, Crédito 9 Previdência por escritura de 3 de Abril de 1934.
+
+§ único. A parte restante do empréstimo será utilizada como for proposto pelo governo da colónia e aprovado pelo Ministro das Colônias.
+
+Art. 3.º Os diplomas que o governo da colónia publicar para efectivação de despesas com contrapartida nos fundos do empréstimo mencionarão sempre os despachos ministeriais que autorizaram essas despesas.
+
+Art. 4.º A importância do empréstimo será depositada na sede do Banco Nacional Ultramarino, em Lisboa, numa conta especial à ordem do governador da colónia de Cabo Verde.
+
+Art. 5.º O governo da colónia poderá fazer amortizações antecipadas em conta do empréstimo autorizado pelo artigo 1.º deste decreto.
+
+Art. 6.º A colónia de Cabo Verde inscreverá no seu orçamento de cada ano a verba necessária para O pagamento dos encargos deste empréstimo.
+
+§ único. E o governador da colónia de Cabo Verde autorizado a abrir um crédito especial para pagamento dos juros vencidos até 30 de Junho do corrente ano, utilizando como contrapartida a verba inscrita no orçamento vigente para pagamento à Caixa Geral de Depósitos, Crédito o Previdência dos encargos do empréstimo de 15:000.000$.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Cabo Verde.
+
+Paços do Governo da República, 4 de Fevereiro de 1947. — ANTÓNIO UsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Marcello José das Neves Alves Caetano.

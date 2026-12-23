@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4298
 title: Autorização da CNPD n.º 1499/2006
 short_title: null
-summary: PAULA CRISTINA NUNES DA SILVA F. DE OLIVEIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULA CRISTINA NUNES DA SILVA F. DE OLIVEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc 1091/06
 Autorização n° 1499/06
 A) O pedido
 Morgado & Fernando, Lda., sociedade por quotas, vem notificar um tratamento pel de vídeovigilância constituído por 3 câmaras fixas, destinadas à captação de som e imagem com gravação (sistema CCTV), nas suas instalações sitas na
-Rua Correia Teles, 73-A, em Lisboa. As câmaras vão abranger a zona interior do estabelecimento comercial.
+[morada]. As câmaras vão abranger a zona interior do estabelecimento comercial.
 Como finalidade do tratamento é indicada a protecção de pessoas e bens.
 Afirma-se que não haverá comunicação nem interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.
 B) Apreciação

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1614-1915-409722
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1614-1915-409722
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/10600/05000500.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:07:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cac03800816bb5ccff71dfb746975dd134b21e678226c903719ee0563412b3e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:07:21Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1614
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/10600/05000500.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/10600/05000500.pdf)
+
+Verificando-se que a distribuição da verba destinada à melhoria dos vencimentos dos funcionários do Ministério de Instrução Pública, estabelecida pelo decreto n.º 1:183, de 5 de Dezembro de 1914, na parte respeitante aos chefes de repartição, apenas compreende os antigos funcionários desta categoria nomeados anteriormente à promulgação da lei n.º 12, de-7 de Julho de 1913, que instituíu êste Ministério, não abrangendo aqueles que por virtude das disposições da citada lei n.º 12 foram nomeados para exercer as funções de chefes de repartição ;
+
+Reconhecendo-se que, exercendo todos funções de categorias semelhantes, exigindo-se a todos a mesma assiduidade ao serviço, e atribuindo-se-lhes idênticas obrigações e responsabilidades, não seria justo nem equitativo que só alguns participassem duma melhoria que essencialmente foi determinada no intuito de fazer cessar quanto possível desigualdades de vencimentos entre as diferentes categorias de funcionários públicos das Secretarias de Estado: º
+
+* Hei por bem decretar, sob proposta dos Ministros das Financas e de Instrução: Pública, que a verba de 35298,
+
+PA LLto r pa que fez parte do mapa anexo ao mencionado decreto n.º 1:183,. de 5 de Dezembro de 1914, seja igualmente distribuída por todos os chefes de repartição do Ministério de Instrução Pública, no exercício efectivo das suas respectivas funções à data da promulgação do citado decreto. p
+
+Os Ministros das Finanças e de Instrução Pública assim o tenham entondido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 5 de Ju-"nho de 1915.— Joaquim Teófilo Braga — Sebastião de Magalhães Lima — Tomé José de Barros Queiroz.

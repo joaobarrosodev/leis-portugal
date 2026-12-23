@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:262153:por
 title: Portaria n.º 62/2007
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Manuel Azinhais Nabeiro a zona de caça turística da Herdade de Argamassas
-  e Adães, englobando vários prédios rústicos sitos na freguesia de Nossa Senhora da Graça dos Degolados, município de Campo
-  Maior (processo n.º 4504-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade de Argamassas e Adães, englobando
+  vários prédios rústicos sitos na freguesia de Nossa Senhora da Graça dos Degolados, município de Campo Maior (processo n.º
+  4504-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -114,7 +114,7 @@ Ouvido o Conselho Cinegético Municipal de Campo Maior:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a Manuel Rui Azinhais Nabeiro, com o número de pessoa colectiva 108502627 e sede na Avenida de Calouste Gulbenkian, 7320-025 Campo Maior, a zona de caça turística da Herdade de Argamassas e Adães (processo n.º 4504-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Nossa Senhora da Graça dos Degolados, município de Campo Maior, com a área de 511 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de pessoa colectiva [número] e sede na [morada], a zona de caça turística da Herdade de Argamassas e Adães (processo n.º 4504-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Nossa Senhora da Graça dos Degolados, município de Campo Maior, com a área de 511 ha.
 
 2.º A concessão de alguns terrenos em áreas classificadas poderá terminar sem direito a indemnização sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até um máximo de 10% da área total da zona de caça.
 

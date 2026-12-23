@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14021
 title: Autorização da CNPD n.º 294/2009
 short_title: null
-summary: ROGÉRIO DA CRUZ RIBEIRO (ARMEIRO) — Videovigilância - Armeiro
+summary: '[nome] (ARMEIRO) — Videovigilância - Armeiro'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ROGÉRIO DA CRUZ RIBEIRO (ARMEIRO)'
+- 'Entidade: [nome] (ARMEIRO)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,8 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 5097/07
 AUTORIZAÇÃO N.°294/2009
-I - Pedido 1. Rogério da Cruz Ribeiro (armeiro) veio notificar junto da Comissão Nacional de
-Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na Rua da Varzea, n.º1 A, em Torres Vedras.
+[nome] veio notificar junto da Comissão Nacional de
+Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na [morada]
 2. Segundo informações fornecidas pela requerente, o sistema é composto por duas câmaras, que irão captar imagens do estabelecimento, entrada e armeiro.
 O responsável pelo tratamento declara que não existe comissão de trabalhadores.
 II - Análise
@@ -115,7 +115,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.º 6 e 117.°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.º 2, e 28.", n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Rogério da Cruz Ribeiro
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.° 67/98.

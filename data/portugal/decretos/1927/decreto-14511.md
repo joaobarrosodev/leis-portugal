@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14511-1927-677789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14511-1927-677789
+  content_url: https://files.diariodarepublica.pt/1s/1927/10/24100/21442144.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:19:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 30c36a1204adeeb35e91c0bf233d3a0bfa6867b53f7c396057c60c9b8f6a2515
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:19:22Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14511
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/24100/21442144.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/24100/21442144.pdf)
+
+Considerando que entre as atribuições conferidas pelo artigo 5.º da lei n.º 1:873, do 31 de Maio de 1926, à comissão liquidutária do Banco Angola e Metrópole se compreende a de vender em hasta pública os bens arrolados ou suspender as praças se o julgar conveniente aos interêsses que lhe estão confiados ;
+
+Considerando porém que o Estado por um lado tem interôsses ligados à liquidação do Banco Angola e Metrópole e por outro lado carece de adquirir edifícios para instalação conveniente de alguns dos seus serviços;
+
+Considerando que deve haver-se como acto de boa administração a adjudicação ou venda dos prédios arrolados pelo valor da sua avaliação, tanto mais que alguns dêsses prédios não têm obtido lançador, quer na primeira, quer na segunda praça;
+
+Considerando que com orientação idêntica foi publicado o decreto n.º 12:649, de 15 de Novembro de 1920;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º A comissão liquidatária do Banco Angola e Metrópole, criada pela lei n.º 1:873, de 31 de Muio de 1926, tornecerá ao Estado, por intermédio do Ministério das Finanças, uma lista dos prédios que haja arrolado o que estejam em condições de ser vendidos e da qual conste a respectiva avaliação.
+
+Art. 2.º O Estado no prazo de oito dias, a contar do recebimento da lista, comunicará à comissão 'iquidatária se deseja ou não adquirir qualquer dos prédios.
+
+Art. 3.º As compras serão feitas dentro dos oito dias seguintes pelo preço da avaliação e mediante um auto de adjudicação, que valerá para todos os efeitos como auto e carta de arrematação.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Goyêôrno da República, 31 de Outubro de 1927. — AntÓNIO ÓSCAR DE Fracoso Carmona — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodriques — Artur Jvens Ferraz — João Belo — José Alfredo Mendes de Magalhites — Felisberto Alves Pedrosa.

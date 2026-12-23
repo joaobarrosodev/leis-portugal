@@ -121,7 +121,7 @@ validation:
 
 Pedido de declaração de ilegalidade de normas n.º 2791/99. 1.ª Secção de Contencioso Administrativo.
 
-Recorrente: José Eduardo Figueira de Castro Neves, coronel de cavalaria reformado, residente na Rua de Américo Durão, 8, 1.º, direito, 1900-064 Lisboa.
+Recorrente: [nome], coronel de cavalaria reformado, residente na [morada].
 
 Autoridades recorridas: Primeiro-Ministro e Ministro das Finanças.
 

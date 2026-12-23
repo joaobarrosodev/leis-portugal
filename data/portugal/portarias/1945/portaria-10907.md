@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10907-1945-613382
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10907-1945-613382
+  content_url: https://files.diariodarepublica.pt/1s/1945/03/06500/02050205.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:28:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 652664b88b22c4b38731d3d660ea3750f163782d638e3bb4525c9dde1e558d63
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:28:28Z'
+  checked_at: '2026-12-23T14:49:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10907
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/03/06500/02050205.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/03/06500/02050205.pdf)
+
+Atendendo a que os propostos e auxiliares dos tesoureiros da Fazenda Pública são indivíduos da escolha e confiança dêstes, embora de nomeação condicionada a formalidades, habilitações literárias e idade expressas na lei, e acontecendo por isso que a substituição temporária dos primeiros nos seus impedimentos legais e necessária nomeação de outros causa frequentes embaraços à Administração, convindo, portanto, restringir êsse inconveniente ao mínimo possível, senão em todas as tesourarias, pelo menos nas de maior movimento :
+
+Manda o Govêrno da República Portuguesa, pelo Mi-" nistro das Finanças, observar o seguinte:
+
+1) Os propostos dos tesoureiros nas tesourarias da Fazenda Pública com direito a pessoal auxiliar, nos termos do decreto-lei n.º 31:670, de 22 de Novembro de 1941, serão substituídos nos seus impedimentos legais nas condições do número seguinte.
+
+2) Se o impedimento, devidamente comprovado, exceder trinta dias, por motivo de doença ou de serviço militar; será o proposto substituido, por nomeação obrigatória e interina, pelo auxiliar da respectiva tesouraria. No caso de haver mais de um auxiliar, a nomeação recairá no que a essa data aufira maior remuneração nos termos do mencionado decreto e, ém igualdade de remunerações, no indicado pelo tesoureiro. ' a) No caso de nomeação para o cargo de tesoureiro, interino noutro concelho, nos termos do artigo 44.º do decreto-lei n.º 22:728, de 24 de Junho de 1933, será o proposto, efectivo ou interino, desde logo substituído nos termos aplicáveis do corpo dêste número;
+
+b) O proposto interino nomeado nos termos -da alínea anterior será substituído nas mesmas condições, na função de auxiliar, por indivíduo que reúna os requisitos legais.
+
+3) O disposto nos artigos antecedentes não prejudica o estabelecido na legislação vigente sôbre incompatibilidades de sexo ou grau do parentesco para o exercício do cargo de proposto.
+
+Ministério das Finanças, 27 de Março de 1945. — O Ministro das Finanças, João Pinto da Cosa Leite.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1483-1918-169218
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1483-1918-169218
+  content_url: https://files.diariodarepublica.pt/1s/1918/08/18200/15481548.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:58:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1bd3ec6ac57a368ad6b656d89cf77f21ac8737f2f030be89f6996bb7aa14ca96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:58:06Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1483
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/08/18200/15481548.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/08/18200/15481548.pdf)
+
+Sendo conveniente, em vista da reorganização da Secretaria de Estado da Marinha, estabelecida pelo decreto n.º 4:451, de 16 de Junho do corrente ano, determinar provisóriamente a constituição dos conselhos administrativus das diversas repartições, por forma a evitar quaisguer perturbações nos serviços, até que definitivamente entrem em exercício os que foram fixados pelo respcetivo regulamento:
+
+Manda o Govêrno da Ropública Portuguesa, pelo Seocretário de Estado, interino, da Marinha, que se observe o seguinte:
+
+1.º Continuam com as suas actuais funções todos os conselhos administrativos agora existentes, com as alterações abaixo indicadas;
+
+2.º A constituição dêstes conselhos será a que se acha estabolecida na legislação vigente, com excepção do da antiga Majoria General da Armada, que será presidido pelo chefe mais graduado ou antigo da 1.º ou 2.º Repartição da 2.º Direcção Geral da Marinha, servindo de vogal o oficial da classe de marinha que se lhe seguir em graduação ou antiguidade e de secretário-tesoureiro o chefu da 3.º secção da antiga 6.º Repartição da mesma Majoria.
+
+3.º O conselho administrativo da 3.º Repartição da antiga Direcção Geral da Marinha será presidido temporáriamente pelo sub-chefe da mesma Repartição, O serviço do conselho administrativo da antiga 1.º Repartição da mesma Direcção Geral passa a scr efectuado pelo da antiga 5.º Repartição da referida Direcção.
+
+4.º O conselho administrativo da antiga Direcção das Construções Navais será presidido pelo actual chefe da 1.º Repartição da 8.º Direcção Geral da Secretaria de Estado da Marinha; o da antiga Direcção do Material de Guerra da Marinha, pelo chefe da 2.º Repartição da mesma Direcção Geral; o da antiga 4.º Repartição da Direcção Geral da Marinha pelo chefe da 5.º Repartição da mesma 3.º Direcção Geral; o da antíga Direcção dos Depósitos do Marinha pelo actual chefe da 1.º Repartição da 4.º Direcção Geral da Secretaria de Estado da Marinha e o da antiga 5.º Repartição da Direcção Geral da Marinha pelo sub-chefe da mesma Repartição, actualmente 3.º Repartição da 4.º Direcção (Ceral da Secreta. ria de Estado da Marinha.
+
+5.º Para evitar possíveis complicações, os conselhus administrativos continuarão com as suas antigas designações até serem substituídos pelos que forem estabelecidos nos regulamentos a elaborar. indicando porêm, em seguida a essa designação, a Direcção Geral a que ficam pertencondo pelo citado decreto n.º 4:451.
+
+6.º Constituídos os futuros conselhos, serão para estes passados os livros, documentos e numerário existente, procurando-se tanto quanto possível que comecom a funcionar regularmente num dos primeiros três dias do mês.
+
+Paços do Covêrno da República, 19 de Agosto de 1918. —O Secretário de Estado, interino, da Marinha, José Alfredo Mendes de Mugulhães.

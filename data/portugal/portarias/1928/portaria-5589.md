@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5589-1928-608943
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5589-1928-608943
+  content_url: https://files.diariodarepublica.pt/1s/1928/09/20900/18611862.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:24:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 61740bdff1850511626148c1bb64dec8405ecbcb442b025188c1c41aee58c95f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:24:49Z'
+  checked_at: '2026-12-23T14:49:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5589
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/09/20900/18611862.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/09/20900/18611862.pdf)
+
+Considerando que é não só altamente vantajoso, mas até mesmo necessário, criar nos alunos hábitos de leitura, visto quo a leitura bem orientada e devidamente graduada é um elemento de principal importância para a sua instrução e desenvolvimento mental;
+
+Considerando que sem ela nem mesmo se pode fazer convenientemente o ensino da lingua e da literatura portuguesa, exigindo por isso o respectivo programa o conhecimento de determinadas obras; .
+
+Considerando que, mesmo com relação a outras disci-Plinas, a leitura ou consulta de certos livros é utilíssima, e até por vezes necessária;
+
+Considerando que muitas vezes os alunos têm grande | dificuldado em outer os livros que precisam ler, sendo por isso da maior conveniência que nos liceus encontrem nesse ponto as maiores facilidades ;
+
+Considurando que esse serviço de leitura se não encontra ainda devidamente organizado em todos os liceus:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que em todos os liceus os bibliotecários, de acordo com o respectivo reitor, organizem os serviços da biblioteca de forma-que, dentro das horas regulamentares, os alunos, nos intervalos das aulas e mesmo depois delas, possam fazor as suas Jeitaras.
+
+Deverão também em cada turma os professores de portaguês dos -ciaco primeiros anos do curso dos liceus, “de acôtdo eom o respectivo director de classe, organi-1869 .
+
+Cc e HM zar pequenas bibliotecas volantes com 08 livros, mais próprios para Os seus alunos, livros destinados à leitura, em casa, e que serão obtidos com auxílio de uma verba anual do orçamento do liceu o também por contribuição voluntária dos alunos ou de outras pessoas. no : Poderão também as bibliotecas dos liceus organizar em favor dos alunos um serviço de empréstimo dos livros mais necessários à sua cultura, mediante a caução que e bibliotecário julgar suficiente, e que será restituída no acto da entrega do livro emprestado, a não ser quo êste tenha sido muito deteriorado pelo alnno. .Dêsse serviço de empréstimos ficam excluídos todos os livros que, por serom simplesmênte de consulta, ou por serem raros 0U por qualquer outro motivo, 'O bibliotecário entender que não devem ser emprestados aos alunos. ..
+
+Paços do Govêrno da República, 10 de Setembro de 1928.— O Ministro da Instrução Pública, Duarte Pacheco.
+
+Toragres Nacigsar DE Lissoa

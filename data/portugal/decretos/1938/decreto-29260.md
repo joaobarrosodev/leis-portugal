@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29260-1938-350483
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29260-1938-350483
+  content_url: https://files.diariodarepublica.pt/1s/1938/12/28900/16921692.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:00:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 837abb51024d0bd0c54ea12ee82f227ceadbdfc60922b8b6b9ea50abc59b8e2e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:00:54Z'
+  checked_at: '2026-12-23T14:48:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29260
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28900/16921692.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28900/16921692.pdf)
+
+Encontram-se os povoamentos da Mata Nacional da Machada em condições de entrarem em exploração regular, pelo que foi estudado o plano de ordenamento daquela. mata, tendo em vista o melhor aproveitamento e colocação dos produtos.
+
+adoptado o tratamento em alto fuste jardinado, ensaiando-se cortes anuais dispersos pelos talhões e cortes jardinados própriamente ditos e a introdução da exploração de rama.
+
+Foi ouvido o Conselho Técnico Florestal Aqjiicola, que se pronunciou favoravelmente.
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É pôsto em execução o plano de ordenamento da Mata Nacional da Machada, adoptando-se a revolução transitória de quarenta e oito anos para a primeira série, com aplicação de cortes de Masson, é para a segunda série cortes jardinados com a rotação provisória de vinte e quatro anos, aplicando-se o método francês de 1883 modificado. .
+
+Art. 2.º É introduzida a exploração da rama.
+
+Art. 3.º Este ordenamento será revisto de oito em oito anos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Dezembro de 1938. — Axroxio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Rafael da Silva Neves Duque.

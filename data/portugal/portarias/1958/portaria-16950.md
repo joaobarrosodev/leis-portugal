@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16950-1958-341272
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16950-1958-341272
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/26700/13941394.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:10:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 23a28d2650005a419b6f2eb01461100f6903400a33e63fc786b85a43e360b31f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:10:08Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16950
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/26700/13941394.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/26700/13941394.pdf)
+
+“Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do artigo 5.º do Decreto n.º 28 326, de 27 de Dezembro de 1937, abrir os seguintes créditos especiais:
+
+1.º Um de 100.000$ destinado a reforçar, com as quantias que se indicam, as verbas a seguir mencionadas do orçamento de despesa privativo do Hospital do UItramar em vigor no corrente ano:
+
+CAPÍTULO ÚNICO
+
+Pagamento de serviços:
+
+Artigo 8.º «Despesas de higiene, saúde e conforto» :
+
+N.º 1) «Aquisição, conserto e lavagem de roupas» +. o. '20.000$00 N.º 2) «Dietas, combustível e utensílios de cozinhap . cc 50.000$00 N.º 3) «Luz, aquecimento, água, lavagem e outras despesas». +... cc. 30.000$00
+
+100.000$00 tomando como contrapartida as disponibilidades que se discriminam do mesmo orçamento de despesa :
+
+CAPÍTULO ÚNICO
+
+Despesas com o pessoal:
+
+Artigo 1.º «Remunerações certas ao pessoal em exercicio» :
+
+N.º 2) «Pessoal contratado — Quadro de cirurgiões e especialistas» :
+
+a) «Vencimentos» ... cc... 50.000$00 b) «Gratificações» . .. cc cc. 50.000$00
+
+100.000$00 2.º Um de 73.000$ destinado a reforçar, com as quantias que se indicam, as verbas a seguir mencionadas do orçamento de despesa privativo do Instituto de Medicina Tropical em vigor no corrente ano:
+
+CAPÍTULO ÚNICO
+
+Pagamento de serviços:
+
+Artigo 8.º, n.º 1) «Despesas de higiene, satide(e conforto — Luz, aquecimento, água, lavagem, limpeza e outras despesas». .. . cc cc. 64.510$00
+
+Diversos encargos :
+
+Artigo 11.º «Abono de familia»... ..... . 8.500$00
+
+73.000$00 tomando como contrapartida as disponibilidades da verba do capítulo único, artigo 1.º, n.º 1), alínea a) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos», do mesmo orçamento de despesa.
+
+Ministério do Ultramar, 10 de Dezembro de 1958. — Pelo Ministro do Ultramar, Alvaro Rodrigues da Silva Tuvares, Subsecretário de Estado da Administração Ultramarina.

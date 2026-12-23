@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51218
 title: Autorização da CNPD n.º 971/2013
 short_title: null
-summary: Joana Dias Cadima — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joana Dias Cadima'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 97l 12013
 I. Do Pedido
-Joana Dias Cadima notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Autorregulação de crianças e processos interativos no jardim-de-infância: mecanismos de interinfluência".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Autorregulação de crianças e processos interativos no jardim-de-infância: mecanismos de interinfluência".
 O estudo pretende observar aproximadamente 480 crianças com quatro e cinco anos de idade, de oitenta salas de jardins-de-infância do Grande Porto, mediante a lista disponibilizada pela Direcção Regional de Educação do Norte (DREN) e pelo
 Ministério da Educação.
 O estudo está dividido em várias fases. Numa primeira fase, a participação no estudo consiste na observação de uma criança selecionada aleatoriamente por sala de aula, na sua avaliação direta pela aplicação de uma bateria de testes - com vista a examinar a autorregulação ao longo do tempo (em cinco momentos distintos) - bem como na resposta a questionários pela educadora e pelos pais.
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Joana Dias Cadima
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Autorregulação de crianças e processos interativos no jardim-de-infância: mecanismos de interinfluência".
 Categoria de Dados pessoais tratados:
 - dos educadores de infância: idade, sexo, habilitações, n.º de anos de escolaridade, n.º de anos de serviço como educador;

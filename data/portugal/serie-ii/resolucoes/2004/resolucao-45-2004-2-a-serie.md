@@ -147,7 +147,7 @@ Dr. Rui Manuel Martins Coelho Valente.
 
 José Manuel Machado Saldanha Bento
 
-Data de nascimento - 29 de Dezembro de 1956.
+Data de nascimento - [data].
 
 Habilitações literárias:
 
@@ -199,7 +199,7 @@ Adjunto do Ministro da Justiça do IX Governo Constitucional (1983-1984).
 
 Diogo de Mendonça Rodrigues Tavares
 
-Data de nascimento - 31 de Outubro de 1945.
+Data de nascimento - [data].
 
 Habilitações literárias:
 
@@ -225,7 +225,7 @@ Engenheiro na LISNAVE (1971-1982).
 
 Maria Madalena Monteiro da Mata Torres Pitta e Cunha
 
-Data de nascimento - 27 de Abril de 1961.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Direito pela Faculdade de Direito de Lisboa.
 
@@ -251,7 +251,7 @@ Directora de Marketing (Particulares) do Banco Português do Atlântico (1990-19
 
 Maria José Martins Catarino
 
-Data de nascimento - 21 de Novembro de 1952.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Finanças pelo Instituto Superior de Economia de Lisboa.
 
@@ -277,7 +277,7 @@ Coordenadora dos serviços técnicos do Fundo de Turismo (1990-1998).
 
 Rui Manuel Martins Coelho Valente
 
-Data de nascimento - 21 de Agosto de 1951.
+Data de nascimento - [data].
 
 Habilitações literárias:
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4860-1918-176683
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4860-1918-176683
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/21500/17491750.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:23:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c64b696a913a43bd061fd60ee452004d2d5a401c07197633330a92d33c51d98e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:23:18Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4860
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/21500/17491750.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/21500/17491750.pdf)
+
+Tendo o artigo 4.º do decreto n.º 1:909 estabelecido o cargo de assistente no, Instituto Superior de Comércio substituindo por êsse cargo o de professores auxiliares e sendo necessário estabelecer as disposições regulamentares relativas a estes funcionários:
+
+Hei por bem, sob proposta do Secretário do Estado do Comércio, decretar o seguinte:
+
+Artigo 1.º O ensino prático das 17.º, 18.º, 19.º, 20.º, 21.º o 24.? cadeiras do Instituto Superior de Comércio é confiado a auxiliares do ensino que terão a denominação e categoria de primeiros assistentes.
+
+Art. 2.º A nomeação de assistentes será feita pelo Govêrno, sob proposta do Consclho Escolar, que só poderá recair em indivíduos diplomados com o curso superior de comércio e de preferência com prática em emprêsas comerciais ou industriais ou ostabelecimentos do Estado.
+
+§ único. O Conselho Escolar, quando assim o entender, baseará a sua proposta realizando concurso de provas públicas, para a admissão de assistentes.
+
+Art. 3.º A remuneração dos assistentes será arbitrada pela comissão administrativa, consoanto o serviço que desempenharem dentro dos recursos orçamentais.
+
+Art. 4.º O ensino ministrado pelos assistentes será dirigido por um profossur ordinário.
+
+Art. 5.º A nomeação dos assistentes é temporária o de tirocínio, dovendo Este durar dois anos, findos os quais o director convocará o Conselho Escolar, a fim dêste so pronunciar por meio de votação sôbre a sua nomeação definitiva.
+
+8 1.º Sendo favorável esta votação, o director, em nome do Conselho Escolar, proporá ao Govêrno a nomeação efectiva do assistente.
+
+8 2.º Seo à votação fôr desfavorável será proposta ao Govêrno a exoneração do assistente.
+
+Art. 6.º Os assistentes providos definitivamente podorão ser propostos pelo Conselho Escolar para o preenchimento dos lugares de professores da secção a que pertencem.
+
+Art, 7.º Fica revogada a legislação em contrário.
+
+O Secretário de Estado do Comércio assim o tenha entendido e faça publicar. Paços do Govêrno da República, 30 de Setembro de 1918. — Srpónio Pais — Joaquim Mendes do Amaral. .

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:77898
 title: Autorização da CNPD n.º 5181/2015
 short_title: null
-summary: Hernâni Pombas Caniço — Estudo de validação da Classificação dos Tipos de Família.
+summary: '[nome] — Estudo de validação da Classificação dos Tipos de Família.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Hernâni Pombas Caniço'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º S18| 12015
 I. Pedido
-Hernâni Pombas Caniço notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um Estudo de validação da Classificação dos Tipos de Família.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um Estudo de validação da Classificação dos Tipos de Família.
 O objetivo do estudo consiste em validar a classificação dos tipos de família apresentada pelo responsável no seu livro "Novos Tipos de Família, Plano de
 Cuidados". Declarou o responsável que "a determinação do tipo de família contribui para a caracterização e identificação de padrões que facilitam a atuação em saúde da pessoa e da família e o respetivo plano de cuidados para cada uma delas, uma vez que se introduzem novos factos e papéis individualizados e do todo familiari.
 Este estudo prevê a participação de cerca de 1400 participantes, utentes adultos de ambos os sexos, seguidos pelos médicos de família da Unidade de Cuidados de
@@ -118,7 +118,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Hernâni Pombas Caniço;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo de validação da Classificação dos Tipos de Família;
 Categoria de Dados pessoais tratados: código do participante; Dados pessoais: Sexo,
 Estado Civil, Agregado familiar (habitação), Data de nascimento, Profissão,

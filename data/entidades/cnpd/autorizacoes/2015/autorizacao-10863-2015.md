@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:84024
 title: Autorização da CNPD n.º 10863/2015
 short_title: null
-summary: 'Eduardo Abel Pinto Fernandes — Estudo intitulado "Prevenção da hipotermia no período neonatal imediato, em recém-nascidos
-  com idade gestacional inferior ou igual a 28 semanas: estudo comparativo de dois modelos de sacosde polietileno".'
+summary: '[nome] — Estudo intitulado "Prevenção da hipotermia no período neonatal imediato, em recém-nascidos com idade gestacional
+  inferior ou igual a 28 semanas: estudo comparativo de dois modelos de sacosde polietileno".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Eduardo Abel Pinto Fernandes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º /0863/2015
 I. Pedido
-Eduardo Abel Pinto Fernandes notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado Prevenção da hipotermia no período neonatal imediato, em recém-nascidos com idade gestacional inferior ou igual a 28 semanas: estudo comparativo de dois modelos de sacos de polietileno".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado Prevenção da hipotermia no período neonatal imediato, em recém-nascidos com idade gestacional inferior ou igual a 28 semanas: estudo comparativo de dois modelos de sacos de polietileno".
 O estudo decorrerá na Maternidade Dr. Alfredo da Costa e no Hospital Professor
 Doutor Fernando Fonseca e terá como participantes aproximadamente 80 recém-nascidos com idade gestacional entre as 24 semanas e 07 dias e as 28 semanas e 07 dias.
 Os recém-nascidos serão divididos em dois grupos: num grupo será utilizado o saco usual, com tamanho único e parede de polietileno simples, originalmente usado para acondicionamento de órgãos ou de alimentos (grupo de controlo); num segundo grupo será utilizado o saco Neohelp®, desenhado de origem para a colocação e proteção do recém-nascido, com parede de polietileno dupla, capuz ajustável e fecho em velcro. A aleatorização dos recém-nascidos para um dos dois grupos será efetuada imediatamente antes do parto.
@@ -134,7 +134,7 @@ Cabe ao Investigador assegurar a confidencialidade dos dados pessoais e da infor
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Eduardo Abel Pinto Fernandes;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Prevenção da hipotermia no período neonatal imediato, em recém-nascidos com idade gestacional inferior ou igual a 28 semanas: estudo comparativo de dois modelos de sacos de polietileno";
 Categoria de Dados pessoais tratados: código de participante; temperatura ambiente da sala de partos; data e hora de nascimento; temperatura cutânea do recém-nascido na admissão na UCIN; idade gestacional (semanas e dias); peso ao nascer (gramas);
 sexo; gemelaridade; tipo de parto, febre materna; Corioamnionite; Intubação traqueal ao nascer; necessidade de reanimação avançada ao nascer; pior pH e défice de base

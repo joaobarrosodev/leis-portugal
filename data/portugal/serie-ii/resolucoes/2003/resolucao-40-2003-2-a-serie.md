@@ -130,8 +130,8 @@ Chefe do Gabinete de Apoio Pessoal do Governador Civil do distrito de Castelo Br
 
 Natural da freguesia de São Sebastião da Pedreira, Lisboa.
 
-Residente em Vila Velha de Ródão
+Residente em [morada]
 
-Data de nascimento - 29 de Março de 1954.
+Data de nascimento - [data].
 
-Portadora do bilhete de identidade n.º 23240229, Castelo Branco.
+Portadora do bilhete de identidade n.º [número], Castelo Branco.

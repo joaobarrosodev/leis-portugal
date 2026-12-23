@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20433-1931-504763
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20433-1931-504763
+  content_url: https://files.diariodarepublica.pt/1s/1931/10/24600/23482349.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:45:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b5893fc0be031f03b59e917f2671bad1b8fb526702321512d662994a55c1882b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:45:41Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20433
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/10/24600/23482349.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/10/24600/23482349.pdf)
+
+Tem o Govêrno providenciado largamente em todos os assuntos respeitantes aos diferentes ramos de ensino público, quer procurando por meio de reformas adequa-.. das que as serviços correspoúdam às necessidades do País, quer procurando pela valorização dos cursos professados nas diversas escolas que os seus diplomas venham a representar o escol da sociedade portuguesa,
+
+Não esqueceu igualmente o Govêrno o melhoramento das condições materiais dos edifícios em que funcionam os vários serviços dependentes do Ministério da Instrução Pública, certo como é que o seu melhoramento material infiuirá poderosamento na educação e na formação , do carácter da juventude. o
+
+E neste ponto larga tem sido a actividade desenvolvida pelo Govêrno da Ditadura Nacional, quer por aquisições e construção de novos edifícios, quer pela ampliação dos já existentes.
+
+Convindo perpetuar de forma indelével tam grande esfôrço despendido ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições.
+
+Hei por bem decretar, pára valer como lei, o seguinte:
+
+Artigo 1.º Em todos os edifícios dos estabelecimentos dependentes do Ministério da Instrução Pública qué tenham sido adquiridos, construídos, concluídos ou ampliados após 28 de Maio de 1926 será aposta na fachada principal, embebida no rebôco da alvenaria, uma placa de mármore, .de modêlo uniforme, com a seguinte ins-1 crição gravada em relêvo:
+
+«Edifício adquirido sob o Govêrno da Ditadura Nacional. Ano de 19...».. :
+
+S único. À palavra «adquirido» será substituída pelas . palavras «construído», «concluído» ou «ampliado»; conforme os casos.
+
+“ Art, 2.º Os directores ou superintendentes dos esta:
+
+1 .
+
+24 DE OUTUBRO DE 1931.
+
+belecimentos dependentes do Ministério da Instrução Pública nas condições do artigo 1.º requisitarão, por intermédio das direcções gerais respectivas, dentro do prazo de quinze dias, as placas de mármore com a inscrição adequada ao edifício em que superintenderem.
+
+Art. 3.º À colocação das placas a que se refero o artigo 1.º deverá ser custeada pelas verbas inscritas na tabela de despesa do Ministério da Instrução Pública aprovada para o corrente ano económico, sob rubrica de «Aquisições de utilização permanente» para os diferentes estabelecimentos, devendo estar obrigatoriamente . executada dentro: dos quinze dias após a sua recepção, sob pena de procedimento disciplinar.
+
+§ único. Tratando-se de obras realizadas pela Junta “do Empréstimo para o Ensino Secundário incumbem as despesas a que se refere êste artigo à mesma Junta.
+
+Art. 4.º Pelo Ministério da Instrução Pública será aberto concurso público para o fornecimento das placas para todos os estabelecimentos nas condições do artigo 1.º, para o que sérão publicadas as respectivas condições. .
+
+- Art. 5.º Serão autorizadas as transferências das verbas indispensáveis para a execução do presente decreto.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+Deteormina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça “ de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 16 de Outubro de 1931. — AntóxiO Os-CAR DE FRAGOSO CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus—José de Almeida Eusébio — António de Oliveira Salazar — Luiz Ântónio de Magalhãis Correia — Fernando Augusto Branco — João Antunes Guimarãis — Armindo 'Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima, comme DE meme

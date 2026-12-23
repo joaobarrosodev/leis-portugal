@@ -263,7 +263,7 @@ Alegações de Recurso Despacho de 25.01.2024:
 
 - Por outro lado, a decisão recorrida, ao não admitir a junção da transcrição das declarações da menor B., negou o direito à prova da Arguida, nas suas várias dimensões, bem como o seu direito à defesa previsto no artigo 32º da CRP.;
 
-- Os fundamentos da decisão recorrida, o Tribunal “a quo” remeteu para o despacho proferido nos autos em 10.10.2022 quanto à requerida reprodução das declarações prestadas pela menor Marina em sede de audiência de julgamento;
+- Os fundamentos da decisão recorrida, o Tribunal “a quo” remeteu para o despacho proferido nos autos em 10.10.2022 quanto à requerida reprodução das declarações prestadas pela menor [nome] em sede de audiência de julgamento;
 
 - Impõe-se, desde já, estabelecer o enquadramento legal que o Tribunal “a quo” fez sobre a (in)admissibilidade da junção da transcrição das declarações da menor B. prestadas no dia 07.01.2019 no âmbito do processo n.º 3476/17.3T8VFR.1, requerida pela Arguida;
 

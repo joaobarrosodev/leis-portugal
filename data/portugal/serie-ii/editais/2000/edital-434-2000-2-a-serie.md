@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 434/2000 (2.ª série)
 
-Edital n.º 434/2000 (2.ª série). - Fernando Fragoso Marques, presidente do conselho distrital de Lisboa da Ordem dos Advogados, faz saber, nos termos do n.º 1 do artigo 107.º do Estatuto da Ordem dos Advogados, que, por acórdão proferido pelo pleno deste conselho distrital em 22 de Dezembro de 1999, no processo disciplinar n.º 111/D/97, transitado em julgado, foi aplicada ao Dr. Frederico Augusto Nunes Borges Neto, que usa o nome abreviado de Frederico Borges Neto, a pena disciplinar de quatro anos de suspensão por violação do disposto nos artigos 76.º, n.º 1, 79.º, alínea a), 83.º, alínea h), e 84.º, n.º 1, todos do EOA.
+Edital n.º 434/2000 (2.ª série). - Fernando Fragoso Marques, presidente do conselho distrital de Lisboa da Ordem dos Advogados, faz saber, nos termos do n.º 1 do artigo 107.º do Estatuto da Ordem dos Advogados, que, por acórdão proferido pelo pleno deste conselho distrital em 22 de Dezembro de 1999, no processo disciplinar n.º [número], transitado em julgado, foi aplicada ao Dr. [nome], que usa o nome abreviado de [nome], a pena disciplinar de quatro anos de suspensão por violação do disposto nos artigos 76.º, n.º 1, 79.º, alínea a), 83.º, alínea h), e 84.º, n.º 1, todos do EOA.
 
 O cumprimento da pena aplicada iniciar-se-á a partir do dia imediato àquele em que tiver lugar o levantamento da suspensão da sua inscrição, situação em que, presentemente, se encontra.
 

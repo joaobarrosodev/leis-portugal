@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:30147
 title: Autorização da CNPD n.º 3445/2011
 short_title: null
-summary: Jose Maria Correia Ferronha — Estudo
+summary: '[nome] — Estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Jose Maria Correia Ferronha'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 1916/2011
 AUTORIZAÇÃO N.° 34YJ
 /2011
-José Maria Correia Ferronha notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o modelo de vinculação para a infância e adolescência e o seu relacionamento com o aproveitamento escolar.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o modelo de vinculação para a infância e adolescência e o seu relacionamento com o aproveitamento escolar.
 Neste estudo serão utilizados dois questionários a aplicar nas salas de aula aos alunos dos 7 aos 12 anos, e que serão novamente aplicados com um intervalo de seis meses.
 Apesar de ainda não estarem apuradas as Escolas participantes, estima-se a inclusão de, aproximadamente, 400 alunos.
 Os inquéritos possuirão um código de 9 algarismos ou letras, atribuído pelos encarregados de educação, permitindo a identificação do inquirido para que seja agregada a informação do seu rendimento escolar, bem como das respostas dadas nos dois momentos temporais em que serão aplicados os questionários.
@@ -100,7 +100,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade será o consentimento expresso do titular dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impõe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo.
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: José Maria Correia Ferronha
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para avaliar o modelo de vinculação para a infância e adolescência e o seu relacionamento com o aproveitamento escolar.
 Categoria de Dados pessoais tratados: código do participante, rendimento escolar e respostas aos questionários.
 Entidades a quem podem ser comunicados: Não há.

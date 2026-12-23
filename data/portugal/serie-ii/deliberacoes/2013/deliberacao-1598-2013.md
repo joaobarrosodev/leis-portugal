@@ -139,7 +139,7 @@ Departamento Financeiro e Administrativo/Divisão de Recursos Humanos
 
 Nota curricular - Cidália Maria de Jesus Marcelino Pereira
 
-Data de nascimento: 25 de abril de 1967
+Data de nascimento: [data]
 
 Habilitações académicas: Licenciatura em Ciências Sociais (2006); frequência do MPA - Mestrado em Administração Pública (2012-2014).
 

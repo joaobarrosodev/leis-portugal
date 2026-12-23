@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14735-1927-680606
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14735-1927-680606
+  content_url: https://files.diariodarepublica.pt/1s/1927/12/27800/23592360.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:24:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a06c396ef65a49be588c2d57e8f451788925072bbc2daa82500fdbcae8c10faf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:24:46Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14735
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27800/23592360.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27800/23592360.pdf)
+
+Não havendo sido consignada no orçamento da despesa ordinária do Ministério do Interior quantia alguma destinada a material e despesas diversas da Direcção Geral de Assistência ;
+
+Considerando que se torna indispensável promover que a mesma Direcção Geral fique habilitada a satisfazer as despesas de material o diversas que para desempenho dos serviços que lhe estio cometidos tem do efectuar no citado ano económico ;
+
+Considerando que no artigo 7.º do orçamento do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral para o actual ano económico existe a importância, necessária para ocorrer às despesas de que se trata, pois que pelas fôrças das verbas correspondentes a rubricas iguais àquelas que a êsse artigo estão consignaalas é que nos anos econômicos anteriores foram satisfeitas as despesas de material e diversas com os servigos que agora incumbem à Direcção Geral de Assistência ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do do Interior, um crédito especial da quantia do 3.384$55, que constituirá o novo artigo 63.º-A do capltulo 6.º «Serviços de assistência», do orçamento da despesa ordinária do segundo dos citados Ministérios para o corrente ano económico, sob a rubrica «Material e despésas diversas».
+
+Art. 2.º É anúlada a quantia de 3.884$55 na verba de' 46.756$ que faz parte da consignada ao artigo 7.º «Material e outras despesas» do capítulo 1.º «Serviços gorais» do orçamento do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral para o ano económico de 1927-1928, sendo consequentemente deduzida a roferida quantir de 3.334$55 no artigo 99.º «Subsídio para complemento de vencimentos e salários ao pessoal» do capitulo 21.º «Instituto do Seguros Sociais Obrigatórios e de Previdência Geral», do orçamento da despesa do Ministério das Finanças do mesmo ano econômico de 1927-1928.,
+
+Art. 3.º E revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento é execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêlo se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 16 de Dezembro de 1927. — AxtónIO Oscar DE Fragoso Carmona — José Vicente de Freitas — Manuel Rodrigues Júnior — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Artur Ivens Ferraz — José Alfredo Mendes de Magalhies — Felisberto Alves Pedrosa. WE GISTO: CEGOS SOSSSES DA SIRI

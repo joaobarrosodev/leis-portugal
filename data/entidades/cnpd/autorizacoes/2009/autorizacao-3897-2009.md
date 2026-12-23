@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18798
 title: Autorização da CNPD n.º 3897/2009
 short_title: null
-summary: OLINDA CARINA MARQUES DE SOUSA — Consultas de Reeducção Alimentar
+summary: '[nome] — Consultas de Reeducção Alimentar'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: OLINDA CARINA MARQUES DE SOUSA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 PROCESSO N.º 1184/2008 3897
 AUTORIZAÇÃO N.º 12009
-Olinda Carina Marques de Sousa notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de "Gestão dos clientes e facturação dos serviços de nutrição e dietética a eles prestados".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de "Gestão dos clientes e facturação dos serviços de nutrição e dietética a eles prestados".
 Pretende tratar os seguintes dados pessoais: Nome, Data de nascimento, Idade, Sexo, Profissão,
 Contactos, Dados de saúde e Dados de facturação.
 ANÁLISE
@@ -98,7 +98,7 @@ Rua de São Bento, 148-3° • 1200-821 LISBOA 21 393 00 39
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Tudo ponderado, autoriza-se o tratamento notificado, consignando-se, nos termos do artigo 27.° - 1, do artigo 28.° - 1 a) e do artigo 30.° - 1, todos da Lei n.º 67/98, de 26 de Outubro, o seguinte:
-1. Responsável: Olinda Carina Marques de Sousa.
+1. Responsável: [nome].
 2. Categorias de dados pessoais tratados: Número de cliente, Nome, Data de nascimento, Idade,
 Sexo, Profissão, Contactos, Dados de facturação e Dados de saúde.
 3. Finalidade: Gestão dos clientes e facturação dos serviços de nutrição e dietética a eles prestados.

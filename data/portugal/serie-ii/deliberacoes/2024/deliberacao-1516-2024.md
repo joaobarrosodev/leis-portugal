@@ -128,7 +128,7 @@ Ana Maria Abelha Prates
 
 Nome: Ana Maria Abelha Prates.
 
-Data de Nascimento: 09 de outubro de 1964.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 
@@ -200,7 +200,7 @@ Susana Chaveiro Ferreira de Matos
 
 Nome: Susana Chaveiro Ferreira de Matos.
 
-Data de Nascimento: 03 de agosto de 1971.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 

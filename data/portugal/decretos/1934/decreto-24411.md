@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24411-1934-458003
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24411-1934-458003
+  content_url: https://files.diariodarepublica.pt/1s/1934/08/19900/16241624.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:59:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 972928d8357a99a0a1b263f2dc32900e59f64dfca80d6d1aa2f4708838c833ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:59:25Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24411
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/19900/16241624.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/19900/16241624.pdf)
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial, atendendo à urgência de providenciar sôbre esta matéria;
+
+Usando da faculdade conferida pelo artigo 10.º da Carta Orgânica do Império Colonial Português:
+
+O Ministro das Colônias decreta e eu promulgo O Seguinte:
+
+Ártigo 1.º O $& 1.º do artigo 32.º do decreto n.º 23:940, de 81 de Maio do corrente ano, passa a ter a seguinte redacção:. ' :
+
+8 1.º O subsídio de família adicionado aos vencimentos de categoria e exercício de qualquer funcionário nunca poderá exceder uma soma que ultrapasse o total dos vencimentos de categoria e exercicio do sea superior imediato.
+
+Art. 2.º Os n.º 1.º e 2.º do artigo 34.º do mesmo decreto passam a ter a seguinte redacção:
+
+1.º Os funcionários que, por qualquer modo ou por qualquer título, recebam vencimentos annais (compreendendo os emolumentos, percentagens é gratificações) superiores a 48.000,00; R
+
+2.º Os funcionários que tiverem a seu cargo apenas uma das pessoas referidas nas alíneas do artigo anterior.
+
+Pablique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Ojicialy da colónia de Angola,
+
+Paços do Govêrno da República, 24 de Agosto de 1934. — AnxtTÓNIO Óscar DE FRAGOSO CARMONA — 4ntónio de Oliveira Salazar — Armindo Rodrigues Monteiro.

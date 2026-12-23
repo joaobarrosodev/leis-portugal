@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:91200
 title: Autorização da CNPD n.º 5068/2016
 short_title: null
-summary: Teresa Luísa Cardoso Marques — Estudo Clínico (intervencionais)
+summary: '[nome] — Estudo Clínico (intervencionais)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Teresa Luísa Cardoso Marques'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 5068 12016
 I. Pedido
-Teresa Luisa Cardoso Marques, no âmbito de Doutoramento em Psicologia Clínica pela Faculdade de Psicologia da Universidade de Lisboa, notificou à Comissão
+[nome], no âmbito de Doutoramento em Psicologia Clínica pela Faculdade de Psicologia da Universidade de Lisboa, notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "A relação entre a autorregulação parental e as práticas educativas: implicações para o treino parental".
 Trata-se de projeto cujos objetivos consistem em analisar a relação entre a autorregulação parental, as práticas educativas, os estilos de disciplina e os problemas de comportamento infantil, tendo em consideração o possível efeito moderador do temperamento da criança, e ainda explorar se a autorregulação parental e as práticas educativas têm um efeito preditor da mudança terapêutica.
 Para tanto prevê-se a implementação de um programa de intervenção parental dirigido a pais de crianças em idade pré-escolar.
@@ -139,7 +139,7 @@ LPDP), para finalidades determinadas, explícitas e legítimas (cf. alínea b) d
 III. Conclusão
 Em face do exposto, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de
 Dados Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Teresa Luisa Cardoso Marques;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "A relação entre a autorregulação parental e as práticas educativas: implicações para o treino parental;
 Categoria de dados pessoais tratados: código de participação; dados sociodemográficos (idade dos pais, estado civil, habilitações literárias, estatuto socioeconómico por categorias; agregado familiar; Questionário de Capacidades e
 Dificuldades; Questionário sobre o Comportamento da Criança; Bateria de Avaliação do Temperamento em Laboratório; escala "Me as a Parent"; Questionário de Avaliação das Reações Parentais às Emoções Negativas dos filhos; Escala de Regulação

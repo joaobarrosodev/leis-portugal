@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:283718:por
 title: Decreto do Presidente da República n.º 28-E/83
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão maior aplicada a Manuel Monteiro Prior
+summary: Reduz, por indulto, a pena residual de prisão maior aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-A pena residual de 10 anos e 6 meses de prisão maior aplicada pelo 2.º Tribunal Militar Territorial do Porto no processo n.º 206/79 a Manuel Monteiro Prior é reduzida, por indulto, para a pena de 9 anos de prisão.
+A pena residual de 10 anos e 6 meses de prisão maior aplicada pelo 2.º Tribunal Militar Territorial do Porto no processo n.º [número] a [nome] é reduzida, por indulto, para a pena de 9 anos de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

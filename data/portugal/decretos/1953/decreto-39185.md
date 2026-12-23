@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39185-1953-528248
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39185-1953-528248
+  content_url: https://files.diariodarepublica.pt/1s/1953/04/08200/06050606.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:10:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c21a59bcf7c1a88f41004fbc5d6c7b9d2be61cd677982377a30c1e560bee96be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:10:54Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39185
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/04/08200/06050606.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/04/08200/06050606.pdf)
+
+Usando da faculdade *conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. Os artigos 6.ºe 7.º do Decreto n.º 38 987, de 12 de Novembro de 1952, passam a ter a seguinte redacção :
+
+Art. 6.º Não é permitido, sem licença, efectuar quaisquer obras nas faixas de terreno que se estendem até à distância de 10 m para cada lado das linhas que delimitam as zonas dos aquedutos e que se denominam «faixas de respeito».
+
+1.º Os pedidos de licença serão feitos à Comissão de Fiscalização das Águas de Lisboa, a qual, ouvida a Companhia das Águas de Lisboa, os informará é submeterá a despacho do Ministro das Obras Públicas;
+
+2.º Os pedidos de licença serão acompanhados de uma memória descritiva, planta topográfica e projecto dz obra que se pretende executar, e serão sempre deferidos quando as obras projectadas não venham afectar a segurança dos aquedutos ou à qualidade da água;
+
+3.º Em caso algum serão autorizadas vedações não vazadas cuja altura exceda 1,50 m. Os muros que sirvam de suporte ou revestimento de terrenos poderão ter a altura que convenientemente assegure a função para que são construídos.
+
+8 1.º Quando a topografia do terreno ou à sua estrutura geológica o justifiquem, a faixa de respeito poderá ser alargada por determinação do Ministro das Obras Públicas, sob proposta fundamentada da Comissão de Fiscalização das Aguas de Lisboa. Aos proprietários prejudicados deverá ser concedida uma justa indemnização.
+
+Art. 7.º Na metade da faixa de respeito que entesta com a zona dos aquedutos é proibido conduzir águas em valas não impermeabilizadas, plantar árvores, depositar estrumes ou praticar quaisquer factos que possam sujar a água. As árvores actualmente aí existentes poderão ser expropriadas, nos termos da cláusula xx do contrato entre o Estado e a Companhia das Águas de Lisboa.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Abril de 1953. — Fraxcisco Hreino CRrAvEIRO LOPES — Antório de Oliveira Salazar — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — José Frederico do Casal Ribeiro Ulrich.

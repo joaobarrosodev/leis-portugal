@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7596-1933-320170
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7596-1933-320170
+  content_url: https://files.diariodarepublica.pt/1s/1933/06/12700/09680968.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:54:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a86613dfae2321b16fbe9c63e2f9d5c33a8b218494df4ca5fd13ac64b38981ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:54:26Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7596
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/12700/09680968.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/12700/09680968.pdf)
+
+Atendendo a que nas empreitadas à forfait a base de hicitação pode induzir a que, por parte dos ompreiteiros, haja uma menos cuidadosa apreciação dos preços do custo da obra, como a prática já tom demonstrado : manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que o artigo 6.º das instruções para a arrematação e adjudicação de obras públicas e suas respectivas liquidações, aprovadas por portaria de 18 de Julho de 1887, seja substituído pelo seguinte:
+
+Artigo 6.º Nos programas ou condições patentes durante os prazos do concurso deverá sempre designar-se:
+
+1.º A base de licitação, salvo dispensa autorizada por despacho ministerial;
+
+2.º As garantias que os fornecedores, empreiteiros ou outros quaisquer concorrentes deverão depositar, tanto para a sua admissão a concurso como para tornar real e efectiva à responsabilidade contraída nos seus contra- tos;
+
+3.º À responsabilidade que incumbe ao licitante preferido que se recusar a fazer 6 depósito definitivo ou asainar o contrato de adjudicação;
+
+4.º O direito que se reserva o Govêrno de não fazer adjudicação se as condições das propostas lhe não convierem.
+
+Ministério das Obras Públicas e Comunicações, 8 de Junho de 1938. —O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.

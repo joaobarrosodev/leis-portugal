@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:62948
 title: Autorização da CNPD n.º 2687/2014
 short_title: null
-summary: FLAMÍNIO JOSÉ MENDES DA VINHA — video
+summary: '[nome] — video'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FLAMÍNIO JOSÉ MENDES DA VINHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. n.º 2479/2009 | 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 268 7 12014
-Flamínio José Mendes da Vinha notificou um tratamento de videovigilância a realizar nas suas instalações (Largo Porta de Moura N.º 34, 7000-647 Evora).
+[nome] notificou um tratamento de videovigilância a realizar nas suas instalações ([morada]).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende a responsável a colocação de 1 câmara que abrange a papelaria e cafetaria (incluindo zona de mesas).
 Foi elaborado o Projeto de Autorização n.º 523/2013, no qual se comunicou que se pretende autorizar parcialmente o tratamento, com o limite da recolha de imagens na cafetaria (zona de mesas).
@@ -99,7 +99,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 2479/2009 | 2
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nas seguintes condições:
-1.Responsável pelo tratamento - Flamínio José Mendes da Vinha.
+1.Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

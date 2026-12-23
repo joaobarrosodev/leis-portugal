@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40814-1956-298209
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40814-1956-298209
+  content_url: https://files.diariodarepublica.pt/1s/1956/10/22700/16471647.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:07:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ce3a5b59c4b18944fb6865466acad15f0783b0ee013cbaff880a77852cd4d950
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:07:41Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40814
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/10/22700/16471647.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/10/22700/16471647.pdf)
+
+Considerando vantajoso simplificar as actas dos conselhos administrativos donde constem aprovações de despesa extraordinária de material, sem que; contudo, de tal simplificação resulte ficar a Comissão Liquidatária de Responsabilidades sem possibilidade de examinar em detalhe as respectivas resoluções tomadas pelos conselhos administrativos, como lhe compete pelo n.º 19.º do artigo 448.º do Regulamento de Administração da Fazenda Naval;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. Os $$ 2.º e 3.º do artigo 89.º do Decreto n.º 36 846, de 21 de Abril de 1948, são substituídos pelos seguintes:
+
+§ 2.º As ordens de despesa extraordinária devem conter obrigatoriamente esta desiguação e ser em cada unidade ou estabelecimento numeradas seguidamente dentro de cada ano económico. São sempre elaboradas em duplicado, devendo ambos os exemplares ser visados pelo oficial que desempenhar funções de imediato ou análogas nessa unidade ou estabelecimento sempre que este oficial não seja membro do respectivo conselho administrativo. Delas devem constar todos os esclarecimentos necessários à justificação da despesa e discriminação de responsabilidades, exigidos pelas disposições do Regulamento de Administração da Fazenda Naval e outras, bem como os pareceres fundamentados dos peritos então ouvidos, os quais assinarão sobre elas as suas declarações: Ambos os exemplares de cada ordem de despesa extraordinária serão depois enviados ao respectivo conselho administrativo para apreciação.
+
+§ 3.º Nas despesas extraordinárias aprovadas pelos conselhos administrativos por unanimidade de votos não é obrigatória a transcrição em acta do material despendido e dos restantes elementos constantes da respectiva ordem de despesa, bastando mencionar-se na acta essa aprovação, com a indicação do número da ordem de despesa extraordinária e da unidade ou estabelecimento, conta e secção a que os artigos pertencem, sendo também, nesse caso, dispensada a presença à sessão dos peritos cujas declarações constem já da ordem de despesa.
+
+§ 4.º O conselho administrativo indicará sobre o original e o duplicado de cada ordem de despesa extraordinária o número e a data da acta onde constar a sua aprovação, rubricando todos os seus membros ambos os exemplares da ordem de despesa e devolvendo o original à procedência para servir de documento de despesa da conta de material. O duplicado deverá acompanhar a cópia da respectiva acta na sua remessa à Inspecção da Ma-“rinha, que, depois da necessária aprovação pela Comissão Liquidatária de Responsabilidades, o remeterá à Repartição de Fiscalização para conferência com o original, ao qual será finalmente apenso.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 20 de Outubro de 1956. — Francisco Hrcino Craveiro Lores — António de Oliveira Salazar — Américo Deus Rodrigues Thomaz.
+
+MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS

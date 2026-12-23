@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4193-1918-403104
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4193-1918-403104
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/09400/05890589.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:59:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: db5f6942c90b614c62947ac0f70f76fb6bb193c50d19c1bcee4a8765c2d22049
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:59:45Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4193
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09400/05890589.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09400/05890589.pdf)
+
+Em nome da Nação, o Governo da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À Câmara Municipal de Coimbra é autorizada a contrair um empréstimo de 120.000$, ao juro anual máximo de 6 por cento, amortizávol em trinta anuidades, garantidas pelos impostos municipais directos ' e indirectos e ainda pelo rendimento dos serviços municipalizados, sem prejuízo das despesas ordinárias e gerais do concelho.
+
+Art. 2.º Este empréstimo é destinado a liquidar encargos dos serviços municipalizados e ao pagamento das anuldades vencidas, e 'a vencer no corrente ano, devidas | por outros empréstimos à Companhia Geral de Crédito Predial Português, e bem assim os respectivos juros de mora, podendo aplicar o restante na instalação e apropriação do seu celeiro municipal.
+
+Art. 3.º À autorização concedida à Câmara Municipal de Coimbra pela lei n.º 606, datada de 15 de Junho de 1916, publicada no Diário do Govêrno da mesma, caduca, para todos os efeitos, na parte a que a mesma Camara dela não se utilizou.
+
+Art. 4.º Êisto ompréstimo poderá ser contratado com a Caixa Geral de Depósitos ou com qualquer casa bancária, no todo ou em parte.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do: presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro do Interior o os das demais Repartições o façam publicar. Paços do Govêrno da República, 20 de Abril de 1918. — Sidónio Pais — Henrigne Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esc teves —.José Carlos da Maia — Manuel José Pinto Osório— João Tumagrini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — Antônio Maria de Azevedo Machado Santos.
+
+SEOSDSOSSLDIDIDID SID

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597534:por
 title: Decreto do Presidente da República n.º 71-AZ/2005
 short_title: null
-summary: Reduz, por indulto, a pena de prisão que Carlos Luís Ferreira Madaleno se encontra a cumprir
+summary: Reduz, por indulto, a pena de prisão que [nome] se encontra a cumprir
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena de prisão que Carlos Luís Ferreira Madaleno, de 34 anos de idade, se encontra a cumprir no âmbito do processo n.º 2640/04, do Tribunal da Relação de Évora, é reduzida, por indulto, em 2 anos de prisão.
+A pena de prisão que [nome], de 34 anos de idade, se encontra a cumprir no âmbito do processo n.º [número], do Tribunal da Relação de Évora, é reduzida, por indulto, em 2 anos de prisão.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

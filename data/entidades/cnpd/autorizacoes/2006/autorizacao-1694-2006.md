@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4025
 title: Autorização da CNPD n.º 1694/2006
 short_title: null
-summary: ROSA NARCISA MATONO JORGE MARTINS — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ROSA NARCISA MATONO JORGE MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 2756/06
-AUTORIZAÇÃO N.º 9694 /2006 1. Rosa Narcisa Matono Jorge Martins veio notificar os tratamentos de videovigilância.
+AUTORIZAÇÃO N.º 9694 /2006 1. [nome] veio notificar os tratamentos de videovigilância.
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se colocar câmaras que abrangem as seguintes áreas: porta de entrada, mesas, balcão e entrada do W.C.
 2. Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -109,7 +109,7 @@ Internet: http://www.cnpd.pt 2
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS 7. Contudo, em sede de resposta à audiência prévia, a requerente informou a CNPD que vai redireccionar a câmara, de forma a captar apenas imagens do balcão, não cobrindo a entrada para o WC.
 8. Face ao exposto, considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 8.°, n.° 2, e 28.°, n.° 1, alínea a) da Lei n.º 67/98) -devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Rosa Narcisa Matono Jorge Martins
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.° 67/98.

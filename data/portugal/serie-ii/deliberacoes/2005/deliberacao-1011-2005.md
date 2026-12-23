@@ -104,7 +104,7 @@ Dados pessoais
 
 Nome completo - João Francisco Simões Pereira Baptista.
 
-Data de nascimento - 25 de Agosto de 1973.
+Data de nascimento - [data].
 
 Nacionalidade - portuguesa.
 

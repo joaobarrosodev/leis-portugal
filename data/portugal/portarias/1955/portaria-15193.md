@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15193-1955-407774
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15193-1955-407774
+  content_url: https://files.diariodarepublica.pt/1s/1955/01/00400/00070008.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:06:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6d79d105b32fb202b01c82a95d19b802a7933b5dc7c3f2a32623ac20963e7211
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:06:09Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15193
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/01/00400/00070008.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/01/00400/00070008.pdf)
+
+Considerando que uma longa. tradição aconselha. que, para prestígio das instituições didácticas, se dotem os seus professores de traje privativo, como é regra nos estabelecimentos portugueses de ensino superior;
+
+Atendendo à procedência dos motivos invocados pelo conselho escolar do Instituto Superior de Estudos UItramarinos e considerando que os regulamentos em vigor são omissos a tal respeito: :
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do § 2.º do artigo 63.º do Decreto-Lei n.º 35 885, de 30 de Setembro de 1946, o seguinte:
+
+1.º Os professores ordinários e equiparados do Instituto Superior de Estudos Ultramarinos usarão o seguinte traje profissional: .
+
+Toga de popelina de lã preta, cuja extremidade inforior fica a 20 em do chão; tem um cabeção liso com 25 em de altura, com gola simples e bandas do mesmo tecido; aberta à frente e abotoando com carcela até à cintura; na frente tem de cada lado do peito uma prega com 12 cm de fundo e voltada para fora; nas costas tem um macho central com o máximo de 24 cm de largura, o qual terá de cada lado duas pregas, cada uma das quais com um fundo igual a metade da largura do macho.
+
+Cada manga, em forma de sino, com boca de 95 em, tem uma fundura a todo o comprimento com 24 cm de fundo, presa apenas na altura do cotovelo com uma mosca.
+
+Sobre as costas do cabeção, e partindo dos ombros, repousa um triângulo do mesmo tecido da toga, rematado por uma estola que forma vórtice nas costas à altura do cabeção; desse vértice pende uma borla com 11 cm; na frente, cada ponta da estola terá 27 cm, terminando numa franja igual à borla e de 6 em de comprimento; a estola será de veludo vermelho-rubi, forrada de seda vermelha, e terá 7 cm de largura.
+
+2.º Os professores auxiliares e equiparados usarão O mesmo traje profissional sem estola.
+
+3.º No Anuário do Instituto será publicado o desenho representativo do traje profissional.
+
+Ministério do Ultramar, 6 de Janeiro de 1955. — O Ministro do Ultramar, Manuel Maria Sarmento Kodrigues.
+
+Para ser publicada no Boletim Oficial de todas as províncias ultramarinas. — M. M. Sarmento Rodrigues.

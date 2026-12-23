@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:28418
 title: Autorização da CNPD n.º 1718/2011
 short_title: null
-summary: MIGUEL ÂNGELO FERREIRA DE BRAGANÇA — CIMPLECARE
+summary: '[nome] — CIMPLECARE'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MIGUEL ÂNGELO FERREIRA DE BRAGANÇA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 487/2011
 AUTORIZAÇÃO N° 1+18 / 2011 1. Pedido de autorização
-Miguel Ângelo Ferreira de Bragança notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação
 ICARE-EHR, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita electrónica;
@@ -156,7 +156,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Termos do tratamento:
-1. Responsável: Miguel Ângelo Ferreira de Bragança 2. Catogorias de dados pessoais tratados: n.° de processações eranas, n° de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
+1. Responsável: [nome] 2. Catogorias de dados pessoais tratados: n.° de processações eranas, n° de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
 BI/Passaporte/Carta de Condução, NIF, n.° de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita -renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de facturação.
 3. Finalidade: Gestão do processo clínico e prescrição medicamentosa electrónica.
 4. Entidades a quem podem ser transmitidos: ACSS, no âmbito do Sistema de Conferência de Facturas de Medicamentos, sem transmissão de dados pessoais dos utentes;

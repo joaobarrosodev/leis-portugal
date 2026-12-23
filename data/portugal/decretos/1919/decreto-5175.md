@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5175-1919-206421
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5175-1919-206421
+  content_url: https://files.diariodarepublica.pt/1s/1919/02/04000/02550256.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:03:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8c2b4101cdcb1a913f952e4e42f39b00c80a55258db20e71c53c44d9e51d3175
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:03:47Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5175
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/04000/02550256.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/04000/02550256.pdf)
+
+Considerando que se torna urgento preparar a liberdade de comércio no sentido de desaparecerem todas as restrições a essa liberdade, logo que desapareçam completamente os motivos que as tornam necessárias.
+
+Considerando que por isso, é de toda a conveniência substituir-se tambêm, desde já, a tabela única de preços de géneros pela tabela máxima:
+
+Usando das faculdades conferidas pela lei n.º 835, o Govêrno da República Portuguesa decreta, e eu promaulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É garantida a liberdade de comércio e de trânsito do arroz, batata e feijão.
+
+Art. 2.º O arroz não poderá ser vendido ao público por preço superior a 440 o quilograma.
+
+A batata não poderá ser vendida ao público a preço superior a 815, por cada quilograma.
+
+O feijão grado não poderá ser vendido ao público por preço superior a 834 e o feijão miúdo por preço superior a $31 o quilograma, E
+
+§ 1.º É considerado feijão grado: o feijão branco apatalado, o feijão branco grado, o feijão vermelho, o feijão “Santa Catarina, o feijão amarelo grado, o feijão carraço e o feijão canário.
+
+É considerado feijão miúdo todo o restante.
+
+Art. 3.º Os celeiros municipais requisitarão os referidos géneros para os consumos locais com pagamento prévio aos seus detentores.
+
+Art. 4.º São mantidas as seguintes penalidades contra os infractores do presente decreto:
+
+Pela primeira vez, mnlta de dez vezes o valor dos géneros apreendidos e o encerramento do estabelecimento por dez dias.
+
+Pela segunda vez, multa de vinte vezes o valor dos géneros apreendidos e o encerramento por trinta dias.
+
+Pela terceira vez, multa de vinto vezes o valor dos géneros apreendidos e o encerramento por cinco anos, é o contraventor condenado a, pelo menos, três meses de prisão, art. 5.º Êste decreto entra imediatamente em vigor. Art. 6.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades, a quem o conhecimento e execução do presente decreto com força de lei pertencer, o cumpram e façam cumprir é guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 26 do Fevereiro de 1919. — João po Canto E CAsTRO SILVA ANTUNES— José Relvas — Francisco Manuel Couceiro da Costa — António de Parva Gomes — António Maria de Freitas Soares — Tito Augusto de Morais — José Carlos da Maia — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes — João Henriques Pinheiro.

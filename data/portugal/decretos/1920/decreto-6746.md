@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6746-1920-220319
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6746-1920-220319
+  content_url: https://files.diariodarepublica.pt/1s/1920/07/145e200/09120913.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:31:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f61095afc24fd9a7a72b6a7335f9049dc5704da41d55f616f9d8539f17e5839a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:31:25Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6746
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/145e200/09120913.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/145e200/09120913.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no n.º 5.º do artigo 25.º da 3.º das cartas de lei de 9 de Setembro de 1908: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+1 transtcrida da verba de 45.000$, inscrita na proposta orçamental do Ministério das Finanças para o ado económico de 1919-1920, no capitulo 6.º: «Diversos encargos», artigo 24.º, «Prémios de exportação», «Prémios de exportação referentes a garrafas exportadas com vinho e seus derivados, nos tormos do decreto de 25 de Maio c portaria de 26 de Setembro de 184 6 deereto de 24 de Outubro de 1815», a quantia de 3.000$ para refôrço da verba de 18.008, descrita no mesmo capitulo, artigo 26.º, sob a rubrica de: «Despesas com a fiscalização da indústria das cortiças, Dos teriios do decreto de 21 de Novembro de 1910».
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 13 de Julho de 1920. — AnTÓNIO JOsk DE ALMEIDA — António Maria da Silva— João Pedroso de Lima-- António de Oliveira e Castro — Fernando Brederode— Francisco António Correia— José Domingues dos Santos--- Vasco Guedes de Vasconcelos — Augusto Pereira Nobre — José António da Costa Júnior — João (ionçalves.
+
+CSS LE IDADE DD 303

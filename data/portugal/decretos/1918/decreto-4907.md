@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4907-1918-177608
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4907-1918-177608
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/23200/18801880.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:24:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cdcb5751a91e641a34f74f0b12151cc44ec9767dbbb3553a9ea2352b187f5b66
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:24:43Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4907
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/23200/18801880.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/23200/18801880.pdf)
+
+Considerando ser necessário estabelecer preços máximos para o petróleo e gasolina: hei por bem decretar o seguinte: .
+
+Artigo 1.º Os preços de venda de petrólco e gasolina, em todo 9 país, passarão a ser regulados pela tabela seguinte:
+
+Petrólco Gasolina Localidades
+
+À granel Em caixas | Em caixas
+
+BROS aos . dos rerende- revende- revendedores "dores dores -Abrantes . .... ra 539(2) 13877 18880 Aveiro +... cc. Crer va 834(1) 13880 - 18585 Beja... ccnccscs.. — 13585 13890 Braga ..... ea ra — 13565 18470 Caldas'da Rainha . ...... $33 13375 18580 Coimbra ....ccccc.(.. 333(4) 13390 18595 Góina. . . cc... o) 832(9) — -Evora ..cccvcccrc. 935(2) 13385 18890 Faro. ..... ea. -. 14510 19500 Figueira da Foz. ....... 833(7) 13895 19300 Pôrto. ..ccccc.ccc. - 13450 13550 Régua ...c.ccccscco. — - 18870 183575 Ribeira de Santarêm. . .... 833 — — Viana do Castelo... +. ,.... — 13570 13575 Vised. .cccccccc rs $34(2) 14320 19380 Lisboa . - 832(5) 13450 18550
+
+Art. 2.º Em Lisboa c Pórto ficam -dosdo já fixados para o petróleo vendido ao público, a retalho, os preços máximos por litro, de 335 para a primeira cidade o 637 para a segunda.
+
+'§ único. Em Lisboa, o preço da gasolina a grancl, não poderá ser superior a 548 por Htro.
+
+- Art. 3.º Nos diferentes concelhos do pais os celeiros municipais estabelecerão os preços de venda ao público tomando como base os preços da tabela supra, acrescidos das despesas do transporte o do lucro máximo de 10 por cento para o revendedor.
+
+Art. 4.º Fica revogada a logislação em contrário. O Secretário de Estado dos Abastecimentos assim o entenda e faça executar. Paços do Govêrno da Repúbli. ca, 24 do Outubro de 1918. — Sipóxio Pais — José Jodo Pinto da Cruz Azevedo.

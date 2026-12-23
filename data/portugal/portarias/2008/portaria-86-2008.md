@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:248551:por
 title: Portaria n.º 86/2008
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Sebastião Inácio Galveia a zona de caça turística de Sesmarias dos Correias,
-  englobando vários prédios rústicos sitos na freguesia de Santa Susana, município de Alcácer do Sal (processo n.º 4788-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística de Sesmarias dos Correias, englobando vários
+  prédios rústicos sitos na freguesia de Santa Susana, município de Alcácer do Sal (processo n.º 4788-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Alcácer do Sal:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente, a Sebastião Inácio Galveia, com o número de identificação fiscal 118682695 e sede na Avenida da Misericórdia, 28-A, 7080-068 Vendas Novas, a zona de caça turística de Sesmarias dos Correias (processo n.º 4788-DGRF), englobando vários prédios rústicos, sitos na freguesia de Santa Susana, município de Alcácer do Sal, com a área de 420 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística de Sesmarias dos Correias (processo n.º 4788-DGRF), englobando vários prédios rústicos, sitos na freguesia de Santa Susana, município de Alcácer do Sal, com a área de 420 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A concessão de terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até ao máximo de 10 % da área total da zona de caça.
 

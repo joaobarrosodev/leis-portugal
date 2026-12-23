@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15635-1928-589959
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15635-1928-589959
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/14500/14151416.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:35:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6b39d38207158dd13117bda24b8618f5014b132a5e702f8e8a85776652753492
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:35:05Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15635
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14500/14151416.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/14500/14151416.pdf)
+
+Considerando que pelo artigo 46.º do decreto n.º 11:991, de 30 de Julho de 1926, foi criado o cargo de director da polícia de investigação criminal de Coimbra, ficando-lhe subordinado todo o pessoal da mesma. polícia;
+
+Considerando que pelo decreto n.º 14:657, de 5 de Dezembro de 1927, os serviços da polícia de investigação criminal foram transferidos para o Ministério da Justiça o dos Cultos; .
+
+Considerando que, emquanto não forem reorganizados os serviços da polícia de investigação criminal, se torna urgonte tomar providôncias para a boa ordem e regularidade dos serviços da policia de investigação criminal de Coimbra;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, e sob proposta dos Ministros do Interior o da Justiça e dos Cultos:
+
+Hei por bem decretar:
+
+Artigo 1.º O conselho disciplinar da polícia de investigação criminal de Coimbra será composto nos termos do artigo 2.º do decreto n.º 14:917, de Janeiro de 1928.
+
+Art. 2.º O director da polícia de investigação criminal de Coimhra será auxiliado e substituído nas suas funções policiais pelo respectivo inspector, nas suas funções de julgamento pelo juiz do tribunal criminal é no impedimento deste pelo seu substituto legal.
+
+Art. 3.º O director da polícia de investigação eriminal de Coimbra elaborará o vogulamento da polícia a seu cargo, que submeterá à aprociação do Ministro da Justiça e dos Cultos no prazo máximo de trinta dias.
+
+Art. 4.º Os exames directos nas «vítimas de ofensas: 1416 .
+
+corporais, cujo julgamento fôr da competência do director da polícia de investigação criminal, nos termos do artigo 25.º do decreto n.º 8:435, de 21 de Outubro de 1922, serão feitos pelo médico da polícia de segurança pública. . .
+
+§ único. No caso de condenação será arbitrada ao respectivo perito, na sentença, uma gratificação de 105 à 208, não convertível em prisão.
+
+Art. 5.º Íiste decreto. entra imediatamente em vigor e revoga todas as disposições em contrário. .
+
+Os Ministros do Interior e da Justiça e dos Cultos assim o tenham entendido e façam executar. — Paços do Govêrno da República, 23 de Junho de 1928. — AntTÓNIO Óscar DE FRAGOSO CARMONA — José Vicente de Freitas — José da Silva Monteiro.

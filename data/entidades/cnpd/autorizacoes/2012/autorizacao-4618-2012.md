@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44772
 title: Autorização da CNPD n.º 4618/2012
 short_title: null
-summary: RUNKEL E ANDRADE — Gestão de clientes
+summary: '[nome] — Gestão de clientes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RUNKEL E ANDRADE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo N.º 4352/2009
 AUTORIZAÇÃO N.º46/8/2012
-A sociedade comercial RUNKEL E ANDRADE, SA, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de clientes, no ambito de pedidos de concessão de crédito. Indica ainda a finalidade de "prospecção comercial e acções de marketing a clientes e potenciais clientes".
+A sociedade comercial [nome], SA, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de clientes, no ambito de pedidos de concessão de crédito. Indica ainda a finalidade de "prospecção comercial e acções de marketing a clientes e potenciais clientes".
 Propõe-se tratar os seguintes dados pessoais: dados de identificação, dados de contacto, dados académicos e profissionais, dados de transações, dados económicos e financeiros relativos ao contrato.
 Declara estarem asseguradas as condições de segurança das instalações e do sistema e garantidos os exercício dos direitos de informação e acesso, correção e eliminação dos titulares dos dados.
 APRECIAÇÃO
@@ -122,14 +122,14 @@ Independentemente das medidas de segurança adotadas pela entidade responsável 
 DECISÃO
 Tudo ponderado, em conformidade com os artigos 23.º - 1 b) e 30.º da Lei 67/98, de 26 de
 Outubro, autoriza-se o tratamento de dados notificado nos seguintes termos:
-1. Responsável pelo tratamento: RUNKEL E ANDRADE, SA.
+1. Responsável pelo tratamento: [nome], SA.
 2. Dados pessoais tratados: Nome, endereços, contactos, números de identificação civil, fiscal, nacionalidade, estado civil, dados académicos e profissionais, dados de transações, dados económicos e financeiros relativos ao contrato; a utilização dos dados para prospeção comercial e marketing deve restringir-se aos dados de identificação e dados de contacto dos clientes.
 3. Finalidade: Gestão de clientes e marketing 4. Forma de exercício do direito de acesso e retificação: Por comunicação pessoal ou escrita ao responsável pelo tratamento.
 5. Comunicação: Não há 6.Interconexões: Não há.
 7. Transferências de dados para países terceiros: Não há 8. Tempo de conservação: Máximo de dez anos após o término da relação contratual.
 Lisboa, 28 de Maio de 2012
 Ana Roque (Relatora), Carlos de Campos Lobo, Helena Delgado António, Luís Barroso, Luís
-Paiva de Andrade, Vasco Almeida
+Paiva de [nome], Vasco Almeida
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

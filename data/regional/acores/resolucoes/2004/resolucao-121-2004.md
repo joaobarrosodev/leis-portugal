@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:31200550:por
 title: Resolução n.º 121/2004
 short_title: null
-summary: "Revoga a Resolução nº 83/2004, de 8 de Julho de 2000 (Atribui a Paulo Fernando Toledo da Silva uma comparticipação\
-  \ financeira, a fundo perdido, no valor de 13 819,69 Euros, para instalação por conta própria, como trabalhador portador\
-  \ de deficiência.\0"
+summary: Revoga a Resolução nº 83/2004, de 8 de Julho de 2000 (Atribui a [nome] uma comparticipação financeira, a fundo perdido,
+  no valor de 13 819,69 Euros, para instalação por conta própria, como trabalhador portador de deficiência.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

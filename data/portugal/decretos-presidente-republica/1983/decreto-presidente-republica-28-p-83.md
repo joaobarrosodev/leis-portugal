@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:283728:por
 title: Decreto do Presidente da República n.º 28-P/83
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a António Moreira Alves
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-A pena residual de 13 anos, 2 meses e 3 dias de prisão aplicada a António Moreira Alves no processo n.º 69/77 da 1.ª Secção do Tribunal Judicial da Comarca de Vila Verde é reduzida, por indulto, para a de 10 anos de prisão.
+A pena residual de 13 anos, 2 meses e 3 dias de prisão aplicada a [nome] no processo n.º [número] da 1.ª Secção do Tribunal Judicial da Comarca de Vila Verde é reduzida, por indulto, para a de 10 anos de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

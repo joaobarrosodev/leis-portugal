@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13288-1950-481546
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13288-1950-481546
+  content_url: https://files.diariodarepublica.pt/1s/1950/09/17700/06690669.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:50:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab1a5535859e8e7b2decb365759ba84aeaa305b535bbcf95a4bca08ca494e0c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:50:36Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13288
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/09/17700/06690669.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/09/17700/06690669.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 2.º do Decreto n.º 37:050, de 8 de Setembro de 1948, que seja criada e posta em circulação na colónia de Timor uma série de selos de franquia postal, com motivos de flores da referida colónia, composta de dez selos das dimensões de 30"" >< 26", das taxas, cores é nas quantidades seguintes :
+
+500:000 de 1 avo — Fundo cinzento; verde, amarelo, vermelho e neutro.
+
+100:000 de 3 avos — Fundo cinzento-azeitona ; amarelo, vermelho, verde e neutro.
+
+200:000 de 10 avos — Fundo azul-da-prússia ; amarelo, rosa, violáceo, verde e neutro.
+
+80:000 de 16 avos — Fundo castanho; amarelo, vermelho, verde e neutro.
+
+150:000 de 20 avos — Fundo verde-mar ; amarelo, verde e neutro.
+
+100:000 de 30 avos — Fundo azul-negro ; amarelo, vermelho, verde e neutro.
+
+80:000 de 70 avos — Fundo castanho avermelhado ;
+
+amarelo, rosa, verde e neutro.
+
+70:000 de 1 pataca — Fundo verde-musgo ; amarelo, vermelho rosado, verde e neutro.
+
+40:000 de 2 patacas — Fundo vermelho-escuro
+
+(grenat); amarelo, vermelho, verde e neutro. 30:000 de 5 patacas —- Fundo preto; amarelo, vermelho, rosa, verde e neutro.
+
+Para ser publicada no «Boletim Oficial» da colómia de Timor.
+
+Ministério das Colónias, 8 de Setembro de 1950. — O Ministro das Colónias, Manuel Maria Sarmento Rodrigues.

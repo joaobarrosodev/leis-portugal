@@ -102,7 +102,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota curricular
 
-Gisela Alexandra Dias Leiras, assistente da carreira especial médica, área de saúde pública, nascida a 09/05/1991, natural do Porto.
+Gisela Alexandra Dias Leiras, assistente da carreira especial médica, área de saúde pública, nascida a [data], natural do Porto.
 
 1 - Habilitações Literárias:
 
@@ -156,7 +156,7 @@ Membro da European Lifestyle Medicine Organization e da Junior Doctor Network da
 
 Nota curricular
 
-Maria Elisa Meira da Cruz, nascida em 25/02/1963, no distrito de Viana do Castelo.
+Maria Elisa Meira da Cruz, nascida em [data], no distrito de Viana do Castelo.
 
 Mestre em Psicologia da Saúde e Intervenção Comunitária.
 
@@ -248,7 +248,7 @@ Assistente Social na URAP - ACeS Póvoa de Varzim/Vila do Conde desde 03.07.2017
 
 Dados pessoais:
 
-Nasceu em 4 de março de 1981.
+Nasceu em [data].
 
 Natural do concelho de Felgueiras, reside atualmente em Vila do Conde.
 

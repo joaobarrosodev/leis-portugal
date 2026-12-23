@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11147-1925-214740
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11147-1925-214740
+  content_url: https://files.diariodarepublica.pt/1s/1925/10/22100/12901291.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:27:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 974cee8b3bef4fedbbbcba00907e1f6b1bbedaf791de01bff64ba7ad08078243
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:27:44Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11147
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/22100/12901291.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/22100/12901291.pdf)
+
+Atendendo à necessidade de proteger a indústria da seca de bacalhau é ao parecer emitido pelo Conselho do Serviço Técnico Aduaneiro constituído em Comissão Revisora de Pautas, em consulta de 15 do corrente;
+
+Usando em parte da autorização concedida pela base 5.º da lei n.º 1:335, de 25 de Agosto de 1922, e ouvido o Conselho de Ministros:
+
+Hei por bem introduzir na pauta dos direitos de im-: portação as seguintes alterações :
+
+Artigo 1.º O artigo 486 da pauta de importação, mantondo as actuais taxas, passa à ter a seguinte redacção:
+
+«Bacalhau sêco».
+
+==Art. 2.º Na mesma pauta é introduzido um novo ar. tigo redigido da seguinte maneira:
+
+Bacalhau fresco, em salmoura ou simplesmente sal-“gado: .
+
+Pauta máxima — Quilograma . . .- .« 9005) Pauta mínima — Quilograma . ... 800(5) O .Prosidento do Ministério e Ministro do Interior . - e os Ministros das demais Repartições assim O tenhara entendido e façam executar. Paços do Govêrno da República, 15 de Outubro de 1925. — ManugL TEIXEIRA Gomes — Domingos Leite Pereira — Augusto Casimiro Alves Monteiro — Antônio Alberto Torres Garcia — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva — Vasco Borges — Nuno Simões — João José da Conceição Camoesas — Francisco Alberto da Costa Cabral — Manuel Gaspar de Lemos. '

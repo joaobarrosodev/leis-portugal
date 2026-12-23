@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11725-1926-153727
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11725-1926-153727
+  content_url: https://files.diariodarepublica.pt/1s/1926/06/12500/05750575.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:48:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 643ade79198f46f6ad2978beb66162956010a225c6afc7e5540468e8cd521fdc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:48:07Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11725
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/12500/05750575.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/12500/05750575.pdf)
+
+Usando .da faculdade que nos confere o § 3.º do artigo 38.º da Constituição Política da República Portuguesa: havemos por bem, sob proposta do Ministro da Guerra, decretar o seguinte:
+
+Artigo 1.º São extintos o batalhão de caminhos de ferro e o batalhão de telegrafistas. -
+
+Art. 2.º São reconstituídos imediatamente, em substituição dessas unidades, o batalhão de sapadores de caminhos de ferro e o batalhão de telegrafistas de campanha, com a composição e os quadros que possuíam à data da sua dissolução.
+
+Art. 3.º São mantidas -todas as determinações referentes a assuntos de administração, instrução, serviço e preparação para a guerra, relativas aos referidos batalhões.
+
+Art. 4.º Nos batalhões ágora reconstituídos assegurar-se há a continuidade na instrução e contabilidade que estavam em exercício nas unidades agora extintas.
+
+Art. 5.º No batalhão de sapadores de caminhos de ferro as actuais 1.º, 2.º, 3.º: é 5.º secções do exploração passarão a denominar-se, respectivamente, 6.º, 8.º, 9.º e 10.º companhias. o
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra e os Ministros das demais Repartições assim O tenham entendido e façam executar. Paços do Govêrno da República, 14 de Junho de 1926. — José Mendes Cabeçadas Júnior — Manuel Rodrigues Júnior — António de Oliveira Salazar — Manuel de Oliveira Gomes da Costa — Jaime Afreixo — António Oscar Fragoso Carmona — Abilio Augusto Valdez de Passos e Sousa— Joaquim Mendes dos Remédios — Felisberto Alves

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7896-1921-579911
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7896-1921-579911
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/25000/14771478.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:18:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c5d9799df155d85a8b30680df84378e88d53e70852406bca7a286c172eb717b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:18:52Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7896
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25000/14771478.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25000/14771478.pdf)
+
+Tendo-se reconhecido que os processos ainda pendentes nos tribunais militares criados por decreto n.º 5:614, de 10 de Maio de 1919, pelo sew reduzido número, não justificam os encargos que o seu funcionamento e manu tenção acarretam para os cofres do Estado, podendo por isso ser extintos e passando as suas atribuições é superintendôncia para os tribunais militares territoriais :
+
+O Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São extintos os tribunais militares de Lisboa e Pôrto, criados pelo artigo 1.º do decreto n.º 5:614, de 10 da Maio de 1919,
+
+8 único. São igualmente extintos os lugares de auditor geral e de secretário, criados respectivamente pelo artigo 21.º do decreto n.º 5:377, de 11 de Abril de 1919, e pelo § único do artigo 9.º do decreto n.º 5:614, referido nesto artigo.
+
+Art. 2.º Os indivíduos implicados nos processos não julgados na data da publicação dêste decreto e cujo julgamento competia aos mesmos tribunais serão julgados pelos tribunais militares territoriais das respectivas eidades, para onde os correspondentes processos transitarão imediatamente.
+
+& único. O Ministro da Guerra poderá mandar transferir, dum para outro dos tribunáis militares territoriais de que trata êste artigo, os processos nele referidos, quando disso resulte aceleração do julgamento dos indivíduos implicados nos mesmos processos.
+
+Art. 3.º À forma de processo será a seguida nos processos julgados, com excepção da resolução dos recursos, que só continuarão a admitir-se depois, da sentença e tendo por fundamento as nulidades dos n.º 7.º e 8.º do artigo 309.º do Código do Processo Criminal Militar, a qual passará a ser das atribuições do Supremo Tribunal Militar.
+
+S§ único. Às funções do auditor assistente junto dos comandantes de divisão serão exercidas, sem remuneras i478 ção especial e cumulativamente com O seu serviço, pelos auditores dos respectivos tribunais militares territoriais.
+
+Art. 4.º Os processos dos indivíduos julgados nos tribunais extintos pelo artigo 1.º dêste decreto e os respectivos registos, expediente, isto é, os respectivos arquivos dêstes tribunais, passam aos arquivos dos correspondentes tribunais militares territoriais, devendo a entrega ser feita por inventário, regressando todos os funcionários à8 suas anteriores situações.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 10 de Dezembro de 1921. — Antóxio Josg DE ALMEIDA — Carlos Henrique da Silva Maia Pinto Vasco Guedes de Vasconcelos — Francisco Xavier Peres Trancoso—Jodo E. Pinto de Magalhães — João Manuel de Carvalho — Alberto da Veiga Simões — Vasco Borges — Tomás Fernandes — Francisco Alberto da Costa Cabral — Antão Fernandes de Carvalho.
+
+Por ter saído com inexactidões novamente se publica o seguinte

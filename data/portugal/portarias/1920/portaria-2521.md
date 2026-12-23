@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2521-1920-394296
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2521-1920-394296
+  content_url: https://files.diariodarepublica.pt/1s/1920/12/24800/16631663.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1450366219b4960d1abb6f8fb56947eb16ef735ae899f7271218e4b159238764
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:08Z'
+  checked_at: '2026-12-23T14:46:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2521
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/24800/16631663.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/24800/16631663.pdf)
+
+" Para uniformizar a jurisprudência seguida na interpretação do n.º 5.º do artigo 11.º do regulamento de 19 de Junho de 1919: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que a concessão de passaportes requerida pelos indivíduos a que se refere o mencionado n.º 5.º só poderá ter lugar:
+
+1.º Quando os monores que pretendem dirigir-se para junto de seus pais ou tutores demonstrem, por declara- São assinada e recónhecida pelo respectivo agente consular, que ccrtificará tambêm a identidade do signatário ea dêste pelo Ministério dos Negócios Estrangeiros, que a isso Os autorizam;
+
+2.º Quando as mulheres casadas que pretendam dirigir-se para junto dos seus maridos demonstrem por declaração de igual fôrça, que ostes a isso as autorizam, podendo neste caso levar na sua companhia os filhos menores, embora essa declaração a êles não faça referência.
+
+Paços do Govêrno da República, 7 do Dezembro de 19200 Ministro do Interior, Liberato Dumião Ribeiro into.

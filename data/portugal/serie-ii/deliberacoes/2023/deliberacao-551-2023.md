@@ -130,7 +130,7 @@ Nota curricular de Isabel Alexandra Pinto Quaresma de Sá Luís
 
 Nome: Isabel Alexandra Pinto Quaresma de Sá Luís;
 
-Data de nascimento: 22 de junho de 1971.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -158,7 +158,7 @@ Nota curricular de Maria Dulce Rodrigues Barros
 
 Nome: Maria Dulce Rodrigues Barros;
 
-Data de nascimento: 19 de dezembro de 1955.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -204,7 +204,7 @@ Nota curricular de Maria Joaquina Loupa Sim Sim
 
 Nome: Maria Joaquina Loupa Sim Sim;
 
-Data de nascimento: 4 de maio de 1965.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

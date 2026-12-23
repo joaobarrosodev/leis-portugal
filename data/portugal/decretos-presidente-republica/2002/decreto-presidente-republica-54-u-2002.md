@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:668478:por
 title: Decreto do Presidente da República n.º 54-U/2002
 short_title: null
-summary: Reduz, por indulto, em seis meses de prisão, por razões humanitárias, a pena residual de prisão aplicada a Deize
-  Theodoro
+summary: Reduz, por indulto, em seis meses de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Deize Theodoro, de 21 anos de idade, no processo n.º 4101/01.0ABPRT (ex 154/2001) do 1.º Juízo do Tribunal Judicial da Comarca da Maia é reduzida, por indulto, em seis meses de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 21 anos de idade, no processo n.º [número] (ex 154/2001) do 1.º Juízo do Tribunal Judicial da Comarca da Maia é reduzida, por indulto, em seis meses de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

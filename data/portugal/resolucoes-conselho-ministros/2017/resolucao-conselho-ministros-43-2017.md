@@ -141,7 +141,7 @@ Nota curricular de Hélder António Guerreiro
 
 Nome: Hélder António Guerreiro
 
-Data de nascimento: 21 de outubro de 1970.
+Data de nascimento: [data].
 
 2 - Habilitações académicas
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10100-1942-314249
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10100-1942-314249
+  content_url: https://files.diariodarepublica.pt/1s/1942/05/11400/04040404.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:47:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 512125aa3aa99ea86bfc07570b41ce89729c9ce82ad91b3a05521bfee10694f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:47:33Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10100
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/05/11400/04040404.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/05/11400/04040404.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que no orçamento da despesa do Comissariado do Desemprêgo em vigor no actual ano económico seja reforçada com a quantia de 10:000.000$ a detação inscrita no artigo 62.º, do capítulo 8.º
+
+Por contrapartida e no capítulo 3.º do orçamento das receitas do mesmo Comissariado será inscrita igual quantia, que constituirá o artigo 12.º-A, com a seguinte designação :
+
+Artigo 12.-A «Reembôlso das importâncias despendidas de conta da dotação do artigo 62.º do orçamento da despesa, com a aquisição de matérias primas e diversos materiais». Ministério das Obras Públicas e Comunicações, 18 de Maio de 1942. — O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.
+
+»0000009009999990000000090000000000000000000000

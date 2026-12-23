@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5150-1919-207217
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5150-1919-207217
+  content_url: https://files.diariodarepublica.pt/1s/1919/02/03000/02150216.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:06:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d41b8a86a2f6a967ab38ecbc1dab772b027c95e9cb3410d04e48e8fb467cb447
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:06:46Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5150
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/03000/02150216.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/03000/02150216.pdf)
+
+Atendendo ao estado anormal em que se encontraram, durante parte do passadô mês de Janeiro, alguns concelhos do território da República e usando das autorizações concedidas pelas leis n.ºº 373, de 2 de Setembro de 1915, e 491, de 12 de Março de 1916: em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As contribuições gerais do Estado serão cobradas sem pagamento de juro de mora: .
+
+Até 28 de Fevereiro corrente, nos concelhos dos distritos de Braga, Porto, Viana do Castelo, Vila Rial e Bragança;
+
+Ai6 15 de- Fevereiro, nos concelhos dos distritos de Aveiro, Guarda o Viseu;
+
+Até 8 do mesmo mês, nos bairros de Lisboa,
+
+Art. 2.º Para todos os outros efeitos legais considera-se encerrado o cofre, para à cobrança voluntária, em - 80 de Janeiro findo. :
+
+Art. 3.º Ficam vevogadas as disposições em contrário. Detormina-se portanto que todas as autoridades, a quem o conhecimento é execução do: presente decreto com força dó lei pertencer, o cumpram e façam cumprir e guardar tam inteiramento como nele se contêm.
+
+O Ministro das Finanças o faça publicar. Paços do Govêrno da República, 5 de Fevereiro dé 1919. — João po CANTO E CASTRO SILVA ANTUNES — José Relvas — Francisco Manuel Couceiro da Costa — António de Paiva 'Gomes — Antônio Maria de Freitas Soares — Tito Augusto de Morais — Manuel José Pinto Osório — José Carlos da Maia — Domingos Leite Pereira — Augusto Dias da Silva— Jorge de Vasconcelos Nunes —.João Henriques Pinheiro.

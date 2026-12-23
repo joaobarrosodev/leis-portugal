@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1818-1915-410884
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1818-1915-410884
+  content_url: https://files.diariodarepublica.pt/1s/1915/08/15700/07420742.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:11:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 17d19a0804e89707a3d46891f7bf7f337b0fbad39088234cbfb913502cb9ed66
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:11:08Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1818
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/15700/07420742.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/15700/07420742.pdf)
+
+Com fundamento na lei n.º 342, publicada no Diário do Govêrno n.º 151, de 4 do correnté mês, tendo sido. observado o preceituado da alínea 5) do n.º 1.º do artigo 6.º do decreto com fórça de lei dé 11 de Abril de.
+
+1911, e nos termos do artigo 35.º da lei de 9 de Setem-. bro de 1908, hei por bem decretar o seguinte:
+
+É aberto, no Ministério das Finanças, a favor do das co-. lónias, um crédito extraordinário da quantia de 900.000$, a increver, provisóriamente, no orçamento do segundodos referidos Ministérios para o ano económico de 1915--. -1916 até a sua aprovação pelo Congresso,-em capítulo. único da despesa extraordinária sob a rubrica de «despesas com a expedição militar à colónia de Angola», de-. ' vendo dar entrada na conta do depósito da dita colônia, existente na Caixa Geral de Depósitos o Instituições de-Previdência, nos termos da aludida lei dé 4 do correntemês, para ocorrer às despesas daquela natureza na me-trópole e para enviar para Angola à ordem do governa-. dor geral como comandante da expedição.
+
+O Presidente do Ministério e Ministro da Marinha e os. Ministros das: demais Repartições assim o tenham entendido e façam executar. Dado nos Paços no Govêrno da República, em 7, e publicado em 11 de Agosto de 1915. — Joaquim Teófilo Braga — José de Castro — José-Augusto Ferreira da Silva — João Catanho de Meneses — Vitorino Máximo de Carvalho Guimarães — José Mendes . Norton de Matos — Augusto Luis Vieira Soares — Manuel: Monteiro — Alfredo Rodrigues Gaspar — João Bopes da: Silva Martins Júnior.

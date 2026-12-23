@@ -107,7 +107,7 @@ I - Dados pessoais
 
 Nome: Maria Luzia Meireles Coelho
 
-Data de nascimento: 14 de maio de 1962
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

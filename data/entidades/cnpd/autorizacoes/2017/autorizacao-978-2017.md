@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:100708
 title: Autorização da CNPD n.º 978/2017
 short_title: null
-summary: Bruna Filipa Ribeiro Lima — Investigação científica no âmbito do desenvolvimento da linguagem.
+summary: '[nome] — Investigação científica no âmbito do desenvolvimento da linguagem.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Bruna Filipa Ribeiro Lima'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 978 12017
 I. Pedido
-Bruna Filipa Ribeiro Lima, no âmbito de Doutoramento em Estudos da Criança,
+[nome], no âmbito de Doutoramento em Estudos da Criança,
 Especialidade de Psicologia do Desenvolvimento e Educação pela Universidade do
 Minho, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intituladoiA avaliação da linguagem entre os 16 e os 30 meses. Estudo comparativo entre amostras de discurso e relatos parentais".
 Este estudo tem como objetivos:
@@ -139,7 +139,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Bruna Filipa Ribeiro Lima;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "A avaliação da linguagem entre os 16 e os 30 meses.
 Estudo comparativo entre amostras de discurso e relatos parentais";
 Categoria de Dados pessoais tratados: código de participação; data de nascimento da criança; informações sobre o parto (prematuridade, peso à nascença); infeções nos ouvidos; perda de audição e intervenções cirúrgicas; doenças graves; dificuldades de comunicação/linguagem; Inventário de Desenvolvimento Comunicativo de MacArthur-
@@ -152,7 +152,7 @@ Transferência de dados para países terceiros: Não há;
 Prazo de conservação dos dados: a chave de codificação dos dados e as gravações devem ser eliminados no prazo de um mês após o fim do estudo.
 Dos termos e condições fixados na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 24 de janeiro de 2017
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 www.cnpd.pt 21 393 00 39

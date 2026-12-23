@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7075-1920-393468
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7075-1920-393468
+  content_url: https://files.diariodarepublica.pt/1s/1920/10/21900/14951495.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:52:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a999d6245f47d94c3976074ad98d83b1af8a255c14e797742a2dae9ef03e9cf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:52:14Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7075
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/21900/14951495.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/21900/14951495.pdf)
+
+Atendendo ao que representou o governador geral do estado da Índia sôbre a necessidade de efectuar a operação de crédito a que se refere o artigo 45.º da carta orgânica daquele Estado, de 27 de Julho de 1917, para realizar o equilíbrio orçamental: hei por bem, sob proposta do Ministro das Colónias, e nos termos do artigo citado, decretar o seguinte:
+
+Artigo 1.º É autorizado o Govêrno Geral do Estado da Índia a contrair um empréstimo na importância de 466.457$27, destinado a cobrir o deficit do orçamento daquele Estado, relativo ao ano económico de 1920-1921.
+
+Art. 2.º Éste empréstimo será realizado em rupias, patacas ou em ouro, é contratado com a Caixa Geral de Depósitos, ou com o Banco Nacional Ultramarino.
+
+Art. 3.º No orçamento da colónia, a partir do ano econômico de 1921-1922, serão inscritas as verbas destinadas ao pagamento dos juros dêste empréstimo, e às anuldades para sua amortização. .
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do, Govêrno da República, 29 de Outubro de 1920.— ANTÓNIO JOSÉ DE ALMEIDA — Manuel Ferreira da Rocha.
+
+LOSS IDDADOADDSSTOO

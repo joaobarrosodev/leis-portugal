@@ -119,7 +119,7 @@ I - Dados pessoais:
 
 Nome: António Domingos Fernandes Alves da Costa;
 
-Data de nascimento: 09-10-1967.
+Data de nascimento: [data].
 
 II - Formação académica e profissional:
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5177-1928-652088
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5177-1928-652088
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/02100/02090209.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:06:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 72c7d29e34ff8882c51cd34c76bd974afd7644bd865bd91e13d172d18b1508ea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:06:08Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5177
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/02100/02090209.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/02100/02090209.pdf)
+
+Sendo de grando vantagem para o serviço geral do tráfego unificar as funções da actual secção de transportes com as da oficina de aparelho, visto ser um facto incontestável que essas referidas funções se completam, convindo tornar comum a sua direcção efectiva, integrando no mesmo organismo técnico e administrativo essas funções directivas, moldando-as nas conveniências do serviço:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, ao abrigo do artigo 10.º do decreto n.º 9:629, de 2 de Maio de 1924, o seguinte:
+
+1.º As actuais oficinas do aparelho e transportes passam a formar uma só, com a denominação de «Oficina de aparelho e de tráfego geral».
+
+2.º Esta oficina fica constituída com o pessoal fabril que actualmente nelas presta serviço, dirigida por um mestre, um contramestre, três operários chefes e os operários do aparelho e serventes da secção de transportes, com o salário que actualmente percebem e conservando a classificação de serventes, como presentemente.
+
+3.º O lugar de mestre desta oficina será sempre escolhido entre os operários do quadro da especialidade do aparelho quando entre estes haja quem reúna as condições bastantes para o exercício dêste cargo, caso contrário será ele provido por concurso entre indíviduos estranhos ao quadro capazes de satisfazer aos requisitos a exigir oportunamente. - .
+
+4.º O lugar de contramestre pertencerá a indivíduo saído dá especialidade de transportes com os necessários conhecimentos para lhe poder ser conferido tal cargo.
+
+5.º Os operários chetes provirão: um da especialidade do aparelho e os outros dois da de transportes,
+
+- Paços--do. Govêrno da República, 25 de Jaueiro de 1928.-- O Ministro da. Marinha, Agnelo Portela,

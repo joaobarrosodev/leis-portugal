@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32067-1942-315921
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32067-1942-315921
+  content_url: https://files.diariodarepublica.pt/1s/1942/06/13000/04650465.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:15:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a98599e0e14a98e730fcb2c8eee68258a999ca5d72b269c70180766a3d50880
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:15:05Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32067
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/06/13000/04650465.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/06/13000/04650465.pdf)
+
+Considerando que se torna necessário contrair encargos com a aquisição de material e desenhos destinados à construção do navio-tanque autorizada pelo decretolei n.º 32:034, de 22 de Maio de 1942, e com a assistência técnica, encargos que abrangem, além do presente ano económico, os de 1943 e 1944;
+
+Tendo em vista o preceituado no § único do artigo 4.º do decreto-lei n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida. pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É antorizado o Ministério da Marinha, por intermédio do Arsenal do Alfeite, a contrair, com a aquisição de material e desenhos destinados à construção do navio-tanque autorizada pelo decreto-lei n.º 32:034,. de 22 de Maio de 1942, e com a necessária assistência técnica, encargos que se distribuem pelos anos econômicos de 1943 e 1944, nas importâncias seguintes:
+
+Ano de 1943 — 1.462:720,00 coroas suecas livres e
+
+543:400 RM. :
+
+Ano de 1944 — 230:620,00 coroas suecas livres. -Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Junho de 1942. — AntTÓNIO Óscar DE FRAGOsO CARMONA — Ántónio de Oliveira Salazar — João Pinto da Costa Leite — Manuel Ortins de Bettencourt. .
+
+00000C000004000000000090900099900000000,04000000000000

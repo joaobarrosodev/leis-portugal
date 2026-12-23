@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9403-1924-653886
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9403-1924-653886
+  content_url: https://files.diariodarepublica.pt/1s/1924/02/02500/02060206.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:55:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 792d0501d8a45abdb0c6f70997ba42a053d9d1230bdcc8dab7884831e9d87bfa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:55:21Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9403
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/02/02500/02060206.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/02/02500/02060206.pdf)
+
+Considerando que o depósito de 68, que pela legislação vigente é exigido às praças do corpo de marinheiros da armada de graduação inferior a segundo sargento, não se acha actualizado em relação aos prés que as mesmas praças hoje percebem; *
+
+Considerando que de tal deficiência podem advir prejuízos para o Estado, na liquidação de contas das mesmas praças;
+
+Considerando que o referido depósito é propriedade das praças, e portanto em benefício delas reverte 'qualquer aumento no mesmo depósito:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º E. elevado a 208 o depósito de 6 que segundo a legislação vigente devem ter na Caixa Geral de Depósitos todas as praças do corpo de marinheiros da armada de graduação inferior a segundo sargento.
+
+§ único. À importância dêste depósito será obtida por meio de descontos feitos no pré logo em seguida ao alistamento, em prestações mensais e sucessivas não inferiores a 24, cumulativamente com quaisquer outros descontos legais. .
+
+Art. 2.º As disposições do presente decreto são aplicáveis tam sbmento às praças de alistamento posterior a 1 de Janeiro de 1924,
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Governo da República, 2 de Fevereiro de 1924. — ManurL TEIXEIRA GoMEs — Fernando Augusto Pereira da Silva]
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

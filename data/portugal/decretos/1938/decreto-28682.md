@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28682-1938-367406
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28682-1938-367406
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/11700/08560857.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:32:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 00ee8510724cfa1243ab973ed99ec4954ac6996f957dc0afc6b206cb38fc0df4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:32:58Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28682
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/11700/08560857.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/11700/08560857.pdf)
+
+” Considerando que se torna necessário adjudicar à firma Ad. M. Elias o fornecimento de cabrestantes (molinetes) para as lanchas da fiscalização da pesca, pela importância de 62.538$50, para o que se abriu concurso público, tendo-se preenchido todas as formalidades ;
+
+Considerando que, pelas eláusulas do contrato a celebrar entre o Govêrno Português e a firma adjudicatária, o prazo de entrega — nove meses na fábrica, acrescido do tempo necessário para o respectivo transporte para Lisboa e para a sua recepção — vai além do têrmo da gerência do ano econômico de 1938;
+
+Considerando que no capitulo 9.º, artigo 268.º, do or-[WWW nm camento do Ministério da Marinha para o corrente ano económico de 1988 está inscrita a verba de 11:818.021$50, da qual se não despenderá a citada quantia de 62.538$50, compensando assim igual importância que ficará sendo encargo do ano económico de 1939;
+
+Com fundamento nas disposições da alínea a) do artigo 30.º do decreto n.º 22:257, de 25 de Fevereiro de 1933, e do artigo 4.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o Ministério da Marinha, por intermédio do conselho administrativo da Direcção das Consttuções Navais, a celebrar com a firma Ad. M. Elias o contrato para o fornecimento de cabrestantes (molinetes) para as lanchas da fiscalização da pesca. & Art. 2.º O citado Ministério inscreverá no seu orçamento para o ano económico de 1939 a verba de 62.538$50, destinada ao pagamento daquele fornecimento.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Maio de 1938. — AntTÓNIO ÓSCAR DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — Manuel Ortins de Bettencourt. , EBOOKS DOI
+
+MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS .

@@ -726,7 +726,7 @@ e) Vigiar a manutenção das partes comuns e comunicar ao Município da Marinha 
 
 4 - As reuniões serão convocadas pelo Sector de Habitação Social da Câmara Municipal da Marinha Grande, o qual notificará os arrendatários do dia, hora e local de realização das mesmas;
 
-5 - O cargo de Representante do Bairro deverá ser desempenhado por qualquer arrendatário ou familiar residente no bairro ou bloco habitacional, que o deverá exercer pelo período de um ano, após eleição por maioria.
+5 - O cargo de Representante do Bairro deverá ser desempenhado por qualquer arrendatário ou familiar residente no [morada], que o deverá exercer pelo período de um ano, após eleição por maioria.
 
 ### CAPÍTULO IV — Da Resolução do Contrato de Arrendamento
 

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29843-1939-200431
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29843-1939-200431
+  content_url: https://files.diariodarepublica.pt/1s/1939/08/19500/09010901.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:45:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 357f5a7175c34f1e34ae1b7e4a0b7599c2ab112ec7a4ddd1d931bececc80fa09
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:45:27Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29843
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/19500/09010901.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/19500/09010901.pdf)
+
+Demonstrando a experiência que o actual regulamento para o serviço de remonta geral do exército, pôsto em execução pelo decreto n.º 18:563, de 5 de Julho de 1930, não acautela suficientemento os interêsses do Estado na parte relativa à venda de solípedes incapazes para o serviço militar ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Crovêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo único. É suspenso o artigo 134.º do regulamento para o serviço de remonta geral do exército; pôsto em execução pelo decreto n.º 18:563, de 5 de Julho de 1930, devendo proceder-se à venda dos solípedes julgados incapazes do serviço militar como fôr determinado em despacho ministerial.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Agosto de 1939. — Axróxio DE OLIVEIRA SALAZAR.
+
+LEIA NEL E LL OLE ED

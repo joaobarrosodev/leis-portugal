@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:91190
 title: Autorização da CNPD n.º 5058/2016
 short_title: null
-summary: RUTHE ELZA BEZERRA DA SILVA FALCÃO — Gestão de Alunos
+summary: '[nome] — Gestão de Alunos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RUTHE ELZA BEZERRA DA SILVA FALCÃO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.°5058 12016
 I. Pedido
-Ruthe Elza Bezerra da Silva Falcão, no âmbito de Doutoramento em Educação pela
+[nome], no âmbito de Doutoramento em Educação pela
 Universidade Lusófona de Humanidades e Tecnologias, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre iO uso das tecnologias da informação e comunicação com
 Crianças com Transtorno do Espetro Autista na Educação Pré-escolar: Estudo de caso múltiplo".
 Trata-se de estudo que pretende investigar de que forma são utilizadas as tecnologias de informação e comunicação (TIC) na aprendizagem de crianças com transtorno do espetro autista (TEA), pelos educadores de infância e professores de educação especial que lecionam na rede pública de ensino no distrito de Lisboa.
@@ -132,7 +132,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º° 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados
 Pessoais, com as condições e limites fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ruthe Elza Bezerra da Silva Falcão;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre "O uso das tecnologias da informação e comunicação com
 Crianças com Transtorno do Espetro Autista na Educação Pré-escolar: Estudo de caso múltiplo";
 Categoria de Dados pessoais tratados: voz, idade, habilitações académicas e profissionais, formação, situação atual, tempo de serviço e acesso ao agrupamento, perspetivas dos professores quanto ao potencial das TIC, para as crianças com TEA;

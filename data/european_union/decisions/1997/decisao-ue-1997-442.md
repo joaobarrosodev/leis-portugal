@@ -1,0 +1,274 @@
+---
+schema_version: '1.0'
+id: eu:celex:31997D0442:por
+title: '97/442/CE: Decisão da Comissão de 15 de Abril de 1997'
+short_title: null
+summary: '97/442/CE: Decisão da Comissão de 15 de Abril de 1997 relativa à aprovação do documento único de programação para
+  as intervenções estruturais comunitárias no município de Aubange (província de Luxembourg) abrangido pelo objectivo n° 2
+  na Bélgica (Apenas faz fé o texto em língua francesa)'
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1997/442
+official_date: null
+publication_date: '1997-07-21'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 192 de 21.7.1997
+  number: '192'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/35ea9d79-397b-472b-97f4-49a5755054ea.0011.02/DOC_1
+entry_into_force_dates:
+- '1997-04-16'
+end_of_validity_date: '1999-12-31'
+legal_status: not_in_force
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31997D0442
+  eli: http://data.europa.eu/eli/dec/1997/442/oj
+  oj: oj:JOL_1997_192_R_0012_004
+  dre: null
+  dre_path: null
+  internal: eu:celex:31997D0442:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31997D0442
+  metadata_url: http://publications.europa.eu/resource/cellar/35ea9d79-397b-472b-97f4-49a5755054ea.0011
+  content_url: http://publications.europa.eu/resource/cellar/35ea9d79-397b-472b-97f4-49a5755054ea.0011.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:03Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-07T14:59:49.133+02:00'
+integrity:
+  source_sha256: 68824267548a3c78fd17fa54065aefca629bbebb0805fbd8deb0ffbdf45fb81e
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:03Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- Banco Europeu de Investimento
+- ajuda regional
+- fundos estruturais
+- instrumento financeiro da UE
+- prioridade económica
+- província do Luxemburgo
+relationships:
+- type: based_on
+  target: celex:31988R4253
+  label: null
+  source: http://publications.europa.eu/resource/cellar/58e77922-18d8-4ed3-ab33-a0632ac8671d
+  date: '1988-12-31'
+- type: cites
+  target: celex:11992E006
+  label: null
+  source: http://publications.europa.eu/resource/cellar/51653631-3df3-483f-939e-b6fe853bdcd5
+- type: cites
+  target: celex:11992E030
+  label: null
+  source: http://publications.europa.eu/resource/cellar/018736b5-f9a3-46f8-b8f2-484d2dbf287b
+- type: cites
+  target: celex:11992E048
+  label: null
+  source: http://publications.europa.eu/resource/cellar/efb9f86c-6ad4-4c74-8dae-502bde3c5cf6
+- type: cites
+  target: celex:11992E052
+  label: null
+  source: http://publications.europa.eu/resource/cellar/42994020-a3a7-4d39-8fb0-1cec5893b204
+- type: cites
+  target: celex:11992E059
+  label: null
+  source: http://publications.europa.eu/resource/cellar/d670e175-d3ef-4e47-9892-b37e38a9b7ea
+- type: cites
+  target: celex:11992E124
+  label: null
+  source: http://publications.europa.eu/resource/cellar/7bfac900-5908-49b7-b172-a37a81a35aa8
+- type: cites
+  target: celex:31977Q1231
+  label: null
+  source: http://publications.europa.eu/resource/cellar/fa1d00a0-3800-4db2-ac40-40fbe77e519d
+- type: cites
+  target: celex:31988R2052
+  label: null
+  source: http://publications.europa.eu/resource/cellar/4b189260-024c-4130-ae6c-8ad7f025f134
+- type: cites
+  target: celex:31988R4254
+  label: null
+  source: http://publications.europa.eu/resource/cellar/c5d38f83-7e1f-4126-a1cf-4306b894147e
+- type: cites
+  target: celex:31990R1866
+  label: null
+  source: http://publications.europa.eu/resource/cellar/ffacd65b-fc8b-43f3-8e90-149a7480b7fd
+- type: cites
+  target: celex:31996D0472
+  label: null
+  source: http://publications.europa.eu/resource/cellar/1db12b8b-0c71-4832-9b36-6e12cb992f8d
+article_structure:
+  article_count: 9
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:03Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# 97/442/CE: Decisão da Comissão de 15 de Abril de 1997
+
+DECISÃO DA COMISSÃO de 15 de Abril de 1997 relativa à aprovação do documento único de programação para as intervenções estruturais comunitárias no município de Aubange (província de Luxembourg) abrangido pelo objectivo nº 2 na Bélgica (Apenas faz fé o texto em língua francesa) (97/442/CE)
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) nº 4253/88 do Conselho, de 19 de Dezembro de 1988, que estabelece as disposições de aplicação do Regulamento (CEE) nº 2052/88 no que respeita à coordenação entre as intervenções dos diferentes fundos estruturais, por um lado, e entre estas e as do Banco Europeu de Investimento e dos outros instrumentos financeiros existentes, por outro (1), com a última redacção que lhe foi dada pelo Regulamento (CE) nº 3193/94 (2), e, nomeadamente, o último parágrafo do nº 1 do seu artigo 10º,
+
+Após consulta do Comité consultivo para o desenvolvimento e a reconversão das regiões e do comité ao abrigo do artigo 124º do Tratado,
+
+Considerando que o processo de programação das intervenções estruturais do objectivo nº 2 é definido nos nºs 6 a 10 do artigo 9º do Regulamento (CEE) nº 2052/88 do Conselho, de 24 de Junho de 1988, relativo às missões dos fundos com finalidade estrutural, à sua eficácia e à coordenação das suas intervenções entre si, com as intervenções do Banco Europeu de Investimento e com as dos outros instrumentos financeiros existentes (3), com a última redacção que lhe foi dada pelo Regulamento (CE) nº 3193/94; que, no entanto, o último parágrafo do nº 2 do artigo 5º do Regulamento (CEE) nº 4253/88, a fim de simplificar e acelerar os processos de programação, prevê que os Estados-membros possam apresentar, num documento único de programação, as informações exigidas a título do plano de desenvolvimento regional previsto no nº 8 do artigo 9º do Regulamento (CEE) nº 2052/88 e as informações requeridas nos termos do nº 2 do artigo 14º do Regulamento (CEE) nº 4253/88; que, no último parágrafo do nº 1 do seu artigo 10º, o mesmo regulamento prevê que nesse caso a Comissão adopte uma decisão única relativa a um documento único, que inclua simultaneamente os elementos referidos no nº 3 do artigo 8º e a contribuição dos fundos referida no último parágrafo do nº 3 do artigo 14º do Regulamento (CEE) nº 4253/88;
+
+Considerando que a Comissão estabeleceu, pela Decisão 96/472/CE (4), a lista de zonas industriais em declínio abrangidas pelo objectivo nº 2 para o período de programação entre 1997 e 1999;
+
+Considerando que as autoridades habilitadas do Reino da Bélgica apresentaram à Comissão, em 6 de Agosto de 1996, o documento único de programação, referido no nº 2 do artigo 5º do Regulamento (CEE) nº 4253/88, para a província de Luxembourg, município de Aubange, Pólo Europeu de Desenvolvimento; que o documento inclui os elementos referidos no nº 8 do artigo 9º do Regulamento (CEE) nº 2052/88 e no nº 2 do artigo 14º do Regulamento (CEE) nº 4253/88; que as despesas efectuadas ao abrigo desse documento único de programação são elegíveis a partir dessa data;
+
+Considerando que o documento único de programação apresentado pelo Estado-membro inclui, nomeadamente, a descrição dos principais eixos prioritários seleccionados e o pedido de contribuição prevista do Fundo Europeu de Desenvolvimento Regional (Feder) bem como as indicações sobre a utilização dos recursos previstos do Banco Europeu de Investimento (BEI) e dos outros instrumentos financeiros, previstos para a realização do documento único de programação;
+
+Considerando que, em conformidade com o artigo 3º do Regulamento (CEE) nº 4253/88, a Comissão deve assegurar, no âmbito da parceria, a coordenação e coerência entre a contribuição dos fundos e a intervenção do BEI e dos outros instrumentos financeiros;
+
+Considerando que o BEI foi associado à elaboração do documento único de programação, em conformidade com o disposto no nº 1 do artigo 8º do Regulamento (CEE) nº 4253/88, aplicável por analogia ao estabelecimento do documento único de programação; que o BEI se declarou disposto a contribuir para a realização deste documento, em conformidade com as disposições estatutárias que o regem; que, no entanto, não foi ainda possível avaliar com precisão os montantes de empréstimos comunitários correspondentes às necessidades de financiamento;
+
+Considerando que o nº 2 do artigo 2º do Regulamento (CEE) nº 1866/90 da Comissão, de 2 de Julho de 1990, que estabelece regras relativas à utilização do ecu na execução orçamental dos fundos estruturais (5), com a última redacção que lhe foi dada pelo Regulamento (CE) nº 2745/94 (6), prevê que, nas decisões da Comissão que aprovam um documento único de programação, a contribuição comunitária disponível para o conjunto do período e a sua repartição anual sejam expressas em ecus, a preços do ano da decisão, e fiquem sujeitas a indexação; que essa repartição anual deve ser compatível com a progressividade das dotações de autorização, constante do anexo II do Regulamento (CEE) nº 2052/88; que a indexação se baseia numa única taxa por ano, que corresponde às taxas aplicadas anualmente ao orçamento comunitário, em função dos mecanismos de adaptação técnica das perspectivas financeiras;
+
+Considerando que o Regulamento (CEE) nº 4254/88 do Conselho, de 19 de Dezembro de 1988, que estabelece as regras de execução do Regulamento (CEE) nº 2052/88 no que respeita ao Fundo Europeu de Desenvolvimento Regional (7), alterado pelo Regulamento (CEE) nº 2083/93 (8), define no seu artigo 1º as acções em cujo financiamento o Feder pode participar;
+
+Considerando que o documento único de programação foi estabelecido com o acordo do Estado-membro em causa, no âmbito da parceria definida no artigo 4º do Regulamento (CEE) nº 2052/88;
+
+Considerando que o nº 3 do artigo 9º do Regulamento (CEE) nº 4253/88 prevê que os Estados-membros facultem à Comissão as informações financeiras adequadas, a fim de permitir a verificação do respeito do princípio da adicionalidade; que a análise, no âmbito da parceria, das informações transmitidas pelas autoridades habilitadas do Reino da Bélgica não permitiu ainda esta verificação; que é, portanto, conveniente que os pagamentos posteriores ao primeiro adiantamento previsto no nº 2 do artigo 21º do mesmo regulamento sejam suspensos até que a Comissão tenha verificado o respeito da adicionalidade;
+
+Considerando que o Regulamento Financeiro, de 21 de Dezembro de 1977, aplicável ao orçamento geral das Comunidades Europeias (9), com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom, CECA) nº 2335/95 (10), prevê, no seu artigo 1º, que as obrigações jurídicas contraídas para acções cuja realização se estenda por mais de um exercício financeiro incluam uma data limite de cumprimento, que deve ser indicada ao beneficiário de forma adequada, no momento da concessão da ajuda;
+
+Considerando que o nº 3 do artigo 20º do Regulamento (CEE) nº 4253/88 prevê, sob reserva das disponibilidades orçamentais, uma autorização única, sempre que a contribuição comunitária concedida não exceder 40 milhões de ecus para o conjunto do período de programação;
+
+Considerando que estão satisfeitas todas as outras condições necessárias para a concessão da contribuição do Feder,
+
+ADOPTOU A PRESENTE DECISÃO:
+
+###### Artigo 1º
+
+É aprovado o documento único de programação para as intervenções estruturais comunitárias no município de Aubange (província de Luxembourg) abrangido pelo objectivo nº 2 na Bélgica para o período compreendido entre 1 de Janeiro de 1997 e 31 de Dezembro de 1999.
+
+###### Artigo 2º
+
+O documento único de programação contém os seguintes elementos essenciais:
+
+a) Os eixos prioritários seleccionados para a acção conjunta, bem como os seus objectivos específicos quantificados, a apreciação do impacto esperado e a sua coerência com as políticas económicas, sociais e regionais do Reino da Bélgica;
+
+o único eixo prioritário é o seguinte:
+
+Apoio ao desenvolvimento das empresas e ao crescimento do emprego, especificamente através da consciencialização relativamente à sociedade de informação;
+
+b) A contribuição dos fundos estruturais, como definida no artigo 4º;
+
+c) As disposições pormenorizadas de execução do documento único de programação, que incluem:
+
+- as regras de acompanhamento e de avaliação,
+
+- as disposições de execução financeira e de elegibilidade,
+
+- as regras do respeito das políticas comunitárias;
+
+d) As regras de verificação da adicionalidade;
+
+e) As disposições previstas para a associação das autoridades ambientais à execução do documento único de programação;
+
+f) A disponibilização de meios para a assistência técnica necessária à preparação, execução ou adaptação das acções em causa.
+
+###### Artigo 3º
+
+Para efeitos de indexação, a repartição anual do montante global máximo previsto para a contribuição dos fundos estruturais é a seguinte:
+
+>POSIÇÃO NUMA TABELA>
+
+###### Artigo 4º
+
+A contribuição dos fundos estruturais concedida a título do documento único de programação ascende a um montante máximo de 1,008 milhões de ecus.
+
+As regras da concessão da contribuição financeira, incluindo a participação financeira dos fundos respeitante aos diferentes eixos e medidas, são indicadas no plano de financiamento e nas disposições pormenorizadas de execução que fazem parte integrante do documento único de programação.
+
+A necessidade de financiamento nacional prevista, ou seja, cerca de 1,166 milhões de ecus para o sector público, pode ser parcialmente coberta por recurso aos empréstimos comunitários, nomeadamente do BEI.
+
+###### Artigo 5º
+
+1. A autorização orçamental no momento da adopção do documento único de programação contempla o total da contribuição comunitária.
+
+2. Os pagamentos subsequentes ao primeiro adiantamento, previsto no nº 2 do artigo 21º do Regulamento (CEE) nº 4253/88, são subordinados à confirmação da Comissão no respeito do princípio da adicionalidade, com base nas informações adequadas transmitidas pelo Estado-membro.
+
+###### Artigo 6º
+
+As regras de concessão da contribuição financeira podem ser objecto de posterior alteração, em função das adaptações decididas, no respeito das disponibilidades e das regras orçamentais, de acordo com o processo previsto no nº 5 do artigo 25º do Regulamento (CEE) nº 4253/88.
+
+###### Artigo 7º
+
+O apoio comunitário incidirá nas despesas relacionadas com as operações cobertas pelo documento único de programação que tiverem sido objecto, no Estado-membro, de disposições juridicamente vinculativas e em relação às quais tiverem sido especificamente autorizados, até 31 de Dezembro de 1999, os meios financeiros necessários. A data limite para a tomada em consideração das despesas dessas acções é 31 de Dezembro de 2001.
+
+###### Artigo 8º
+
+O documento único de programação deve ser executado em conformidade com a legislação comunitária, nomeadamente com o disposto nos artigos 6º, 30º, 48º, 52º e 59º do Tratado e nas directivas comunitárias relativas à coordenação dos processos de adjudicação de contratos.
+
+###### Artigo 9º
+
+O Reino da Bélgica é o destinatário da presente decisão.
+
+Feito em Bruxelas, em 15 de Abril de 1997.
+
+Pela Comissão
+
+Monika WULF-MATHIES
+
+Membro da Comissão
+
+(1) JO nº L 374 de 31. 12. 1988, p. 1.
+
+(2) JO nº L 337 de 24. 12. 1994, p. 11.
+
+(3) JO nº L 185 de 15. 7. 1988, p. 9.
+
+(4) JO nº L 193 de 3. 8. 1996, p. 54.
+
+(5) JO nº L 170 de 3. 7. 1990, p. 36.
+
+(6) JO nº L 290 de 11. 11. 1994, p. 4.
+
+(7) JO nº L 374 de 31. 12. 1988, p. 15.
+
+(8) JO nº L 193 de 31. 7. 1993, p. 34.
+
+(9) JO nº L 356 de 31. 12. 1977, p. 1.
+
+(10) JO nº L 240 de 7. 10. 1995, p. 12.

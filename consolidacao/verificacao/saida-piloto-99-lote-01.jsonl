@@ -89,7 +89,7 @@
 {"id": "pt:dre:621934:por", "instrucoes_em_falta": [], "artigos_a_mais": [], "artigos_em_falta": [], "fora_dos_artigos": "sem alterações"}
 {"id": "pt:dre:622982:por", "artigo": "Trecho 1", "veredicto": "certo", "motivo": "Despacho 58/92: n.º 5 'O jovem agricultor que tenha obtido uma decisão desfavorável poderá requerer ... 90 dias'; consolidado idêntico.", "texto_esperado": ""}
 {"id": "pt:dre:622982:por", "instrucoes_em_falta": [], "artigos_a_mais": [], "artigos_em_falta": [], "fora_dos_artigos": "sem alterações"}
-{"id": "pt:dre:626412:por", "artigo": "Trecho 1", "veredicto": "certo", "motivo": "Portaria 523/93: n.º 2.º novo ('Rodrigo Nuno Mendia de Castro ... n.º 804543550'); consolidado idêntico.", "texto_esperado": ""}
+{"id": "pt:dre:626412:por", "artigo": "Trecho 1", "veredicto": "certo", "motivo": "Portaria 523/93: n.º 2.º novo ('[nome] ... n.º 804543550'); consolidado idêntico.", "texto_esperado": ""}
 {"id": "pt:dre:626412:por", "instrucoes_em_falta": ["Portaria 523/93: 'A planta anexa a este diploma substitui a anexa à Portaria n.º 256/93' (dúvida menor: não é texto do n.º 2.º; ligação à planta PDF do original não alterada no consolidado, não verificável na vista)."], "artigos_a_mais": [], "artigos_em_falta": [], "fora_dos_artigos": "sem alterações"}
 {"id": "pt:dre:627003:por", "artigo": "Trecho 1", "veredicto": "certo", "motivo": "Portaria 1503/2002: n.º 1.º novo ('Associação de Caça e Pesca de Entre Rio Paiva e Paivô', 'Covelo de Paivó', 'sitos nas freguesias de Covelo de Paivó e Janarde'); consolidado idêntico.", "texto_esperado": ""}
 {"id": "pt:dre:627003:por", "instrucoes_em_falta": [], "artigos_a_mais": [], "artigos_em_falta": [], "fora_dos_artigos": "sem alterações"}

@@ -109,7 +109,7 @@ Assim:
 
 - os outros recorrentes concluem, entre o mais, a motivação de fls. 2 316 e seguintes com a afirmação de que o 'Tribunal 'a quo' ao cometer notórios erros na apreciação da prova violou os artºs 29º e 32º da C.R.P.' e 'ao não atenuar especialmente a pena dos AA. e ao não suspender tais penas até tendo como referência a pena penal e concreta aplicada, o Tribunal 'a quo' violou o artº 50º do C.P.P. e artº 29º/3 da C.R.P.'.
 
-Tanto assim que no acórdão recorrido o Supremo Tribunal de Justiça ao enunciar as questões a apreciar 'pela ordem seguinte', não enumera nenhuma questão de constitucionalidade e não trata de matérias de constitucionalidade quando aborda as questões relativas à medida concreta das penas aplicadas aos recorrentes e à suspensão da execução das penas (aliás, registe-se mesmo que acaba por decretar 'a suspensão da execução das penas de prisão e multa aplicadas aos arguidos Fernando Barata, Emídio Almeida e Manuel Almeida pelo período de 3 (três) anos').
+Tanto assim que no acórdão recorrido o Supremo Tribunal de Justiça ao enunciar as questões a apreciar 'pela ordem seguinte', não enumera nenhuma questão de constitucionalidade e não trata de matérias de constitucionalidade quando aborda as questões relativas à medida concreta das penas aplicadas aos recorrentes e à suspensão da execução das penas (aliás, registe-se mesmo que acaba por decretar 'a suspensão da execução das penas de prisão e multa aplicadas aos arguidos [nome], Emídio Almeida e Manuel Almeida pelo período de 3 (três) anos').
 
 Em suma, não há durante o processo uma suscitação de inconstitucionalidade normativa, com referência às apontadas normas do Código Penal, antes e apenas uma censura da decisão em causa, na óptica da violação de normas da Constituição.
 

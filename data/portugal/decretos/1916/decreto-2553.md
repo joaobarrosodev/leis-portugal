@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2553-1916-270999
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2553-1916-270999
+  content_url: https://files.diariodarepublica.pt/1s/1916/08/15500/07670768.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:33:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 085353398cb3e9c6c2bc8538a8ad21280e1c2feddbc7771a5277d9491059b91b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:33:51Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2553
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/15500/07670768.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/15500/07670768.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e conformando-me com o parecer da Comissão Central de Execução da Lei da Separação do Estado das Igrejas: hei por bem decretar que à Junta de Paróquia da freguesia de Palhaça, do concelho de Oliveira do Bairro, distrito de Aveiro, se conceda autorização para proceder à reconstrução da tôrre da igreja paroquial, que em Janeiro de 1915 caiu por efeito do temporal, a fim de nela serem colocados os antigos sinos e um relójio, que para utilidade do povo adquiriu, devendo essa reconstrução ser feita de harmonia com o projecto junto ao processo, e sob a vigilância da Comissão Concelhia de Administracão dos Bens do Estado, dentro do prazo de ym ano, assinando a referida Junta de Paróquia um termo de responsabilidade em que se obrigue a camprir as condições referidas e declare renunciar a qualquer direito sôbre a obra, executada, a qual, como parte integrante da igreja, continuará na plena propriedade do Estado.
+
+Paços do Govêrno da: República, 4 de Agosto de 1916. — Berxarpixo MAcRADO — Luis de Mesquita Cervalho. — eo

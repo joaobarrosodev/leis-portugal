@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1833-1919-363962
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1833-1919-363962
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/11100/15281528.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9cf9df430b4b26451f6b4937f459da905beb1fea65811d243ae733420d23712a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:51Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1833
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11100/15281528.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11100/15281528.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar a seguinto lotação provisória para'a Escola de Recrutas do Alfeite:
+
+Primeiro .comandante, capitão de mar e guerra ou capitão de fragata. . .....cccc... Segundo comandante, capitão de fragata ou capitãotenente. . cc lcccclcccc re.
+
+Chefe de serviço da instrução, capitão tenente. .. Chefe da contabilidade, capitão-tenente da administração naval. ......llll cc. Instrutores, primeiros tenentes de marinha . +... Médico, primeiro ou segundo tenente médico naval Ajudante o arquivista, primeiro on segundo tenente na a Le O O de secretariado naval . . ....ccc.c... Adjuntos das companhias, segundos tenentes (!). . Conservador da carreira de tiro e auxiliar da instrução, oficial de secretaria naval (9). . +. ...
+
+(1) Na falta de oficiais de marinha pode o serviço ser desempe-59 nhado por oficiais do secretariado naval.
+
+(*) Pode ser um oficial reformado do secretariado naval.
+
+Paços do Govêrno da República, 12 de Junho de 1919. —O Ministro da Marinha, Viotr José de Deus de Macedo Pinto. — oc
+
+4.º Direeção Geral

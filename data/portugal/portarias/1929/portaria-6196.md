@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6196-1929-295838
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6196-1929-295838
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/12800/13111312.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:35:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 439b1a0e94855ec08cb8570e7458aa73d23573692a81e3613e1247216f8ecabb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:35:36Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6196
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/12800/13111312.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/12800/13111312.pdf)
+
+Tendo alguns tesoureiros da Fazenda Pública solicitado autorização para lhes serem recebidas na Casa da Moeda é Valores Selados estampilhas e letras já retiradas da circulação; à
+
+Considerando que pedidos de idêntica natureza mereceram, até há pouco, deferimento, mas sendo conveniente terminar definitivamente uma tal prática, devida, em parte, à falta de cumprimento das-instruções de execução permanente expedidas em 9 de Junho de 1917 pela Direcção Geral da Fazenda Pública :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que a Casa da Moeda e Valores Selados roceba todos os valores selados retirados da circulação que lhe sejam devolvidos ató 30 de Junho corrente pelas tesourarias da Fazenda Pública do conti-“1812 nente, e até 30 de Agosto próximo pelas das ilhas adjacentes.
+
+De futuro, sempre que haja ordem de substitaição ou de retirada da circulação e venda de quaisquer valores selados ou impressos e findos que sejam os prazos da devolução, será inexorâvelmente cumprido na primeira tabela de cobrança o determinado no § 2.º do artigo 55.º das instruções aprovadas pelo decreto n.º 3:170, de 1 de Junho de 1917, ficando os chefes de repartição de finanças solidária e monetâriamente responsáveis com os tesoureiros pela falta de cumprimento desta portaria na parte que a cada um respeite.
+
+Fica expressamente proibido às direcções gerais do Ministério das Finanças dar andamento a quaisquer requerimentos solicitando autorização para recebimento de valores ou impressos cuja validade tenha cessado. "“ Paços do Govêrno da República, 7 do Junho de 1929. — O Ministro das Finanças, António de Oliveira Salazar.
+
+mera O mma mem

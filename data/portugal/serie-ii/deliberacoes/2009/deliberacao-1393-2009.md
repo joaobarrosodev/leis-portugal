@@ -103,7 +103,7 @@ Nome: Almerinda da Purificação Freitas Rodrigues Marques
 
 Nome clínico: Almerinda Rodrigues
 
-Data de nascimento: 18 de Março de 1960; Naturalidade: Lisboa
+Data de nascimento: [data]; Naturalidade: Lisboa
 
 Estado civil: Casada
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39734-1954-634562
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39734-1954-634562
+  content_url: https://files.diariodarepublica.pt/1s/1954/07/15800/07880788.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:30:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a9ef5868b3c5ad91610f63f194dfccbc742efdbcc86ec147cd9374180373b84d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:30:44Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39734
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/07/15800/07880788.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/07/15800/07880788.pdf)
+
+Tendo a Junta Central das Casas dos Pescadores solicitado do Governo a cedência de uma parcela de terreno, com a superficie de 5880 m?, situada no perímetro florestal das dunas de Silvalde, submetido ao regime florestal por decreto de 18 de Fevereiro de 1953, a fim de levar a efeito o acabamento da construção do Bairro de Pescadores de Espinho;
+
+Considerando que este terreno se encontra localizado na estroma do perímetro e que pela sua pequena superfício e natureza não apresenta grande importância florestal, nem tem qualquer influência nas condições climatéricas locais;
+
+Atendendo a que as estações competentes não vêem inconveniente nesta cedência e que é favorável o parecer do Conselho Técnico Florestal e Aquícola ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. Será excluída do regime florestal parcial, a que ficou submetida por decreto de 18 de Fevereiro de 1953, e entregue à Junta Central das Casas dos Pescadores, a parcela de terreno, com a superfície de 5880 m?, situada na estrema do perímetro florestal das dunas de Silvalde, junto ao Bairro de Pescadores de Espinho.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 21 de Julho de 1954. — Francisco Hícixo Craveiro LOPES — António de Oliveira Salazar — Ulisses Cruz de Aguiar Cortês.

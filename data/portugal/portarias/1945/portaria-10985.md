@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10985-1945-528596
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10985-1945-528596
+  content_url: https://files.diariodarepublica.pt/1s/1945/06/12600/04970498.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:12:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 38788de41cb89b991d487f114d6125e1fd8c6e47f028461cadcc8921b60d77f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:12:43Z'
+  checked_at: '2026-12-23T14:49:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10985
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/12600/04970498.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/12600/04970498.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Cuerra, considerar nos termos da 2.º parte do artigo 58.º do decreto-lei n.º 28:401, de 31 de Dezembro de 1937, substituído pelo artigo 1.º do decreto-lei n.º 32:692, de 20 de Fevereiro de 1943, os médicos militares que se encontram fazendo parte das fôrças expedicionárias nos arquipélagos do Atlântico e nas colónias, são pagos pela verba das despesas da guerra e se encontram nas seguintes situações:
+
+a) Que façam parte ou prestem serviço nos comandos militares dos Açõres, Madeira, Cabo Verde, Terceira e Faial o comando militar das fôrças expedicionárias às colónias ;
+
+b) Que façam parte dos comandos dos R. 1. 17, 18 e 24, dos Hospitais Militares da Madeira, Faial, Tercoira, S. Miguel e Cabo Verde e do destacamento sanitário expedicionário às colónias; .
+
+c) Que desempenhem as funções de chefes de serviço do saúde nos comandos militares da Madeira, Açores, Dt E — MO MERO JO Terceira, Faial e Cabo Verde e das fórças expedicionárias às colónias. ,
+
+Ministério da Guerra, 8 de Junho de 1945. — O Ministro da Guerra, Fernando dos Santos Costa.

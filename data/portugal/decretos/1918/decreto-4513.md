@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4513-1918-170684
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4513-1918-170684
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/14500/10351035.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec811874a5a86859896e57c5cd8f709e7f7df0940f2e86c430ae3b3238c12add
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:51Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4513
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/14500/10351035.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/14500/10351035.pdf)
+
+Mostrando-se insuficientes algumas verbas ccnsignadas no orçamento das despesas da Secretaria de Estado dos Negócios Estrangeiros, que foi aprovado para o ano económiço de 1917-1918, para satisfazer os encargos liquidados o a liquidar;
+
+O Govêrno da República Portuguesa decreta e eu promulgo, para valer como lei, o seguinte:
+
+«Artigo 1.º E aberto na Secretaria de Estado das Finanças, a favor da dos Negócios Estrangeiros, um cré dito especial da quantia de 38.347$55, a distribuir como refórço às verbas dos artigos abaixo mencionados, do capítulo 2.º do orçamento da segunda das referidas Se-cretarias para o ano económico de 1917-1918:
+
+Artigo 4.º:
+
+Despesas de expediente e diversas 30.000$00
+
+Trabalhos de impressão 1.000$00
+
+Artigo 16.º:
+
+Despesas diversas extraordinárias dos consulados e. 2.000$00
+
+Despesas dos consulados no Extremo Oriente com os encargos de jurisdição e sustento de presQs cc 2 0 + + 5,0005800
+
+Despesas do consulado em Tânger
+
+- com o intérprete. . . - 126834 + 196894
+
+Artigo 17.º:
+
+Despesas dos consulados cm Bangkok e Bombaim com serviços do intérpretes . .. 221821
+
+38.347$50 Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades, a quem O conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 26 de Junho de 1918. — Sipóxio Paris — João Tamagnini de Sousa Barbosa — Alberto Osório de Castro — Joaquim Mendes do Amaral — Amilcar de Castro Abreu e Mota — José Carlos da Maia — Joaquim do Espírito Santo Lima — Alexandre José Botelho de Vasconcelos e Sá -— José Alfredo Mendes de Magalhães — Iiduardo Fernandes de Oliveira.
+
+SESI AAA DADA DD

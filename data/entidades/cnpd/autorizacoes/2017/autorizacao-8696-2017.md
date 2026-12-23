@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:108577
 title: Autorização da CNPD n.º 8696/2017
 short_title: null
-summary: Érica Margarida Viana Rocha Martins — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Érica Margarida Viana Rocha Martins'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 12844/ 2017 1
 Autorização n.º 8696/ 2017
-Érica Margarida Viana Rocha Martins notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um
 Estudo Clínico sem Intervenção, denominado O Conceito de Dignidade em Idosos não institucionalizados a residir em Portugal - modelo empírico .
 O participante é identificado por um código especificamente criado para este estudo, constituído de modo a não permitir a imediata identificação do titular dos dados;
@@ -93,7 +93,7 @@ A informação tratada é recolhida de forma lícita, para finalidade determinad
 
 Proc. n.º 12844/ 2017 2
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – Érica Margarida Viana Rocha Martins
+Responsável – [nome]
 Finalidade – Estudo Clínico sem Intervenção, denominado O Conceito de Dignidade em Idosos não institucionalizados a residir em Portugal - modelo empírico
 Categoria de dados pessoais tratados – Código do participante; idade/data de nascimento; género; dados de qualidade de vida/efeitos psicológicos
 Exercício do direito de acesso – Através dos investigadores, por escrito

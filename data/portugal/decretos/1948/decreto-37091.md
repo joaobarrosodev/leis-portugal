@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37091-1948-371070
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37091-1948-371070
+  content_url: https://files.diariodarepublica.pt/1s/1948/10/23600/10491050.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:38:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e2c0672eda021164e43a75fd899389b48189c4ad66210bbb28bbf4e54d4be0c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:38:17Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37091
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/10/23600/10491050.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/10/23600/10491050.pdf)
+
+Reconhecendo-se a necessidade de moeda divisionária na colónia de Timor ; .
+
+Ouvido o Governo da mesma colónia;
+
+Tendo em vista o disposto no artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu § 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a emissão de 2.000:000 de cédulas de 20 avos, no montante de 400:000 patacas, cujas características serão oportunamente anunciadas no Diário do Governo.
+
+Art. 2.º É autorizada a cunhagem de moeda metálica divisionária no montanto global de 300:000 patacas, sendo 500:000 moedas de prata de 50 avos, com o valor de 250:000 patacas, e 500:000 de cupro-níguel de 10 avos, no valor de 50:000 patacas, com as características seguintes:
+
+Diâmetro Título Peso
+
+Valor —
+
+Milimetros Legal Tolerância Legal Tolerância 50 avos 20 650 9a + 5 9o 35 E To
+
+95% CU
+
+10 avos 20,5 3% ZN | + 2% 3 + 2%
+
+29 SN
+
+§ 1.º A moeda de 50 avos será serrilhada e terá no anverso a era do fabrico e o distintivo da Ordem do Império Colonial, com a legenda «República Portuguesa», e no reverso a indicação do valor, um ornato com ramos de loureiro e a legenda «Colónia de Timor».
+
+8 2.º A moeda de 10 avos não será serrilhada, terá no anverso as cinco quinas, circundadas pela legenda «República Portuguesa», e no reverso a indicação do valor, um ornato formado por dois ramos de oliveira cruzados e a legenda «Colónia de Timor».
+
+Art. 3.º As moedas referidas, bem como as cédulas, serão postas à disposição do Banco Nacional Ultramarino, contra a entrega de notas suas do correspondente valor nominal ou comunicação de que a respectiva importância foi creditada ao Governo da colónia.
+
+Art. 4.º Nos serviços de Fazenda e contabilidade da colónia de Timor será aberta uma conta de operações de tesouraria sob a epígrafe «Cunhagem de moeda divisionária», pela qual serão satisfeitos todos os encargos resultantes do custo, fretes, despachos, seguro e despesas de amoedação, tendo como contrapartida as patacas recebidas do Banco Nacional Ultramarino nos termos do artigo antecedente e o valor da prata existente na metrópole à ordem da colónia.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colómia de Timor.
+
+Paços do Governo da República, 9 de Outubro de 1948. — AntÓxIO ÓsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Teófilo Duarte.

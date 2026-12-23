@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1514-1918-177208
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1514-1918-177208
+  content_url: https://files.diariodarepublica.pt/1s/1918/09/20100/16951695.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:02:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4515b5678d2825e4c6e95a28ccef2bdb7fb891d1d7a9ced8766d54bd11ac4ff6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:02:52Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1514
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/20100/16951695.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/20100/16951695.pdf)
+
+Tendo o director do Instituto Bacteriológico Câmara Pestana solicitado, em virtude do extraordinário agravamento do custo de reagentes, combustível, etc., autorização para alterar, em alguma das análises, a tabela dos preços estabelecidos no decreto de 6 de Julho de 1911: manda o Govêrno da República Portuguesa, pelo Secretário de Estado da Instrução Pública, que as análises abaixo designadas, feitas no Instituto Bacteriológico Cãmara Pestana, fiquem sujeitas aos preços que lhes vão indicados. x Análise das urinas
+
+1.º Investigação e doseamento apenas do açúcar ou da albumina ...cclclccclcrcllc 1450
+
+Esta análise, quando repetida com intervalos inferiores a quinze dias, custará apenas 18.
+
+2.º Análise qualitativa e exame microscópico do sedimento . ...tccccacso cera. 1450 3.º Análise qualitativa, um doseamento e exame microscópico do sedimento. , .. ...clciccs.. 2850 4.º Análise qualitativa, dois doseamentos e exame microscópico do sedimento. .......ccc... . B80 5,º Análise qualitativa, três doseamentos e exame microscópico do sedimento. . . ....cclslc.. 4800 6.º Análise qualitativa, doseamento da urea, azote total, fosfatos e cloretos e exame microscópico do sedimento. ...ccccclcrcccl cc 5800 7.º Análise como a antecedente e mais o residuo a 100º e calcinado. . . cc. cccllclslcc a 7850 8.º Análise como a antecedente e mais o doseamento do ácido úrico e do enxôfre, ácido total... .... “10800 9.º Análise como a antecedente e mais o doseamento do enxôfre total, neutro e sulfo-conjugado . ..... 15800 Qualquer doseamento fora do tipo indicado . .... 1450 Determinação da toxidade. . . .....ccc... 3400 Reacção de Cammidge. . .......c... “o 10400 Pesquisa directa do bacilo de Koch na expectoração, pasouurina.....ccccccccccao 2800 Pesquisa de ovos de vermes nas fezes. . .. ..... 2850 Paços do Govêrno da República, 2 de Setembro de 1918. - O Secretário de Estado da Instrução Pública, José Alfredo Mendes de Magalhães. |
+
+ESCISESECOSDSNSS LELEO SOCO

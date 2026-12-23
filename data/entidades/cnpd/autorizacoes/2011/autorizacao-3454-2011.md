@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:30154
 title: Autorização da CNPD n.º 3454/2011
 short_title: null
-summary: Liliane Soraia Carvalho Almeida — estudo observacional para avaliar o impacto da detecção molecular de mycobacterium
-  tuberculosis no líquido cefalorraquidiano por TMA no tratamento e prognóstico da tubercolose meníngea nos doentes com infecção
-  por VIH…
+summary: '[nome] — estudo observacional para avaliar o impacto da detecção molecular de mycobacterium tuberculosis no líquido
+  cefalorraquidiano por TMA no tratamento e prognóstico da tubercolose meníngea nos doentes com infecção por VIH…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Liliane Soraia Carvalho Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 1607/2011
 AUTORIZAÇÃO N.º 35Y 12011
-Liliane Soraia Carvalho Almeida notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o impacto da detecção molecular de mycobacterium tuberculosis no líquido cefalorraquidiano por TMA, no tratamento e prognóstico da Tuberculose Meníngea nos doentes com infecção por VIH.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o impacto da detecção molecular de mycobacterium tuberculosis no líquido cefalorraquidiano por TMA, no tratamento e prognóstico da Tuberculose Meníngea nos doentes com infecção por VIH.
 Serão incluídos no estudo cem indivíduos com infecção por VIH e que sejam internados com suspeita de Tuberculose Meníngea no Centro Hospitalar do Porto ou no Hospital de Joaquim
 Urbano. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato electrónico.
@@ -102,7 +101,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, nos termos dos n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art.
 30° da Lei de Protecção de Dados autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Liliane Soraia Carvalho Almeida
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para avaliar o impacto da detecção molecular de mycobacterium tuberculosis no líquido cefalorraquidiano por TMA, no tratamento e prognóstico da Tuberculose Meníngea nos doentes com infecção por VIH.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade e sexo), estádio da infecção por VIH à data do diagnóstico de Tuberculose Meníngea, factores de risco, medicação anti-retrovírica, co-mobilidades associadas, CD/4mm3 e carga viral antes do internamento, sintomas, data do diagnóstico, resultados citoquímicos do LCR, exame directo do LCR, exame cultural do LCR, terapêutica antibacilar, evolução no internamento e sequelas neurológicas decorrentes da doença.
 Entidades a quem podem ser comunicados: Não há.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1535-1918-177264
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1535-1918-177264
+  content_url: https://files.diariodarepublica.pt/1s/1918/09/20700/17131713.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:03:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a463433c86be885ed69c32610e3353e6c94cb24d83fad272a030cf7cb30c161a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:03:22Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1535
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/20700/17131713.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/20700/17131713.pdf)
+
+Tendo sido recentemente publicados vários diplomas * legais » regulamentares e várias portarias sôbre bibliotecas cruditas e arquivos nacionais, e sendo necessário estabelecer qual a legislação que se considera revogada com o fim de esclarecer os respectivos chefes de servicos: manda o Govêrno da República Portuguesa, pela Secretaria de Estado da Instrução Pública, que seja púhlicamente declarado que se acha revogada a seguinte legislação sôbre bibliotecas eruditas e arquivos:
+
+Decreto com fórça de lei de 18 de Março de 1911; Decreto de 20 de Janeiro de 1912;
+
+Decreto de 21 de Setembro de 1912;
+
+Decreto de 31 de Agosto de 1912;
+
+Decreto de 12 de Outubro de 1912:
+
+Decreto de 14 de Junho de 1913;
+
+Decreto de 4 de Setembro de 1913;
+
+Decreto de 11 de Setembro de 1913;
+
+Decreto de 16 de Setembro de 1913;
+
+Decreto n.º 518, de 24 de Maio de 1914;
+
+Decreto n.º 854, de 10 de Setembro de 1914;
+
+Decreto n.º 936, de 8 de Outubro de 1914;
+
+top to 4.º do decreto n.º 1:178, de 7 de Dezembro de
+
+2
+
+Decreto n.º 1:429, de 283 de Março de 1915;
+
+Decreto n.º 590, de 12 de Junho de 1916;
+
+Decreto n.º 3:054, de 28 de Março de 1917;
+
+Decreto n.º 3:076, de 6 de Abril de 1917:
+
+Artigo 3.º do decreto n.º 3:298, de 15 de Agosto de Decreto n.º 3:310, de 15 de Setembro de 1917;
+
+tgp to 6.º do decreto n.º 3:410, de 28 de Setembro de
+
+Decreto n.º 4:0()t, de 28 de Março de 1918.
+
+Puços do Govêrno da República, 18 de Setembro de 1918.- O Secretário de Estado da Instrução Pública, José Alfredo Mendes de Magolhães.
+
+Por ter saído com inexactidões, novamente se publica u =: guinte:

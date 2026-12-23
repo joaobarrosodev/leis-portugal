@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67282
 title: Autorização da CNPD n.º 6964/2014
 short_title: null
-summary: Ana Mónica de Sousa Pereira — Estudo clínico observacional.
+summary: '[nome] — Estudo clínico observacional.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Mónica de Sousa Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 6964 12014
 I. Do Pedido
-Ana Mónica Sousa Pereira notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Interação Trabalho-Família em Profissionais das
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Interação Trabalho-Família em Profissionais das
 Unidades de Saúde Familiar: Impacto dos Factores Psicossociais e das Atividades de
 Recuperação Diária na Saúde Ocupacional".
 A população em estudo, cerca de 1100 indivíduos, são os profissionais das Unidades de Saúde Familiar de Matosinhos e do Alto Minho.
@@ -108,7 +108,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.º1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.°2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Mónica Sousa Pereira
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 www.cnpd.pt 21 393 00 39

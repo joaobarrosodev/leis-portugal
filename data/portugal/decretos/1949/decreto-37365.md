@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37365-1949-386789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37365-1949-386789
+  content_url: https://files.diariodarepublica.pt/1s/1949/04/07000/02230224.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:49:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 91ee1ef4a7306e757c43f5d8dc64f995b8bd82f015ee60a308230de469e229d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:49:53Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37365
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/07000/02230224.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/07000/02230224.pdf)
+
+Desde há muito que o Governo vem procurando facilitar a instalação nas colónias das redes de iluminação pública e de água.
+
+Já pelo despacho ministerial de 25 de Janeiro de 1935, publicado no Boletim Oficial de Angola n.º 14, 1.º série, de 6 de Abril do mesmo ano, se estabeleceram condições para serem autorizadas isenções de direitos para os materiais a importar pelas câmaras municipais, comissões municipais e juntas locais, com destino àqueles fins e às redes de esgoto.
+
+Mais recentemente a frequência com que se importavam esses materiais, devido à intensificação que tais obras tomaram, levou o Governo, sempre animado a facilitar na medida do posssível a realização desses empreendimentos, a publicar uma disposição de carácter geral que permite a concessão dessas isenções a favor dos corpos administrativos, quando os respectivos planos estejam aprovados pelos serviços de obras públicas ou outras entidades competentes e se verifique a existência de possibilidades financeiras para a execução desses planos. Constitui essa disposição o artigo 2.º e seu É único do Decreto n.º 36:663, de 9 de Dezembro de 1947.
+
+Mas nem todas essas instalações de valioso interesse colectivo estão a cargo dos corpos administrativos, quer na sua fase de montagem, quer na de exploração, pois os serviços públicos de fornecimento de energia eléctrica e de água têm, nas colónias, tal como sucede na metrópole, de ser por vezes confiados a empresas privadas.
+
+Ultimamente o Conselho do Império Colonial, pelo voto unânime de uma das suas secções consultivas, emitiu a opinião de que uma companhia concessionária do fornecimento de energia eléctrica de Angola bem merecia ser auxiliada pelo Governo através de isenções aduaneiras para motores destinados às suas instalações. Mas, porque as facilidades a conceder devem ter carácter “geral, de modo a delas poderem beneficiar todas as empresas que se encontrem nas mesmas condições, preceitua-se que a sua concessão fica dependente de simples despacho, depois de verificadas certas formalidades, que já hoje são exigidas para se concederem isenções de direitos aos corpos administrativos.
+
+Nestes termos:
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu 8 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Governo decreta e eu promulgo o se: guinte:
+
+Artigo 1.º Fica o Ministro das Colónias autorizado a, mediante despacho, conceder isenção de direitos de importação e de outras imposições aduaneiras, com excepção do imposto do selo do despacho, para os aparelhos, instrumentos, máquinas e outros materiais a importar pelas empresas concessionárias de serviços públicos de fornecimento de energia eléctrica, gás ou água, para & instalação, renovação ou melhoramento das suas estações produtoras ou das redes de transporte e de distribuição. -
+
+§ 1.º As isenções a que se refere o corpo deste artigo serão concedidas mediante propostas dos governos coloniais, formuladas sobre pareceres dos serviços de obras públicas ou de outras entidades técnicas competentes, é audição do Conselho do Império Colonial.
+
+8 2.º Nas importações efectuadas nos termos deste artigo serão observadas as disposições dos artigos 3.º a 11.º do Decreto n.º 83:596, de 4 de Abril de 1944, na parte aplicável.
+
+Art. 2.º O disposto no artigo anterior pode ser aplicado aos despachos pendentes de liquidação ou de pagamento.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias, excepto Macau.
+
+Paços do Governo da República, 5 de Abril de 1949. — Axróxio ÓscaR DE FRAGosO CARMONA — António de Oliveira Salazar — Teófilo Duarte.

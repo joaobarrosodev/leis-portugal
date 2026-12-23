@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14177-1952-669988
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14177-1952-669988
+  content_url: https://files.diariodarepublica.pt/1s/1952/12/27100/12351236.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:21:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 670027b94777b538ad5608ec4f5a70fc6de0389a25fb4796bece3a1a622f934d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:21:01Z'
+  checked_at: '2026-12-23T14:49:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14177
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/12/27100/12351236.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/12/27100/12351236.pdf)
+
+Sempre que as circunstâncias o justifiquem, pode o Ministro da Economia fixar as datas para o início da colheita de determinados produtos agrícolas.
+
+O Grémio da Lavoura de Vila Nova de Foz Cda expôs a este Ministério a conveniência de se fixarem essas datas em relação à azeitona e à amêndoa, evitando-se assim os prejuízos que poderão resultar da colheita dos frutos antes de atingirem o grau de maturação desejável,
+
+Nestes termos e ao abrigo do disposto no artigo 10.º do Decreto n.º 34 345, de 28 de Dezembro de 1944:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, que no concelho de Vila Nova de Foz Côa a época do início da colheita de azeitona seja fixada em 13 de Dezembro de cada ano.
+
+K, contudo, permitido antecipar a data da colheita da azeitona destinada a conserva, devendo para esse efeito os proprietários apresentar no Grémio da Lavoura a respectiva declaração, donde constem o seu nome, localização da propriedade, data em que pretendem iniciar "a colheita, quantidade provável e número aproximado de dias da colheita.
+
+A data do início da colheita da amêndoa é marcada no mesmo concelho para o dia 1 de Setembro de cada ano, excepto nas freguesias de Cedovim, Horta, Sebadelhe e Touça, onde a época da colheita terá início em 15 do mesmo mês de cada ano.
+
+O presente diploma entra imediatamente em vigor. Ministério da Economia, 3 de Dezembro de 1952... -Pelo Ministro da Economia, Domingos Rosado Victoria Pires, Subsecretário de Estado da Agricultura.

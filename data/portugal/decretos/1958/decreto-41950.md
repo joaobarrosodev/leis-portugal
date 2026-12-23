@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41950-1958-338638
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41950-1958-338638
+  content_url: https://files.diariodarepublica.pt/1s/1958/11/23900/11671168.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:39:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6430ac8a5b6a76f78a55dc93ac96ccd82450fed444579b5f3241e9c13b6ed3cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:39:18Z'
+  checked_at: '2026-12-23T14:49:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41950
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/11/23900/11671168.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/11/23900/11671168.pdf)
+
+Tornando-se conveniente reorganizar os serviços consulares no Congo Belga, tendo em vista o disposto nos artigos 9.º e 11.º do Regulamento Consular Português, aprovado pelo Decreto n.º 6462, de 7 de Março de 1920;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os postos consulares portugueses no Congo Belga e respectivas categorias são os seguintes:
+
+Consulado de carreira:
+
+Léopoldville — Consulado-geral.
+
+re e e e e e e cem err erro rm rm me emana
+
+' Consulados não de carreira:
+
+Elisabethville — Consulado de 4.º classe.
+
+Matadi — Vice-consulado.
+
+Boma — Vice-consulado.
+
+Art. 2.º As áreas de jurisdição são as seguintes :
+
+Consulado-Geral em Léopoldville :
+
+O Congo Belga, à excepção da província de
+
+Katanga e dos territórios de Matadi, Seke Banza, Boma e Lukula; o território de Ruanda-Urundi.
+
+Consulado de 4.º classe em Elisabethville: província de Katanga.
+
+Vice-Consulado em Matadi: territórios de Matadi .
+
+e Seke Banza.
+
+Vice-Consulado em Boma: territórios de Boma,
+
+Tshela e Lukula,
+
+Art. 3.º É extinto o Vice-Consulado em Thysville. Art. 4.º Continuam a depender do Consulado-Geral em Léopoldville os postos não de carreira de Brazzaville e Pointe Noire, na África Equatorial Francesa.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 5 de Novembro de 1958. — Américo Deus Ropriaves THonaz — António de Oliveira Salazar — Marcello Gonçalves Nunes Duarte Mathias.

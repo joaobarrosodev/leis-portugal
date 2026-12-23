@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22651-1933-320336
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22651-1933-320336
+  content_url: https://files.diariodarepublica.pt/1s/1933/06/12900/09750975.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:22:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc5eef6a812fa56eaed897308ccd43a40745f6ee7cb996c185534d24bc047ff3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:22:55Z'
+  checked_at: '2026-12-23T14:48:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22651
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/12900/09750975.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/12900/09750975.pdf)
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do artigo 108.º da Constituição, o Govêrno decreta o eu promulgo o seguinte : .
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal do Hospital da Misericórdia de Alcácer do Sal, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+Imédico. . ...ccc cs... 140500 Imédico. ......cc....... 140500 1 farmacêôntico Vs 400500 1 capelão .....cl. cl. 196800 Il cartorário ....c.lc.c..., 180500
+
+1 ajudante de enfermeiro . . .... 1445800 1 ajudante de enfermeiro . ..... 144500 1 sacristão . .. cc... 57360 1 enfermeira +. ....ccccc(. 166880 1 ajudante de enfermeira . . . ... 87360 lIcrado +... .c.cllll ll. 27800 Icrado ...ccclcll 27800 1 cozinheira. 87860 1 costureira. 27400 1 criada . A 720800 1 barbeiro . . cc... 88065 1 lavandeira. 108800 l coveiro. ..... . 36800 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 de Junho de 1988.— AnTÓNIO ÓSCAR DE FRAGOSO Carmoxa — Albino Soares Pinto dos Keis Júnior.

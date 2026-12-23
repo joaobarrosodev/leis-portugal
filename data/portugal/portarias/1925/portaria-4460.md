@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4460-1925-211378
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4460-1925-211378
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/15600/07840784.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:32:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6c119471e2dd85fedaa2af06c7372d1f43c27aabfc3fe4ad994466772f8ff5b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:32:31Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4460
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/15600/07840784.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/15600/07840784.pdf)
+
+Verificando-se que a maior parte das guias de veneimentos que são remetidas para a metrópole nem sempre vêm formuladas nos termos da alínea k) do artigo 33.º do regulamento de fazenda, de 3 de Outubro de 1901, e notando-se, por vezes, nesses documentos, omissões e deficiências que dificultam às repartições do Ministério das Colônias a legal fiscalização dos abonos e débitos referidos nas mesmas guias: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, que seja observado, na parte aplicável, o disposto na alínea k) do artigo 33.º do regulamento de fazenda, de 3 de Outubro de 1901, devendo também mencionar-se nas guias de vencimentos o nome e as categorias dos funcionários ou empregados, civis e militares, e mais pessoal contratado, a classe em que viajam, e, quando venham acompanhados de família, o nome de cada uma das pessoas de família, se vêm com passagens por conta do Estado, e os termos legais em que foram concedidas, ou se viajam sem dispêndio para a fazenda.
+
+O que se comunica aos Altos Comissários, governado- res gerais e de província, para seu conhecimento e inteira execação.
+
+“Para ser publicada nos «Boletins Oficiais» de tos das as colónias. , Paços do Govêrno da República, 15 de Julho de 1925. — O Ministro das Colônias, Filemon da Silveira Duarte de Almeida, -

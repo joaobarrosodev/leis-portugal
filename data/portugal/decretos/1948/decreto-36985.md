@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36985-1948-385211
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36985-1948-385211
+  content_url: https://files.diariodarepublica.pt/1s/1948/07/17100/07190720.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:49:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 961561c8f78a0841a468ead8f62e3e6e8d9b05f7d4678a0424f2f1dcc1b27342
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:49:02Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36985
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/07/17100/07190720.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/07/17100/07190720.pdf)
+
+Pelos Decretos-Leis n.º*. 35:490, de 7 de Fevereiro, e 35:707, de 19 de Junho de 1946, foi o Governo consolidado de 2 3/, por cento, de 1943, no valor de 1.141:337.000$, em parte destinadas à conversão do de 3 3/4 por cento, de 1936, e pelo Decreto-Lei n.º 35:597, de 15 de Abril do mesmo ano, a emitir 500:000.000$ de obrigações do Tesouro de 2 !/3 por cento. Às obrigações gerais respectivas foram publicadas no Diário do Governo, 2.º sério, de 21 de Fevereiro e de 13 de Julho e de 16 de Abril de 1946.
+
+Integraram-se estas operações na política, largamente seguida pelo Governo. de intervir no mercado de capitais com empréstimos destinados a absorver os excessos do meio circulante e a facultar aos portadores de títulos da dívida pública sujeitos a remição o direito de os converter noutros títulos, tudo em ordem à defesa da moeda, equilíbrio de cotações e salvaguarda de superiores interesses da economia nacional,
+
+Foi colocada grande parte dos títulos destas emissões, mas a progressiva normalização dos mercados externos, criando ao País possibilidades de gradual reconstituição das suas reservas de mercadorias, de renovação do seu equipamento e de expansão da sua capacidade industrial, trouxe como consequência afluírem ao mercado de valores, perturbando-o, muitos titulos em que os particulares tinham invertido as suas disponibilidades no período em que a situação internacional não permitia dar-lhes aquelas aplicações.
+
+Alteradas assim as condições do mercado de capitais e não tencionando o Governo, nas actuais circunstâncias, actuar sobre ele por novas emissões de dívida pública, Julga-se oportuno, no seguimento lógico daquela política de defesa da moeda e da economia nacional, anular, ao abrigo do disposto na alínea a) do artigo 46.º da Lei n.º 1:933, de 13 de Fevereiro de 1936, as obrigações dos empréstimos acima referidos ainda por colocar.
+
+Nestes termos, em execução da alínea «) do artigo 46.º da Lei n.º 1:033 e do regulamento aprovado pelo Decreto n.º 31:090, de 30 de Dezembro de 1940;
+
+Usando: da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São anuladas as partes dos empréstimos consolidado de 2 3/; por cento, 1943, e amortizável de 2 4/a por cento, obrigações do Tesouro, 1946, já -emitidas, mas ainda por colocar.
+
+Art. 2.º À Direcção-Geral da Fazenda Pública enviará à Junta do Crédito Público os títulos dos empréstimos: referidos no artigo anterior que à data da publicação do presente decreto se encontrarem na sua posse, considerando-se abatido às respectivas obrigações gerais o valor das obrigações por aqueles representadas e diminuído o correspondente encargo orçamental.
+
+Art. 3.º Para os efeitos do artigo 102.º do seu regulamento, a Junta do Crédito Público mandará publicar das em cada um dos empréstimos,
+
+— Art. 4.º Esto diploma entra imediatamente em vigor.
+
+Publique-se e cumpra-se: como nele se contém.
+
+Paços do Governo da República, 24 de Julho de 1948.— Axróxio Óscak DE Fragoso CARMONA — António de Oliveira Sa'azar — João Pinto da Costa Leite.

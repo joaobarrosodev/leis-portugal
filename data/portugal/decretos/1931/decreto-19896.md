@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19896-1931-525002
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19896-1931-525002
+  content_url: https://files.diariodarepublica.pt/1s/1931/06/13800/11641165.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:06:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 75ac7bebca3c1a8249ceb94a2385a374387d3f7da91b0b4d1203c4e5a1884ef8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:06:06Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19896
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/13800/11641165.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/13800/11641165.pdf)
+
+Atendendo ao que representou a comissão administrativa da Junta de Freguesia de Mouriscas, concelho de Abrantes, distrito de Santarém, no sentido de ser autorizada a. vender o domínio directo dos foros de 158 e de 105, impostos respectivamente nos .prédios rústicos. situados nos casais de Cabrais e Fonte Branca e 55 oliveiras existentes em diversas propriedades ;
+
+Atendendo a que o produto da referida venda é destinado à restauração do. edifício sede da Junta, conforme foi deliberado. pela respectiva comissão administrativa em sua sessão de 5 de Março último; -1? DE JUNHO DE 14931
+
+1165: TT ea ia ia temem ee
+
+Usando da faculdade que. me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por força do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, 0 seguinte:
+
+Artigo 1.º É autorizada a Junta de Freguesia de Mouriscas, concelho de Abrantes, distrito de Santarém, a vender em hasta pública e independontemente das leis de desamortização o domínio directo dos foros de 158 e 108, impostos respectivamente nos prédios rústicos situados nos casais do Cabrais e Fonte Branca e 59 oliveiras existentes em diversas propriedades.
+
+“Art, 2.º Fica revogada a legislação em contrário, Deterimina-se portanto a todas as autoridades a quem o conhecimento e execução do présente decreto com fórga de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Goyêrno da República, em 15 de Junho de 1981. — Axróxio ÓscAR DE Fragoso CarmoNa— Domingos Augusto Alves da Costa Oliveira — Antônio Lopes Mateus—José de Almeida Eusébio — António de Oliveira Salazâr — Júlio Alderto de Sousa Schiappa de Azevedo — Luiz António de Magalháis Correia —Jodo Antunes Guimarais— Armindo Kodrigues Monteiro— Gustavo Cordeiro Ramos — Henrique Linhares de Lima,

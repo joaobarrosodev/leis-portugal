@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5997-1929-354081
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5997-1929-354081
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/05600/06230623.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:24:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3271df8fbc945a1a5886352cf556d762856d79b0da1ce81dba1c6b3c47cd02a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:24:11Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5997
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05600/06230623.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05600/06230623.pdf)
+
+Tendo o decreto n.º 16:537, de 23 de Fevereiro de 1929, estabelecido no artigo 4.º qne, a título de emolamento e de compensação para as despesas a fazer com a compra de verbetes estatísticos demográficos e sua remessa, os funcionários do registo civil cobrarão 850;
+
+Considerando que a redacção do artigo fez surgir a dúvida de saber se aquela quantia estava sujeita no todo ou em parte à contribuição industrial ou a qualquer percentagem ;
+
+Considerando que, destinando-se ela à compra de verbetes é sua remessa, não é possível discriminar a parte que propriamente constitui emolamento ;
+
+Considerando que essa parte, quando existir, é tam exígua que não deve ser desfalcada, a menos que queira fazer-se desaparecer por completo:
+
+Manda o Govêrno da República Portuguesa, pelos Ministros da Justiça e dos Cultos e das Finanças, ósclarecer que, não podendo diseriminar-se a parte da verba que constitui emolumento, ela está totalmente isenta da contribuição industrial ou de qualquer percentagem.
+
+Paços do Govêrno da República, 7 de Março de 1929. — Os Ministros da Justiça e dos Cultos e das Finanças, Mário de Figueiredo — Antônio de Oliveira Salazar.

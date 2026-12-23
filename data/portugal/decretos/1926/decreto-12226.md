@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12226-1926-164666
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12226-1926-164666
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/19200/11871187.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:06:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 66ff7ac324ee6578648cd72bd530b94c2fa3b605132ad30793c0fd2dac93de6b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:06:57Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12226
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/19200/11871187.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/19200/11871187.pdf)
+
+Atendendo ao que foi solicitado pela Comissão Venatória Regional do Sul e tendo em vista o que dispõe o artigo 25.º da lei n.º 15, de 7 de Julho de 1913: o Govêrno da República Portuguesa, sob proposta do Ministro do Interior, há por bem decretar o seguinte:
+
+É permitido o uso do furão, sem auxílio de rêdes, nos concelhos de Gavião e Alvaiázere, em todo o ano venatório; nos concelhos de Alcanena e Alcobaça até 31 de Dezembro e no de Nisa até 31 de Janeiro; na próxima época de caça e nos concelhos de Alandroal, Alter do Chão, Arronches, Fronteira e Ponte de Sor a abertura é retardada para 1 de Outubro, devendo o.encerramento neste último concelho, para as espécies coelho e lebre, ser em 15 de Janeiro.
+
+No próximo ano venatório o período de caçar a caça indígena termina em 31 de Dezembro nos concelhos de Azambuja e Cascais e em 31 de Janeiro nos de Covilhã e Sobral de Monte Agraço.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Agosto de 1926. — António Óscar de Fragoso Carmona — Jaime Afreixo.

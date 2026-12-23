@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7856-1921-229159
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7856-1921-229159
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/24201/14331433.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:40:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0ab113ddb0cad02452f0bbda9c428564dbf957d06d2285503927f0b505fa09c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:40:15Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7856
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/24201/14331433.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/24201/14331433.pdf)
+
+Determinando o § único do artigo 18.º do decreto n.º 7:088, de 4 de Novembro de 1920, que os encargos resultantes do abono da ajuda de custo de vida ao professorado primário oficial sejam subsidiados pelas câmaras municipais, nos termos do artigo 2.º do deereto-lei n.º 3:993, de 20 de Março de 1918;
+
+Atendendo, porém, a que a exigência do pagamento total dêsses encargos a um grande número de municipios importaria o lançamento de elevadas percentagens adicionais às contribuições gerais directas do Estado, incompatíveis com a situação económica e financeira dêsses municípios ;
+
+Importando por isso adoptar uma providência que, sem desatender os legítimos interêsses do Tesouro, igualmente considere a capacidade dos municípios:
+
+Hei por bem, sob proposta dos Ministros das Finanças e da Instrução Pública, é tendo ouvido o Conselho de Ministros, decretar, para valer como lei, 0 seguinte:
+
+Artigo 1.º É fixada em 90 por cento a taxa do adicional às contribuições gerais directas do Estado, com aplicação ao pagamento dos encargos resultantes da execução do $ únieo do artigo 18.º do decreto n.º 7:088, de 4 de Novembro de 1920, subordinando-se a respectiva incidência ao disposto no artigo 6.º da lei n.º 1:225.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das "Finanças e da Instração Pública assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Novembro de 1921, — Axrónio José DE ALMEIDA — Carlos Henrique da Silva Maia Pinto — Francisco Xavier Peres Trancoso — Francisco Alberto da Costa Cabral, e a mteSo PEDIA PDA PAD DI PI PURA PIER DD

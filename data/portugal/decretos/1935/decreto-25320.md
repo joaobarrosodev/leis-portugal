@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25320-1935-577318
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25320-1935-577318
+  content_url: https://files.diariodarepublica.pt/1s/1935/05/10800/06510652.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:15:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5264c6c9f590e7984b082fba7253479622b65fd0343d5a17317272c0abbef17b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:15:31Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25320
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/10800/06510652.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/10800/06510652.pdf)
+
+“Considerando que a tabela de emolumentos consulares em vigor, aprovada por decreto n.º 20:253, de 25 de Agosto de 1931, não previu a cobrança de emolumentos, nas nossas chancelarias consulares, pelo despacho de aviões e unicamente fixa as taxas que devem incidir nos vistos em declarações de carga remetida por via aérea;
+
+Considerando que, por virtude desta omissão, somente seria aplicável, por analogia, o n.º 73.º da tabela de emolumentos ;
+
+Considerando que ste último emolumento se torna demasiudamento pesado para a navegação aérea no sea estado actual; . Voo
+
+Considerando que outras nações têm já estabelécido os emolumentos consulares devidos pelo despacho de aviões; :
+
+Considerando. que o desenvolvimento da navegação aérea importa à vida dos povos civilizados, não sômente nos aspectos técnico, profissional, desportivo e de comunicações, mas também no aspecto comercial, podendo contribuir, em grande medida, para a melhoria e intensificação das relações comerciais entre os mesmos povos;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 1068.º da Constituição, e com fundamento no disposto no artigo 11.º da referida tabela de emolumentos, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Na tabela de emolumentos consulares, aprovada por decreto n.º 20:253, de 25 de Agosto de 1931, é inserida, imediatamente depois do n.º 73.º do artigo 1.º e sob n.º 73.º-A, a seguinte disposição:
+
+73.-A — Despacho de aviões:
+
+Para Portugal e colónias:
+
+Visto no certificado de nacionalidade do avião 20500 Visto no certificado de competência dos pilotos 20500 Visto nas listas de passageiros:
+
+Por cada passageiro . . ...... 0. 2500 Carta de saúde ou visto em carta de saúde . 20500
+
+Art. 2.º Fica por esta forma alterado por adição o artigo 1.º da tabela de emolumentos consulares.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Maio de 1935. — Axtóxio Oscar DE Fragoso Carmoxa — Antónto de iveira Salazar — Anibal de Mesquita Guimarâis. CETTE CDS EDIT DOME TDI CELSO DOS
+
+RINISTÉRIO DAS OBRAS PÚBLICAS
+
+E COMUNICAÇÕES
+
+Administração Geral dos Serviços Hidráulicos e Eléctricos

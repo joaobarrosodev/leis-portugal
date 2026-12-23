@@ -1,0 +1,155 @@
+---
+schema_version: '1.0'
+id: eu:celex:32001R0631:por
+title: Regulamento (CE) n.° 631/2001 da Comissão, de 30 de Março de 2001
+short_title: null
+summary: Regulamento (CE) n.° 631/2001 da Comissão, de 30 de Março de 2001, que altera o Regulamento (CEE) n.° 1832/92 que
+  fixa os montantes das ajudas ao fornecimento das ilhas Canárias em produtos cerealíferos de origem comunitária
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 2001/631
+official_date: null
+publication_date: '2001-03-31'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 91 de 31.3.2001
+  number: '91'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/48861961-e04f-41c4-9eb8-cb9e6c7db17b.0010.01/DOC_1
+entry_into_force_dates:
+- '2001-04-01'
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 32001R0631
+  eli: http://data.europa.eu/eli/reg/2001/631/oj
+  oj: oj:JOL_2001_091_R_0013_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:32001R0631:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A32001R0631
+  metadata_url: http://publications.europa.eu/resource/cellar/48861961-e04f-41c4-9eb8-cb9e6c7db17b.0010
+  content_url: http://publications.europa.eu/resource/cellar/48861961-e04f-41c4-9eb8-cb9e6c7db17b.0010.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:28Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-03-20T10:13:18.115+01:00'
+integrity:
+  source_sha256: 3f38de504d2e97d65366fd3536a19d3b336c77cf94d926d5d3b82a1019f258f8
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:28Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- abastecimento
+- ajuda da UE
+- cereal
+- ilhas Canárias
+- produção da UE
+relationships:
+- type: amends
+  target: celex:31992R1832
+  label: null
+  source: http://publications.europa.eu/resource/cellar/419291fa-82a7-4cfd-84e6-6d736367054a
+  date: '1992-07-04'
+- type: based_on
+  target: celex:31992R1601
+  label: null
+  source: http://publications.europa.eu/resource/cellar/95ed0988-89ad-42af-ac17-9aa6f3e5f0a5
+  date: '1992-06-27'
+article_structure:
+  article_count: 0
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:28Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CE) n.° 631/2001 da Comissão, de 30 de Março de 2001
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/48861961-e04f-41c4-9eb8-cb9e6c7db17b.0010.01/DOC_1).
+
+REGULAMENTO (CE) N. o 631/2001 DA COMISSÃO de 30 de Março de 2001
+
+que altera o Regulamento (CEE) n. 1832/92 que fixa os montantes das ajudas ao fornecimento das | o
+
+ilhas Canárias em produtos cerealíferos de origem comunitária
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia, de novo as ajudas ao abastecimento das ilhas Canárias nos montantes referidos no anexo.
+
+Tendo em conta o Regulamento (CEE) n. o 1601/92 do | (2) | As medidas previstas no presente regulamento estão em
+
+Conselho, de 15 de Junho de 1992, que estabelece medidas específicas relativas a determinados produtos agrícolas a favor das ilhas Canárias ( 1 ), com a última redacção que lhe foi dada
+
+pelo Regulamento (CE) n. o 2826/2000 ( 2 ), e, nomeadamente, o conformidade com o parecer do Comité de Gestão dos Cereais,
+
+n. o 4 do seu artigo 3. ο , | ADOPTOU O PRESENTE REGULAMENTO:
+
+Considerando o seguinte:
+
+| (1) | Os montantes das ajudas ao fornecimento em produtos | Artigo 1. ο |
+| --- | --- | --- |
+| cerealíferos das ilhas Canárias foram fixados pelo Regu- | O anexo do Regulamento (CEE) n. o 1832/92 alterado é substi- |  |
+| lamento (CEE) n. o 1832/92 da Comissão ( 3 ), com a | tuído pelo anexo do presente regulamento. |  |
+
+última redacção que lhe foi dada pelo Regulamento (CE) n. o 378/2001 ( 4 ). Antecedendo as alterações das cotações e dos preços no sector dos cereais na parte europeia da Artigo 2. ο
+
+Comunidade e no mercado mundial, é conveniente fixar | O presente regulamento entra em vigor em 1 de Abril de 2001.
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
+
+Feito em Bruxelas, em 30 de Março de 2001.
+
+( 1 ) JO L 173 de 27.6.1992, p. 13.
+
+( 2 ) JO L 328 de 23.12.2000, p. 2.
+
+( 3 ) JO L 185 de 4.7.1992, p. 26.
+
+( 4 ) JO L 55 de 24.2.2001, p. 53.
+
+Pela Comissão Franz FISCHLER Membro da Comissão
+
+ANEXO do regulamento da Comissão, de 30 de Março de 2001, que altera o Regulamento (CEE) n. o 1832/92, que fixa os montantes das ajudas ao fornecimento das ilhas Canárias em produtos cerealíferos de origem comunitária Produto (código NC) (Em EUR/t) Montante da ajuda
+
+| Trigo mole | (1001 90 99) | 17,00 |
+| --- | --- | --- |
+| Cevada | (1003 00 90) | 17,00 |
+| Milho | (1005 90 00) | 34,00 |
+| Trigo duro | (1001 10 00) | 17,00 |
+| Aveia | (1004 00 00) | 41,50 |

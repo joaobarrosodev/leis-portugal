@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5912-1919-367015
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5912-1919-367015
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/12400/16801680.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:32:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8dff106219f3ce9233830287885ff09198fa836db35c8f0708720f75cbd61fd1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:32:24Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5912
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/12400/16801680.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/12400/16801680.pdf)
+
+Com fundamento no disposto no deereto com fôrça de lei n.º 5:559, de 10 de Maio de 1919, respeitante à conclusão do edifício destinado à instalação da Escola Normal Primária de Lisboa;
+
+. Usando da faculdade concedida ao Govêrno pela alínea h) do n.º 10.º do artigo 34.º da carta de lei de 9 de Setembro de 1908, e nos termos do artigo 4.º da lei de 29 de Abril de 1918:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, sob proposta do Ministro da Instração Pública, decretar que seja aberto no Ministério das Finanças, a favor do da Instrução Páblica, um crédito especial da quantia de 250.000$, importância do empréstimo contraído na Caixa Geral de Depósitos, nos termos do citado decreto com força de lei n.º 5.559, de 10 de Maio de 1919, que será entregue no Banco de Portugal, como Caixa Geral do Tesouro, a fim de ocorrer, durante o ano económico de 1918-1919, ao pagamento das despesas com a conclusão do edificio da referida Escola Normal Primária.
+
+A importância dêsto crédito será descrita no capitulo 17.º, artigo 77.º, do orçamento da despesa extraordinária do Ministério da Instrução Pública, autorizado para o ano económico de 1918-1919, sob a rubrica seguinte:
+
+“«Construção do edifício da Escola Normal
+
+- Primária de Lisboa . . cc cc 250.000$00» devendo escriturar-se em receita a importância correspondente às despesas que mensalmente se forem efeetuando, sob a epigrafe seguinte:
+
+«Produto do empréstimo realizado pelo contrato de 6 “de Junho de 1919, nos termos do deereto com fôrça de lei n.º 5:559, de 10 de Maio do 1919».
+
+O Conselho Superior de Finanças julgou êste decreto nos termos legais de ser decretado.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 27 de Junho de 1919. — Joio po Caxto E CASTRO SILVA ANTUNES — Domingos Leite Pereira-— António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista — Vitor José de Deus de Macedo Pinto--Xavier da Silva Jánior— Júlio do Patrociniô Martins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Cuimardes.
+
+” o es LE sm

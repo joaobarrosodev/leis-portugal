@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:70291
 title: Autorização da CNPD n.º 9938/2014
 short_title: null
-summary: 'Ana Sizalda Gonçalves Oliveira Pinheiro — Estudo intitulado "Psicanálise e conjugalidades, Casal: o Outro em mim."'
+summary: '[nome] — Estudo intitulado "Psicanálise e conjugalidades, Casal: o Outro em mim."'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Sizalda Gonçalves Oliveira Pinheiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 9938 /2014
 I. Pedido
-Ana Sizalda Gonçalves Oliveira Pinheiro, no âmbito de Tese de Doutoramento em
+[nome], no âmbito de Tese de Doutoramento em
 Psicologia Clínica, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Psicanálise e Conjugalidades, Casal: o Outro em mim."
 O estudo pretende identificar as motivações conscientes e inconscientes envolvidas na escolha do parceiro, o que permitirá diagnosticar a estrutura da relação amorosa, identificando o vínculo estabelecido, o que, por sua vez, facilitará a intervenção no âmbito das terapias de casal.
 Os dados são recolhidos de forma direta, junto dos titulares dos dados, através de preenchimento de questionário composto por perguntas abertas, mistas e fechadas.
@@ -117,7 +117,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Sizalda Gonçalves Oliveira Pinheiro;.
+Responsável pelo tratamento: [nome];.
 Finalidade: estudo intitulado "Psicanálise e Conjugalidades, Casal: o Outro em mim,"
 Categoria de Dados pessoais tratados: código de participante; nível de escolaridade/habilitações literárias; idade; profissão; estado civil; número de relacionamentos conjugais e género; escalas de medida (CDI - Children's Depression
 Inventory, BSI - Brief Symptom Inventory, DAS - Dyadic Adjustment Scale, BAVERC);

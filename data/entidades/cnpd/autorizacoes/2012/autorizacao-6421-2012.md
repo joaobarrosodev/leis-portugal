@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:46605
 title: Autorização da CNPD n.º 6421/2012
 short_title: null
-summary: Vanessa Sofia Maria Fialho — Investigação no âmbito da dissertação de mestrado, intitulada "Associação entre o desenvolvimento
-  psicomotor da criança, os seus comportamentos de jogo e níveis de actividade física."…
+summary: '[nome] — Investigação no âmbito da dissertação de mestrado, intitulada "Associação entre o desenvolvimento psicomotor
+  da criança, os seus comportamentos de jogo e níveis de actividade física."…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vanessa Sofia Maria Fialho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO NO 642l
 /2012
 I. Do Pedido
-Vanessa Sofia Maria Fialho, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Associação entre os níveis de desenvolvimento motor da criança, os seus comportamentos de jogo e os níveis de atividade física".
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Associação entre os níveis de desenvolvimento motor da criança, os seus comportamentos de jogo e os níveis de atividade física".
 O estudo pretende observar crianças entre os seis e os sete anos de idade durante o recreio por observadores e através de gravações áudio e vídeo, aplicar provas simples, comparar os resultados da utilização de um acelerómetro nas crianças e implica o preenchimento de um questionário pelos pais.
 Os dados são recolhidos de forma direta, mediante filmagem, assim como através da resposta ao questionário em papel pelos encarregados de educação dos alunos participantes no estudo.
 A investigadora solicitará consentimento informado aos representantes legais dos participantes, cuja declaração conservará em local de acesso reservado.
@@ -115,7 +115,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Proc. N.9: 627/2012 | 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.º da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Vanessa Sofia Maria Fialho
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Associação entre os níveis de desenvolvimento motor da criança, os seus comportamentos de jogo e os níveis de atividade física".
 Categoria de Dados pessoais tratados: código de participante, género, mês e ano de nascimento, composição do agregado familiar (grau de parentesco, idade, habilitações literárias e profissão), dados da habitação (apartamento/moradia, quarto individual da criança, espaços exteriores, espaço público nas redondezas), idade com que começou a frequentar o jardim-de-infância, prática de atividade física extra curricular, dados do acelerómetro e filmagens durante o recreio.
 Entidades a quem podem ser comunicados: Não há.

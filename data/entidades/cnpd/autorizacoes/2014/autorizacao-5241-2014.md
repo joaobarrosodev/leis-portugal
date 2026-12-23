@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:65521
 title: Autorização da CNPD n.º 5241/2014
 short_title: null
-summary: Fábio Maltez Correia da Silva Ribeiro — Gestão integrada do processo clínico e prescrição eletrónica de medicamentos.
+summary: '[nome] — Gestão integrada do processo clínico e prescrição eletrónica de medicamentos.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fábio Maltez Correia da Silva Ribeiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO NO 5241/2014
 I - O Pedido
-Fábio Maltez Correia da Silva Ribeiro, médico, notificou à Comissão Nacional de
+[nome], médico, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão integrada do processo clínico e prescrição eletrónica de medicamentos.
 Os dados pessoais registados são os seguintes: Nome, morada, código postal, número de telefone, e-mail, zona de emergência, dados de saúde, pessoa a contactar.
 Os dados são recolhidos presencialmente.
@@ -122,7 +122,7 @@ b) A separação lógica entre dados administrativos e dados de saúde (cf. arti
 c) Devem ser adotadas medidas de segurança que impeçam o acesso à informação a pessoas não autorizadas. A informação de saúde deverá ser de acesso restrito aos médicos ou, sob a sua direção e controlo, a outros profissionais de saúde obrigados a segredo profissional (cf. artigo 7° nº4 da LPD).
 3 - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n° 67/98, de 26 de outubro, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Fábio Maltez Correia da Silva Ribeiro
+Responsável: [nome]
 Finalidade: gestão integrada do processo clínico e prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: Nome, morada, código postal, número de telefone, e-mail, zona de emergência, dados de saúde, pessoa a contactar, dados enunciados no artigo 7° da Portaria n° 198/2011, de 18 de maio
 Comunicação de dados: à ACSS

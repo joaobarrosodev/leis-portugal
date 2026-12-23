@@ -104,7 +104,7 @@ Nota Curricular
 
 Informação Pessoal:
 
-Margarida de Almeida Gonçalves, nascida a 14 de junho de 1972, em Lisboa.
+Margarida de Almeida Gonçalves, nascida a [data], em Lisboa.
 
 Habilitações:
 

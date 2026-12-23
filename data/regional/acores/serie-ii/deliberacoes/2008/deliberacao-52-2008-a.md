@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1580000:por
 title: Deliberação n.º 52/2008/A
 short_title: null
-summary: Nomeação do Dr. Carlos González, da Dr.ª Ana Teresa Jordão e da Dr.ª Luísa Penacho
+summary: Nomeação do Dr. [nome], da Dr.ª [nome] e da Dr.ª [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,10 +85,10 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E.P.E, de 29 de Outubro de 2008, foram nomeados os Assessores Superiores - Ramo de Psicologia Clínica, Escalão 1, Índice 195:
 
-Dr.ª Ana Teresa Monteiro Vasconcelos Barbosa Jordão
+Dr.ª [nome]
 
-Dr. Carlos Diez González
+Dr. [nome]
 
-Dr.ª Luísa Margarida Tavares Penacho
+Dr.ª [nome]
 
 19 de Novembro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

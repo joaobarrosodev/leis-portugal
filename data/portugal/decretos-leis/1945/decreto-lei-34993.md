@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34993-1945-468233
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34993-1945-468233
+  content_url: https://files.diariodarepublica.pt/1s/1945/10/22600/08060806.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 659261d7733395c68ca44b3b564eb9e2d3622c369b12e5bbf0df687cd905192d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -91,18 +94,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:33Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34993
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/22600/08060806.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/10/22600/08060806.pdf)
+
+Pelo decreto-lei n.º 21:875, de 18 de Novembro de 1932, foi o Cirovêrno autorizado a estabelecer zonas de protecção dos edifícios públicos de reconhecido valor arquitectónico, sôbre proposta, devidamente fundamentada, dos serviços do Ministério das Obras Públicas e Comunicações encarregados da sua construção e conservação, mediante parecer do Conselho Superior de Obras Públicas, e do Conselho Superior de Belas Artes quando se trate de monumentos nacionais.
+
+Estabelece o mesmo diploma que as câmaras municipais não poderão conceder licenças para a construção. ou reconstrução de edifícios particulares dentro das re-“feridas. zonas de protecção sem prévia autorização do Ministro das Obras Públicas e Comunicações, que decidirá depois de ouvidos os organismos acima mencionados. |
+
+Considerando que, tal como o parecer do Conselho Superior de Belas Artes, o parecer do Conselho Superior de Obras Públicas só é de exigir para a protecção de monumentos nacionais, sem prejuízo de ser solicitado sempre que o Ministro o julgue.conveniente; !
+
+Considerando, por outro lado, que, salvo para os monumentos nacionais, a entidade idónea para propor o estabelecimento de zonas de protecção e apreciar, subseqientemente, os projectos das obras particulares a . realizar dentro dos seus perímetros é a Direcção Geral dos Serviços de Urbanização, recentemente criada no Ministério das Obras Públicas e Comunicações;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As zonas de protecção de edifícios públicos não classificados como monumentos nacionais, a estabelecer ao abrigo do decreto-lei n.º 21:875, de 18 de Novembro de 1932, serão fixadas pelo Ministro das Obras Públicas e Comunicações, sôbre proposta da Direcção Geral dos Serviços de Urbanização. ' '
+
+8 único. Aos serviços encarregados da construção e conservação dos edifícios a que se refere o presente artigo compete sugerir à Direcção Geral dos Serviços de Urbanização o estabelecimento das respectivas zonas de protecção, fazendo acompanhar as suas sugestões das peças desenhadas e outros elementos necossários à completa apreciação do problema. :
+
+Art. 2.º As câmaras municipais não poderão conceder licenças para a construção ou reconstrução de edifícios' particulares nas zonas de protôcção fixadas nos termos do artigo 1.º do presente diploma sem prévia aprovação dos respectivos projectos pelo Ministro das Obras Públicas e Comunicações, que decidirá depois de ouvida a Direcção Geral dos Serviços de Urbanização.
+
+Art: 3.º São revogadas as disposições dos $$ 1.º e 2.º do artigo 1.º e do 8 2.º do artigo 5.º do decreto-lei n.º 21:875, de 18 de Novembro de 1932, respeitantes às zonas de protecção de edifícios públicos não classificados como monumentos nacionais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrmo da República, 11 de Outubro de 1945. — AnTÓNIO Óscar DE FrAGOSoO CarRMONA — Ámntónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinte.

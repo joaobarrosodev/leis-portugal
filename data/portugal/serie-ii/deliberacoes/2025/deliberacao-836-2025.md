@@ -119,7 +119,7 @@ Visto e aprovado em 20 de junho de 2025.
 
 Dina do Carmo Neves Amiano.
 
-Data de Nascimento: 5 de março de 1975.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 
@@ -143,7 +143,7 @@ Nota curricular de Gilda Maria Correia Bravo
 
 Gilda Maria Correia Bravo.
 
-Data de nascimento: 20 de abril de 1973.
+Data de nascimento: [data].
 
 2 - Habilitações Académicas:
 
@@ -177,7 +177,7 @@ Nota curricular de Pedro Gabriel Oliveira Branco Bento
 
 Pedro Gabriel Oliveira Branco Bento.
 
-Data de Nascimento: 12 de novembro de 1987.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 
@@ -201,7 +201,7 @@ Nota curricular de Rita Seixas
 
 1 - Dados Pessoais:
 
-Data de Nascimento: 28 de julho de 1995.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 

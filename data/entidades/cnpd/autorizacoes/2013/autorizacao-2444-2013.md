@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52854
 title: Autorização da CNPD n.º 2444/2013
 short_title: null
-summary: MARIA TERESA ANTUNES DE MELO — Videovigilância - Instalações - Rua dos Anjos 13 - Lisboa
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA TERESA ANTUNES DE MELO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n°7577/08
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 2444 12013
-Maria Teresa Antunes de Melo veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Rua dos Anjos, 13, 1ºEsq e Dto., 1150-033
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada]
 Lisboa)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 11 câmaras na cozinha, copa, logradouro, hall's, salas de estar e corredores de acesso aos quartos.
@@ -103,7 +103,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2), pelo que não se autoriza a recolha de imagens no interior da cozinha nem no interior da copa.
 De igual modo, não se autoriza a recolha de imagens nas salas de estar nem nos corredores de acesso aos quartos, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade dos utentes daquele espaço.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Teresa Antunes de Melo.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

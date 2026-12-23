@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3167-1922-543769
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3167-1922-543769
+  content_url: https://files.diariodarepublica.pt/1s/1922/04/08300/04290429.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:29:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f393ebc5a7927eaa5ec848c5a6ef104e270b628c368ff11a328e9d4bf1c03b9c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,88 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:29:10Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3167
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/04/08300/04290429.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/04/08300/04290429.pdf)
+
+- Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar a seguinte lotação para o torpedeiro Ave, no estado de completo armamento :
+
+Oficiais
+
+Comandante — Capitão-tenente ou primeiro temente. ....clcclllclc cc 1
+
+Primeiro ou segundo tenente. . ...... 1
+
+Primeiro ou segundo tenente, engenheiro ma-
+
+1 quinista. .ccllclrclcc 9
+
+TRIOS AA IARA DA DAS ARA ANA AAA
+
+MiPRENSA NACIONAL DE LISBDA
+
+Corpo de marinheiros
+
+1.º brigada:
+
+Cabo artilheiro. . .....clc.l...
+
+Primeiro artilheiro . .....c.c.cc..
+
+Segundo artilheiro .......c.cc.
+
+2.º brigada:
+
+Sargento ajudante, condutor de máquinas .. aum hai CN Co 9 OG Primeiros sargentos, condutores de máquinas
+
+Cabos fogueiros ......cccci.
+
+Primeiros fogueiros. . .... cc...
+
+Segundos fogueiros . . Lc...
+
+Chegadores ......cclclc.
+
+[o] 3.º brigada:
+
+Marinheiro timoneiro sinaleiro ......
+
+Telegrafista LL... lccccclcc.
+
+Grumotes ....cccccccc.l.
+
+4.º brigada:
+
+Primeiro sargento torpedeiro . . . +...
+
+Cabos torpedeiros .......c....
+
+Primeiros torpedeiros . . ........
+
+Segundos torpedeiros . . ........
+
+5.º brigada:
+
+Sargento artífice torpedeiro electricista ..
+
+Despenseiro . .....cccc... | pá fai rá IND Primeiro cozinheiro. . .......c..
+
+Criados de câmara . .......c...
+
+Total ...ccccrc rc. 45 Paços do Govêrno da República, 28 de Abril de 1922. — O Ministro da Marinha, Vitor Hugo de Azevedo Coutinho.
+
+SECSCIDSS SACOS CO SOS SOS

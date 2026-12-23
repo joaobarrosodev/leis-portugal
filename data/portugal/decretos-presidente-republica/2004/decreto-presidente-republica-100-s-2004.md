@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:292720:por
 title: Decreto do Presidente da República n.º 100-S/2004
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Ricardo Miguel Pereira Martins
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Ricardo Miguel Pereira Martins, de 23 anos de idade, no processo n.º 204/00, do 4.º Juízo Criminal do Tribunal Judicial da Comarca de Matosinhos, é reduzida, por indulto, em 1 ano de prisão, pelo esforço desenvolvido na sua reinserção social por via da recuperação da toxicodependência.
+A pena residual de prisão aplicada a [nome], de 23 anos de idade, no processo n.º [número], do 4.º Juízo Criminal do Tribunal Judicial da Comarca de Matosinhos, é reduzida, por indulto, em 1 ano de prisão, pelo esforço desenvolvido na sua reinserção social por via da recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

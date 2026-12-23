@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17174
 title: Autorização da CNPD n.º 2541/2009
 short_title: null
-summary: SUSANA MARIA JANEIRO DE BLANCO SANTOS — Tese de mestrado- Síndrome de Apneia e Hipopneia obstrutiva do sono
+summary: '[nome] — Tese de mestrado- Síndrome de Apneia e Hipopneia obstrutiva do sono'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SUSANA MARIA JANEIRO DE BLANCO SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 3272/2009
 AUTORIZAÇÃO N.º 25Y1/2009
-Susana Maria Janeiro de Blanco Santos, técnica de cardiopneumologia no Centro
+[nome], técnica de cardiopneumologia no Centro
 Hospitalar de Setúbal, EPE - Hospital de São Bernardo, no âmbito do Mestrado em
 Saúde e Aparelho Respiratório da Faculdade de Ciências Médicas da Universidade
 Nova de Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo que tem como objecto "A Síndrome da Apneia e Hipoapneia Obstrutiva do Sono - Identificação de factores preditivos da intensidade das dessaturações e da duração das apneias".
@@ -97,7 +97,7 @@ DE PROTECÇAO DE DADOS
 A condição de legitimidade do tratamento é o consentimento do titular dos dados expresso de forma livre, específica e informada (cf. artigo 7.° - 2 da Lei 67/98 de 26 de
 Outubro).
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Susana Maria Janeiro de Blanco Santos.
+Responsável pelo tratamento: [nome].
 Finalidade: A Síndrome da Apneia e Hipoapneia Obstrutiva do Sono - Identificação de factores preditivos da intensidade das dessaturações e da duração das apneias.
 Categoria de Dados pessoais tratados: Nome, BI, Data do nascimento, Sexo e
 Dados de saúde.

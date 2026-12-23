@@ -88,7 +88,7 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 11829/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11829-2022-201961838), publicado no Diário da República, 2.ª série, n.º 194, de 7 de outubro de 2022, relativo à designação, em comissão de serviços, no regime de substituição, no cargo de dirigente de 3.º grau, chefe de serviço de Museu e Núcleos, procede-se à sua retificação nos seguintes termos:
 
-Na Nota Curricular, onde se lê «Data de nascimento: 04/03/2021» deve ler-se «Data de nascimento: 04/03/1971».
+Na Nota Curricular, onde se lê «Data de nascimento: [data]» deve ler-se «Data de nascimento: [data]».
 
 Publique-se no Diário da República.
 

@@ -175,7 +175,7 @@ Maria do Carmo Abelha Ricardo
 
 Nome: Maria do Carmo Abelha Ricardo
 
-Data de Nascimento: 31 de março de 1967
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas
 
@@ -229,7 +229,7 @@ Telma Cristina Felizardo Guerreiro
 
 Nome: Telma Cristina Felizardo Guerreiro
 
-Data de nascimento: 14 de junho de 1977
+Data de nascimento: [data]
 
 2 - Habilitações Académicas
 
@@ -277,7 +277,7 @@ João Gonçalo Rebelo Fernandes Costa
 
 Nome: João Gonçalo Rebelo Fernandes Costa
 
-Data de nascimento: 24 de setembro de 1976
+Data de nascimento: [data]
 
 Natural de Coimbra e residente em Évora
 
@@ -303,7 +303,7 @@ Maria João Carrasqueira Serrano Ribeiro
 
 Nome: Maria João Carrasqueira Serrano Ribeiro.
 
-Data de nascimento: 20 de outubro de 1974.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -347,7 +347,7 @@ Ana Maria Silva Russo Caeiro dos Santos
 
 Nome: Ana Maria Silva Russo Caeiro dos Santos
 
-Data de Nascimento: 27 de janeiro de 1980
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas: 2002 - Licenciatura em Economia pela Universidade de Évora
 
@@ -377,7 +377,7 @@ Cláudia Manuel Coelho
 
 Nome: Cláudia Manuel Coelho
 
-Data de Nascimento: 25 de novembro de 1971
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas
 
@@ -411,7 +411,7 @@ Ana Maria Abelha Prates
 
 Nome: Ana Maria Abelha Prates
 
-Data de Nascimento: 09 de outubro de 1964
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas
 
@@ -481,7 +481,7 @@ Marisa Isabel da Conceição Castilho
 
 Nome: Marisa Isabel da Conceição Castilho
 
-Data de Nascimento: 20 de outubro de 1979
+Data de Nascimento: [data]
 
 Natural de Beja
 
@@ -551,7 +551,7 @@ Licínia Maria Craveiro Serôdio
 
 Nome: Licínia Maria Craveiro Serôdio
 
-Data de Nascimento: 18 de julho de 1977, Sé Nova - Coimbra
+Data de Nascimento: [data], Sé Nova - Coimbra
 
 2 - Habilitações Académicas: Licenciatura em Economia, no ramo de Economia e Desenvolvimento Regional; Especialização em Economia Regional (parte curricular do Mestrado em Economia).
 
@@ -581,7 +581,7 @@ Dulce Fernanda Rosa Silva dos Santos
 
 Nome: Dulce Fernanda Rosa Silva dos Santos
 
-Data de Nascimento: 29 de abril de 1975, Évora
+Data de Nascimento: [data], Évora
 
 2 - Habilitações Académicas: Licenciatura em Gestão de Empresas na ESTIG - Escola Superior de Tecnologia e Gestão - Instituto Politécnico de Beja;
 

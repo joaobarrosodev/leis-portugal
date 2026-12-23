@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11425-1946-155668
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11425-1946-155668
+  content_url: https://files.diariodarepublica.pt/1s/1946/07/15700/06440644.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:49:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f12ec0e6b947f8a55a0dc4a682a96cb02aa567f00c916bd7b078dcafbfa5a92e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:49:19Z'
+  checked_at: '2026-12-23T14:49:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11425
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/15700/06440644.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/15700/06440644.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar mensalmente, e a partir de 1 de Julho do corrente ano, à Embaixada de Portugal em Madrid as quantias abaixo designadas, para pagamento de salários ao pessoal assalariado da Embaixada, pela verba do n.º 3) do artigo 22.º, capitulo 3.º, do orçamento em vigor:
+
+Escriturário — escudos, 4.500$.
+
+Dactilógrafo — escudos, 1.800$.
+
+Contínuo — pesetas, 800,00.
+
+Contínuo — pesetas, 800,00.
+
+(Não carece de visto on anotação do Tribunal de Contas).
+
+Ministério dos Negócios Estrangeiros, 16 de Julho de 1946. — Pelo Ministro dos Negócios Estrangeiros, António Pedro Pinto de Mesquita, Subsecretário de Estado dos Negócios Estrangeiros.

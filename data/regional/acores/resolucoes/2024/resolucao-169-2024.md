@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:897726618:por
 title: Resolução n.º 169/2024
 short_title: null
-summary: Aprova um apoio financeiro, a atribuir a Maria da Glória Cabral Arruda, decorrente de danos provocados pelo fenómeno
-  meteorológico extremo ocorrido na freguesia de Sete Cidades, concelho de Ponta Delgada, ilha de São Miguel, no dia 20 de
-  agosto de 2023.
+summary: Aprova um apoio financeiro, a atribuir a [nome], decorrente de danos provocados pelo fenómeno meteorológico extremo
+  ocorrido na freguesia de Sete Cidades, concelho de Ponta Delgada, ilha de São Miguel, no dia 20 de agosto de 2023.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -96,11 +96,11 @@ De acordo com o n.º 7 do artigo 11.º do Decreto Regulamentar Regional n.º 12/
 
 De acordo com o n.º 1 do artigo 19.º do Decreto Regulamentar Regional n.º 12/2022/A, de 30 de agosto, que regulamenta o regime jurídico-financeiro de apoio à emergência climática, os apoios requeridos no âmbito daquele diploma são aprovados por resolução do Conselho do Governo Regional, sob proposta da comissão de análise das candidaturas ao apoio à emergência climática.
 
-A comissão de análise das candidaturas ao apoio à emergência climática propôs, ao abrigo do disposto na alínea e) do artigo 14.º do Decreto Regulamentar Regional n.º 12/2022/A, de 30 de agosto, e após uma reapreciação da candidatura apresentada por Maria da Glória Cabral Arruda, a concessão de um apoio financeiro no valor de 789,75 € (setecentos e oitenta e nove euros e setenta e cinco cêntimos).
+A comissão de análise das candidaturas ao apoio à emergência climática propôs, ao abrigo do disposto na alínea e) do artigo 14.º do Decreto Regulamentar Regional n.º 12/2022/A, de 30 de agosto, e após uma reapreciação da candidatura apresentada por [nome], a concessão de um apoio financeiro no valor de 789,75 € (setecentos e oitenta e nove euros e setenta e cinco cêntimos).
 
 Assim, nos termos do disposto na alínea l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do disposto no n.º 1 do artigo 19.º do Decreto Regulamentar Regional n.º 12/2022/A, de 30 de agosto, que regulamenta o regime jurídico-financeiro de apoio à emergência climática, o Conselho do Governo resolve:
 
-1 – Aprovar um apoio financeiro, no montante de 789,75 € (setecentos e oitenta e nove euros e setenta e cinco cêntimos), a atribuir a Maria da Glória Cabral Arruda, decorrente de danos provocados pelo fenómeno meteorológico extremo ocorrido na freguesia de Sete Cidades, concelho de Ponta Delgada, ilha de São Miguel, no dia 20 de agosto de 2023.
+1 – Aprovar um apoio financeiro, no montante de 789,75 € (setecentos e oitenta e nove euros e setenta e cinco cêntimos), a atribuir a [nome], decorrente de danos provocados pelo fenómeno meteorológico extremo ocorrido na freguesia de Sete Cidades, concelho de Ponta Delgada, ilha de São Miguel, no dia 20 de agosto de 2023.
 
 2 – Os encargos com os apoios financeiros decorrentes dos fenómenos meteorológicos extremos referidos no número anterior são suportados através da dotação inscrita no Capítulo 50 – Despesas do Plano, Programa 11 – Sustentabilidade, ação climática e gestão de riscos, Projeto 01 – Planeamento, Inspeção e Promoção Ambiental, Ação 14 – Regime Jurídico-Financeiro de Apoio à Emergência Climática, Classificação Económica 04.08.02, do Plano de Investimentos da Secretaria Regional do Ambiente e Ação Climática para o ano de 2024.
 

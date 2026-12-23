@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12537-1926-161536
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12537-1926-161536
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/23800/16731673.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:59:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 77b7fc64989e78fe92466fbd67b8f2c53d81d7687ae15fb02209317800a2fa87
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:59:00Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12537
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23800/16731673.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23800/16731673.pdf)
+
+Sob proposta do Ministro: das Finanças, com fundamento no artigo 7.º do decreto com força de lei n.º 12:188, de 18 de Agosto de 1926:
+
+Havemos por bem, de harmonia. com à resolução do Conselho de Ministros, decretar o seguinte:
+
+E aberto no Ministério das Finanças, e a seu favor, um crédito especial da quantia de 1837.4608, para refórço das verbas inscritas no capítulo 11.º, artigos 54.º, D6.º e 57.º, do orçamento do mesmo Ministério decretado para o ano económico de 1926-1927, tom as importâncias abaixo indicadas:
+
+CAPÍTULO 11%
+
+Inspecção Geral dos Fóstoros
+
+Artigo 54.º — Pessoal da fiscalização privativa:
+
+1 chefe do corpo de fiscalização, aumento da sua gratificação, de
+
+1508 mensais . ........,
+
+15 agentes fiscais a 5208 mensais. .
+
+27 praças da guarda fiscal a 158 men-
+
+BaiB. .Lccclol o. ' - 3.2405800
+
+Gratificação a 9 chefes de coluna a 308 2.160$00 69.360$00 Artigo 56.º — Abonos variáveis:
+
+Da fiscalização privativa:
+
+Ajudas de custo, por deslocação além de 10 quilómetros das sedes - 40.000$00
+
+Transportes pelas vias férreas e ordinárias +. cccl 10.000$00
+
+Despesas reservadas da fiscalização 5.000$00 55.000$00 Artigo 57.º — Material e diversas despesas:
+
+Expediente e encadernação de livros, impressos, aquisição de livros, publicações, telegramas, reparações q aquisição de imaterial, iluminação, água, limpeza e lavagem dos quartéis àas zonas, despesas diversas e imprevistas. +. .....c.... 5.000$00
+
+Rendas de casas para sedes de 9 colunás. .ciclccccc o. - 8100800 +43.100$00
+
+Soma total. . .. cc... ” 187460500 Éisto crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 do 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alí nea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1918.
+
+O Presidente do Ministério e os Ministros das demais Ropartições assim o tenham entendido e façam executar. Paços do Governo da República, 25 de Outubro de 1926. — António Óscar de Fragoso Carmona — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa— João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa. .

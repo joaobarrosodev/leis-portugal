@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:98351
 title: Autorização da CNPD n.º 12246/2016
 short_title: null
-summary: Maria Paula Montenegro Vieira Cardoso — Estudo - A recolha de dados tem a finalidade de fornecer informações para
-  um trabalho de investigaç…
+summary: '[nome] — Estudo - A recolha de dados tem a finalidade de fornecer informações para um trabalho de investigaç…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Paula Montenegro Vieira Cardoso'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 12246 / 2016
 I. Pedido
-Maria Paula Montenegro Vieira Cardoso, no âmbito de Doutoramento em Didática das
+[nome], no âmbito de Doutoramento em Didática das
 Ciências e Tecnologia - Especialidade em Ciências Matemáticas, pela Universidade de
 Trás-os-Montes e Alto Douro, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "O papel das representações visuais na aprendizagem da Matemática no 2.° ciclo de escolaridade".
 O estudo terá como população-alvo os alunos de duas turmas do 2.° ciclo lecionadas pela responsável, pelo período de dois anos letivos.
@@ -133,7 +132,7 @@ DE PROTECÇÃO DE DADOS
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados Pessoais, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Paula Montenegro Vieira Cardoso;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado iO papel das representações visuais na aprendizagem da
 Matemática no 2.° ciclo de escolaridade";
 Categoria de Dados pessoais tratados: idade; género; ano de escolaridade; voz;

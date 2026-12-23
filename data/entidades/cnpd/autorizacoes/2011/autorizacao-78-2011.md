@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26802
 title: Autorização da CNPD n.º 78/2011
 short_title: null
-summary: ELISABETE FERNANDA BRAGA RODRIGUES NEVES — Videovigilância - Loja - Largo Monpiller, 5 - Porto
+summary: '[nome] — Videovigilância - Loja - Largo Monpiller, 5 - Porto'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ELISABETE FERNANDA BRAGA RODRIGUES NEVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,8 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 6468/10
 AUTORIZAÇÃO N.° 78 /2011
-I - Pedido 1. Elisabete Fernando Braga Rodrigues Neves veio notificar junto da
-Comissão Nacional de Protecção de Dados (CNPD) um tratamento de videovigilância em funcionamento nas instalações no Largo Mompiller, 5 -1° - Porto 2. A entidade requerente informou que não existe Comissão de
+[nome] veio notificar junto da
+Comissão Nacional de Protecção de Dados (CNPD) um tratamento de videovigilância em funcionamento nas instalações no [morada] não existe Comissão de
 Trabalhadores.
 3. Pretende-se a colocação de 1 câmara no patamar da escada comum ao prédio e balcão da área comercial.
 II - Análise 1. Através da deliberação n° 61/2004, de 19 de Abril ('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -128,7 +128,7 @@ DE PROTECÇAO DE DADOS pessoal, a vida familiar, a relação com as outras esfer
 9. Em relação a novos arrendatários o proprietário terá que informar da existência daqueles meios e obter - v.g. por cláusula no contrato - o consentimento para utilização daqueles meios.
 III - Conclusões
 Face ao que antecede, considera-se, por isso, legitimo o tratamento -autorizando-se a recolha de dados- (artigos 8.°, n.º 2, e 28.°, n.° 1, alínea a), da Lei n.° 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Elisabete Fernando Braga Rodrigues Neves.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (') Cristina M. M. Queiroz - "Direitos Fundamentais - Teoria geral", Coimbra Editora, 2002, pág. 165.

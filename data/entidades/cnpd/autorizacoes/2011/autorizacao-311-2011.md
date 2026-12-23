@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:27031
 title: Autorização da CNPD n.º 311/2011
 short_title: null
-summary: JOSÉ MANUEL VERMELHO DIAS — Videovigilância - Estabelecimento de Diversão Noturna - Rua de Évora 25 - Reguengos de
-  Monsaraz
+summary: '[nome] — Videovigilância - Estabelecimento de Diversão Noturna - Rua de Évora 25 - Reguengos de Monsaraz'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MANUEL VERMELHO DIAS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 9302/08
-AUTORIZAÇÃO n.° 311 /2011 1 - Pedido 1. José Manuel Vermelho Dias veio notificar, junto da Comissão Nacional de
+AUTORIZAÇÃO n.° 311 /2011 1 [nome] veio notificar, junto da Comissão Nacional de
 Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar no seu estabelecimento comercial. (Rua de Évora 25 - Reguengos de Monsaraz)
 2. Pretende-se a colocação de 13 câmaras nas entradas e salas do estabelecimento.
 3. Não existe Comissão de Trabalhadores.
@@ -131,7 +130,7 @@ DE PROTECÇAO DE DADOS 14. Face às disposições citadas, entende a CNPD que o 
 18. Contudo, a CNPD ressalva a possibilidade de captação de imagens nos acessos aos locais supra citados. Contempla-se ainda a possibilidade de captação de imagens no interior das salas mas apenas fora do horário normal de funcionamento do estabelecimento.
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigos 7.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.° 67/98 e Decreto-Lei n.º 101/2008, de 16 de Junho) - devendo ser observadas as seguintes condições:
-A. Responsável pelo tratamento - José Manuel Vermelho Dias.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

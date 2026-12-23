@@ -165,7 +165,7 @@ c) Por acórdão de 17/10/2012 (formação a que se refere o n.º 3 do art.º 72
 
 d) Os expropriados interpuseram recurso para o Tribunal Constitucional, por requerimento apresentado no Supremo Tribunal de Justiça, do seguinte teor:
 
-A. e mulher B., residentes na Rua de …, nº …,.., no Porto, ele Expropriado e ela Interessada, C. e mulher D., residentes na Avenida …, nº …, …, na Póvoa de Varzim, ele Expropriado e ela Interessada, e E., residente na Rua …, nº .., .., no Porto, Expropriada, nos autos de expropriação por utilidade pública em referência, em que é Expropriante o MUNICÍPIO DO PORTO,
+A. e mulher B., residentes na [morada] e ela Interessada, C. e mulher D., residentes na [morada] e ela Interessada, e E., residente na [morada] por utilidade pública em referência, em que é Expropriante o MUNICÍPIO DO PORTO,
 
 Notificados da decisão do Supremo Tribunal de Justiça no sentido de não lhe admitir o recurso de revista excecional que haviam interposto do Acórdão do Venerando Tribunal da Relação do Porto,
 

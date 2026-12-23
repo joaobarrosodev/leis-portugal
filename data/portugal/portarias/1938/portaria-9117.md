@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9117-1938-350163
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9117-1938-350163
+  content_url: https://files.diariodarepublica.pt/1s/1938/12/28100/15711571.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b6982b25fbdc0ca04015a1b49ff38c6dffc414f04d54cd5a1c5eb0380fb21416
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:07Z'
+  checked_at: '2026-12-23T14:49:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9117
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28100/15711571.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28100/15711571.pdf)
+
+Considerando que na área do Entreposto de Gaia, de harmonia com o disposto no § 2.º do artigo 2.º do decreto n.º 16:830, de 8 de Janeiro de 1929, só podem entrar e ser consumidos vinhos verdes e vinhos de pasto do Douro;
+
+Considerando que, nos termos do § 3.º do artigo 4.º do decreto n.º 13:167, de 18 de Fevereiro de 1927, aplicável por fôórça do disposto no artigo 3.º do decreto n.º 16:330, de 8 de Janeiro de 1929, para efeitos de beberagem e avinhação, dentro da área do referido Entreposto, só se podem empregar vinhos do Douro;
+
+Considerando que já não existem vinhos da área dos vinhos generosos do Douro que apresentem as características legalmente exigidas ;
+
+Vistas as exposições do Instituto do Vinho do Pórto, da Casa do Douro e do Grémio dos Armazenistas de Vinhos:
+
+Manda o ttovêrno da República Portuguesa, pelo Ministro do Comércio e Indústria, ao abrigo do artigo 3.º do decreto-lei n.º 26:078, de 21 de Novembro de 1935, que seja permitido desde já, para dentro da área do Entreposto de Gaia, o trânsito de vinhos de pasto da última: colheita produzidos na àrea dos vinhos generosos do Douro.
+
+Ministério do Comércio e Indústria, 5 de Dezembro de 1938. — O Ministro do Comércio e Indústria, João Pinto da Costa Leite.
+
+XD DOADO TOS

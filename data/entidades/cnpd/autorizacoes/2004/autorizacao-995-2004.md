@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8283
 title: Autorização da CNPD n.º 995/2004
 short_title: null
-summary: MARIA HELENA ABEGÃO FRADE HELENA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA HELENA ABEGÃO FRADE HELENA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 319/2002
-AUTORIZAÇÃO N.° 995 12004 1. Maria Helena Abegão Frade veio notificar o tratamento de videovigilância.
+AUTORIZAÇÃO N.° 995 12004 1. [nome] veio notificar o tratamento de videovigilância.
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 Efectivamente, justifica-se que sejam utilizados estes meios de prevenção num estabelecimento comercial (loja) no âmbito da protecção de pessoas e bens na medida em que se trata de local frequentado por pessoas, com manuseamento de dinheiro e em que, por vezes, se verificam furtos. Também os objectos expostos na loja podem ser alvo de furto, especialmente durante a noite.

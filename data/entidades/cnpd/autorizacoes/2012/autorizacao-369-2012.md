@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40509
 title: Autorização da CNPD n.º 369/2012
 short_title: null
-summary: ILKA MARTINS ROSA — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ILKA MARTINS ROSA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 11472/2011
 AUTORIZAÇÃON: 369 12012
 I. Do Pedido
-Ilka Martins Rosa, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um "Estudo epidemiológico e genotípico de pacientes com demência na Região Baixo Vouga II/Aveiro/Portugal".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um "Estudo epidemiológico e genotípico de pacientes com demência na Região Baixo Vouga II/Aveiro/Portugal".
 O estudo implica a realização de testes à memória e a outras funções cognitivas, à capacidade de realizar tarefas do quotidiano, assim como uma colheita de sangue para pesquisa de biomarcadores para Demência.
 Serão incluídos no estudo os utentes entre os 50 e os 90 anos de idade, do Agrupamento de
 Saúde Baixo Vouga II/Aveiro/Portugal, com queixa subjectiva de transtorno da memória, ou qualquer outra alteração cognitiva confirmada por informante.
@@ -124,7 +124,7 @@ Salienta-se, que havendo absoluta necessidade de se usarem amostras identificada
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Ilka Martins Rosa
+Responsável pelo tratamento: [nome]
 Finalidade: "Estudo epidemiológico e genotípico de pacientes com demência na Região Baixo
 Vouga Il/Aveiro/Portugal".
 Categoria de Dados pessoais tratados: código do doente, dados sócio-demográficos (sexo, idade, raça, com quem vive, profissão, rendimento mensal do agregado familiar - por escalões

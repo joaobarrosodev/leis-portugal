@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4599-1926-206806
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4599-1926-206806
+  content_url: https://files.diariodarepublica.pt/1s/1926/03/06400/02780278.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 21e7f9662e2b18cf73a8a2d768d68273438abdb7212093e3166bdaeb3c2e3e3e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,24 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:56Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4599
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/03/06400/02780278.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/03/06400/02780278.pdf)
+
+Tendo-se verificado que, sem conhecimento da Direcção Geral da Fazenda Pública e até sem o das direcções distritais de finanças, são expedidas directamente às repartições de finanças concelhias e tesourarias da Fazenda Pública ordens e instruções sôbre assuntos dependentes daquela Direcção Geral, que, contra o determinado nas leis e regulamentos, se consente que os chefes das repartições de finanças dos concelhos pratiquem actos da exclusiva competência dos exactores e que se efectuam pagamentos mediante talões: de recibos sem estes serem apresentados aos tesoureiros : manda o Govêrno da República Portuguesa, pelo Ministro das Financas, suscitar a exacta observância do artigo 2.º do decreto n.º T:027-A, de 15 de Outubro de 1920, de forma que se não dêem ordens ou instruções para serem executadas nas tesourarias da Fazenda Pública senão por intermédio dos directores de finanças distritais, sempre com conhecimento da Direcção Geral da Fazenda Pública, é que, em caso nenhum, se permita que os cheies das repartições de finanças concelhias exerçam funções de exactores, devendo todos os recibos, saques, cheques e quaisquer documentos de despesa ser apresentados nas tesourarias completos, processados sem emenda ou rasura nos algarismos, quer nos'talões quer nos recibos prôpriamente ditos, e com a competente ressalva autenticada quando as tiver havido nos dizeres, não se realizando qualquer pagamento senão em troca do documento próprio e previamente autorizado.
+
+Paços do Grovêrno da República, 27 de Março de 1926070 Ministro das Finanças, Armando Marques

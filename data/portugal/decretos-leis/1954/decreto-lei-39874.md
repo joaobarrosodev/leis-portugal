@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39874-1954-682438
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39874-1954-682438
+  content_url: https://files.diariodarepublica.pt/1s/1954/10/24100/12351235.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:15:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7f4803d44ef4c8e370d3efa14ae915325f76a25ebb3c1761d87816dbf779046e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,52 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:15:48Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39874
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/10/24100/12351235.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/10/24100/12351235.pdf)
+
+À média anual de recursos distribuídos nas quatro secções do Supremo Tribunal Administrativo no último sexénio é de 1190.
+
+Um tal volume de causas é excessivo para os nove magistrados de que actualmente se compõe aquele Tribunal e origina naturalmente nos julgamentos atrasos inteiramente inconvenientes para a boa administração da justiça.
+
+Eleva-se, pelo presente decreto-lei, para doze o número de juízes daquele Tribunal e toca-se em algumas disposições legais como consequência de tal aumento, ou suscitadas pela oportunidade e aconselhadas pela experiência.
+
+Ássim: :
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São criados no Supremo Tribunal Administrativo mais três lugares de juízes conselheiros, cabendo um à 1.º secção, um à 2.º secção e um, como agregado, às 3.º e 4.º secções.
+
+§ 1.º Nas secções continuarão, porém, a intervir apenas três juízes.
+
+§ 2.º À nomeação dos novos juízes será feita livremente pelo Presidente do Conselho, nos termos das disposições legais aplicáveis.
+
+Art. 2.º Na falta ou impedimento dos juízes adjuntos será chamado o juiz livre da respectiva secção e só depois se recorrerá, se necessário, aos das secções competentes, nos termos do Decreto n.º 36 395, de 4 de Julho de 1947.
+
+Art. 3.º Os prazos dos vistos dos juízes conselheiros nos recursos para o tribunal pleno são reduzidos a dez dias, excepto quanto ao relator, que continuará a ter vista por quinze dias, se não tiver intervindo nas decisões recorridas, e quanto aos juízes da secção donde emerge o recurso e que tenham intervindo na decisão recorrida, para os quais o prazo será, normalmente, de cinco.
+
+Art. 4.º Haverá recurso para pleno dos acórdãos da 3.º secção sempre que o valor da causa seja superior a 100.000.
+
+Art. 5.º Em matéria disciplinar só haverá recurso para pleno das decisões quando a pena aplicada for qualquer das mencionadas nos n.º*º 7.º, 8.º e 9.º do artigo 11.º do Estatuto Disciplinar dos Funcionários Civis do Estado.
+
+Art. 6.º Só pode servir de fundamento ao recurso para pleno a nulidade do processo ou a nulidade do acórdão recorrido, nos termos do § 1.º do artigo 12.º do Decreto-Lei n.º 23 185, de 30 de Outubro de, 1933.
+
+Art. 7.º Os acórdãos do tribunal pleno são proferidos por maioria absoluta de votos estando presentes, pelo menos, onze juízes, incluindo o presidente, que terá voto de qualidade nos casos de empate.
+
+Publique-se é cumpra-se como mele se contém.
+
+Paços do Governo da República, 28 de Outubro de 1954. — Francisco HiGimno CraveIRO LoPES-— Antónto de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — Ártur Aguedo de Oliveira— Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima -— Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

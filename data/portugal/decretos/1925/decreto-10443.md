@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10443-1925-246555
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10443-1925-246555
+  content_url: https://files.diariodarepublica.pt/1s/1925/01/00700/00230024.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:58:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bbe3812c9b0474351303f9bd48d11fcc807c2940f394fb0f4c1b272434902453
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,86 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:58:34Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10443
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/00700/00230024.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/00700/00230024.pdf)
+
+Ao abrigo das disposições do artigo 52.º do regula» mento das indústrias insalubres, incómodas, perigosas ou tóxicas do 25 do Agosto de 1922, e tendo sido ouvi» dos, nos termos do artigo 2.º e seu § único do mesmo regulamento, o Conselho Superior de Higiene e a Direcção Geral do “Trabalho: hei por bem, usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituíção Política da República Portuguesa é sob proposta do Ministro do Trabalho, decretar o seguinte:
+
+Artigo 1.º As rubricas da tabela 2.º anexa ao regulamento das indústrias insalubres, incómodas, perigosas ou tóxicas de 25 de Agosto de 1922, e abaixo designa- das, passam a ser incluídas na tabela 1.º anexa ao referido regulamento, conservando as classes e inconvenientes respectivos:
+
+Azeitona (oficina de conserva de).
+
+Bacalhau (secadouro de).
+
+Café é chicória (torrefacção de).
+
+Cânhamo e linho (curtimenta de).
+
+Lixo (oficina de incineração, carbonização, tritaração, ete.).
+
+Urina (oficina de tratamento, cte.)
+
+Art. 2.º As rubricas que fazem parte da tabola 1.º anexa ao citado regulamento, e quo a seguir se designam, passam a ser incluídas na tabela 2.º anexa ao mesmo regulamento, mantendo as classes e inconvenientes respectivos:
+
+Algodão (depósito de).
+
+Asfalto, betumes, breu, resinas e matérias betu-
+
+- minosas sólidas (depósito de).
+
+Cortiça (depósito de).
+
+Desperdícios de matérias filamentosas (depósito de).
+
+Fitas cinematográficas (depósito nas cidades).
+
+Lenha (vide mato sõôco).
+
+Madeira, cortiça (depósito de).
+
+Mato sêco, palha, lenha e pinho em rama (depósito nas cidades e vilas).
+
+Palha (vide mato sêco).
+
+Pinho em rama.
+
+Art. 3.º É eliminada da tabela 2.º anexa ao regulamento citado a palavra «lavandaria» da rubrica «Lavandaria, lavadouro».
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Covêrno da Ropública, 9 de
+
+Janeiro de 1925. — ManvEeL TEIXEIRA Gomes — Jodo de Deus Ramos.
+
+e ea
+
+Direcção Geral de Saúde
+
+Repartição de Saúde
+
+Rectificação:
+
+Por ter sido pnblicado com inexactidão o prazo estabelecido pelo artigo 8.º do deoreto n.º 10:375, de 9 do mês findo, que regulamentou a lei n.º 1:687, de 6 de Agosto de 1923, respeitante ao comércio de importação e venda de ópio e seus derivados, se far a rectificação seguinte :
+
+A linhas 56 da 2.º col. da p. 1837 do Diário do Govêrmo n.º 274, 1.º sério, de 9 do Dezembro de 1924, onde se 18: «trinta dias», deve ler-se: «sessenta diasv.
+
+Direcção Geral de Saúde, 5 de Janeiro de 1925. —
+
+O Director Geral, Ricardo Jorge.
+
+SA Sn SAS SPP PIPA DSL SAL SSD PA

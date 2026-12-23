@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33945-1944-551035
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33945-1944-551035
+  content_url: https://files.diariodarepublica.pt/1s/1944/09/19900/09120912.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:43:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a8d658d66d9b38ec0dbbf81dce69c64b0c4b280a8727f997414fe8261234006f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:43:26Z'
+  checked_at: '2026-12-23T14:48:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33945
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/09/19900/09120912.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/09/19900/09120912.pdf)
+
+Com fundamento no disposto no & 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929, e no antigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. 1% transferida no orçamento em vigor do Ministério da Economia a importância de 2.000$, para ocorrer a dosposas de telefones do Conselho Técnico Corporativo do Comércio e da Indústria, como segue:
+
+CAPÍTULO 1.º
+
+Gabinete do Ministro
+
+Conselho Técnico Corporativo do Comércio e da Indústria Do artigo 18.º — Encargos administrativos :
+
+1) Pagamento de serviços e encargos não espe- 1 cificados. «cc c ciclos 2.000$00 Para o artigo 17.º — Despesas de comunicações:
+
+2) Telefones:
+
+a) Anuídades , . ..... 400800
+
+5) Instalações e outras despesas +... cc. 1.600$00 5 000500 Esto decreto foi registado na Direcção Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 7 de Setembro de 1944, — AxtrÓNIO Oscar DE FRAGosO CARMONA — 4ntónio de Oliveira Salazar — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+ImpBENSA NACIONAL DE LISBOA

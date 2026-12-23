@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3766-1918-404695
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3766-1918-404695
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/01600/00460046.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3ccfbd9422f6cbada22f3a17d9608c3a89bc2b15ef52db403d1ebe6dd5e3e65
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:35Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3766
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01600/00460046.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01600/00460046.pdf)
+
+Considerando que o extinto curso de habilitação para ofmagistério secundário, que foi criado pelo decreto com fôrça de lei de 24 de Dezembro de 1901, e que sê professava no Curso Superior de Letras, tinha a mesma duração, quatro anos, que os cursos de bacharelato das actuais Faculdades de Letras; , - , Considerando que a acumulação de cadeiras durante os “quatro anos dêsse curso não era inferior à distribuição depois determinada para os cursos das Faculdades de Letras, quási sempre regidas pelos mesmos professores, o “que indica uma preparação muito semelhante quanto à in-. tensidade e quanto aos métodos; -
+
+Considerando que quási todos os diplomados por 8sse curso são hoje professores efectivos dos liceus do continente e ilhas e que alguns com suas publicações literárias e scientíficas obtiveram .nome distinto no mundo intelectual; =
+
+Considerando devidamente a representação dos interessados, que pelos motivos acima expostos é de toda a justiça atender;
+
+Considerando o voto unânime do conselho da Faculdade de Letras da Universidade de Lisboa:
+
+Em nome da Nação, o Govêrno da República Portu-“ guesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São para todos os efeitos equiparados aos actuais bacharéis pelas Faculdades de Letras os diplomados pelo extinto curso de habilitação para o magistério secundário. o o
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução dêste decreto com força de lei pertencer, o cumpram e façam cumprir é guardar tam inteiramente como nele se contem.
+
+O Ministro de Instrução Pública o faça publicar. Paços do Govêrno da República, 10 de Janeiro de 1918. — Sidónio Pais — António Maria de Azevedo Machado San-“tos — Alberto de Moura Pinto — António dos Santos: Vie-“gas — Antônio Aresta Branco — Francisco Aavier Esteves — Jodo Tamagnini-de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Felictano da Costa Júnior,

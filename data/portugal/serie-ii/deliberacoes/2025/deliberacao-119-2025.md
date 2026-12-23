@@ -101,7 +101,7 @@ Nota curricular
 
 Nome: Vera Alexandra Ferreira de Brito
 
-Data de nascimento: 1972/08/14
+Data de nascimento: [data]
 
 Naturalidade: Paço de Arcos Nacionalidade: Portuguesa
 

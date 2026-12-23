@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1659-1915-409969
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1659-1915-409969
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/11300/05440545.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:08:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: be6e7cadeb1723e33d081def5e65555822024d7c07cb037d3ed6bb6a0066efea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:08:22Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1659
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/11300/05440545.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/11300/05440545.pdf)
+
+Sendo conveniente definir a situação que no quadro dos estabelecimentos arquivisticos, subordinados à Inspeccão das Bibliotecas Iyruditas e Arquivos Nacionais, fica ocupando o arquivo existente no antigo Convento da Estréla, composto de 900:000 processos judiciais já findos e que foram mandados entregar àquela Inspecção por decreto de 15 de Outubro de 1912; - .
+
+Usindo da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem decretar o seguinte, sob proposta do Ministro de Instrução Pública:
+
+1.º Que ao arquivo actualmente instalado em dependências do edifício do antigo Convento da Estrêla, e no qual se encontram depositados 900:000 processos cíveis e crimes julgados, prescritos e mandados arquivar na Relação de Lisboa, seja dada a designação oficial, harmónica com a natureza das colecções que contêm, de
+
+«Arquivo dos Feitos Findos».
+
+2.º Que o referido arquivo fique, para efeitos administrativos e técnicos, constituindo um anexo do Arquivo
+
+Nacional da Tôrre do Tombo e, como tal, dependente da
+
+Inspecção das Bibliotecas Eruditas e Arquivos.
+
+3.º Que seja encarregado de dirigir os serviços de catalogação do Arquivo dos Feitos I'indos um conserva-
+
+“dor do Arquivo Nacional, nomeado pela Inspecção das
+
+Bibliotecas Eruditas e Arquivos, o qual requisitará o pes-
+
+LDL DLL LAILA DIA SEL A LSD A 00 tao soal da Tórre do Tombo indispensável para os trabalhos de inventário, instalação, conservação e limpeza.
+
+4.º Que no próximo orçamento para o ano econômico de 1915-1916 seja incluída a verba de 1505, destinada a tarefas no serviço especial de catalogação das colecções .do Arquivo dos Feitos Findos.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do (ovarno da República, e publicado em 15 de Junho de 1915. —..Juaquim “Teófilo Tiraga — Sebastião de Magalhães Limu,

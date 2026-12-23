@@ -116,7 +116,7 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, que o n.º 2.º da [Portaria n.º 256/93](https://diariodarepublica.pt/dr/detalhe/portaria/256-1993-626412), de 5 de Março, passe a ter a seguinte redacção:
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Rodrigo Nuno Mendia de Castro, entidade equiparada a pessoa colectiva com o n.º 804543550 e sede no Monte do Lameirão, Cano, Sousel, a zona de caça turística da Herdade do Lameirão (processo n.º 1292 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada], a zona de caça turística da Herdade do Lameirão (processo n.º 1292 da Direcção-Geral das Florestas).
 
 A planta anexa a este diploma substitui a anexa à [Portaria n.º 256/93](https://diariodarepublica.pt/dr/detalhe/portaria/256-1993-626412), de 5 de Março.
 

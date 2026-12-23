@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:176412624:por
 title: Decreto do Presidente da República n.º 104-B/2021
 short_title: null
-summary: É indultada parcialmente de 2 meses na pena de prisão, aplicada a Ana Cristina Sousa Pais no proc.º n.º 1043/18.3T9VIS,
-  por razões humanitárias
+summary: É indultada parcialmente de 2 meses na pena de prisão, aplicada a [nome] no proc.º n.º [número], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada parcialmente de 2 meses na pena de prisão, aplicada a Ana Cristina Sousa Pais no proc.º n.º 1043/18.3T9VIS, por razões humanitárias.
+É indultada parcialmente de 2 meses na pena de prisão, aplicada a [nome] no proc.º n.º [número], por razões humanitárias.
 
 Assinado em 22 de dezembro de 2021.
 

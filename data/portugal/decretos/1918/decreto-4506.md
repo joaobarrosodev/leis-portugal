@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4506-1918-170675
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4506-1918-170675
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/14400/10301030.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3ca30ad01e511abd65d7794656dd06605fceb994075b18ba8977101c5064c1d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:45Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4506
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14400/10301030.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14400/10301030.pdf)
+
+O Govêrno da República Portuguesa decreta, c eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Quem possuir géneros em quantidade excedente ao seu consumo doméstico anual e necessidades urgentes de produção é obrigado a vendê-los pelos preços das respectivas tabelas.
+
+Art. 2.º Quem recusar vender aquele excedente, tentar vender ou vender géneros por preço superior ao das respectivas tabelas perderá, em benefício do Estado, todos os géneros que daquela espécie detiver e será punido, nos termos dos números seguintes, com multa, deportação e encerramento do estabelecimento ou casa de venda, afixando-se nas respectivas portas um aviso eom indicação do motivo do encerramento :
+
+1.º Na primeira infracção a multa setá de dez vezes o galor dos géneros apreendidos e o encerramento por dez as;
+
+2.º Na segunda infracção dêsse artigo a multa será de vinte vezes o valor dos géneros apreendidos e o encerramento por trinta dias;
+
+8.º Na terceira infracção dêsse artigo a multa será a do número anterior, o encerramento por cinco anos, e o contraventor imediatamente preso, sem admissão ds fiança, e, quando condenado, pôsto à disposição do Govêrnao para o deportar para as colônias. .
+
+Art. 3.º É considerada recusa de.venda, para os efeitos do artigo anterior, a não exposição, pelo comerciante, no estabelecimento, dos géneros constantes das tabelas, com indicação dos preços de venda, e na porta do estabelecimento, a não exposição, pelo cómerciante, em lugar bem visível da casa em que efectuar as vendas, de uma relação dos mesmos géneros com indicação dos ditos preços.
+
+§ único. Todo o indivíduo que compre para revender por grosso ou a retalho, ainda que acidentalmente o tenha feito, é considerado comercianto para ôsses efeitos.
+
+Art. 4.º Presume-se, para os efeitos dêste decreto, até prova plena em contrário, que aqueles que obram em nome ou por conta de outrem, obram por virtude de instruções recebidas dêsse outrem.
+
+Art. 5.º A apreensão dos géneros, aplicação das multas e encerramento dos estabelecimentos e casas de venda são de competência das autoridades fiscais e o processo aplicável o empregado para a punição dos delitos de descaminho.
+
+A pena de deportação será imposta. pelos tribunais comuns, em processo correccional, servindo de prova as três condenações impostas pelo contencioso fiscal.
+
+Art. 6.º É permitido aos agentes da guarda fiscal, da polícia e das Secretarias de Estado da Agricultura e das Subsistências fazer os varejos necessários para a execução da presente lei,
+
+Art. 7.º Estes agentes têm direito a um quarto das multas cobradas. .
+
+Art. 8.º A fiscalização do cumprimento dêste decret pertence a todas as autoridades.
+
+Art. 9.º Os quo comprarem por preço superior a0 das respectivas tabelas serão punidos com a pena do cinco vezes o valor do género que se comprar.
+
+8 único. A multa não poderá ser inferior a Dj.
+
+Art. 10.º Fiea revogada a legislação em contrário. Determina-se portanto que todas as autoridades, quem o conhecimento e execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 29 de Junho de 1918. — Sipónio Pars— João Tamagnini de Sousa Barbosa— Alberto Osório de Castro — Joaquim Mendes do Amaral — Amilcar de Castro Abreu e Mota — Joaquim do Espírito Santo Lima — Alexandre José Bote tho de Vasconcelos e Sá — José Alfredo Mendes de Magalhães — Henrigue Forbes de Bessa — Eduardo Fernandes de Oliveira.
+
+EUPEGRL Cr PRPRS DELES DANO Dao 0 CE OA nat Da

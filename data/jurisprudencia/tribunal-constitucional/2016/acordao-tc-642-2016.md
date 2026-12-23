@@ -131,7 +131,7 @@ Assim, atenta a delimitação do objeto do recurso feita pelo recorrente – no 
 
 2. Notificado da decisão, o recorrente veio reclamar para a conferência, ao abrigo do artigo 78.º-A, n.º 3, da LTC, alegando, quanto à admissibilidade do recurso, o seguinte (cfr. fls. 525-532):
 
-«A., casado, contribuinte n.º 157061574, residente na Rua Casa da Criança, nº 6, 3º Direito, 2490-785 OURÉM, Recorrente no processo à margem referenciado, em que é Recorrido: B., contribuinte nº 129831140, residente em C. Solar Morgado, na Avenida Prof. Egas Moniz, Lote 1, 2º B, 2625-018 PÓVOA DE SANTA IRIA,
+«A., casado, contribuinte n.º [número], residente na [morada], Recorrente no processo à margem referenciado, em que é Recorrido: B., contribuinte nº [número], residente em [morada],
 
 Não se conformando com a decisão sumária., a qual decidiu indeferir a Reclamação apresentada e declarar a não admissibilidade do Recurso de Revista apresentado, bem como não conhecer do objeto de recurso
 

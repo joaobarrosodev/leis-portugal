@@ -192,9 +192,9 @@ Subscrevendo os argumentos constantes do acórdão do Tribunal Constitucional, e
 
 4. Pelos recorrentes A., B., e C. Limited, foi interposto recurso para o Tribunal Constitucional do acórdão do TRP de 24-01-2024, mediante requerimento datado de 30‑01‑2024, com o seguinte teor:
 
-«A., com domicílio na Rua …., … Ovar;
+«A., com domicílio na [morada];
 
-B., com domicílio na Urbanização …., …., Murtosa; e
+B., com domicílio na [morada]; e
 
 C. LIMITED, com sede em …, Gibraltar,
 

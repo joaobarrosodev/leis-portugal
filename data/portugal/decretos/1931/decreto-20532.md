@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20532-1931-505800
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20532-1931-505800
+  content_url: https://files.diariodarepublica.pt/1s/1931/11/26800/25442544.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:46:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f81487df32ba2e014cd42bff04228b077db7ae11824cc5f9b2b573ef083c962c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:46:46Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20532
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26800/25442544.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26800/25442544.pdf)
+
+Estabelece o artigo 41.º das instruções preliminares das pautas, aprovadas pelo decreto n.º 17:823, de 31 de Dezembro de 1929, que a origem das mercadorias vindas em transporte mixto poderá ser comprovada, com dispensa: do respectivo certificado, pelo conhecimento, carta de porte ou outro documento das emprêsas ferroviárias emitidos no local da origem e de onde conste o destino final da mercadoria. .
+
+Tendo a prática mostrado que a bem dos interêsses do Estado é de toda a conveniência modificar a doutrina do referido artigo 41.º das instruções preliminares das pautas;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto “n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: o
+
+Artigo 1.º O artigo 41.º das instruções preliminares das pautas e seus parágrafos ficam substituídos pelo seguinte:
+
+A origem das mercadorias vindas em transporte mixto, isto é, utilizando na sua viagem mais de uma das vias — marítima, aérea, férrea ou fluvial —, deverá ser comprovada por meio de certificado de origem.
+
+Art. 2.º O presente decreto entra em execução findos que sejam trinta dias contados da data da sua publicacão no Diário do Govêrno. -
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto-com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como 'nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 20 de Novembro de 1931. — António Os-CAR DE FRAGosO CARMONA — Domingos Augusto Alves da Costa Oliveira -— Mário Pais de Sousa-—José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateis — Luiz António de Magalhãis Correia — Fernando Augusto Branco — João Antunes Quimaráis — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

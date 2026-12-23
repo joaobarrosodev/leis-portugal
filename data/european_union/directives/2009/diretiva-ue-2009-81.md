@@ -513,6 +513,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/81109e97-d2ef-11ed-a05c-01aa75ed71a1
   date: '2023-04-04'
 - type: transposed_by
+  target: pt:dre:124955099:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:671231:por
   label: null
   source: null

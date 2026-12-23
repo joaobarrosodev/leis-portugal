@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:47277
 title: Autorização da CNPD n.º 7068/2012
 short_title: null
-summary: Paula Cristina Bettencourt da Rosa Carvalheiro Ourique — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paula Cristina Bettencourt da Rosa Carvalheiro Ourique'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 9480/ 2012
 AUTORIZAÇÃO N.º 7068/ 2012
-Paula Cristina Bettencourt da Rosa Carvalheiro Ourique, proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação
-Café Cadete e endereço Rua do Poço, nº 12, São Roque do Pico 9940-222 São Roque do Pico
+[nome], proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação
+Café Cadete e endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Área de venda/ Zonas das caixas registadoras/
 Não há visualização das imagens em tempo real.
@@ -95,11 +95,11 @@ O tratamento em análise, com as limitações referidas, é adequado, pertinente
 O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-se no conceito de vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Paula Cristina Bettencourt da Rosa Carvalheiro Ourique
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto:Rua do Poço, nº 12, São Roque do Pico 9940- São Roque do Pico
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

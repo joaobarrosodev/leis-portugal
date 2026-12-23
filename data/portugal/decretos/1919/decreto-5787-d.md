@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-d-1919-275066
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-d-1919-275066
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09818/1346R1346S.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:40:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 25a0d2ac7c2e76aa098d09efe8dac613080a6ab47e09a09526e461fc9a149a97
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:40:24Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-D
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09818/1346R1346S.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09818/1346R1346S.pdf)
+
+A administração saperior da Misericórdia de Lisboa foi, até a publicação do decreto-lei de 25 de Maio de 1911, constituída por um provedor e dois adjuntos, pessoal dirigento indispensável perante a maguitude e extensão dos serviços a seu cargo. Aquele diploma, porêm, num intuito centralista que a prática posterior mostrou ser erróneo, suprimiu os adjuntos, deixando a pesar sôbre uma entidado única, o director, toda a complexidade, verdadeiramente oxtenuante, e toda a responsabilidade, que é deveras esmagadora, daqueles serviços.
+
+Tornava-se portanto indispensável regressar ao regime administrativo anterior, e por isso o decreto-lei n.º 5:621, desta data, determina, no artigo 2.º, que a administração e direcção daquele estabelecimento volto a ser exercida por um provedor e dois adjuntos.
+
+Preciso é, pois, fixar os vencimentos dêstes fancioná-1346-89 rios em harmonia com a importancia da categoria em que so acham investidos e com a responsabilidade e dificuldade das funções que têm a desempenhar.
+
+Nos termos expostos, pois, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+«Artigo 1.º São fixados em 2.400 e 1.800$, respectivamente, os vencimentos anuais do provedor e adjuntos da Misericórdia de Lisboa.
+
+Art. 2.º Estes vencimentos serão pagos pela verba consignada h mesma Misericórdia no artigo 8.º do decreto n.º 5:621, com data de hoje. .
+
+Art. 3.º Fica revogada a legislação em contrário. Detemina-se portanto que todas as autoridades, a quem o conhecimento 0 execução do prosento decreto com força de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam pablicar. Paços do Govérno da República, 10 de Maio de 1919. — João Do Caxzo x Castro DA Siva Ax-TUNES — Domingos Leite Pereira — Antônio Joaquim Granjo — Amilcar: de Silia. Ramada Curto — Antônio Maria Baptista — Vitor José de Deus de Macedo Pinto — ' Anvier da Sitra Júnior — Júlio do Patrocinio Martins — João Eopes Soures — Leonardo José Coiubra — Jorge de Vasconcelos Nunes — Luis de Brito Guimurães.

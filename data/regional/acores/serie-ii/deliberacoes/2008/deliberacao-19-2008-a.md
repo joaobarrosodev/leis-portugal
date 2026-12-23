@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:956792:por
 title: Deliberação n.º 19/2008/A
 short_title: null
-summary: Licença parental - Dr. José Mário Martins Drogas
+summary: Licença parental - Dr. [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 19/2008/A
 
-Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada EPE de 25 de Fevereiro de 2008, foi autorizado o pedido de licença parental ao Dr. José Mário Martins Drogas, Assistente Graduado de Cirurgia Geral com efeitos a 17 de Março de 2008.
+Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada EPE de 25 de Fevereiro de 2008, foi autorizado o pedido de licença parental ao Dr. [nome], Assistente Graduado de Cirurgia Geral com efeitos a 17 de Março de 2008.
 
 25 de Março de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

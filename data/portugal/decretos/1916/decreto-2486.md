@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2486-1916-270181
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2486-1916-270181
+  content_url: https://files.diariodarepublica.pt/1s/1916/06/13100/06490649.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:31:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7b7170f065a5dc8b8b2a414f8dd9368ad748f53554ccf7024df866206ff55dce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:31:30Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2486
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/13100/06490649.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/13100/06490649.pdf)
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa: hei por bem, sob proposta do Ministro das Finanças, de acôrdo com a Comissão Administrativa das Lotarias da Santa Casa da Misericórdia, decretar que a lotaria patriótica da Cruzada das Mulheres Portuguesas, autorizada pela lei de 12 de Maio de 1916, seja emitida nas condições seguintes :
+
+1.º A lotaria será composta de 6:000 bilhetes do preço de 2008, divididos em quadragésimos a 58.
+
+2.º Não será permitida a emissão de cautelas, nem concedida qualquer comissão de revenda.
+
+3.º Cada uma das fracções mínimas será assinada de chancela pelas presidentes da Cruzada e da Comissão de Hospitalização.
+
+4.º A emissão e venda de bilhetes ficam a cargo da Santa Casa da Misericórdia de Lisboa, que adiantará o pagamento das respectivas despesas em conta do produto da lotaria.
+
+5.º A distribuição dos prêmios será a seguinte:
+
+lde ... 0... .. 300.000$00 lde , cc... 0... 50.000$00
+
+Ide cc... 10.000$00 lde cc... cc... 5.000$00
+
+15 de 1.000$ . . . ... 15.000$00
+
+450 de 4008 . . . . .. . 180.000$00
+
+2 aproximações ao 1.º prémio de 1.000$ ... 2.000$00
+
+6.º O sorteio realizar-se há no dia 5 de Outubro de 1916, às treze horas, na Santa Casa da Misericórdia de Lisboa.
+
+7.º Os prémios não exigidos no prazo de um ano contado da dia do sorteio reverterão a favor da Cruzada das Mulheres Portuguesas.
+
+Os Ministros do Interior e das Finanças assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Junho de 1916, — Bernardino Machado — Brás Mousinho de Albuquerque — António José de Almeida. —— eee

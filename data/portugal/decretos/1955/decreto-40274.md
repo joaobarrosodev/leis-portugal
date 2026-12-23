@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40274-1955-236143
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40274-1955-236143
+  content_url: https://files.diariodarepublica.pt/1s/1955/08/17400/06930694.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 93342185fa67abb20934b6ad96e43f8e643a1292d6643167f507a9e6061bf42e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:53Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40274
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/17400/06930694.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/17400/06930694.pdf)
+
+O Decreto-Lei n.º 40 257, de 21 de Julho de 1955, criou no Estado da Índia o Serviço de Aeronáutica Civil. É agora necessário criar os Serviços de Transportes Aéreos, que devem assegurar as ligações aéreas dentro do território daquele Estado e com alguns países estrangeiros.
+
+manifestamente urgente o funcionamento das carreiras que estes Serviços devem organizar.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte :
+
+Artigo 1.º O Serviço de Aeronáutica Civil do Estado da Índia é encarregado de promover o estabelecimento dos Serviços de Transportes Aéreos do Estado da Índia, com o fim de assegurar a execução das carreiras aéreas que forem aprovadas.
+
+§ único. Os Serviços de Transportes Aéreos funcionarão em regime experimental durante o tempo de serviço que for considerado necessário pelo governador-geral.
+
+rt 2.º Enquanto não forem definitivamente organizados os quadros dos Serviços de Transportes Aéreos, o pessoal estritamento indispensável será nomeado pelo Ministro do Ultramar, em regime de comissão eventual de serviço, quando já pertença a outros quadros do Es-Ta E mera re o Err A E O tre ie rr eres tado, ou contratado pelo governador-geral, segundo quadros provisórios que poderá estabelecer.
+
+Art. 3.º Seja qual for a modalidade do seu provimento, o pessoal dos Serviços de Transportes Aéreos terá direito a gratificações especiais de voo e de serviços extraordinários diurnos ou nocturnos e a casa fornecida pelo Estado, quando deva residir nas proximidades dos aeródromos.
+
+§ 1.º O governador-geral, ouvido o Conselho de Governo, estabelecerá o quantitativo das gratificações referidas no corpo do artigo, podendo fixar um mínimo mensal de gratificações a pagar ao pessoal que normalmente execute missões de voo.
+
+8 2.º O direito a casa fornecida pelo Estado pode ser substituído por um subsídio de renda de casa.
+
+Art. 4.º A realização de despesas pelos Serviços de Transportes Aéreos obedecerá às regras de contabilidade que forem prescritas em regulamento.
+
+Art. 5.º Este diploma entra imediatamente em vigor. Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Agosto de 1955. — Francisco Hrarxo Craveiro Lopes — António de Oliveira Salazar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim Oficial do Estado da Índia. — K. Ventura.

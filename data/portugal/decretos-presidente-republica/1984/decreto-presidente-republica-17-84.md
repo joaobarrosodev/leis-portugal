@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:660758:por
 title: Decreto do Presidente da República n.º 17/84
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a João do Nascimento Pessegueiro
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 25 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos da alínea e) do n.º 1 do artigo 137.º da Constituição, o seguinte:
 
-A pena residual de 13 anos, 2 meses e 3 dias de prisão aplicada a João do Nascimento Pessegueiro no processo n.º 177/74 do Tribunal Judicial de Coruche é reduzida, por indulto, em 4 anos de prisão.
+A pena residual de 13 anos, 2 meses e 3 dias de prisão aplicada a [nome] no processo n.º [número] do Tribunal Judicial de Coruche é reduzida, por indulto, em 4 anos de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

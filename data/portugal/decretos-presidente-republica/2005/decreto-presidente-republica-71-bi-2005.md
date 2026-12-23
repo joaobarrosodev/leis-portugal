@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597544:por
 title: Decreto do Presidente da República n.º 71-BI/2005
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Aurélia Danuta Bilan
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Aurélia Danuta Bilan, de 47 anos de idade, no processo n.º 7/02.3ADLSB, da 1.ª Secção da 2.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões de socialização e humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 47 anos de idade, no processo n.º [número], da 1.ª Secção da 2.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões de socialização e humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

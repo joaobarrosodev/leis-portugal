@@ -145,7 +145,7 @@ Maria de Fátima Henriques da Silva Barros Bertoldi.
 
 Nome: Maria de Fátima Henriques da Silva Barros Bertoldi;
 
-Data de nascimento: 27 de dezembro de 1963;
+Data de nascimento: [data];
 
 Naturalidade: Castelo Branco.
 
@@ -191,7 +191,7 @@ José Manuel de Almeida Esteves Perdigoto.
 
 Nome: José Manuel de Almeida Esteves Perdigoto;
 
-Data de nascimento: 21 de maio de 1963;
+Data de nascimento: [data];
 
 Naturalidade: Castelo Branco.
 
@@ -237,7 +237,7 @@ João Manuel Lourenço Confraria Jorge e Silva.
 
 Nome: João Manuel Lourenço Confraria Jorge e Silva;
 
-Data de nascimento: 18 de novembro de 1960;
+Data de nascimento: [data];
 
 Naturalidade: Moçambique.
 
@@ -287,7 +287,7 @@ Helder Vasconcelos.
 
 Nome: Helder Vasconcelos;
 
-Data de nascimento: 23 de março de 1972;
+Data de nascimento: [data];
 
 Naturalidade: Porto.
 

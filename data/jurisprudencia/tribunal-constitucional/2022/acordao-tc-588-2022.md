@@ -155,7 +155,7 @@ Ou seja, afigura-se-nos que aquilo que o recorrente pretende é unicamente quest
 
 7. Ora, sendo estes os factos, o acórdão recorrido entende que: "considerados os factos provados deles se extrai prova indireta, portanto, que os arguidos atuaram com intenção de matar" e daí, entende que estão preenchidos os elementos constitutivos do crime legal de homicídio na forma tentada.
 
-8. Ora, sendo indesmentível que o arguido ora reclamante não agiu com intenção de matar, mas tão só que "sabia que o arguido António Silveira tinha consigo uma faca, bem sabia que poderia usar, podendo a vir provocar-lhe a morte, situação com a qual se conformou".
+8. Ora, sendo indesmentível que o arguido ora reclamante não agiu com intenção de matar, mas tão só que "sabia que o arguido [nome] tinha consigo uma faca, bem sabia que poderia usar, podendo a vir provocar-lhe a morte, situação com a qual se conformou".
 
 9. Donde, equiparar a intenção inicial, com dolo direto de matar outrem e aquela interpretação normativa que o Tribunal recorrido fez, equiparando ao risco só será possível com recurso à analogia, nos termos do artigo 1.º, n.º 3 do CP.
 

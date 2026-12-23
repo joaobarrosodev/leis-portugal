@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11303-1946-339645
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11303-1946-339645
+  content_url: https://files.diariodarepublica.pt/1s/1946/03/06700/01950195.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:07:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 07257baf98697f305e9e4c8d3862dd8536ccda655ce1c51f680a75dde69b02cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:07:17Z'
+  checked_at: '2026-12-23T14:49:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11303
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06700/01950195.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06700/01950195.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 6.º do decreto n.º 34:177, de 6 de Dezembro de 1944, abrir um crédito especial de 19.624$65, destinado a reforçar com as quantias abaixo designadas as seguintes verbas da tabela de despesa do orçamento geral da colónia de S. Tomé e Principe em vigor:
+
+Capitulo 10.º:
+
+Artigo 1B5.0. ll. 1.013$03 Artigo 186.º. . Lc. 127850 Artigo 187. ll 1.709$85 Artigo 188.0... cl. 799896 Artigo 189º, . ll. 286831 Artigo 191.9, n.º 16)... cc. 15.688$00
+
+19.624$65 servindo de contrapartida as seguintes disponibilidades:
+
+Capitulo 10.º:
+
+Artigo 190.0. . lc 4.4684024 Artigo 191.9, n.º 1)... cc .ccc cc. 524836 Saldos positivos de exercícios anteriores . . . . 14.632$05
+
+19.624$65 Para ser publicada no «Boletim Oficial» da colómia de S, Tomé e Principe.
+
+Ministério das Colónias, 29 de Março de 1946. — O Ministro das Colónias, Marcello José das Neves Alves Caetano.

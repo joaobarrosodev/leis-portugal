@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:638337:por
 title: Decreto do Presidente da República n.º 62-E/2003
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Benjamim Sousa Silva Correia
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Benjamim Sousa Silva Correia, de 33 anos de idade, no processo n.º 396/02.0TBLLE, do 2.º Juízo Criminal do Tribunal da Comarca de Loulé, é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 33 anos de idade, no processo n.º [número], do 2.º Juízo Criminal do Tribunal da Comarca de Loulé, é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

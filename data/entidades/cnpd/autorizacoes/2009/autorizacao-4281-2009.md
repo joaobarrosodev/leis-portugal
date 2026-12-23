@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:19342
 title: Autorização da CNPD n.º 4281/2009
 short_title: null
-summary: JOSÉ LUÍS ABREU E SILVA ( ESCOLA DE CONDUÇÃO VILAR DO PARAÍSO) — Videovigilância - Instalações
+summary: '[nome] ( ESCOLA DE CONDUÇÃO VILAR DO PARAÍSO) — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ LUÍS ABREU E SILVA ( ESCOLA DE CONDUÇÃO VILAR DO PARAÍSO)'
+- 'Entidade: [nome] ( ESCOLA DE CONDUÇÃO VILAR DO PARAÍSO)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 1988/09
 AUTORIZAÇÃO N$281/,2009
-A Abreu & Silva, Unipessoal, Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua do jardim, 1339, em
+A [nome], Unipessoal, Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Vila Nova de Gaia (Escola de Condução - Vilar de Paraíso).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se instalar 3 câmaras que abrangem a recepção/secretaria.
@@ -124,8 +124,8 @@ DE PROTECÇAO DE DADOS qualquer infracção penal - os titulares dos dados tenha
 9. As câmaras não devem estar direccionadas para os terminais de pagamento (POS), sendo proibida a captação de imagens relativas à digitação dos "códigos" associados aos cartões de débito.
 Lisboa, 14 outubeo 2oog
 Ana Roque, Carlos Lobo (Relator), Helena Delgado António, Vasco Almeida,
-Luís Barroso, Luís Paiva de Andrade
-Luís Lingnau da Silveira (Presidente).
+[nome] Barroso, [nome] Paiva de Andrade
+[nome] Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral(@cnpd.pt www.cnpd.pt 21 393 00 39

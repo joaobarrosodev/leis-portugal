@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:109933
 title: Autorização da CNPD n.º 10171/2017
 short_title: null
-summary: Pedro Pereira Neves — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pedro Pereira Neves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 10171 12017
 I. Pedido
-Pedro Pereira Neves notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção designado i To evaluate the effect of the vitreous in response to intravitreal (IV) injections of ranimizubab (0,5mg/0,05ml) for the treatment of DME".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção designado i To evaluate the effect of the vitreous in response to intravitreal (IV) injections of ranimizubab (0,5mg/0,05ml) for the treatment of DME".
 O responsável declarou que os participantes não serão identificados por um código criado especialmente para este estudo, mas pelo número do processo clínico.
 As categorias de dados que o responsável pretende recolher são as seguintes: idade/data de nascimento; género; dados da história clínica; dados de exame físico; dados de exames complementares de diagnóstico; dados de medicamentação prévia e concomitante; dados de qualidade de vida/efeitos psicológicos; eventos adversos.
 É recolhido o consentimento expresso do participante ou do seu representante legal.
@@ -126,7 +126,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n.º 13394/2017 | 2v.
 condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Pedro Pereira Neves;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo clínico sem intervenção designado "To evaluate the effect of the vitreous in response to intravitreal (IV) injections of ranimizubab (0,5mg/0,05ml) for the treatment of
 DME*;
 Categoria de Dados pessoais tratados: idade/data de nascimento; género; dados da história clínica; dados de exame físico; dados de exames complementares de diagnóstico; dados de medicamentação prévia e concomitante; dados de qualidade de vida/efeitos psicológicos;

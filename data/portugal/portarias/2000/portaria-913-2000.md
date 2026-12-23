@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:553410:por
 title: Portaria n.º 913/2000
 short_title: null
-summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Zambujeiro, Zebro, Sete e Neves da Graça»,
-  sitos na freguesia de Santa Bárbara de Padrões, município de Castro Verde
+summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Zambujeiro, Zebro, [nome]», sitos na freguesia
+  de Santa Bárbara de Padrões, município de Castro Verde
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -134,9 +134,9 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Zambujeiro, Zebro, Sete e Neves da Graça», sitos na freguesia de Santa Bárbara de Padrões, município de Castro Verde, com uma área de 1432,28 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Zambujeiro, Zebro, [nome]», sitos na freguesia de Santa Bárbara de Padrões, município de Castro Verde, com uma área de 1432,28 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Maria Alda Faleiro Romano Colaço, empresária em nome individual, com o número de identificação 120608766 e domicílio na Praça da Liberdade, 8, Castro Verde, a zona de caça turística das Neves da Graça (processo n.º 2477 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], empresária em nome individual, com o número de identificação 120608766 e domicílio na [morada], a zona de caça turística das [nome] (processo n.º 2477 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da sua obra no prazo de 12 meses a contar da data de notificação de aprovação do referido projecto, à verificação da conformidade da obra com o projecto e à legalização do alojamento proposto, caso seja afecto à exploração turística.
 

@@ -159,7 +159,7 @@ Nota curricular
 
 Nome: Graciete Maria Coelho Raposo Campos.
 
-Data de nascimento: 26 de abril de 1973.
+Data de nascimento: [data].
 
 Naturalidade: Coimbra.
 

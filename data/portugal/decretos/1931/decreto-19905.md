@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19905-1931-530834
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19905-1931-530834
+  content_url: https://files.diariodarepublica.pt/1s/1931/06/14000/11761176.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:18:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b84fefb7cc17545b80090d93cedeff1dbd58495e06fdf62266e63d151f6f61a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:18:28Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19905
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/14000/11761176.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/14000/11761176.pdf)
+
+- Considerando que pelo artigo 9.º do decreto n.º 11:887, de 6 de Julho de 1926, foi concedido um novo prazo do sessenta dias para os particulares e corporações com individualidade jurídica poderem reclamar; pelo processo . do decreto de 31 de Dezembro de 1910, sôbre a propriedade dos bens a que se refere o artigo 62.º da Lei da Separação do Estado das Igrejas, que ainda estejam na posse do Estado ou de qualquer corpo administrativo;
+
+Considerando que não tendo esta prorrogação de prazo sido suficientemente conhecida, importa prorrogá-la novamente, a fim de que melhor se estabeleça a situação. jurídica de alguns bens arrolados por efeito da citada leis Vs
+
+Considerando que o prazo marcado no $.1.º do ar-. tigo 11.º do mencionado decreto n.º 11:887 para apresentação de requerimentos para a entrega às corporações encarregadas do culto católico dos bens mencionados no artigo 10.º dêsse mesmo decreto, embora várias vezes prorrogado, foi insuficiente, tendo chegado ao Govêrno instantes reclamações solicitindo uma nora prorrogação;
+
+Sob proposta do Ministro da Justiça e dos Cultos e usando da faculdade que me confere o n.º 2.º do ar-tigo 2.º. do- decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928:
+
+Hei por bem decretar que sejam prorrogados-por mais seis meses, contados da presenta data, os prazos marcados nô artigo 9.º e no § 1.º do artigo 11.º do decreto n.º 11:887, de 6 de Julho de 1926, para os particulares e corporações com individualidado jurídica poderem reclamar, pelo processo do decreto de 31 de Dezembro de 1910, sôbre” a propriedade dos bens arrolados por efeito. da Lei da Separação do Estado das Igrejas. ainda na posse do Estado ou dos corpos administrativos, e para as corporações encarregadas do culto católico requererem ao Ministro da Justiça e dos Cultos a entrega dos bens referidos no artigo 10,º do citado decreto n.º 11:887.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 19 de Junho de 1931. AxtóxIO ÓscAR DE FRrAcoso Carmona — José de Almeida Eusébio. . o MINISTÉRIO DA GUERRA

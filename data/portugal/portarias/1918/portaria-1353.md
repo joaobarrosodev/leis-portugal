@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1353-1918-167981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1353-1918-167981
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/10200/07310731.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:56:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b1e3886b12254ef032e421419713aff594bbb7ebfe4fb866ebc4bcaa557f016f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:56:41Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1353
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10200/07310731.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10200/07310731.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mipistro das Subsistências e Transportes, que todo o feijão existente nas alfândegas, entrepostos, fábricas, armazéns, depósitos, mercearias ou qualquer outro estabelecimento de comércio e em casa dos particulares (quantidade superior a 100 quilogramas) seja manifestado no prazo de cinco dias nas cidades de Lisboa e Pôrto e de dez dias nas restantes localidades do território continental da República.
+
+Os manifestos, em duplicado, devem ser feitos em papel comum, com as quantidades expressas em quilogramas, havendo uma tolerância de 10 por cento para mais ou para menos, indicando: nome do manifestante, qualidade, quantidades e qualidades comerciais do feijão, local ou locais da armazenagem (freguesia, lugar, rua, etc.), e entregues em Lisboa no Ministério das Subsistências e Transportes, Repartição dos Géneros Alimentícios da Direcção Geral das Subsistências, e no resto do país aos presidentes das comissões administrativas das câmaras municipais.
+
+As comissões administrativas mandarão proceder à elaboração do mapa de manifesto do feijão, no respectivo concelho, na secretaria da câmara, sendo profissionalmente responsáveis pela sua execução e remessa para a Direcção Geral das Subsistências, Repartição dos Géneros Alimentícios, quarenta 6 oito horas depois de expirado o prazo do manifesto, os respectivos secretários.
+
+Este mapa deverá indicar o nome do manifestante, qualidade, quantidades e qualidades do feijão, local ou locais da armazenagem (freguesia, lugar, rua, etc.).
+
+Incumbe às autoridades administrativas, guarda fiscal, guarda republicana e polícia cívica, promover que todos os produtores ou outros possuidores manifestem as quantidades de feijão que possuírem, e de um modo geral fiscalizar o exacto cumprimento das disposições contidas nesta portaria.
+
+Fica prolbido o trânsito pela via ordinária, férrea ou fluvial, de feijão que não seja acompanhado da respectiva guia de trânsito, passada pelo Ministério das Subsistências o Transportes, Repartição dos Géneros Alimentícios da Direcção Geral das Subsistências, a requisição das câmaras municipais de origem, e à consignação das cêmaras municipais de destino.
+
+Exceptuam-se as remessas com destino a Lisboa, que serão consignadas ao Ministério das Subsistências, Repartição dos Géneros Alimentícios da Direcção Geral das Subsistências.
+
+Os detentores de feijão que não derem cumprimento ao disposto nesta portaria incorrem na pena de prisão até três meses e multa até seis meses e na perda das quantidades não manifestadas a favor do Estado.
+
+Paços do Governo da República, 10 de Maio de 1918..— O Ministro das Subsistências o Transportes, António Maria de Azevedo Machado Santos.

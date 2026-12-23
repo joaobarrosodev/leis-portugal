@@ -143,7 +143,7 @@ validation:
 
 de 14 de Julho
 
-Pela [Portaria n.º 722-E7/92](https://diariodarepublica.pt/dr/detalhe/portaria/722-e7-1992-617522), de 15 de Julho, foi concedida a José Samuel Pereira Lupi uma zona de caça turística com uma área de 1738,1168 ha, situada no município de Alcochete.
+Pela [Portaria n.º 722-E7/92](https://diariodarepublica.pt/dr/detalhe/portaria/722-e7-1992-617522), de 15 de Julho, foi concedida a [nome] uma zona de caça turística com uma área de 1738,1168 ha, situada no município de Alcochete.
 
 A concessionária requereu agora a anexação de outro prédio rústico, com uma área de 255 ha.
 
@@ -155,9 +155,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades da Barroca d'Alva» e «Lavadinha», sitos na freguesia e município de Alcochete, com uma área de 1993,1168 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 15 de Julho de 2004, a José Samuel Pereira Lupi, entidade equiparada a pessoa colectiva com o n.º 806324880 e sede na Herdade da Barroca d'Alva, Alcochete, a zona de caça turística da Barroca d'Alva (processo n.º 1096 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 15 de Julho de 2004, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Barroca d'Alva (processo n.º 1096 do Instituto Florestal).
 
-3.º José Samuel Pereira Lupi, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

@@ -155,7 +155,7 @@ Nasceu no lugar da Tapada, freguesia de Oleiros, Ponte da Barca.
 
 Nacionalidade - portuguesa.
 
-Data de nascimento - 23 de maio 1955.
+Data de nascimento - [data].
 
 Experiência profissional:
 

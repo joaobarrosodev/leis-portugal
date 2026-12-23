@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 55/2005 (2.ª série)
 
-Edital n.º 55/2005 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 21 de Dezembro de 2004, é dada sem efeito a suspensão da inscrição do Dr. Rafael Tembe (cédula profissional n.º 16 226-L), edital n.º 1251/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 250, de 29 de Outubro de 2002, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 55/2005 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 21 de Dezembro de 2004, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), edital n.º 1251/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 250, de 29 de Outubro de 2002, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 22 de Dezembro de 2004. - O Bastonário, José Miguel Júdice.

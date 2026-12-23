@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:62207
 title: Autorização da CNPD n.º 1961/2014
 short_title: null
-summary: HERMINIA COSTA SIMÃO (BELLISSIMO CAFÉ) — videovigilância - Instalações - Largo do Valverde - Cartaxo
+summary: '[nome] (BELLISSIMO CAFÉ) — videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HERMINIA COSTA SIMÃO (BELLISSIMO CAFÉ)'
+- 'Entidade: [nome] (BELLISSIMO CAFÉ)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 1961
 /2014
-Hermínia Costa Simão (Belíssimo Café) notificou um tratamento de videovigilância a realizar nas suas instalações (Largo do Valverde 18, 2070-040 Cartaxo).
+[nome] (Belíssimo Café) notificou um tratamento de videovigilância a realizar nas suas instalações ([morada]).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende a responsável a colocação de 4 câmaras que abrangem a zona de entrada, a sala de jogos e zonas de mesas.
 Foi elaborado o Projeto de Autorização n.º 508/2013, no qual se comunicou que se pretende autorizar parcialmente o tratamento, com o limite da recolha de imagens na área de mesas e no salão de jogos.
@@ -99,7 +99,7 @@ Proc. n.º 2219/2009 2
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nas seguintes condições:
-1. Responsável pelo tratamento - Hermínia Costa Simão (Belíssimo Café).
+1. Responsável pelo tratamento - [nome] (Belíssimo Café).
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

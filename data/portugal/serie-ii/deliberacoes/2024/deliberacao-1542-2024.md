@@ -114,7 +114,7 @@ I - Dados pessoais:
 
 Nome: Anabela Ferreira da Silva.
 
-Data de nascimento: 13.08.1973.
+Data de nascimento: [data].
 
 II - Formação académica e Profissional:
 

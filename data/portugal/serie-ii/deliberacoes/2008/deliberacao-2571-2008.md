@@ -98,7 +98,7 @@ Nota curricular
 
 Nome: Inês Vieira Lopes.
 
-Data de Nascimento: 22/06/1976.
+Data de Nascimento: [data].
 
 Estado Civil: solteira.
 

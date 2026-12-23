@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22327-1933-266332
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22327-1933-266332
+  content_url: https://files.diariodarepublica.pt/1s/1933/03/06200/03280328.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:21:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff4d3815c0155b0acc18b4bba4ea84cfc081644ee2980cdd08abe7d581376b1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:21:40Z'
+  checked_at: '2026-12-23T14:48:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22327
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/03/06200/03280328.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/03/06200/03280328.pdf)
+
+* Considerando que pela Convenção de 10 de Novembrode 1932 são depositados ho Banco de Portugal os titulos de que a Fazenda Nacional é possuidora ;
+
+Considerando que entre estes existem acções e obrigações de sociedades em cujas assembleas o Estado tem necessidade de se representar e fazer valer os seus direitos de accionista ou obrigacionista ;
+
+Considerando não ser conveniente operar frequentes levantamentos dos referidos títulos, quando ao portador, da conta de depósito do Banco para depósito nos cofres das sociedades ou de ontros estabelecimentos por elas indicados ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte: .
+
+Artigo 1.º Para o Estado poder exercer nas assembleas gerais das sociedades anónimas os direitos derivados da propriedade e posse de acções ou obrigações dessas sociedades será suficiente a prova, perante a mesa da respectiva assemblea geral, de que as correspondentes acções ou obrigações se encontram depositadas no Banco de Portugal.
+
+§ 1.º À prova da propriedade e posse das acções será feita mediante comunicação do Banco de Portugal, dirigida ao presidente da assemblea geral, em que se declare o número de acções ou obrigações do Estado que se encontravam depositadas no mesmo Banco no prazo estabelecido nos estatutos das respectivas sociedades.
+
+8 2.º A Direcção Geral da Fazenda Pública, logo que tenha conhecimento da convocação da assemblea geral de qualquer sociedade anónima de cujas acções ou obrigações o Estado seja proprietário e possuidor, deverá solicitar do Banco de Portugal o envio da comunicação a que se refere o parágrafo anterior.
+
+Art. 2.º Não pode prevalecer em oposição ao determinado neste decreto qualquer disposição dos estatutos das sociedades anónimas.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar é correr. Dado nos Paços do Govêrno da República, em 17 de Março de 1938. — AnrÓnIO Oscar. DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Aníbal de Mesquita Guimarâis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

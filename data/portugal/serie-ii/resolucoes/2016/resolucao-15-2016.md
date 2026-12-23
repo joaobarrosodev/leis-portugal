@@ -214,7 +214,7 @@ Desde sempre, frequentou numerosas ações de formação, quer na área de sua E
 
 Por inerência dos cargos de Direção que desempenha desde 1998, possui capacidades de comunicação, relacionamentos interpessoais, gestão de conflitos, organização e liderança, traduzidas nos excelentes resultados obtidos neste período.
 
-Francisco Augusto Batista Chalaça, nascido em Évora a 21 de fevereiro de 1959, é Licenciado em Economia, pela Universidade de Évora.
+Francisco Augusto Batista Chalaça, nascido em Évora a [data], é Licenciado em Economia, pela Universidade de Évora.
 
 Atividades profissionais desenvolvidas:
 
@@ -246,7 +246,7 @@ Foi membro da Assembleia Intermunicipal da CIMAC - Comunidade Intermunicipal do 
 
 É membro da Assembleia Municipal de Évora (desde 2005).
 
-Luís Filipe Navarro Canhão Cavaco, nacionalidade portuguesa, nasceu em Macau em 17 de novembro de 1953, é Licenciado em Sociologia pela Escola Superior de Estudos Sociais e Económicos de Évora em 1978.
+Luís Filipe Navarro Canhão Cavaco, nacionalidade portuguesa, nasceu em Macau em [data], é Licenciado em Sociologia pela Escola Superior de Estudos Sociais e Económicos de Évora em 1978.
 
 Atividades Profissionais desenvolvidas:
 
@@ -284,7 +284,7 @@ Foi membro do Conselho Regional da CCDRA, de 2008 a 2015, e do secretariado perm
 
 É Presidente do Conselho Fiscal da Associação Chão dos Meninos desde 2013.
 
-José Manuel Lúcio Chora é natural de Évora, nascido 4 de março de 1963.
+José Manuel Lúcio Chora é natural de Évora, nascido [data].
 
 Possui o grau de mestre em Intervenção Sócio Organizacional em Saúde - Especialização em Políticas de Administração e Gestão de Serviços de Saúde, realizado na Universidade de Évora (2006) e a licenciatura em Administração dos Serviços de Enfermagem, pela Escola Superior de Enfermagem de Maria Fernanda Resende - Lisboa (1997).
 

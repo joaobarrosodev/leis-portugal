@@ -111,7 +111,7 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 Nota curricular
 
-Rosa Maria Vargas Guerreiro de Oliveira, nascida a 18 de junho de 1970, em Almada.
+Rosa Maria Vargas Guerreiro de Oliveira, nascida a [data], em Almada.
 
 Habilitações Literárias:
 

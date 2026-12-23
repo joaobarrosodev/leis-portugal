@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11957-1926-163383
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11957-1926-163383
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/16100/08620862.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:04:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6dc049a3eadb2413a7c298591e8a5103eeb70edaad2e827cb5a51f3ec5246bcb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:04:31Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11957
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/16100/08620862.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/16100/08620862.pdf)
+
+Considerando que o decreto n.º 11:084, de 22 de Agosto de 1925, permite que os funcionários dependentes das secretarias gerais o tesourarias das três Universidades da República, assim como os funcionários dependentes das secretarias privativas das diferentes Faculdades e Escolas Universitárias, possam gozar, em cada ano civil, de trinta dias de licença, seguidos ou interpolados, durante o período que vai de 1 de Agosto a 25 de Setembro;
+
+Considerando que o período de cingiienta e cinco dias, estabelecido nesse decreto, não permite que todos os funcionários com bom serviço e a ele assíduos se aproveitom da regalia concedida pelo artigo 25.º do regulamento disciplinar dos funcionários civis;
+
+Considerando que nó dia 31 de Julho devem estar terminados os trabalhos escolares do ano lectivo;
+
+Considerando que o serviço de matrículas e inscrições nas Faculdades e Escolas Universitárias só começa na segunda quinzena de Setembro: -
+
+O Govêrno da República Portuguesa, sob proposta da Ministro da Instrução Pública, decreta o seguinte:
+
+Artigo 1.º As secretarias gérais e tesourarias das três Universidades estarão encerradas desde 1 a 31 de Agosto.
+
+S único. Os reitores das Universidades tomarão as providências necessárias para que o encerramento a que êste artigo se refere não impeça o pagamento no dia próprio dos vencimentos ao pessoal universitário e das verbas para material e despesas diversas.
+
+Art. 2.º As secretarias e bibliotecas privativas das Faculdades e Escolas Universitárias poderão ser também encerradas durante o mesmo período, se assim o entender o respectivo director, ouvido o conselho escolar,
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 23 de Julho de 1926. — António Óscar de Fragoso Carmona — Artur Ricardo Jorge.
+
+TITO ADDED SS O

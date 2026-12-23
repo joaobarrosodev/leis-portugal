@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7398-1921-360502
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7398-1921-360502
+  content_url: https://files.diariodarepublica.pt/1s/1921/03/05400/03260326.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:20:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d6f589628a4fea0bec2b1846c94a4c84510c527d7aaa3853f089fcbbe89f62d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:20:07Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7398
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/05400/03260326.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/05400/03260326.pdf)
+
+Atendendo ao que me representou o conselho escolar do Instituto Superior de Agronomia sôbre a conveniência da imediata regulamentação das disposições da sua lei orgânica relativas ao regime de faltas dos alunos 6 às épocas da realização dos exames finais;
+
+Ouvido o parecer do mesmo conselho, nos termos do artigo 16.º do decreto com força de lei n.º 7:042, de 18 de Outubro de 1920, e com base na autorização concedida pelo citado artigo;
+
+Usando da faculdade que me confere o n.º 8.º do artigo 1.º da lei n.º 891, de 22 de Setembro de'1919:
+
+Hei por bem, sob proposta do Ministro da Agricultara, decretar a seguinte regulamentação parcial que fará
+
+FRANAA SAM SALADA LULA AA AN EA oportunamente corpo com o regulamento geral daquele Instituto:
+
+Artigo 1.º Em harmonia com o disposto no artigo 6.º do decreto com fórça de lei n.º 7:042, de 18 de Outubro de 1920, só poderão os alunos ser submetidos, por cada disciplina, a um acto de exame final dentro do mesmo ano civil.
+
+$ 1,º Fica, todavia, garantida aos alanos em cada easo, para uma melhor distribuição da sua tarefa escolar é para salvaguarda de quaisquer impedimentos de comparência a exame em uma 1.º época, a faculdade de distribuição à sua escolha dos actos a realizar, pelas duas épocas normalmente destinadas aos exames finais, no termo do ano lectivo a primeira, e durante o mês de Outubro a segunda.
+
+§ 2.º Sempre que qualquer aluno nada requeira entender-se há, procedendo a secretaria em conformidade, que êle deseja fazer todos os exames de determinado ano na 1.º época, tornando-se necessário, quando tal não seja a intenção do aluno, a apresentação ao director do Instituto, até o dia 30 de Junho de cada ano, de um requerimento em que o interessado especifique quais são os actos cuja realização deseja adiar para a segunda época de exames.
+
+§ 3.º À falta a exame, no dia precisamente marcado, dá lugar ao mesmo procedimento previsto no regulamento de 14 de Setembro de 1914.
+
+Art. 2.º O regime de faltas aos trabalhos escolares subordiná-se, para o efeito da perda do ano, e por cada disciplina, aos seguintes máximos anuais:
+
+Para as aulas teóricas, a um máximo F==6 x, sendo n o número de lições semanais, mareadas no horário; e para os trabalhos práticos, a um máximo igual a 4/, de número de trabalhos efectuados no decurso do ano lectivo.
+
+§ 1.º Sempre que, pela índole da disciplina a que respeitam, o número de trabalhos práticos possa ser de antemão rigorosamente estabelecido e marcado a par das aulas teóricas no horário escolar, o máximo de faltas consentido referir-se há ao 4/; dos trabalhos afixados.
+
+§ 2.º Em qualquer caso os professores esforçar-se hão sempre por indicar aos cursos, com a possível antecedência, as épocas da realização dos trabalhos práticos das suas cadeiras e qual o número de trabalhos a efectivar, tomando para todos os efeitos a definição destes trabalhos, como um elemento basilar no traçado e na apresentação dos seus programas.
+
+§ 3.º Aos alunos ao presente matriculados no Instituto é ainda aplicável, no ano lectivo corrente, o regime de faltas consignado no regulamento de 14 de Setembro de 1914, nos precisos casos em que de tal regime resulte maior tolerância do que aquela que fica estabelecida pela doutrina do presente decreto.
+
+“Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Agricultura assim o tenha entendido e faça executar. Paços do Govêrno da República, 15 de Março de 1921. — Axrónio José pE ALMEIDA — Bernardino Luis Machado Guimarães.

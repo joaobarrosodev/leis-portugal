@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 370/2001 (2.ª série)
 
-Edital n.º 370/2001 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 20 de Abril de 2001, é dada sem efeito a suspensão da Dr.ª Sandra Rodrigues, publicada no Diário da República, 2.ª série, n.º 101, de 2 de Maio de 2001, edital n.º 286/2001, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 370/2001 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 20 de Abril de 2001, é dada sem efeito a suspensão da Dr.ª [nome], publicada no Diário da República, 2.ª série, n.º 101, de 2 de Maio de 2001, edital n.º 286/2001, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 7 de Maio de 2001. - O Bastonário, António Pires de Lima.

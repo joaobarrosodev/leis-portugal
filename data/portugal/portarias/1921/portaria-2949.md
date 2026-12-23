@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2949-1921-573741
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2949-1921-573741
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/22600/13371337.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:48:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53ff2a107cde719ad4a2e2454edca7b3c5d941fc5b8ff3de0d304752ec7c97ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:48:02Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2949
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22600/13371337.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22600/13371337.pdf)
+
+Permitindo o artigo 1.º da lei n.º 1:206, de 12 de Setembro último, uma segunda époea aos alunos da Escola Naval que não tenham. obtido aprovação durante o ano lectivo e exames finais, e readmitindo, pelo artigo. 2.º, aqueles que deviam ser abatidos nos termos do artigo 12.º da lei de 5 de Junho de 1908, deixando a estes a faculdade de fazerem exames em Outubro; o
+
+Depreendendo-se da leitura da supracitada lei n.º 1:206 que o espirito que a ditou foi de beneficiar os alunos que, por várias circunstâncias, haviam perdido o direito a continuar o seu curso:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, no sentido de manter o espirito da citada lei n.º 1:206, e em conformidade com a resolução do Conselho de Ministros, autorizar que 08 aspirantes à que a mesma lei se refere póssam frequentar as disei-Plinas que não alcançaram, ficando todavia obrigados a satisfazer as provas finais do fim do ano lectivo e exames a que são obrigados, e, caso não obtenham as necessárias classificações para seguir o curso, ficarão imediatamente sujeitos à aplicação da parte final do.artigo 12.º da lei de 5 de Junho de 1908.
+
+Paços do Govêro da República, 9 de Novembro de doZi. —O Ministro da Marinha, João Manuel de Carva-
+
+0.
+
+GESSO * DECS DSG See»
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

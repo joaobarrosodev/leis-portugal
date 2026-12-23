@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25796-1935-581053
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25796-1935-581053
+  content_url: https://files.diariodarepublica.pt/1s/1935/08/19900/12591259.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:19:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec40aaa007135310038460ba84057299fa80a1c0bc01cf94fc489b87455e7f1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:19:42Z'
+  checked_at: '2026-12-23T14:48:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25796
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/08/19900/12591259.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/08/19900/12591259.pdf)
+
+O decreto n.º 23:461, de 17 de Janeiro de 1934, que regulamentou o instituto da caça, teve em vista, além do mais, assegurar a conservação e defesa das espécies cinegéticas. Com tal objectivo se estabeleceram as regras a que deve obedecer o direito de ocupação dos animais bravios e se fixaram os períodos em que é lícita a sua apreensão.
+
+No artigo 10.º do citado decreto consignou-se, de um modo geral, que a época da caça no continente começa em 1 de Setembro e termina em 15 de Fevereiro seguinte, inclusive.
+
+Todavia a experiência demonstra, e nesse sentido representaram as comissões venatórias regionais, que a abertura da caça na data marcada na lei traz inconvenientes que urge remediar.
+
+Das considerações apresentadas sobressai a do pouco desenvolvimento de algumas espécies indígenas, o que aconselha o encurtamento do período venatório e a fixação de um novo prazo que melhor se ajuste aos fins que se procura alcançar.
+
+Assim, tendo em consideração o que fica exposto; Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição e nos termos do artigo 11.º do decreto-lei n.º 23:460, de 17 de Janeiro de 1934, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É alterada para 15 de Setembro a data da abertura da caça no continente.
+
+Art. 2.º ste decreto entra imediatamente em vigor. Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Agosto de 1935. — AxtóxiO Óscar DE FrRAGosO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima. XCD LCD RS TS

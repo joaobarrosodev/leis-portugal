@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12173-1926-162412
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12173-1926-162412
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/18500/11251126.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:01:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9db3e168b2521d854df928693ce4b7c7f79a0f78920cf69e15b22d066b1c6857
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:01:15Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12173
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18500/11251126.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18500/11251126.pdf)
+
+Considerando que o Govêrno pelo decreto n.º 11:882, de 30 de Junho de 1926, estabelecen como bom principio de disciplina e hierarquia judicial que os tribunais das execuções fiscais não podem ser servidos por magistrados judiciais que não sejam de 1.º instância, fixando a garantia de inamovibilidade por espaço de seis anos;
+
+Considerando que, sendo os tribunais do Contencioso des Contribuições e Impostos essencialmente tribunais “fiscais, não é justo nem regular que tenham garantias diferentes, devendo antes equipararem-se-lhes ;
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, 0 seguinte:
+
+Artigo 1.º Os juizes de direito em comissão nos tribunais de 2.º instância do Contencioso das Contribul-' ções e Impostos serão nomeados nos termos do artigo 4.º do decreto n.º 10:223, de 27 de Outubro de 1924, pelo período de seis anos, só podendo ser exonerados ou transferidos, dentro dêsto período, a seu pedido ou por alguns dos motivos e com as formalidades com que o são os juízes de direito.
+
+§ único. Estes magistrados perceberão os ordenados que lhes competirem na magistratura judicial e são-lhes aplicáveis os preceitos do § 1.º do artigo 1.º da lei n.º 1:001, de 29 de Junho de 1920, alínea c) do & 3.º do artigo 1.º da lei n.º 1:631, de 16 de Julho de 1924, e artigo 18.º da lei n.º 1:668, de 9 de Setembro de 1924.
+
+Art. 2.º Este decreto com fórça de lei, que entra imediatamente em vigor, altera o artigo 4.º do decreto n.º 10:223, de 27 de Outubro de 1924, e revoga a alínea e) do mesmo artigo e mais legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 23 de Agosto de 1926. — António Uscar de Fragoso Carmona — Manuel Rodrigues Júnivr — Jodo José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Iodrigues — Abílio ugusto Valdes de Passos e Sousa — João Belo — .lrtur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+Direcção Geral das Contribuições e Impostos

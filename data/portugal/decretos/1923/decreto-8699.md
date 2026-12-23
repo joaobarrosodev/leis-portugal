@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8699-1923-337241
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8699-1923-337241
+  content_url: https://files.diariodarepublica.pt/1s/1923/03/05000/02770277.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:36:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 14c7f373beba57f73e7b0052dde3e9d5ac4258a024ee36b7effea3354afe4dfd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:36:50Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8699
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/05000/02770277.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/05000/02770277.pdf)
+
+Da execução da tabela aprovada pelo decreto n.º 6:421, de 27 de Fevereiro de 1920, elevando os emolumentos devidos pelos actos do registo civil, resultou como natural consequência o aumento do produto da percentagem que, nos termos do artigo 2.º do decreto n.º 4:809, de 11 de Setembro de 1918, é destinada a ocorrer às despesas da inspecção do mesmo serviço, reconhecendo-se que no semestre de Julho a Dezembro de 1922 a importância cobrada e respeitante à aludida percentagem se elevou a 37.759$03, quando é certo que o total da des-"pesa orçada anualmente para os mencionados serviços é de 16.360$, havendo portanto já no 1.º semestre do pesa de 21.399$03; nestas circunstâncias:
+
+Hei por bem, sob proposta do Ministro da Justiça e dos Cultos, tendo ouvido o Conselho de Ministros, e com fundamento no § único do artigo 3.º do decreto n.º 5:519, de 8 de Maio de 1919, decretar o seguinte:
+
+É aberto no Ministério das Finanças, a favor do Ministério da Justiça e dos Cultos, um crédito especial de 20.000$, destinado a reforçar a verba de 13.240$, consignada no capítulo 4.º, artigo 10.º, do orçamento de despesa do referido Ministério da Justiça e dos Cultos no actnal ano económico e eom aplicação a ajudas de custo e despesas de transportes no serviço de inspecção dos serviços do registo civil.
+
+Igual quantia deverá ser adicionada à verba descrita no orçamento das receitas do mesmo ano econômico, capítulo 8.º, artigo 146.º «Emolamentos do Registo Civil».
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, unos termos do artigo 1.º do decreto n.º 2 do 15 de Dezembro de 1894, e examinado e visado “pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e.façam executar. Paços do Govêrno da República, 10 de Março de 1923. — ANTÓNIO JOsá DE ALMEIDA — António Maria da Silva — António Abranches Ferrão — Vitorino Máximo de Carvalho Cuimarâes — Fernando Augusto Freiria— Vitor Hugo de Azevedo Coutinho — Domingos Leite Pereira — João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Abel Foutoura da Costa.

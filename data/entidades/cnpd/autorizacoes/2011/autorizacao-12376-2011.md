@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:39216
 title: Autorização da CNPD n.º 12376/2011
 short_title: null
-summary: Maria Fernanda Serrão Bastos de Oliveira — estudo observacional sobre os efeitos de uma acção didática instrumental
-  com vista ao enriquecimento intelectual do aluno com défice cognitivo moderado, em contexto de escola pública…
+summary: '[nome] — estudo observacional sobre os efeitos de uma acção didática instrumental com vista ao enriquecimento intelectual
+  do aluno com défice cognitivo moderado, em contexto de escola pública…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Fernanda Serrão Bastos de Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 14339/2011
 AUTORIZAÇÃON: / 23 76 12011
 Do Pedido
-Maria Fernanda Serrão Bastos de Oliveira, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre os efeitos de uma acção didáctica instrumental com vista ao enriquecimento intelectual do aluno com défice cognitivo moderado, em contexto de escola pública.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre os efeitos de uma acção didáctica instrumental com vista ao enriquecimento intelectual do aluno com défice cognitivo moderado, em contexto de escola pública.
 O estudo implica a realização de uma sessão semanal de natureza didáctica no domicílio dos participantes no estudo, dirigida pela responsável pelo tratamento entre Janeiro e Junho de 2012, bem como a resposta a dois inquéritos pelo professor titular de turma e pelo professor de
 Educação Especial.
 Serão incluídos no estudo dez alunos com necessidades educativas especiais do Agrupamento de Escolas João Franco do Fundão e do Agrupamento de Escolas Serra da Gardunha e outros dez alunos sem necessidades educativas especiais, como grupo de controlo, assim como os respectivos professor titular de turma e professor de Educação Especial.
@@ -114,7 +114,7 @@ DE PROTECÇAO DE DADOS m.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30º da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Maria Fernanda Serrão Bastos de Oliveira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre os efeitos de uma acção didáctica instrumental com vista ao enriquecimento intelectual do aluno com défice cognitivo moderado, em contexto de escola pública.
 Categoria de Dados pessoais tratados:
 - do aluno: código do participante, dados sócio-demográficos (idade, sexo e ano escolar), tipo de integração na rede de Educação Especial, tipo de metodologias e de respostas educativas que usufrui na escola pública e avaliação das sessões de acção didáctica instrumental com vista ao enriquecimento intelectual;

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32136-1942-316093
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32136-1942-316093
+  content_url: https://files.diariodarepublica.pt/1s/1942/07/16100/06110611.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:15:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1e6257e3ff1650def122bb0a55684e5fbef691894db9f6c9ae44ce3514f24c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:15:25Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32136
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/07/16100/06110611.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/07/16100/06110611.pdf)
+
+Com fundamento nas disposições do artigo 2.º do -decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo; - :
+
+Usando da faculdade: conferida pelo:n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério do Interior, um crédito especial da quantia de 12.000$, destinado a despesas com à aquisicão de móveis para a guarda nacional republicana, devendo a mesma importâucia ser adicionada à verba des crita no n.º 2) do artigo 105.º, capítulo 4.º, do orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios.
+
+Art. 2.º É adicionada a importância de 12.000$ à verba inscrita no capítulo 7.º, artigo 199.º e rabrica «Reembolsos e reposições — Reposições não abatidas nos pagamentos», do orçamento das receitas para o ano económico em enrso: nO
+
+Este crédito -foi registado na Direcção Geral da Contabilidade Pública o a minuta do presente decreto foi examinada o visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Julho de , 1942. — ANTÓNIO ÓsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Munuel Ortins de Bettencourt — Duarte Pa-. checo — Francisco José Cariro —. Mário de Figueiredo —
+
+Rafael da Silva Neves Duque.

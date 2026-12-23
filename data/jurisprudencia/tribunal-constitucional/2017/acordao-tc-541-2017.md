@@ -327,7 +327,7 @@ b) Nesse âmbito, o «IPC» apresentou, no processo de candidatura à Assembleia
 
 Candidatura à Eleição da Assembleia de Freguesia de Pedraça
 
-O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia de Freguesia de Pedraça sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista João Luís Mouta Magalhães, portador do Cartão de Cidadão n.º 10429110 9 ZZ1, eleitor n.º 910, na freguesia de Pedraça, do concelho de Cabeceiras de Basto e residente Rua do Condestável, n.º 81, 4860-298 Pedraça.
+O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia de Freguesia de Pedraça sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista João Luís Mouta Magalhães, portador do Cartão de Cidadão n.º [número], eleitor n.º 910, na freguesia de Pedraça, do concelho de Cabeceiras de Basto e residente [morada].
 
 Nome: [consta nome completo]
 

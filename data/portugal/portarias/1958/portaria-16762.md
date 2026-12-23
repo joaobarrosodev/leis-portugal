@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16762-1958-352319
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16762-1958-352319
+  content_url: https://files.diariodarepublica.pt/1s/1958/07/14700/06040605.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:22:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e376cf74925c73c4f936191905cae7fb45e782f484bea84dd160adf7c640499b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:22:03Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16762
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/14700/06040605.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/14700/06040605.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Finanças, nos termos do Decreto n.º 37 769, de 28 de Fevereiro de 1950:
+
+1.º Aprovar, para uso em todos os serviços do Estado, a nova nota demonstrativa de abono de família, modelo CG. P.—D-31 (n.º 681 do catálogo-Diversos da Imprensa Nacional de Lisboa), anexa à presente portaria, e que deverá substituir idêntico modelo aprovado pela Portaria n.º 13 286, de 7 de Setembro de 1950.
+
+2.º Considerar o citado impresso como exclusivo da Imprensa Nacional de Lisboa, devendo a sua tiragem ser feita em papel do formato normal A4 (210 mm x x 297 mm).
+
+3.º Permitir que continuem a ser utilizados, até que se esgotem, os impressos actualmente em uso.
+
+Ministério das Finanças, 9 de Julho de 1958, — O Ministro das Finanças, António Manuel Pinto Barbosa.
+
+(Frente) €C. P.— Modelo D31 Modelo n.º 681 do catálogo - Diversos
+
+(Lecastro Ga imprensa Eacital ds Lisboa) ABONO DE FAMÍLIA
+
+Ministério d
+
+(e)
+
+Cofre
+
+Nota demonstrativa das importâncias processadas n. tn cfno econômico de 19. Classificação orçamental: Autorização nº
+
+Mes de Remuneração-Cap At Mt A) | ad e adicional 0 mês apmodefunilia- Cap Aro Nº AL) | Trinca ppa de
+
+Ca exteposias mes a ape seita Iesrações
+
+LEA)
+
+EEECEL
+
+= [1 o) o) o)
+
+A transportar ...ccrsser ferro (o
+
+NOTA — Sexapre que seja exeluido qualquer servidor, deve, no mês em que 0 facto ocorrer, Ogarar sinda o seu nome nosta nots, sem qual. quer abono e com indicação do motivo na coluna «Observ; e,
+
+Ver obsertuções nó verso.
+
+(Verso) LEU]
+
+AE o
+
+Dedaro que a importância de ca constante d. ( nesta data processed.
+
+de 9. fe) Administração Geral, Dizecção-Ceraf, lospocção-Ceral estabelecimento ou sereiço. (4) Repartição, duseeção, serviço ou catabelecivento que faça parte dos organismos antecedentes. (e) Outras indicações que constuia do documento de despesa e que auxilico 8 tua identificação
+
+'aça e aa
+
+(4) A folha, o titulo ou a requisição de fundos. % Rubrica do funcionário conterente (7) Sempre que Baja incissão ou exclusão de funcionários ou alteração no nôluero de abonas «ave o facto set anotado nesta coluna, com indicação do motivo (9) Assinatura do chefe do serviço processador.
+
+Ministério das Finanças, 9 de Julho de 1958. — O Ministro das Finanças, António Manuel Pinto Barbosa,

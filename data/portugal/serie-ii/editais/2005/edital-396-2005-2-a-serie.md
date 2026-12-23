@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 396/2005 (2.ª série)
 
-Edital n.º 396/2005 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 18 de Janeiro de 2005, é dada sem efeito a suspensão da inscrição do Dr. Miguel Cambezes (cédula profissional n.º 74 466-L), publicada no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2005, através do edital n.º 174/2005 (2.ª série), tendo sido, nesta data, efectuados todos os averbamento e comunicações.
+Edital n.º 396/2005 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 18 de Janeiro de 2005, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), publicada no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2005, através do edital n.º 174/2005 (2.ª série), tendo sido, nesta data, efectuados todos os averbamento e comunicações.
 
 11 de Fevereiro de 2005. - O Bastonário, Rogério Alves.

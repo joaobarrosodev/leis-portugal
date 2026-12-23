@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50532
 title: Autorização da CNPD n.º 218/2013
 short_title: null
-summary: PEDRO ALEXANDRE VIEIRA PEREIRA — Videovigilância - Instalações - Rua Capitão Armando Pinto Correia Estreito de Câmara
-  de Lobos
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PEDRO ALEXANDRE VIEIRA PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 218 12013
 I -O Pedido
-Pedro Alexandre Vieira Pereira veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua Capitão Armando Pinto Correia, 12, 9325-023
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Estreito de Câmara de Lobos.
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 7 câmaras na área de atendimento, armazém, zona de classificações e escritório.
@@ -107,7 +106,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 O Código do Trabalho estatui que o empregador não pode utilizar os meios de videovigilância à distância no local de trabalho com a finalidade de controlar o desempenho profissional dos trabalhadores, de acordo com o disposto no artigo 20° do Código do Trabalho (2), pelo que não se autoriza a recolha de imagens no interior do escritório.
 III- Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.° 2, e 28.°, n.° 1, al. a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Pedro Alexandre Vieira Pereira.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a (*) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

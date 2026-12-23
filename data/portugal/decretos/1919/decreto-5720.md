@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5720-1919-274874
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5720-1919-274874
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09811/11371137.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:39:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6572c056125a498dc297f2fc203b7397e76227695d7f30a72c0bceaea2376b64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:39:27Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5720
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11371137.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09811/11371137.pdf)
+
+Estando a proceder-se à instalação dum pôsto de telegrafia sem fios na província de Timor, o sendo necessário habilitar a Repartição Superior dos Correios o Telégrafos da província com o pessoal idúneo preciso para O desempenho do serviço radiotelegráfico; .
+
+Usando da faculdade que me confere o artigo 87.º da Constituição Política da República Portuguesa:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º O pessoal para os serviços telégrafo-postais da província de Timor é aumentado com um primeiro e um segundo oficial é um mecânico.
+
+Art. 2.º Os vencimentos dos primeiros oficiais são fixados em 5008 de categoria e 7008 de exercício; os dos segundos oficiais em 4008 de categoria e 500% de exercício e os do mecânico em 4005 de categoria e 8005 de exercicio. : '
+
+& único. Aos empregados que nãs estações deseupenharem o serviço radiotelegráfico será abonada uma gratificação especial, mensal, de 155 aos primeiros oficiais e 108 aos segundos, tondo tambêm direito a residência por conta do Estado.
+
+Art. 3.º Às primeiras nomeações para estes lugaros são de livre nomeação do Ministro das Colónias entre os individuos da classe civil ou militar dá metrópole ou das colónias do comprovada idoneidade.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim d tenha entendido e faça executar. Paços do Gorvêrno da República, 10 de Maio de 1919. João po Caxto E Castro SiLva AN-TUNES — João Lopes Soares.

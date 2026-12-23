@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3684-1923-317094
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3684-1923-317094
+  content_url: https://files.diariodarepublica.pt/1s/1923/07/15300/07770778.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:49:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2fb5cc2a926eaf72728b3ad1898446541a58a2d34f6de38205656eff15ea2316
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:49:54Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3684
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/15300/07770778.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/15300/07770778.pdf)
+
+Tendo a Companhia Geral de Crédito Predial Português pedido autorização para criar e emitir uma sério de 10:000 obrigações prediais em títulos do 1, 5, 10 e 20 obrigações do valor nominal de 903 cada uma e na importância total de 900.000$, da taxa de juro de 6 por cento, pagável aos semestres em 1 de Abril e 1 de Outubro de cada ano, amortizáveis pelo valor nominal e por sorteio semestral a realizar nos meses de Março é Setembro de cada ano, no prazo máximo de setenta e cinco anos, com a faculdade de a Companhia fazer amortizações extraordinárias nos termos do n.º 3.º do artigo 4.º do seu cstatuto; .
+
+Visto o disposto na lei de 13 de Julho de 1863 e o disposto no decreto com fôrça de loi de 4 de Abril de 1911;
+
+Visto o n.º 3.º do artigo 4.º e os artigos 22.º e 28,º “dos estatutos da Companhia requerente, aprovados por alvará de 17 de Agosto de 1911;
+
+-Cumprido o que preceitua o decreto n.º 7:868, de 5 de Dezembro de 1921:
+
+Concede o Govêrno da República Portuguesa à Companhia Geral de Crédito Predial Português autorização para criar e emitir, em quantia igual à das hipotecas que for sucessivamente contratando, uma série de 10:000 obrigações prediais em títulos de 1, 5, 10 o 20 obrigações do valor nominal de 903 cada uma o na importância to- . tal de 9200.0003, da taxa de juro do O por cento pagável - nos semestres em 1 do Abril e 1 de Outubro de cada ano, amortizáveis pelo valor nominal e por sorteio semestral a realizar nos moses de Março e Setembro de cada ano, no prazo máximo de setenta e cinco anos, com a faculdade de a Companhia fazer amortizações extraordinárias nos termos do n.º 3.º do artigo 4.º do seu estatnto.
+
+Esta autorização 6 dada nas seguintes condições :
+
+1.º Quo da emissão nenhuma responsabilidade de qualquer natureza ou espécie resultará para o Estado;
+
+2.2 Quo a emissão só poderá ter lugar depois de dar entrada na Repartição do Comércio o documento comprovativo de ter sido feito o competente registo no Tribunal do Comércio, como dispõe o n.º 6.º do artigo 49.º do Código Comocrcial;
+
+3.º Que, nos termos da lei do 29 de Julho de 1889, a Companhia ficará obrigada a pagar o imposto de rendimento (le todas as obrigações que criar e emitir, ainda que os juros ou cupõos não sejam satisfeitos em Portugal, ou sendo-o possam também ser exigidos em pais estrangeiro, devendo no texto de.cada título ser inscrita à declaração de que os juros ou cupões ficam sujeitos em qualquer hipótese ao pagamento do imposto de rendimento. .
+
+* Paços do Govêrno da República, 15 de Julho de 1923. — O Ministro dó Comércio o Comunicações, João Teixeira de Queiroz Vuz Guedes.

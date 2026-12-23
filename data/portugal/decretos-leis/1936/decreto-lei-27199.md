@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27199-1936-323371
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27199-1936-323371
+  content_url: https://files.diariodarepublica.pt/1s/1936/11/26900/14211422.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:40:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bfa75ea0f75e7c839ff2bc1babd8e82434d6bbd055e87958a30721ffffdbd2ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:40:45Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 27199
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/11/26900/14211422.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/11/26900/14211422.pdf)
+
+Verificando-se que em alguns serviços do Estado dependentes de vários Ministérios existem vagas de diversas categorias nos respectivos quadros, as quais contudo não podem ser preenchidas por funcionários das categorias imediatamente inferiores, por não satisfazerem ainda às condições legais de promoção ;
+
+Sendo no entanto necessário providenciar para que o regular funcionamento daqueles serviços não seja prejudicado por falta de pessoal indispensável à sua exe-CUção ;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o (Govêrno decreta e eu promulgo, para valer eomo lei, o seguinte:
+
+Artigo 1.º Nos serviços -do Estado dependentes dos diversos Ministérios em cujos quadros, quer do pessoal superior, queredo menor, existam vagas de lugares de qualquer categoria que não possam ser preenchidas por funcionários de categoria imediatamente inferior, por não satisfazerem às condições legais de promoção, poderão ser nomeados ou contratados tantos empregados da categoria mais baixa dos respectivos quadros ou classes quantas forem as vagas que não possam ser preenchidas em termos normais.
+
+§ único. À nomeação ou o contrato dos empregados a que se refere êste decreto deverão ser feitos com o preenchimento das condições e formalidades exigidas nas respectivas organizações de serviços.
+
+Art. 2.º Poder-se-á proceder por forma idêntica à estabelecida no artigo anterior quanto às vagas existentes ou que vierem a dar-se nos respectivos quadros, emquanto não forem abertos concursos para o seu preenchimento. ' :
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 16 de Novembro de 1936. — ANTÓNIO ÓSCAR DE FrAGOSO CARMONA — dntónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.
+
+- 2 <> QOOOLCOLCODSO COD DUITDQOQOODOS O DOT QDO TTOSODDOOO0O

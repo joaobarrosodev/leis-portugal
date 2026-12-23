@@ -108,7 +108,7 @@ Dados pessoais:
 
 Nome: Dília Maria Lima Jardim.
 
-Data de Nascimento: 09/05/1965
+Data de Nascimento: [data]
 
 Habilitações Académicas:
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42167-1959-590172
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42167-1959-590172
+  content_url: https://files.diariodarepublica.pt/1s/1959/02/04600/02290230.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:36:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e20bfb6c1334704f0cb0495e60d27141dc6b94b06a24be816fa7ecb30a535574
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:36:03Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42167
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/04600/02290230.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/04600/02290230.pdf)
+
+Tornando-se indispensável e urgente criar os meios financeiros necessários aos trabalhos preparatórios da instalação e funcionamento da 2.º região aérea, a que se refere o artigo 50.º do Decreto-Lei n.º 40 949, de 28 de Dezembro de 1956;
+
+Por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizado o Governo-Geral de Angola a abrir um crédito especial de 5:500.000$ destinado ao pagamento das despesas de todas as classes a fazer com trabalhos preparatórios da instalação e funcionamento da 2.º região aérea, a que se refere o artigo 50.º do Decreto-Lei n.º 40 949, de 28 de Dezembro de 1966.
+
+§ 1.º OQ crédito terá como contrapartida recursos orçamentais e será aditado à tabela de despesa extraordinária do orçamento geral da província para o corrente ano económico em. artigo adicional subordinado à seguinte rubrica: «a Despesas de todas às classes a fazer com trabalhos preparatórios da instalação e funcionamento da 2.º região aérea».
+
+§ 2.º Fica a Repartição de Contabilidade da Direcção-Geral de Fazenda do Ministério do Ultramar autorizada a satisfazer, total ou parcialmente, em Lisboa e em Luanda, as requisições de fundos ou saques que lhe forem feitos pelo conselho administrativo do Estado-Maior dá Força Aérea.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 28 de Fevereiro de 1959. — Américo Deus RopriGuEs THoMaz.— António de Oliveira Salazar — Vasco Lopes Alves.
+
+Para ser publicado no Boletim Oficial de Angola. — Vasco Lopes Alves.
+
+[—meet e mamar

@@ -157,7 +157,7 @@ I - Dados pessoais:
 
 Nome: Ana Margarida Vieira Mouraz;
 
-Data de Nascimento: 21 de junho de 1969.
+Data de Nascimento: [data].
 
 II - Habilitações académicas:
 
@@ -191,7 +191,7 @@ I - Dados pessoais:
 
 Nome: Nuno Miguel dos Santos Loureiro Lopes Amado;
 
-Data de Nascimento: 17 de janeiro de 1972.
+Data de Nascimento: [data].
 
 II - Habilitações académicas:
 

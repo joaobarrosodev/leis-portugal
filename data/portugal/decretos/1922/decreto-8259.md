@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8259-1922-174515
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8259-1922-174515
+  content_url: https://files.diariodarepublica.pt/1s/1922/07/14000/07120712.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:22:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 84c5168e58fd8ecaaee22630f08d5b8a654c07ca79f3df7aaae993dfc7b9eb78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:22:33Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8259
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/14000/07120712.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/14000/07120712.pdf)
+
+Reconhecendo-se que no agtunl uno cconómico a receita já arrecadada proveniente do imposto a que se refere o artigo 3.º da lei n.º 1:231, de 27 de Setembro de 1921, é artigo 23.º do decreto n.º 7:725, de 6 de Outubro do mesmo ano, se eleva à importância de 15.391$71 e que a despesa certa a satisfazer pela mesma receita, já liquidada e a liquidar até 30 de Junho do corrente ano, soma a quantia de 11.550$28 e verificando-se que a verba consignada às inspecções judiciárias é insaficiente para a satisfação dos respectivos encurgos, em vista do aumento da importâneia atribuída a “ajudas de custo e transportes: hei por bem decretar, sob proposta do Ministro da Justiça e dos Cultos é - tendo ouvido o Conselho de Ministros, com fundamento no artigo 3.º do decreto com força de lei n.º 5:519, de 8 de Maio de 1919, o seguinte:
+
+É aberto no Ministério das Finanças, a favor do Ministério da Justiça. e: dos Cultos, um exúdito especial do 8.835$48, a fim de se reforçar a verba destinada a «Abonos variáveis — Ajudas de custo aos inspectores e empregados auxiliares e para despesas de transportes», consignada no capítulo 5.º, artigo 13.º, do orçamento do actual ano económico, do referido Ministério da Justiça e dos Cultos, devendo igual importância ser inscrita no Orçamento das receitas no artigo 158-C do capítulo 9.º «Conselho Suporior Judiciário — Receita criada pelo artigo 3.º de lei n.º 1:281, de 27 de Setembro de 1921».
+
+Esto crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de harmonia com a alinea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+Os Ministros de todas as Repartições assim o tenham entendido -e façam executar. Paços do Govêrno da República, 12 de Julho de 1922. — António Josk DE AL-MEDA — António Maria da Silva — João Catanho de JMeneses — Albano Augusto de Portugal Durão — António Xavier Correia Barveto — Vitor Ilugo de Azevedo Coutinho — José Maria Vilhena Barbosa de Magalhães — Fduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro.
+
+EOMCCCDISCS OCO SS sc are sesesccenco

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21882-1932-596972
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21882-1932-596972
+  content_url: https://files.diariodarepublica.pt/1s/1932/11/27200/22522252.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:50:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f7228fe26de1cd06c7e035f1174c19f529cc39700e6af07351daf389e3696ab4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:50:18Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21882
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/27200/22522252.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/11/27200/22522252.pdf)
+
+Tendo sido reduzida, para 6500.0008 a verba proposta para a construção de novos quartéis e inscrita no capítulo 3.º, artigo 21.º, n.º 1), alínea 5), do orçamento do Ministório da Guerra para o ano econômico corrente, com a designação de «Construção de novos quartêis» ;
+
+Considerando que a dotação parcial das obras não é conveniente nem sob o ponto de vista administrativo, nem, muito principalmente, sob o ponto de vista técnico ;
+
+Considerando que há maior vantagem, para o serviço das obras militares, na aplicação da verba de 500.000$ citada em obras de conservação e melhoramento dos " quartéis existentes do que na execução de obras novas, que, embora necessárias, já previstas, prójectadas e orcadas, não foram contudo incluídas no plano do obras estabelecido para o corrente ano económico ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:881, de 9 de Abril de. 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para-valer somo lei, 0 Beguintes
+
+Artigo 1.º É róforçada com 6500.0008 n verba de 3:400.000$, dotação da alinea a) do n.º 1) «Para obras nos divérsos aquartelamentos e edifícios militares», do capítulo 8.º, artigo 28.º, do orçamento do Ministério da Guerra do corrente ano económico.
+
+Art. 2.º 1ã anulada a verba de 500.000$, dotação da alínea 5) do n.º 1) «Construção do novos quartéis», dó capítulo 3.º, artigo 21.º, do mesmo orçamento.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento 6 execução do presente decreto com Torça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Ropartições 6 façam imprimir, publicar e corror. Dado nos Paços do Govôrnio da República, em 19 de Novembro de 1932. — ANTÓNIO Ôscak DE Fragoso CaBMONA -— António de Oliveira Salazar — Albino Soares Pinto dos Reis, Júnior — Manuel Rodrigues Júnior Dantel Rodrigues de Sousa — Anibal de Mesquita Guimaráis— César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcip Ramires:

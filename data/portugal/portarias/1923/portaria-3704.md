@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3704-1923-317523
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3704-1923-317523
+  content_url: https://files.diariodarepublica.pt/1s/1923/07/16100/08230823.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:50:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a4f881f5509e608a93b48a29c44871c46124ccbb3d54d1582edb8493fa93bf58
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:50:34Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3704
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/16100/08230823.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/16100/08230823.pdf)
+
+Tendo chegado ao conhecimento do Govêrno que, não obstante o preceituado ua Constituição, artigo 66.º, base 1.º, e artigo 32.º da lei n.º 88, de 7 do Agosto de 1913, que expressamente determina que os corpos administrativos são autônomos e que o Govêrno nenhuma ingerência pode ter na sua vida, alguns governadores civis continuam a dar instruções aos secretários gerais para promoverem a anulação das respectivas deliberações e até de promoverem a sua dissolução, interferindo assim directa e abusivamente na vida dos mesmos corpos: manda o Govêrno da República Portuguguesa, pelo Ministro do Interior, declarar que a acção dos secretários gerais, como agentes do Ministério Público junto dos corpos administrativos, se deve subordinar tam somente ao preceituado no & único do artigo 32.º da lei n.º 621, de 23 de Junho de 1916. '
+
+Paços do Govêrno da República. 27 de Julho de 1923. — O Ministro do Interior, António Mariu da Silva.
+
+ELE TETO DA DDT ADO

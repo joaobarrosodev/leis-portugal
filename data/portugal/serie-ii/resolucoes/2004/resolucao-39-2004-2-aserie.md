@@ -173,15 +173,15 @@ Nome: José Joaquim Cordeiro Tavares.
 
 Data e local de nascimento: 1 de Janeiro de 1952, no Porto.
 
-Bilhete de identidade n.º 2722352, emitido em 11 de Maio de 1993 pelo arquivo de identificação de Lisboa.
+Bilhete de identidade n.º [número], emitido em [número] pelo arquivo de identificação de Lisboa.
 
 Estado civil: casado.
 
 Nacionalidade: portuguesa.
 
-Morada: Praceta de Fernando Namora, 197, 4435 Rio Tinto.
+Morada: [morada].
 
-Telefones: 224806397/917631292.
+Telefones: [número].
 
 Qualificações académicas:
 

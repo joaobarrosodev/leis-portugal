@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24800-1934-447167
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24800-1934-447167
+  content_url: https://files.diariodarepublica.pt/1s/1934/12/29800/21342135.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:50:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d69bd04977f52f8a8ec61c46e0f264142cac1865e844b2f42dcd7a631fe679aa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:50:32Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24800
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/29800/21342135.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/29800/21342135.pdf)
+
+Convindo aplicar às colónias a dontrina do artigo 24.º e seus parágrafos da organização do Tribunal de Contas da metrópole, determinada pelo decreto com fôrça de lei n.º 22:257, de 25 de Fevereiro de 1933;
+
+Tratando-se de assunto urgente;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida no n.º 4.º do & 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º Em cada colónia nenhum diploma ou despacho sujeito ao visto do Tribunal Administrativo poderá ser executado ou produzir quaisquer efeitos antes da sua publicação no Boletim Oficial com a declaração de ter sido visado pelo mesmo Tribunal.
+
+§ 1.º Exceptuam-se do disposto neste artigo, em caso de urgente conveniência de serviço:
+
+a) Os diplomas de nomeação e colocação de autoridades civis e os de nomeação interina de professores, tesoureiros, recebedores e pagadores;
+
+b) Os contratos quo prorrogam outros anteriores permitidos por lei, desde que as condições sejam as mesmas.
+
+§ 2.º Os funcionários abrangidos pelo parágrafo antecedente poderão tomar posse e entrar em exercício das suas funções antes do visto e publicação do diploma no Boletim Oficial, mas o abono de quaisquer vencimentos só poderá efectuar-se depois dos referidos visto e publicação. .
+
+§ 3.º O Tribunal Administrativo de cada colónia não poderá visar nenhum diploma dos referidos na alínea a) do § 1.º sem que a urgente conveniência de serviço tenha sido prôviamente reconhecida por despacho da entidade competente e êste se mencione no texto do diploma.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

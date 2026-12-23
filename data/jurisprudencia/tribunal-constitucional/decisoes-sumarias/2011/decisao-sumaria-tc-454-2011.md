@@ -88,7 +88,7 @@ Decisão Sumária nos termos do artigo 78.º-A, n.º 1, da Lei n.º 28/82, de 15
 
 I – Relatório
 
-1. O Exmo. Magistrado do Ministério Público junto do Tribunal da Comarca de Faro interpôs recurso obrigatório, para o Tribunal Constitucional, ao abrigo do artigo 70.º, n.º 1, alínea a) da Lei do Tribunal Constitucional, da decisão naquele proferida por se verificar que “nos presentes autos, a Mm.ª Juíza a quo não aplicou o disposto no artigo 153.º, n.º 8, do Código da Estrada, na redacção que lhe foi dada pelo Decreto-Lei n.º 44/2005, de 23/02, por considerar o mesmo organicamente inconstitucional e, por esse motivo, absolveu o arguido Fernando Queiroz do crime de desobediência pelo qual fora acusado.”
+1. O Exmo. Magistrado do Ministério Público junto do Tribunal da Comarca de Faro interpôs recurso obrigatório, para o Tribunal Constitucional, ao abrigo do artigo 70.º, n.º 1, alínea a) da Lei do Tribunal Constitucional, da decisão naquele proferida por se verificar que “nos presentes autos, a Mm.ª Juíza a quo não aplicou o disposto no artigo 153.º, n.º 8, do Código da Estrada, na redacção que lhe foi dada pelo Decreto-Lei n.º 44/2005, de 23/02, por considerar o mesmo organicamente inconstitucional e, por esse motivo, absolveu o arguido [nome] do crime de desobediência pelo qual fora acusado.”
 
 Cumpre decidir.
 

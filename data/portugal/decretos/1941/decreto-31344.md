@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31344-1941-330045
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31344-1941-330045
+  content_url: https://files.diariodarepublica.pt/1s/1941/06/14600/05580558.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:33:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 21e6fb83a3546f457da21f26c37d190a671a815ef3f25474ae7c7a7114891389
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:33:25Z'
+  checked_at: '2026-12-23T14:48:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31344
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/14600/05580558.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/14600/05580558.pdf)
+
+Atendendo 20 que foi representado e proposto pelo governador da colónia de Macau em consegiência do agravamento do custo de vida derivado das actuais circunstâncias locais ;
+
+Considerando que os trabalhos realizados pela comissão nomeada por portaria de 4 de Abril de 1940, publicada no Diário do Govêrno n.º 68, 2.º série, de 10 do mesmo mês e ano, para rever os projectos de remodelação dos vencimentos dos funcionários civis e militares coloniais foram já enviados, para informação, a todos os governadores gerais e de colónia e a conveniência de Macau adoptar desde já os princípios de uniformidade sugeridos naqueles trabalhos ;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e por motivo de urgência;
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo » seguinte:
+
+Artigo 1.º Fica o governador da colónia de Macau autorizado a proceder à remodelação dos vencimentos dos funcionários civis e militares da colónia.
+
+Art. 2.º A remodelação de vencimentos a que se rsfere o artigo anterior terá carácter provisório e vigorará desde 1 de Julho do corrente ano até ser promulgada a revisão dos vencimentos dos funcionários civis e militares de todas as colónias feita em consegiiência dos trabalhos cometidos à comissão nomeada por portaria de 4 de Abril de 1940.
+
+Art. 3.º Os vencimentos dos funcionários civis de Ma- cau serão distribuídos por onze grupos correspondentes às letras Ba M, pertencendo a cada grupo um vencimento único, anual, desdobrável, em termos semelhantes ao disposto no § 1.º do artigo 12.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935.
+
+Art. 4.º Os vencimentos civis e militares mencionados nos artigos antecedentes serão acrescidos de um vencimento complementar de carestia de vida.
+
+§ único. Este vencimento complementar será revisto periôdicamente. No caso de a revisão motivar aumento de despesa, êste carecerá sempre de autorização ministerial, sob proposta fundamentada do governador.
+
+Art. 5.º Fica também o governador da colónia de Macau autorizado a estabelecer um subsídio de família aos funcionários que tiverem a seu cargo mais de três filhos legítimos menores.
+
+Art. 6.º A despesa consegiiente do presente decreto não pode exceder a actual com o pessoal em mais de $ 290:000,00 anuais.
+
+Art. 7.º O governador da colónia de Macau efectuará no corrente ano económico a abertura dos créditos e os reforços necessários, utilizando para contrapartida o saldo orçamental previsto no capítulo 10.º, artigo 214.º, da tabela de despesa do orçamento geral da colónia em vigor.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colómia de Macau.
+
+Paços do Govêrno da República, 26 de Junho de 1941. — António Óscar DE Fragoso CARMONA — Ántonio de Oliveira Salazar — Francisco José Vieira Ma-

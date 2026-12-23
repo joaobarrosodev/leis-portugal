@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38975-1952-670308
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38975-1952-670308
+  content_url: https://files.diariodarepublica.pt/1s/1952/10/24500/11071108.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:11:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0adc92000bbae447c2d9cc19f46a523072f104cf09fcf645e2f074d9b5e58b64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:11:58Z'
+  checked_at: '2026-12-23T14:49:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38975
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/10/24500/11071108.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/10/24500/11071108.pdf)
+
+Tornando-se necessário obviar à falta de moeda metálica divisionária que se verifica na província de Cabo Verde;
+
+Atendendo ao solicitado em tal sentido pelo Governo da mesma província;
+
+Tendo em vista o 8 1.º do artigo 150.º da Constituicio, por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º do mesmo diploma, o Ministro do Ultramar decreta e cu promulgo o seguinte:
+
+Artigo 1.º É autorizada a emissão de moedas metálicas do valor facial de 105, 2550 e 13, destinadas à província de Cabo Verde.
+
+S 1.º O montante da emissão é de 5:500.000$, assim discriminado :
+
+400 000 moedas de 103, no valor de 4:000.000$. 500 000 moedas de 2550, nó valor de 1:250.000$. 250 000 moedas de 18, no valor de 250.000$.
+
+S 2.º As moedas de 103 serão de prata, as de 2550 de cuproníquel e as de 18 de bronze.
+
+Art. 2.º As moedas terão as características seguintes:
+
+Titulo Peso Dih-
+
+Valor | astro o o oo legal ca Legal ct, Logo rege | gra. | Teto mas
+
+10300 | 24 - 720% +5%0 | 5 [45% 2550 | 20 750%, Cue 29% Nº |F15% 35) E15% 1800 | 26 [950% Cu, 3% Zn e 29% Sn 1% | 8 [15% Art. 3.º As moedas de prata e de cuproníquel serão serrilhadas e terão: de um lado, os distintivos aprovados para a Ordem do Império, com a legenda «República Portuguesa» e a era; do outro, as armas da província de Cabo Verde, com a legenda «Cabo Verde» e a designação do valor.
+
+Art. 4.º As moedas de bronze terio no anverso as armas da província de Cabo Verde, com a legenda «Cabo Verde» e a designação da era, e no reverso a legenda «República Portuguesa», com a designação do valor. ]
+
+Art. 5.º A medida que as moedas forem sendo recebidas, o Governo de Cabo Verde, pela Repartição Central dos Serviços de Fazenda e Contabilidade, pô-las-á imediatamente à disposição do Banco Nacional Tltramarino, contra a entrega de notas do correspondente valor nominal, na caixa do Tesouro, cujo produto servirá para encerramento da conta de operações de tesouraria que tiver sido aberta, entrando a diferença como receita efectiva do Tesouro.
+
+Art. 6.º Na Repartição Central dos Serviços de Fazenda e Contabilidade da província de Cabo Verde será aberta una conta de operações de tesouraria sob a epigrafe «Cunhagem de moeda divisionária», pela qual serão satisfeitos todos os encargos resultantes do custo, fretes, despachos, seguro e despesas de amoedação, tendo como contrapartida as quantias recebidas do Banco Nacional Ultramarino, de conformidade com o artigo antecedente.
+
+S único. Será oportunamente publicada no Boletim Oficial da provincia de Cabo Verde uma conta definitiva das operações de tesouraria a que se refere este artigo.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 31 de Outubro de 1952. — Fraxcisco Hrarxo CravEIRO LOPES — António de Oliveira Salazar — Manuel Maria Sdrmento Rodrigues.
+
+Para ser publicado no Boletim Oficial de Caho
+
+Verde. — MH. M. Sarmento Rodrigues.

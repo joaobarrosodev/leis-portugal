@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:440353:por
 title: Decreto do Presidente da República n.º 30-M/96
 short_title: null
-summary: Reduz, por indulto, em um ano de prisão, por razões humanitárias, a pena residual de prisão aplicada a José Celorico
+summary: Reduz, por indulto, em um ano de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 20 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a José Celorico, de 71 anos de idade, no processo n.º 7/92 do Tribunal de Círculo de Castelo Branco é reduzida, por indulto, em um ano de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 71 anos de idade, no processo n.º [número] do Tribunal de Círculo de Castelo Branco é reduzida, por indulto, em um ano de prisão, por razões humanitárias.
 
 Assinado em 20 de Dezembro de 1996.
 

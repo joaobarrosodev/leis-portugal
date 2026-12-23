@@ -86,7 +86,7 @@ validation:
 
 # Deliberação n.º 588/2007
 
-Entre Maria Odete Lobato Navalho, divorciada, natural da freguesia de São João Baptista, concelho de Tomar, portadora do bilhete de identidade com o n.º 2443390, emitido em 30 de Dezembro de 2002, pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º 113848560, residente na Travessa de Cima dos Quartéis, 26-C, rés-do-chão, A, 1250 Lisboa, revisora oficial de contas n.º 792, adiante designada por primeira outorgante; Joaquim dos Santos Reduto, divorciado, natural da freguesia de Marmeleiro, concelho da Guarda, portador do bilhete de identidade com o n.º 554600, emitido em 25 de Janeiro de 2006, pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º 111805674, residente na Rua do Arco do Carvalhão, 59, 2.º, direito, em Lisboa, revisor oficial de contas n.º 343, adiante designado segundo outorgante; Ana Isabel Abranches Pereira de Carvalho Morais, casada, natural de Angola, portadora do bilhete de identidade com o n.º 8633041, emitido em 15 de Fevereiro de 2002, pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º 206178263, residente na Avenida dos Aliados, 3, casa 12, em Oeiras, revisora oficial de contas n.º 1227, adiante designada por terceira outorgante, e Isabel Navalho de Oliveira, solteira, natural da freguesia de São Sebastião da Pedreira, concelho de Lisboa, portadora do bilhete de identidade com o n.º 11276932, emitido em 16 de Maio de 2005, pelo Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º 208373900, residente na Travessa de Cima dos Quartéis, 26-C, rés-do-chão, A, 1250-079 Lisboa, adiante designada por quarta outorgante;
+[nome], divorciada, natural da freguesia de São João Baptista, concelho de Tomar, portadora do bilhete de identidade com o n.º [número], emitido em [número], pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], revisora oficial de contas n.º 792, adiante designada por primeira outorgante; [nome], divorciado, natural da freguesia de Marmeleiro, concelho da Guarda, portador do bilhete de identidade com o n.º [número], emitido em [número], pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], revisor oficial de contas n.º 343, adiante designado segundo outorgante; [nome], casada, natural de Angola, portadora do bilhete de identidade com o n.º [número], emitido em [número], pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], revisora oficial de contas n.º 1227, adiante designada por terceira outorgante, e [nome], solteira, natural da freguesia de São Sebastião da Pedreira, concelho de Lisboa, portadora do bilhete de identidade com o n.º [número], emitido em [número], pelo Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], adiante designada por quarta outorgante;
 
 Considerando que:
 
@@ -126,7 +126,7 @@ Os outorgantes acordam em celebrar o presente contrato de cessão de quotas, ela
 
 Os outorgantes declaram estar cientes de que a partir da presente data a sociedade com a firma Navalho, Martins & Associados, SROC, rege-se pelos estatutos aprovados pela comissão de inscrição da Ordem dos Revisores Oficiais de Contas, em reunião de 9 de Outubro de 2006, conforme documento anexo, que se dá por integralmente reproduzido.
 
-31 de Outubro de 2006. - Os Outorgantes: Maria Odete Lobato Navalho - Joaquim dos Santos Reduto - Ana Isabel Abranches Pereira de Carvalho Morais - Isabel Navalho de Oliveira.
+31 de Outubro de 2006. - Os Outorgantes: Maria [nome] - [nome] - [nome] - [nome].
 
 Alteração de projecto dos estatutos
 
@@ -142,7 +142,7 @@ A sociedade tem por objecto o exercício das funções legalmente permitidas ou 
 
 ###### Artigo 3.º (alterado)
 
-O capital social é de Euro 7500, integralmente realizado em dinheiro, e é representado por quatro quotas, uma de Euro 2400, pertencendo a Maria Odete Lobato Navalho (revisora oficial de contas n.º 792), outra de Euro 2900, pertencendo a Joaquim dos Santos Reduto (revisor oficial de contas n.º 343), outra de Euro 1800, pertencendo a Ana Isabel Abranches Pereira de Carvalho Morais (revisora oficial de contas n.º 1227), e outra de Euro 400, pertencendo a Isabel Navalho de Oliveira.
+O capital social é de Euro 7500, integralmente realizado em dinheiro, e é representado por quatro quotas, uma de Euro 2400, pertencendo a Maria [nome] (revisora oficial de contas n.º 792), outra de Euro 2900, pertencendo a [nome] (revisor oficial de contas n.º 343), outra de Euro 1800, pertencendo a [nome] (revisora oficial de contas n.º 1227), e outra de Euro 400, pertencendo a [nome].
 
 ###### Artigo 4.º (alterado)
 

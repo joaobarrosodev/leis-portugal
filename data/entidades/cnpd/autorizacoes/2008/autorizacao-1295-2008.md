@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5091
 title: Autorização da CNPD n.º 1295/2008
 short_title: null
-summary: ZELE DA SILVA DUARTE RODRIGUES — Videovigilância - Particular
+summary: '[nome] — Videovigilância - Particular'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ZELE DA SILVA DUARTE RODRIGUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 2362/07
 AUTORIZAÇÃO N° 1295/2008
-I - O pedido 1. Zele da Silva Duarte Rodrigues veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na Rua do Gatão, 239, em Braga.
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na [morada].
 Pretende-se colocar 4 câmaras exteriores, que captam as seguintes áreas: frente da moradia (entrada principal da propriedade, desde o portão ao local coberto onde se encontram os veículos, e jardim) e traseiras da moradia (quintal).
 Solicitada a esclarecer se as câmaras captavam imagens da via publica, a responsável pelo tratamento esclareceu que "as câmaras exteriores confinam-se ao perímetro da minha propriedade, captando o mínimo indispensável de imagens da via publica, para salvaguardar o muro de vedação e os portões de acesso à referida propriedade"
 Na sequência desse pedido, a Comissão Nacional de Protecção de Dados (CNPD)
@@ -125,7 +125,7 @@ Internet: http://www.cnpd.pt 3
 COMISSAO NACIONAL
 DE PROTEÇÇÃO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Zele da Silva Duarte Rodrigues 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, um aviso que informe as pessoas sobre a recolha de som e imagem com os seguintes dizeres Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem e som»

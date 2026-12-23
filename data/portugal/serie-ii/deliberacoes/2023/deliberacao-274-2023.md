@@ -111,7 +111,7 @@ I - Dados pessoais
 
 Nome: Sara Isabel dos Santos Dias
 
-Data de nascimento: 20.06.1987
+Data de nascimento: [data]
 
 II - Habilitações Académicas
 

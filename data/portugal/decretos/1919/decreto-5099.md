@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5099-1919-208412
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5099-1919-208412
+  content_url: https://files.diariodarepublica.pt/1s/1919/01/01000/00890089.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:10:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 810e829fbcb0dd8fc93c7a02db1d2a3acc1fbf274ecbeae8bdbbc847a8220d94
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:10:42Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5099
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/01000/00890089.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/01000/00890089.pdf)
+
+Tendo em consideração as informações havidas e conformando-me com o parecer da Comissão Central de Execução da lei de 20 de Abril de 1911:
+
+Sob proposta do Ministro da Justiça e dos Cultos, hei por bem declarar sem efeito o decreto de 2 de Março de 1912, publicado no Diário do Govêrno de 7 de Março do reforido ano, referente à cedência do presbitério e seus anexos da freguesia de Pinheiro Grande, concelho da Chamusca, continuando apenas a subsistir a cedência gratuita, nos termos do artigo 172.º da citada lei de 20 de Abril de 1911, da parte do edificio ocupada pela sala das sessões e arquivo da Junta da referida freguesia.
+
+A Comissão Central de Execução ds Lei da Separação do Estado das Igrejas dará à comissão de administração dos bens das igrejas no aludido concelho as -necessárias instrações para a execução dêste decreto.
+
+Paços do Govêrno da República, 11 de Janeiro de 1919.— João po Canto E OastrRO SILVA ANTUNES— Francisco Joaquim Fernandes.

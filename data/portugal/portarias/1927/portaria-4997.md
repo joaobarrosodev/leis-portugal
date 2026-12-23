@@ -30,7 +30,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4997-1927-690438
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4997-1927-690438
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/17900/16551656.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:33:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 634088917b6cf35d2632c0f76569b3f8b12c3195f1b4cd79db3e780b5c99624f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:33:26Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4997
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17900/16551656.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17900/16551656.pdf)
+
+Verificando-se em processos remetidos ao Ministério do Interior, referentes a concessão de licenças para uso e porte de armas de caça e de defosa pessoal, que em algumas administrações de concelho se organizam processos administrativos, para a concessão de tais liconças, de que resulta para os impetrantes um elevado dispêndio; .
+
+Considerando que tal prática não tem base legal, porquanto as condições para a obtenção das aludidas licenças se encontram definidas no decreto n.º 13:740, e os respectivos emolumentos fisados na tabela anexa ao deoereto n.º 14:097:
+
+Manda o Gorêrno da República Portuguesa, pelo Ministro do Interior, que a concessão do liconças para uso e porte de armas a particulares, para caça e defesa pessoal se faça nos precisos termos dos artigos 80.º, 81.º, 82.º, 89.º, 90.º e 93.º do decreto n.º 13:740, de 21 de Maio do corrente ano, tendo em vista a rectificação ao artigo 90.º, publicada no Diário do Govêrno n.º 174, 1.º série, de 13 do corrente mês, e que os emolumentos a cobrar sejam sômonte os fixados nos n.º 19.º, 23.º, 24.º e 34.º do capítulo 2.º da tabela anexa ao decreto n.º 14:027, de 2 do corrente mês, publicada no Diário do Govêrno n.º 170, 1.º série, de 9, acrescidos da percentagem de 3 por cento, a que so refere o artigo 2.º dêste decreto, de que se fará a procisa menção nas hcenças, devendo cobrar-se mais a importância do impresso para a licença, sem a incidência da percentagem.
+
+Paços do Govêrno da República, 16 de Agosto de 1927.-0O Ministro do Interior, Adriano da Costa Macedo.

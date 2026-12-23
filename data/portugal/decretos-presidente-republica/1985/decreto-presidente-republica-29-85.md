@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:326949:por
 title: Decreto do Presidente da República n.º 29/85
 short_title: null
-summary: Reduz, por indulto, a pena residual que, após o benefício dos perdões legais, se encontra fixada para Jorge Barbosa
+summary: Reduz, por indulto, a pena residual que, após o benefício dos perdões legais, se encontra fixada para [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Março
 
 O Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-A pena residual que, após o benefício dos perdões legais, se encontra fixada para Jorge Barbosa, de 45 anos de idade, no processo n.º 122/77 da 2.ª Secção do 2.º Juízo Criminal da Comarca de Lisboa, é reduzida, por indulto, em 2 anos de prisão.
+A pena residual que, após o benefício dos perdões legais, se encontra fixada para [nome], de 45 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo Criminal da Comarca de Lisboa, é reduzida, por indulto, em 2 anos de prisão.
 
 Assinado em 22 de Fevereiro de 1985.
 

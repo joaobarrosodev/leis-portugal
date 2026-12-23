@@ -109,7 +109,7 @@ Nota curricular
 
 Pedro Simões da Costa Alves
 
-Nascido em 07/01/1973.
+Nascido em [data].
 
 Licenciado em Política Social pelo Instituto Superior de Ciências Sociais e Políticas, com pós-graduação em Service Design pela Faculdade de Ciências Humanas da Universidade Católica Portuguesa (2021).
 

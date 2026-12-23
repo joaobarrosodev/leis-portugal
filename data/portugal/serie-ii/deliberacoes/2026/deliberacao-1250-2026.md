@@ -106,7 +106,7 @@ Nota Curricular
 
 Nome: Rita Isabel Parreira de Paiva
 
-Data de Nascimento: 06-07-1980
+Data de Nascimento: [data]
 
 2 - Habilitações Académicas:
 

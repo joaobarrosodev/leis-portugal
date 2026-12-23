@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10714-1925-437640
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10714-1925-437640
+  content_url: https://files.diariodarepublica.pt/1s/1925/04/09000/04450445.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:41:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2e525db16e4f82411c2b69b10cbf646d52743dde7da5ab18dc999de98262b242
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:41:02Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10714
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/09000/04450445.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/09000/04450445.pdf)
+
+Considerando que o § 2.º “do artigo 23.º do decreto regulamentar de 31 de Janeiro de 1889 estabeleceu que para os géneros vindos a granel haja a tolerância de 3 por cento no acréscimo ou falta encontrada entre o pêso da verificação e o do respectivo manifesto ;
+
+Considerando que o aludido decroto regulamentar, pela época em quo foi publicado, não prevê, nem podia prevor, o transporte de líquidos em navios tanques 6 reservatórios, onde, pelas condições especiais de enchimento, permanência e esgotamento, a percentagem de tolerência deve ser maior:
+
+Hei por bem decretar o seguinte, sob proposta do Ministro das Finanças e nos termos do & único do artigo 2.º do decreto n.º 4:560:
+
+Artigo 1.º A tolerância por acréscimo ou falta, fizada em 3 por cento no § 2.º do artigo 23.º do decreto regulamentar do 81 de Janeiro de 1889, passa a ser de 5 por cento para os líquidos transportados em navios tanques ou em reservatórios instalados a bordo.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 25 de Abril de 1925, — MANUEL TerxerrA GoMEs — Vitorino Máximo de Carvalho Guimardes.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10832-1925-213590
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10832-1925-213590
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/12400/06250625.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cc56eb6a159eefa8d23f51b27eeaf88bf0290b936db73edf6f898c613182e364
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:38Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10832
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12400/06250625.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12400/06250625.pdf)
+
+Reconhecendo-se quo a receita arrecadada nó período que decorreu desde Julho último ató o presente, proveniente da percentagem sôbre os emolumentos de carceragem nas cadeias civis de Lisboa, com aplicação a «Material e diversas despesas» do Arquivo de Identifi-'cáção; nos termos do artigo 99.º do regulamento de 16 respectiva dotação orçamental é apenas do 9759, havendo assim o excesso de receita arrecadada sôbre a orçada de 554818, e carecendo-so da quantia de 5483 para solução de encargos daquela natareza no: mesmo Arquivo no “actual ano cconómico: hei por bem decretar, sob proposta do Ministro da Justiça e dos Cultos, e tendo ouvido o Consclho “do Ministros, com fundamento no S§ único do artigo 3.º do decreto com tôrça de lei n.º 5:519, de 8 de Maio de 1919, que seja aberto no Ministério das Finanças, a favor do Ministério da Justiça e dos Cultos, um crédito especial da quantia de 5485, destinada a reforçar a verba consignada no capítulo 7.º, : artigo 27.º, da proposta orçamental do Ministério da Justica e dos Cultos para o actual ano económico de 1924-1925 para «Material e diversas despesas» do Arquivo de Identificação, devendo igual importância ser inserita no orçamento das receitas no artigo 126.º, capítulo 8.º, Arquivo de Identificação, «Receita nos termos do artigo '99.º do regulamento de 16 de Novembro de 1899».
+
+ste crédito foi registado na Direcção Geral da Con-. tabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de harmonia com a alínea a) do n.º 2.º do artigo 10.º do decreto n.º. 5:025, de 8 de Maio de 1919.' o
+
+-O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da Repáblica, 5 de Junho de 1925. — MaxueL Terxerma Go-MES — Vitorino Máximo de Carvalho Guimarães — Vitovino. Ilenriques Gadinho — Adolfo Augusto de Oliveira Coutinho — António Nogueira Mimoso Guerra — Fernando Augusto Pereira da Silva — Joaguim Pedro Martins — Frederico António Ferreira de Simas — Henrique Monteiro Correia da Silva — Rodolfo Xavier da Silva — Angelo de Sá Couto da Cunha Sampaio Maia — Francisco Coelho do Amaral Reis.

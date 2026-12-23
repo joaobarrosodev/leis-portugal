@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4129-1924-548648
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4129-1924-548648
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/15300/09680968.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:32:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7889137f507e84d30dd3438a21bae28cd409b3140f4218382439b8b5d2d6b3b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:32:24Z'
+  checked_at: '2026-12-23T14:46:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4129
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/15300/09680968.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/15300/09680968.pdf)
+
+Para que sejam dissipadas as dúvidas que se têm suscitado sôbre se, em face dos artigos 18.º e 14.º do diploma legislativo colonial n.º 10 de 2 de Abril de 1924, o substituto do auditor fiscal pode continuar no exercício das suas funções: manda o Govêrno da República Portuguésa, pelo Ministro das Colónias, declarar que os artigos 13.º e 14.º do diploma legislativo colonial n.º 10, de 2 de Abril de 1924, exclusivamente preceituam para o caso da substituição de qualquer dos membros do Conselho de Finanças, na sua falta ou impedimento, continuando portanto no exercício das funções de fiscalização, designados nos artigos 30.º o 31.º do decreto n.º 7:132, de 18 de-Novembro de 1920, na ausên- cia ou impedimento do auditor, o funcionário mais graduado da Auditoria nas mesmas investido, como de resto o próprio ártigo do mesmo diploma legislativo claramente o determina.
+
+Paços do Govêrno da República, 10 de Julho de 1924.— O Ministro das Colónias, Álvaro António Bulhão Pato.

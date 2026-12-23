@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6465-1929-290182
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6465-1929-290182
+  content_url: https://files.diariodarepublica.pt/1s/1929/11/26100/23232324.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:29:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f741e98a43d89ac2efbd6bc702494fb770ce6596da0346f909df944ed65c75d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:29:50Z'
+  checked_at: '2026-12-23T14:49:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6465
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/26100/23232324.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/26100/23232324.pdf)
+
+Manda 'o Govêrno da República, Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos dos artigos 10.º e 11.º, do decreto n.º 11:887, de 6 de Julho. de 1926, que à corporação encarregada do culto católico na freguesia de" Croca, concelho de Penafiel, distrito- do' Pôrto, sejam entregues, em uso e administração, a igreja paroquial com suas dependências, sacristia, adro, a capela de S. João Baptistá com seu adro, a capela do Pe ea ni mr er eo - rara rear - ie pa ma ese remar mam mama aaa Salvador e todos os objectos cultuais da igreja e das capelas, bens êstes oportunamente arrolados por efeito da lei do 20 de Abril de 1911, cuja entrega será feita, mediante inyentário, pelo administrador do concelho e com intervenção das entidades a quem a sua guarda ou administração está actualmente confiada.
+
+“A corporação cúltual declarará, no competente auto | de entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação e reparação dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça e dos Cultos um: duplicado do referido auto de entrega, no prazo de três meses.
+
+Esta entrega caducará caso se dê a hipótese do artigo 13.º do decreto n.º 11:887, ou se deixarem de ser cúmpridas as obrigações aqui consignadas, nos prazos marcados, que começam a decorrer desde a publicação dêste diploma.
+
+“Paços do Govêrno da República, 4 de Novembro de “1929.- 0 Ministro da Justiça o dos Cultos, Luis Maria Lopes da Fonseca.

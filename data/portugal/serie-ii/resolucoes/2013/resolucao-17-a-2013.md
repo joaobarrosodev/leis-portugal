@@ -162,7 +162,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Pedro Manuel Mendes Henriques Nunes
 
-Nascido a 17 de março de 1954, em Lisboa, licenciado em Medicina pela Faculdade de Ciências Médicas da Universidade Nova de Lisboa (curso de 1977). Possui o mestrado em Ciências Morfológicas após prestação de Provas de Capacidade Científica e Aptidão Pedagógica à Faculdade de Ciências Médicas
+Nascido a [data], em Lisboa, licenciado em Medicina pela Faculdade de Ciências Médicas da Universidade Nova de Lisboa (curso de 1977). Possui o mestrado em Ciências Morfológicas após prestação de Provas de Capacidade Científica e Aptidão Pedagógica à Faculdade de Ciências Médicas
 
 (1985). É Especialista de Oftalmologia das Carreiras Médicas e da Ordem dos Médicos
 
@@ -188,7 +188,7 @@ Vice -Presidente do Comité Permanente dos Médicos Europeus (2002-2005); Presid
 
 Patrícia Isabel Silvestre Ataíde
 
-Data de Nascimento: 31 de maio de 1976
+Data de Nascimento: [data]
 
 Naturalidade: Lagoa - Algarve
 
@@ -222,7 +222,7 @@ Curriculum profissional
 
 Graça Maria Palma Pereira
 
-Nascida a 10 de agosto de 1969, em Alcoutim, licenciada em Economia pela Universidade Lusíada de Lisboa em 1996. Em 1999/2000 frequentou o Mestrado de Economia de Empresa na Universidade Lusíada de Lisboa, com aprovação da parte curricular. É Master em Gestão de Serviços de Saúde (2005/2006). Em 2007/2008 frequentou o Mestrado em Finanças e Economia Pública, também na Universidade Lusíada de Lisboa.
+Nascida a [data], em Alcoutim, licenciada em Economia pela Universidade Lusíada de Lisboa em 1996. Em 1999/2000 frequentou o Mestrado de Economia de Empresa na Universidade Lusíada de Lisboa, com aprovação da parte curricular. É Master em Gestão de Serviços de Saúde (2005/2006). Em 2007/2008 frequentou o Mestrado em Finanças e Economia Pública, também na Universidade Lusíada de Lisboa.
 
 Experiência Profissional
 
@@ -314,7 +314,7 @@ Cédula Profissional: 01496
 
 Nacionalidade: Portuguesa
 
-Data de Nascimento: 28 de setembro de 1958
+Data de Nascimento: [data]
 
 Habilitações Académicas
 

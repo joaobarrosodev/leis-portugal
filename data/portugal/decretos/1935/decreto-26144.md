@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26144-1935-538977
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26144-1935-538977
+  content_url: https://files.diariodarepublica.pt/1s/1935/12/28800/18781879.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:30:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f20551ded47c4c57b55c51e43b7e2af9d3a1286f07755e7c5a699fdebf78d01c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:30:33Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26144
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/28800/18781879.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/28800/18781879.pdf)
+
+Com fundamento nas disposições do § 4.º do artigo 13.º do decreto n.º 24:124, de 30 de Junho de 1934, ouvido o Conselho de Ministros, nos termos do mesmo parágrafo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta é eu promulgo o seguinte:
+
+Artigo único. lê autorizada a Junta do Educação Nacional a aplicar a totalidade dos 50 por cento relativos ao prolongamento do ano económico, a que se refero o 8 único do artigo 1.º do decreto n.º 25:299, de 6 do Maio de 1935, das verbas respectivamente inscritas sob as rubricas «Bôisas de estudo para fora do País» e «Serviço do expansão cultural e intercâmbio intélcctual» do n.º 1) «Subsídios» do artigo 30.º «Outros encargos» do capítulo 2.º do orçamento do Ministório da Instrução Pública para o ano económico de 1934-1935.
+
+Publique-se o cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Dezembro de 1935. — Axtôxio Óscar DE Fragoso CARMONA — Ántóuio de Oliveira Salazar — Henrique Linhares de Limu — Manuel Rodrigues Júnior — Abilio Augusto Valdez de Pussos e Sousa — Anibal de Mesquita Quimarâis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia liamires — Rafael da Silva Neves Duque.
+
+DEDO DEDOS OTTO e

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:148405:por
 title: Portaria n.º 872/2005
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a João de Sousa Baltasar a zona de caça turística da Barroca (processo n.º
-  4048-DGRF), englobando vários prédios rústicos sitos nas freguesias de Lousa, Lardosa e Escalos de Cima, município de Castelo
-  Branco
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Barroca (processo n.º 4048-DGRF), englobando
+  vários prédios rústicos sitos nas freguesias de Lousa, Lardosa e Escalos de Cima, município de Castelo Branco
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -117,7 +116,7 @@ Ouvido o Conselho Cinegético Municipal de Castelo Branco:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a João de Sousa Baltasar, com o número de identificação fiscal 133261085 e sede no Alto da Lousa, 6005-230 Lousa, a zona de caça turística da Barroca (processo n.º 4048-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Lousa, Lardosa e Escalos de Cima, município de Castelo Branco, com a área de 926 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de identificação fiscal [número] e sede no [morada], a zona de caça turística da Barroca (processo n.º 4048-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Lousa, Lardosa e Escalos de Cima, município de Castelo Branco, com a área de 926 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

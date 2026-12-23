@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26952-1936-364545
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26952-1936-364545
+  content_url: https://files.diariodarepublica.pt/1s/1936/08/20200/10361037.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a91b66326676c0307b7aaca16fb80f5004eaa0538bec1b1f598ab0dff451ea13
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:57Z'
+  checked_at: '2026-12-23T14:48:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26952
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/08/20200/10361037.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/08/20200/10361037.pdf)
+
+Considerando que o artigo 15.º do decreto n.º 26:424, de 17 de Março do corrente ano, mantém em vigor a disposição do artigo 6.º do decreto n.º 16:548, de 28 de Fevereiro de 1929, que proíbe a exportação de trigos ]—————— remote rr net re ou farinhas do Arquipélago da Madeira para os Açôres ou para o continente;
+
+Considerando que o artigo 1.º do decreto n.º 11:371, do 16 de Dezembro de 1925, determina ânicamente que as massas alimentícias que daquele Arquipélago sigam,. em regime de cabotagem, para os Açôres ou para o continente fiquem na sua entrada sujeitas à taxa consignada na pauta mínima de importação para êsses produtos e não faz referência a bolachas e a outros produtos resultantes da farinação do trigo;
+
+Tendo em atenção os legítimos interêsses da indústria continental e açoreana;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: .
+
+Artigo único. Todos os produtos resultantes da farinação do trigo que do Arquipélago da Madeira segairem, sob regime de cabotagem, para o continente da República ou para o Arquipélago dos Açõres ficarão sujeitos, quando despachados para consumo, à taxa consignada na pauta mínima de importação que lhes fôr aplicável.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Agosto de 1936. — Axrónio Óscar DE FRAgoso CARMONA —: António de Oliveira Salazar.

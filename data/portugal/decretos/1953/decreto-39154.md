@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39154-1953-527619
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39154-1953-527619
+  content_url: https://files.diariodarepublica.pt/1s/1953/04/06600/05380538.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:10:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a89d30ed743c69a8deb6cfbb794301d5115cbb8628a74d2f3ad18a9cbe4c3be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,80 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:10:10Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39154
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/04/06600/05380538.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/04/06600/05380538.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte : '
+
+Artigo único. São introduzidas no Decreto n.º 36 875, de 17 de Maio de 1948 (Regulamento de Admissão e Promoção do Pessoal dos Correios, Telégrafos e Telefones), modificado pelo Decreto n.º 38712, de 4 de Abril de 1952, os aditamentos e alterações seguintes: .
+
+O artigo 67.º passa a conter a nova alínea que segue:
+
+e) As da série A do concurso de admissão para electricista CTT de 3.º classe, do grupo 13, em relação aos concorrentes diplomados com os seguintes cursos do ensino técnico profissional ou com habilitações equivalentes ou superiores das mesmas especialidades : ,
+
+1. Cursos estabelecidos pelo Decreto n.º 20 420, de 21 de Outubro de 1931:
+
+Serralheiro mecânico.
+
+Serralheiro (província).
+
+Torneiro mecânico.
+
+Fresador.
+
+Mecânico de motores (combustão interna). Mecânico de automóveis.
+
+Electricista.
+
+Serralheiro civil.
+
+2, Cursos estabelecidos no Estatuto do Ensino Profissional Industrial e Comercial (Decreto n.º 37 029, de 25 de Agosto de 1948):
+
+T) Cursos complementares de aprendizagem:
+
+Serralheiro.
+
+Electricista.
+
+Il) Cursos de formação:
+
+Serralheiro.
+
+Montador electricista.
+
+Electromecânico de precisão.
+
+Relojoeiro.
+
+O artigo 71.º passa a ter a redacção seguinte:
+
+Art. 71.º Quando as crireunstâncias o aconselhem e o permitam, poderio os concorrentes a coneurso de admissão ser submetidos a exame psicotécnico, que poderá ser eliminatório e cujo resultado será sempre tomado em linha de conta aquando da valorização final do concurso, segundo regras a estabelecer é a aprovar pelo correio-mor.
+
+§ único. Este exame deverá, em regra, realizar-se antes da prestação das restantes provas.
+
+A condição 3.º das condições especiais do artigo 114.º será substituída pela seguinte:
+
+3.º Nos concursos para electricista CTT de 3.º classe terão preferência absoluta os concorrentes a que se refere a alínea e) do artigo 67.º e, em igualdade de classificação final, será considerada como primeira condição de preferência o pertencer ao grupo 30 dos quadros, ou ser operário de especialidade adequada das oficinas gerais dos CTT, num e noutro caso com bom comportamento.
+
+Ao artigo 115.º é acrescentado o seguinte parágrafo :
+
+& 4.º Nos casos referidos nas alíneas c) e e) do artigo 67.º as listas de classificações das provas documentais poderão ser publicadas no Diário do Governo, independentemente das respeitantes às classificações das provas de exame.
+
+Publique-se e cumpra-se como nele se conténi.
+
+Paços do Governo da República, 1 de Abril de 1953. — Fraxcisco Hicixo Craveiro LorEs — António de Oliveira Salazar — Manuel Gomes de Aratjo.

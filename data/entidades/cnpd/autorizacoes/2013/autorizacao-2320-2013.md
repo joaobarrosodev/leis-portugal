@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52573
 title: Autorização da CNPD n.º 2320/2013
 short_title: null
-summary: Maria Antonieta da Silva Coelho e Coelho — Formação profissional
+summary: '[nome] — Formação profissional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Antonieta da Silva Coelho e Coelho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.o: 1698/2013| 1 F
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 2320 12013 1. Do Pedido
-Maria Antonieta da Silva Coelho e Coelho, no âmbito da sua Dissertação de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre o tema "A influência dos afetos na motivação para o desenvolvimento cognitivo nos adolescentes".
+[nome], no âmbito da sua Dissertação de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre o tema "A influência dos afetos na motivação para o desenvolvimento cognitivo nos adolescentes".
 O estudo pretende incluir cento e cinquenta alunos da Escola Secundária de Albufeira, com idades compreendidas entre os quinze e os dezoito anos.
 A participação no estudo consiste na resposta a vários inquéritos sobre inteligência emocional e sobre informação sociodemográfica, a ter lugar em contexto escolar.
 Os diretores de turma solicitarão o consentimento informado aos potenciais participantes no estudo, ou aos seus representantes legais, quando aqueles forem menores. A declaração de consentimento será arquivada no processo individual de aluno, na escola.
@@ -114,7 +114,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Antonieta da Silva Coelho e Coelho
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o tema ''*A influência dos afetos na motivação para o desenvolvimento cognitivo nos adolescentes".
 Categoria de Dados pessoais tratados: ano de escolaridade, idade, sexo, naturalidade, nacionalidade, curso, dados dos pais (idade, profissão, situação profissional -empregado/desempregado - habilitações literárias, estado civil, novos casamentos dos pais e se faleceram), local onde mora (moradia/apartamento), composição do agregado familiar, dados escolares (n.º de reprovações, autoavaliação do aproveitamento escolar, média escolar no final do 2.° ciclo, do 3.° ciclo e no ano anterior, n.° de negativas no 7.°, 8.° e 9.° anos de escolaridade, escala de estilos de socialização parental na adolescência e escala de inteligência emocional (Trait Meta-
 Mood Scale).

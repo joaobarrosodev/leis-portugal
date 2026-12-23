@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19224-1931-425916
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19224-1931-425916
+  content_url: https://files.diariodarepublica.pt/1s/1931/01/00800/00670067.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:24:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1244a915494eb4090f31e29e837bd3bf7ae3ecec8949c758a14f0131712e4f9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:24:56Z'
+  checked_at: '2026-12-23T14:48:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19224
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/01/00800/00670067.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/01/00800/00670067.pdf)
+
+Usando da faculdade que me contere o n.º 2.º do artigo 2.º do decreto n.º 12:74, de 26 de Novembro de 1086. por fórça do disposto no artigo 1.º do decreto à 15:38L. de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repariicões: hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Além das isenções concedidas no decreto n.º 17:224, de It de Agosto de 1929, 6 concedida, sob o regime do reciprocidade, aos chefes de missão acreditados em Lisboa a isenção do pagamento de todos os impostos, taxas e emolumentos do párto de Lisboa.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei perteucer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 6 de Janeiro de 1931.— Antonio Óscar DE Fragoso CarMuNA — Domingos Augusto Alves da Costa Oliveira- António Lopes Muteus — Luis Muria Lopes da Fonseca — Antônio de Oliveira Salazar — João Namorudo de Aguiar - Luis António de Mugulhães Cor. reia — Fernando Augusto lirunco— Judo «utunes Gluimarâães — luduwro Augusto Marques — Gustavo Cordeiro Jtamos — Ilenrique Linhures de Lima.

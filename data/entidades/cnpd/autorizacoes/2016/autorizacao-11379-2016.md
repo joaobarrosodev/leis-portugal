@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:97469
 title: Autorização da CNPD n.º 11379/2016
 short_title: null
-summary: Carlos Rego da Cunha de Eça — Prescrição medicamentosa eletrónica
+summary: '[nome] — Prescrição medicamentosa eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carlos Rego da Cunha de Eça'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 11379 2016
 I - O Pedido
-Carlos Rego da Cunha de Eça, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+[nome], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 Como dados pessoais registados vêm referidos antecedentes pessoais e familiares de saúde; registo de diagnóstico e tratamento de doenças, os quais são recolhidos de forma direta presencialmente e por telefone.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitam por escrito para a morada do responsável.
 A requerente não pretende comunicar dados a terceiros.
@@ -137,7 +137,7 @@ Processo n° 12799/2016 | 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n.° 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015 de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Carlos Rego da Cunha de Eça.
+Responsável: [nome].
 Finalidade: prescrição eletrónica de medicamentos.
 Categorias de dados pessoais tratados: os dados enunciados no artigo 9.°, n.º 1 da Portaria
 Forma de exercício do direito de acesso e retificação: No momento da recolha de dados deve ser assegurado o direito de informação nos termos dos artigos 10.° da LPDP. Durante o período de conservação dos dados deve ainda ser assegurado o direito de acesso nos termos do artigo 11.° da LPDP. Quanto ao direito de acesso aos dados de saúde deve o mesmo ser assegurado através de «médico escolhido pelo titular dos dados» nos termos do artigo 11.°, n.° 5, da mesma Lei.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11627-1926-205593
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11627-1926-205593
+  content_url: https://files.diariodarepublica.pt/1s/1926/04/09300/04590459.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:00:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c02d9a0b3750109e3a73a84c77bbece1b11227640c85d46f1c99abac23431b8c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:00:39Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11627
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/09300/04590459.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/09300/04590459.pdf)
+
+Considerando que posteriormente à apresontação ao Congresso da República do projecto do orçamento do Ministério do Comércio e Comunicações para o actual ano económico foi decretada a criação de várias escolas de ensino industrial e comercial e romodeladas outras com aumento do respectivo pessoal docente e portanto com acréscimo da despesa com melhorias ;
+
+Considerando que, por efeito da aplicação das leis de melhorias, foram àltimamente modificados os grupos a que pertenciam diversas classes de funcionários, de que resultou um aumento nos respectivos ençargos;
+
+Considerando que a verba inscrita naquele orçamento é insuficiente para ocorrer ao pagamento das melhorias no corrente ano económico :
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, tendo ouvido o Conselho do Ministros, atendendo ao disposto nos decretos n.º* 10:466, 11:084, 10:467, 10:875, 10:678, 10:829, 10:646, 10:616, 10:863, 10:431, 10:636, 10:677, 11:152, 10:546, 10:632, 10:648, 11:130 e 10:468, tendo em vista o determinado nas leis n.º**º 1:355 e 1:452 e em harmonia com a autorização concedida ao Governo no artigo 1.º do decreto n.º 11:054, de 1 de Setembro do 1925, mandado vigorar pelo artigo 1.º das leis n.º*º 1:824 e 1:839, decretar o seguinte:
+
+EÉ aberto no Ministério das Finanças, a favor do do Comércio e Comunicações, um crédito especial de 5:200 contos, a descrever no orçamento do segundo dos referidos Ministérios em vigor para o actual ano cconómico, no capítulo 15.º, artigo 153.º, «Melhorias de vencimentos».
+
+Éste crédito foi devidamente registado na Direcção Geral da Contabilidade Pública, tendo a sua minuta sido visada pelo Conselho Superior de Finanças.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Abril de 1926.— BERNARDINO MACHADO— António Maria da Silva—João Catanho de Meneses— — Ármando Marques Guedes—José Esteves da Conceição
+
+Mascarenhas —Fernando Augusto Pereira da Silva— Vasco Borges— Manuel Gaspar de Lemos— Ernesto Maria Vieira da Rocha— Eduardo Ferreira dos Santos Silva—António Alberto Tôrres Garcia.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2964-1917-263511
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2964-1917-263511
+  content_url: https://files.diariodarepublica.pt/1s/1917/02/01800/00820082.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f491a1bfc706ff998ca02087eafec55b952581b6a70234a7066f26fbfe9198a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:42Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2964
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/01800/00820082.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/01800/00820082.pdf)
+
+Tendo o decreto n.º 2:866, de 30 de Novembro de 1916, que estabeleceu as subvenções de campanha a abonar aos militares e equiparados, que façam parte de corpos expedicionários do exército português destinados a combater no teatro da guerra da Europa, fixado a subvenção mensal a conceder no estrangeiro aos oficiais generais, sem designar em especial a que deverá competir ao general comandante do corpo cxpedicionário, e sendo de equidade e justiça que a êste comandante seja abonada uma subvenção correspondente ao.alto pôsto de que vai investido e diferente da que é ahonada aos. comandantes de brigada; tendo em vista o que me foi proposto pelo Ministro da Guerra, hei por bem, ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artgo 1.º A subvenção mensal a pagar no estrangeiro nao gencral comandante do corpo expedicionário é de 1:500 francos. .
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas 'as Rtpartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 1 de Fevereiro de 1917. — BerxaRDINO MACHADO— “ntónio José de Almeida — Brás Mousinho de Albuquerque — Luts de Mesquita Carvalho — Afonso Costa — José Mende libeiro Norton de Matos — Vitor. Tlugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José hernandes Costa— Joaquim Pedro Martins — Antóuio Auúria da Silva.

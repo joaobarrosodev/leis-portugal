@@ -91,7 +91,7 @@ Nota curricular
 
 Nome: Pedro António Rodrigues Esteves.
 
-Data de nascimento: 20 de Dezembro de 1967.
+Data de nascimento: [data].
 
 Cargo e data: chefe da Divisão de Relações Bilaterais (DRB/DRI).
 

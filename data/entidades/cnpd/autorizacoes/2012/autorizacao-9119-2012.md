@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49283
 title: Autorização da CNPD n.º 9119/2012
 short_title: null
-summary: António Jorge Mateus — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Jorge Mateus'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -79,7 +79,7 @@ COMIssio NACIONAL
 DEPROTECçio DEDADOS
 Proc. n.o11249/12
 AUTORIZAÇÃO N° 7)) '1 /2012
-António Jorge Mateus veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Casal dos Feros, A-dos-Cunhados.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Casal dos Feros, A-dos-Cunhados.
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras que abrangem as seguintes áreas: zona de entrada, zona da balança, vista geral do parque e zona central.
 Não há visualização de imagens em tempo real.
@@ -101,7 +101,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.0 do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.o n.o 2 e 28 n.o 1 a/oa) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Jorge Mateus.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 4. Forma de exercfcio do direito de acesso - Por solicitação escrita ao responsável no seguinte endereço: Casal dos Feros em A-dos-cunhados.
@@ -135,7 +135,7 @@ Dias úteis das 10às 13 h duvidas@cnpd.pl
 Processo nO11249/12 4
 COMIssio NACIONAL
 DEPROTECçio DEDADOS
-Ana Roque, Helena Delgado António, Luís Paiva de Andrade (Relator)
+Ana Roque, Helena Delgado [nome], Luís Paiva de Andrade (Relator)
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-30
 Tel: 213 928400 • 1200-821 LISBOA

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36211-1947-415056
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36211-1947-415056
+  content_url: https://files.diariodarepublica.pt/1s/1947/04/07700/02640264.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:12:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c86a7f6a7ad7bf3b28c4571b012c95d4dd4586adb61366a221e12ebc18748fd5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:12:57Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36211
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/07700/02640264.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/07700/02640264.pdf)
+
+Convindo assegurar a homogeneidade de algumas das publicações editadas pelos serviços culturais dos CTT o sendo certo que tal objectivo só pode conseguir-se por meio de contrato a longo prazo a celebrar com uma mesma empresa tipográfica ;
+
+Nestos termos :
+
+Tendo em vista o preceituado no § único do artigo 4.º do decreto n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e cu promalgo o seguinte:
+
+Artigo 1.º Tendo sido adjudicada à firma Severo, Freitas, Moga & C.? a edição de certas publicações que interessam à Administração Geral dos CTT, fica esta Administração Ceral autorizada a celebrar contrato, por período não superior a quatro anos e até à importância de 400.000$, com a mesma firma Severo, Freitas, Mega
+
+Art. 2.º Seja qual for o número de publicações a editar, não poderá a Administração Geral dos CTT despender mais de 100 0005 em 1947, de 160 0005 cm 19+8, de 90.000$ em 1949 e de 50 0005 em 1950.
+
+§ único. Os saldos de anos anteriores serão acrescidos às importâncias previstas para os anos imediatos.
+
+Publique-se e cumpra-se com nele se contém.
+
+Paços do Governo da República, 5 de Abril do 1947. — Axróxio Oscar DE Fragoso. CanMONA — António de Oliveira Salazar João Pinto da Costa Leite — Manuel Gomes de Ararjo. .

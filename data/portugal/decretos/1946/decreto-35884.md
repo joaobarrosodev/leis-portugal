@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35884-1946-150503
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35884-1946-150503
+  content_url: https://files.diariodarepublica.pt/1s/1946/09/22200/09000900.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:44:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9fe797097bd8ce839debe0006280dcb4acf65dadf2e3673f2a1090a1069ffb35
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:44:37Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35884
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/22200/09000900.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/22200/09000900.pdf)
+
+Considerando que, em face das dúvidas de interpretação suscitadas pela alínea a) do artigo 16.º do decreto n.º 27:977, de 19 de Agosto de 1937, convém dar a esta disposição uma forma que melhor traduza o alcance que se teve em vista;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. Fica alterada por substituição a alínea a) - do artigo 16.º do decreto n.º 27:977, que passa a ter a seguinte redacção :
+
+a) A taxa criada pelo decreto-lei n.º 26:317, de 30 de Janeiro de 1986, a pagar pelos comerciantes inscritos no Grémio do Comércio de Exportação de Vinhos, no Grémio dos Armazenistas de Vinhos e por todos os vendedores de vinhos a retalho, ainda que a venda seja condicionada por qualquer disposição legal. :
+
+Publique-se e campra-se como nele se contém.
+
+Paços do Governo da República, 30 de Setembro de 1946. — AxTóNIO ÔsCaR DE Fragoso CARMONA— António de Oliveira Salazar — Clotário Luiz Supico Ribeiro Pinto.

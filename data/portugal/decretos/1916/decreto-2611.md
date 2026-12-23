@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2611-1916-269390
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2611-1916-269390
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/18200/08530853.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c0c3ade5156c0bf99b08e0c20a2c60b92390569819c99c7d43967def42ab24e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:17Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2611
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/18200/08530853.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/18200/08530853.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 14.º do decreto com fôrça de lei de 20 de Abril de 1911: hei por bem decretar que à Junta de Paróquia da freguesia de Santa Cruz do Castelo, do 1.º bairro desta cidade, seja cedida, a título de arrendamento, uma dependência anexa às quatro casas que foram cedidas à mesma Junta, por decreto de 14 de Julho último (Diário do Govêrno da mesma data, 1.º série, n.º 141), dependência que serviu outrora de cartório paroquial, para mais amplamente ali se estabelecer uma cantina escolar, mediante a renda anual de 63, que será entregue à Comissão Central de Execução da citada lei, por intermédio da Comissão sua delegada no dito bairro, renda que acrescerá à de 248, fixada no citado decreto de 24 de Julho último, obrigando-se a cessionária a fazer de sua conta todas as despesas necessárias com a adaptação, conservação e prémio de seguro.
+
+Paços do Govêrno da República, 7 de Setembro de 1916. — BerxsrpINO MacHADO — Luis de Alesquita Car-

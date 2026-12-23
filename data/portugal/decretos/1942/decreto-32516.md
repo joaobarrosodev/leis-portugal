@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32516-1942-344764
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32516-1942-344764
+  content_url: https://files.diariodarepublica.pt/1s/1942/12/29000/15401540.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:48:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c84ec42428ed5adadb77caea1d75f842717f50a4053171ee95ae2d48895530a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:48:05Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32516
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/29000/15401540.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/29000/15401540.pdf)
+
+Com fundamento na alínea 5d) do artigo 35.º do decreto n.º 18:381, de 24 de Maio de 1930, e no artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei - n.º 22:470, de 11 de Abril de 1933, e do citado artigo
+
+2.º do decreto-lei n.º 24:914;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º São autorizados no orçamento da despesa ordinária da Administração Geral dos Correios, Telégrafos e Telefones para o ano económico de 1942 os seguintes reforços:
+
+Artigo 13.º, n.º 1) Remunerações por serviço extraordinário, nos termos do artigo 28.º do decreto-lei n.º29:005. cleo
+
+Artigo 14.º, n.º 1) Ajudas de custo a... e...
+
+Artigo 15.º, n.º 1), alinea 5) Couservação de linhas, rêdes e estações e suas instalações, compreendendo mudanças, pequenas ampliações e alterações . . . 35.000$00 Artigo 16.º, n.º 1) Fórmulas de franquia e outro material de consumo de exploração. .... «+ + 100.000$00 Artigo 17.º, n.º 2) Luz, aquecimento, água, lavagem elimpeza. ....cccccc cc cs 15.000$00 Artigo 25.º, n.º 1) Remunerações por serviço extraordinário, nos termos do artigo 28.º do decreto-lei n.º 29:295. cla 5.000$00 Artigo 33.º, n.º 1) Pagamento de serviços não especificados . . cc 1.000$00
+
+536.000$00 Art. 2.º São anuladas no orçamento da despesa ordinária da mesma Administração Geral as seguintes importâncias:
+
+Artigo 12.º, n.º 1) Pessoal dos quadros aprovados por leila 385.000$00
+
+151.000$00 536.000$00 Estes créditos foram registados na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 16 de Dezembro de 1942. — António Óscar DE Fragoso CARMONA — Am tónio de Oliveira - Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

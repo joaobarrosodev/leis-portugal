@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5982-h-1919-333789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5982-h-1919-333789
+  content_url: https://files.diariodarepublica.pt/1s/1919/07/15001/1840C1840C.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:36:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: da78d87ce8c3818a770d38e8f4793245e38e20621f67add1017d3bedefbefac4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:36:43Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5982-H
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/15001/1840C1840C.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/15001/1840C1840C.pdf)
+
+Sob proposta do Ministro dos Abastecimentos e Transportes, com fundamento no 8 único do artigo 4.º do decreto com fôrça de lei n.º 5:012, de 5 de Maio de 1919: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte: E aberto no Ministério das Finâncças, a favor do dos Abastecimentos e Transportes, um crédito especial da quantia de 42.403$14, a descrever no orçamento da despesa do último dos citados Ministérios decretado para o ano económico de 1918-1919, em novo capitulo e artigo, numerados, respectivamente, 4.º e 7.º, com a rubrica seguinte: «Despesas de anos económicos findos», «Para pagamento à companhia concessionária do Caminho de Ferro do Vale do Vouga, da importância da liquidação complementar da garantia de juro relativa ao ano económico de 1917-1918, conforme o disposto no decreto n.º 5:512, de 5 de Maio de 1919, e portaria n.º 1:792, de 24 do mesmo mês e ano».
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 13.º do regimento do mesmo Conselho, de 17 de Agosto de 1915.
+
+O Presidente do Ministério o os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Governo da Pepública, 30 de Julho de 1919. — João Do Canto E CastrRO SILVA ANTUNES — Alfredo "Ernesto de Sá Cardoso — Artur Alberto Camacho Lopes Cardoso — Francisco da Cunha Rêgo Chaves — Helder Armando dos Santos Ribeiro — Silvério Ribeiro da Rocha e Cunha — João Carlos de Melo Barreto — Ernesto Júlio Navarro — Alfredo Rodrigues Gaspar — Joaquim José de Oliveira— José Domingues dos Santos César Justino de Lima Alves.
+
+PP ORA RA MAPIA PIADA SPA MANDA NDA

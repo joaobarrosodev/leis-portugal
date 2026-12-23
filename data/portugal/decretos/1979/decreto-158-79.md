@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:156996:por
 title: Decreto n.º 158/79
 short_title: null
-summary: Comuta a pena de prisão maior imposta a Belarmino Rodrigues Abrantes
+summary: Comuta a pena de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 29 de Dezembro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de prisão maior imposta a Belarmino Rodrigues Abrantes por Acórdão de 4 de Novembro de 1976 do 1.º Juízo Criminal da Comarca de Lisboa (processo n.º 17/73), que é substituída pela pena de um ano de prisão e, ainda esta, por igual tempo de multa à razão de 100$00 por dia.
+É comutada a pena de prisão maior imposta a [nome] por Acórdão de 4 de Novembro de 1976 do 1.º Juízo Criminal da Comarca de Lisboa (processo n.º [número], que é substituída pela pena de um ano de prisão e, ainda esta, por igual tempo de multa à razão de 100$00 por dia.
 
 Assinado em 22 de Dezembro de 1979.
 

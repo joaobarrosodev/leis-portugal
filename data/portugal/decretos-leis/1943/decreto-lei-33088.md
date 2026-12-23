@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33088-1943-259220
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/33088-1943-259220
+  content_url: https://files.diariodarepublica.pt/1s/1943/09/20600/06350636.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:13:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3bf66e5eeb01b80951627f553a040834c509428bd28ce6685a5ddf4501b78ea7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:13:29Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 33088
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/09/20600/06350636.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/09/20600/06350636.pdf)
+
+Pelo decreto n.º 24:891, de 9 de Jnneiro de 1935, foi o Banco de Angola antorizado a contratar com os corpos administrativos e quaisquer pessoas colectivas com fins de utilidade pública empréstimos destinados à renlização de melhoramentos locais e outras obras de manifesta necessidade para o desenvolvimento da economia de Angola.
+
+Dados os bons resultados obtidos e tendo em vista o propósito do Govêrno de facilitar às actividades que no território ultramarino se queiram fixar os meios de o fazer, quando as animem objectivos coincidentes com o interêsse superior da colónia, prevê-se agora o alargamonto daquela autorização de modo a abranger operações com emprêsas privadas que, oferecendo as necessárias garantias, se proponham a instalação ou a exploração de indústrias de reconhecida vantagem para o progresso económico de Angola.
+
+Nestes termos;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govôrno docreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É auforizado' o Banco de Angola à contratar com quaisquer sociedades ou emprêsas nacionais empréstimos destinados a qualquer dos fins previstos no artigo 1.º do decreto n.º 24:891, de 9 do Janeiro de 1930, desde que a obra a cuja instalação ou exploração se destinar o empréstimo seja prôviamente reconhecida pelo Ministério das Colónias como de manifesta utilidade pública.
+
+§ único. O Banco não poderá aplicar nas operações prevístas neste decreto mais de 20:000 contos.
+
+Art. 2.º São aplicáveis aos empréstimos a realizar nos termos dê.ste diploma as disposições do decreto n.º 24:891 em tudo que lhes for aplicável e não estiver especialmente regulado no artigo anterior.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+“Paços do Govêrno da República, 23 de Setembro de 1943. — AnTÓNIO ÓscAaR DE FRAGOSO CARMONA — An-636 :
+
+tónio de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra— João Pinto da Costa Leite — Hanuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+COSOOSCOVOOCOSS, VOOOGOOALOSCAOOGOOONIO FODA NADIA,

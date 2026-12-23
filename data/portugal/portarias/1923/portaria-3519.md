@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3519-1923-337824
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3519-1923-337824
+  content_url: https://files.diariodarepublica.pt/1s/1923/03/06400/03470348.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:03:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c0161304c4b0d1aaca77b4c03ad85ed3f5c603c260c9298884634002f18a1503
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,116 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:03:46Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3519
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/06400/03470348.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/06400/03470348.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que a lotação para a canhoneira Açor, destinada a serviços hidrográficos, no estado de completo armamento, seja a seguinte:
+
+Oficiais:
+
+Comandante, oficial superior . . . .....
+
+Imediato, oficial superior ou primeiro tenente
+
+Segundo tenente ou guarda-marinha da administração naval. . . cc. cccc... 1/3
+
+Corpo de marinheiros :
+
+Primeira brigada: *
+
+Cabo artilheiro. . ...ccclcl cc.
+
+Primeiro artilheiro . <v....ccc..c.s prado Gm pd Segundo artilheiro ..
+
+Segunda brigada:
+
+Sargento ajudante, condutor de máquinas ..
+
+Primeiro sargento, condutor de máquinas. . .
+
+Segundo sargento, condutor de máquinas. . .
+
+Primeiro sargento, fogueiro . .......
+
+- Primeiros fogueiros, +. cc... 2
+
+Segundo fogueiros . . .. cc... .2
+
+Chegadores , .... cc cc... 32
+
+Terceira brigada:
+
+Sargento ajudante de manobra . ..... 1
+
+Cabos marinheiros . ..... 9
+
+Primeiro marinheiro, telegrafista 1
+
+Primeiros marinheiros. . ...... 2
+
+Segundos marinheiros. . ....... 4
+
+Primeiros grumetes. . .....<. cc. 18
+
+Quarta brigada:
+
+Primeiro torpedeiro . . .....ccc... 1
+
+Quinta brigada:
+
+Primeiro sargento do serviço geral . .... 1
+
+Segundo artífico, carpinteiro . ....... 1
+
+Sargento enfermeiro ......ccvec. 1
+
+Despenseiros. . .....ccvccc o. 2
+
+Cozinheiro de 1.º classe. . .. ...... 1
+
+Cozinheiro de 2.º classe. . . ....... 1
+
+Criados de câmara ......cccc... 2
+
+Total. .. cc... 54
+
+Paços do CGtovêrno da República, 27 de Março de
+
+1923. — O Ministro da Marinha, Vitor Hugo de Azevedo
+
+Coutinho.
+
+TD SCe——erema
+
+Intendência de Marinha
+
+Repartição de Pescarias à Serviços de Aquicultura
+
+Rectificação à lei n.º [:406, publicada no «Diário do Govêrno» n.º 60,
+
+1.º sério, de 22 de Março de 1923 '
+
+Onde se 18: «por intermédio dos Ministros da Marinha e das Finanças», deve ler-se: «por intermédio dos Ministérios da Marinha e das Finanças».
+
+- Onde se lê: «pelas gerências das sociedades cooperativas», deve ler-se: «pelas gerências das sociedades é cooperativas»,
+
+PO PAT LE GAI PANDA 2 IDO ANPR O MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES
+
+Secretaria Geral do Ministério
+
+. e dos Serviços de Obras Públicas:

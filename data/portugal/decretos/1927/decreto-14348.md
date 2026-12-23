@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14348-1927-677235
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14348-1927-677235
+  content_url: https://files.diariodarepublica.pt/1s/1927/09/21600/19181918.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:17:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a4c49871fc1eac042deb87f0c870f3b1fcf370f66bf9bac2439821177d199b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:17:48Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14348
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/21600/19181918.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/21600/19181918.pdf)
+
+Considerando que o decreto n.º 14:058, de 8 de Agosto último, atendeu algumas das reclamações feitas ao Govêrno pelos prestamistas a respeito do decreto n.º 13:333, do 25 de Março do corrente ano, que regul:mentou as condições de exercício da indústria de empréstimos sôbre penhôres;
+
+Cunsidurando qne o aludido deereto n.º 14:058 foi promulgado posteriormente à expiração do prazo estabelecido para os prostamistas que à data da publicação do supracitado regulamento já exerciam a indústria requerorem os respectivos alvarás em harmonia com as disposições do mesmo regulamento;
+
+Considerando que, não tendo o decreto n.º 14:098 prorrogado o refvrido prazo, impossibilitados se encontram algnns daqueles prostamistas de alcançarem a renovação dos seus alvarás e consequentemente da aproveitarem das coneessdos que o Guvêrno, por tal diploma, considerou razoáveis e justas;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro das Finanças:
+
+Hei por bem decretar, para valor como lei, o seguinte:
+
+Artigo 1.º Às casas de penhôres existentes à data da publicação do regulamento aprovado polo decreto n.º 13:333, de 25 de Março do corrente ano, é concedido novo prazo de trinta dias no continente, e de sessenta nas ilhas adjacentes, a contar da publicação do presente decroto, para se habilitarem com a autorização necessária ao exercício da respectiva indústria, em harmonia com o disposto nos artigos 1.º 6 2.º do referido regulamento.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem. o conhecimento e execução do presente decreto com fbrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições assim 0 tenham entendido e façam executar. Paços do Govêrno da República, 29 de Setombro de 1997. -— AxtTÓNIO OSCAR DE Fragoso Carmona — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdes de Passos e Sousa — Agnelo Portela — Antório Maria de Bettencouat Rodrigues — Artur Jovens Ferraz — João Belo —José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa. |

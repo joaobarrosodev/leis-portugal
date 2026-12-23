@@ -106,7 +106,7 @@ O licenciado, José António da Costa Gomes, no cargo de Subdiretor de Centro do
 
 Notas curriculares
 
-António Manuel Fernandes Marques Nascido em 7 de novembro de 1964.
+António Manuel Fernandes Marques Nascido em [data].
 
 Licenciado em Economia - opção Gestão de Empresas, pela Faculdade de Economia da Universidade de Coimbra (1984/1989).
 
@@ -144,7 +144,7 @@ Ao longo do seu percurso profissional, foi Orientador de Estágio no âmbito do 
 
 José António da Costa Marques Gomes.
 
-Nascido a 29 de janeiro de 1958.
+Nascido a [data].
 
 Licenciatura em Psicologia, pela Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra (1978/1983).
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:516972:por
 title: Decreto do Presidente da República n.º 82-Z/2000
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Alcides Lopes Mendes
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Alcides Lopes Mendes, de 38 anos de idade, no processo n.º 33/98 do Juízo Auxiliar do Tribunal do Círculo de Portimão é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 38 anos de idade, no processo n.º [número] do Juízo Auxiliar do Tribunal do Círculo de Portimão é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

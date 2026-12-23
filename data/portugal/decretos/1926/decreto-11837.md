@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11837-1926-154392
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11837-1926-154392
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/14200/06820683.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f6d381de29950ec0930fd216bda789aba651fceea3d3bb4aec40e4bc6fea87eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:38Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11837
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14200/06820683.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14200/06820683.pdf)
+
+Considerando que o material escolar existente nos .ediificios onde funcionavam as escolas primárias superiores: têm de ser devidamente armazenado mediante as necessárias formalidades;
+
+Considerando que não é possível executar todas as. disposições do decreto n.º 11:730, de 15 de Junho último, sem prorrogoção do prazo fixado no & único doartigo 3.º do referido decreto ;
+
+Considerando que se deve promover a maior economia, nos serviços públicos ;
+
+Considerando que alguns professores das extintas. es-colas podem legitimamente ocupar lugares de professores de ensino primário geral:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º O prazo fixado no § único do artigo 3.º do decreto n.º 11:730, de 15 de Junho último, é prorrogado até 31 de Julho.
+
+Art. 2.º Os professores das extintas escolas primáriassuperiores que forem diplomados pela escolas do ensino normal podem ser colocados nas escolas de ensino .primário geral sem dependência de concurso.
+
+§ único. O direito consignado neste artigo só pode serutilizado uma vez.
+
+Art. 3.º O pessoal menor das escolas primárias superiores extintas poderá ser colocado nas escolas de ensino primário geral segundo as necessidades dos serviços.
+
+Art. 4.º isto decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Determina-se portanto que todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da. :3 DE JULHO DE 1926
+
+República, em 3 de Julho de 1926. — Manuel de Olimeira Gomes da Costa — Antônio Claro — Manuel Rodrigues Júnior — Filomeno da Câmara Melo Cabral — Jaime Afreixo— António Óscar de Fragoso Carmona — ' Abilio Augusto Valdês de Passos e Sousa — Armando Humberto da Gama Ochoa — Artur Ricardo Jorge— Felisberto Alves Pedrosa.

@@ -129,7 +129,7 @@ Nota Curricular
 
 Nome: Eugénio José Fernandes Santiago;
 
-Data de nascimento: 26 de março de 1961.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

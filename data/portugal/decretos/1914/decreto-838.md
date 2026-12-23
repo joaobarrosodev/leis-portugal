@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/838-1914-490735
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/838-1914-490735
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/16100/08040804.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b4ed0e6bd8345cdd0bda016afc07df428299a484f8993769223fc1e5b75a90c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:54Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 838
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16100/08040804.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16100/08040804.pdf)
+
+“Sob propósta: do Ministro de Instrução Pública,. com! fundamento ná disposição do n.º 6.º do.artigo 6.º da lei: orçamental do Ministério do Intérior, de 30 de Junho de 1913, respeitante à construção dum liceu central femi: ninó na. cidade de Lisboa e aquisição. do respectivo .mobiliário; CD o oo o!
+
+Usando. da. faculdade .concedida ao Govêrno pela alinea A) do n.º 10.º do artigo 34.º da-terceira carta de-lei, de 9 de Setembro de 1908, é nos termos do ártigo'4.º da lei de 29 de Abril.de 1913: no -* Hei por bem, tendo ouvido o Conselho de'Ministros, ' o o da - o . - o . é . , .
+
+decretar que no Ministério das Finanças, guardadas as prescrições do. artigo 1.º do decrcto, n.º 2, de 15 de Dezembro' de 1894, seja aberto, a favor 'do Ministério de Instrução Pública, um crédito especial, devidamente registado na Direcção Geral. da Contabilidade Pública, “da. quantia de '110.000$,: importância do empréstimo contraído na -Caixa Geral de Depósitos, nos termos da ci-. tada disposição da lei orçamental, de 30 de Junho de 1913, que será entregue no Banco de Portugal, como Caixa Geral do Tesouro, “à fim de ocorrer no ano económico de 1914-1915 a despesas com a construção do re-' ferido liceu e aquisição do seu mobiliário ;'
+
+A” importância dêste. crédito será descrita no capitulo 1.º da despesa extraordinária do orçamento do Mi- nistério de Instrução Pública, autorizado para o ano económicó de 1914-1915,-sôbre à rubrica seguinte :+ «Cons. trução. do- Liceu Central. Femihino -da cidade de Lisboa e aquisição do : respectivo móbiliário — 110.000$, de-Yendô escriturar-se em receita a importância correspondente às despesas que mensalmente se forem efectuando sob a seguinte epígrafe: «Produto do empréstimo realizado pelo contrato de'19 de Agosto de 1914, nos termos da disposição do n.º 6.º do artigo 6.º da lei orçamêntal do-Ministério do Interior, de 80-de Junho de 1913». -. O Conselhô Superior da Administração Financeira do Estado. julgou este crédito nos termos legais de-ser decretado. - . |
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Dado nos Paços-do Govêrno da República, e publicadô em 7 de Setembro de 1914.==Manuel de Arriaga == Bernardino Machado = Eduardo de Sousa Monteiro = António dos Santos Lucas == António Júlio da Costa Pereira: de: Eça== Augusto Eduardo Neuparth = A. Freire de Andrade== João Maria de Álmeida Lima = Alfredo Augusto Lisboa de Lima José de Matos Sobral Cid. . Ma EN Na a q a

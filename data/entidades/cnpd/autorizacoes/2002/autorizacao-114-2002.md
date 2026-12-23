@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9738
 title: Autorização da CNPD n.º 114/2002
 short_title: null
-summary: HELENA MARIA SIMÕES VAZ DOS SANTOS ( MÉDICA - ADESÃO AO NETMÉDICO) — NETSAÚDE - Prestação de serviços de saúde via
-  Internet
+summary: '[nome] ( MÉDICA - ADESÃO AO NETMÉDICO) — NETSAÚDE - Prestação de serviços de saúde via Internet'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HELENA MARIA SIMÕES VAZ DOS SANTOS ( MÉDICA - ADESÃO AO NETMÉDICO)'
+- 'Entidade: [nome] ( MÉDICA - ADESÃO AO NETMÉDICO)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 279/02
 AUTORIZAÇÃO N.°||4/2002 1. A NETSAÚDE - Gestão e Prestação de Serviços na Área da Saúde Via INTERNET,
-SA e a Dra. Helena Maria Simões Vaz dos Santos vieram notificar o tratamento designado por «netmédico» e cujas condições gerais foram apreciadas pela Deliberação da CNPD n.º 158/2001, de 23 de Outubro.
+SA e a Dra. [nome] vieram notificar o tratamento designado por «netmédico» e cujas condições gerais foram apreciadas pela Deliberação da CNPD n.º 158/2001, de 23 de Outubro.
 A NetSaúde pretende proporcionar aos seus clientes (médicos) uma plataforma aplicacional capaz de responder às necessidades profissionais de natureza médica e posterior gestão técnica do armazenamento das bases de dados por eles criadas". A
 NetSaúde permite aos médicos subscrever um serviço que consiste no fornecimento de ferramenta e gestão de todos os suportes técnicos que permitem ao médico introduzir os dados pessoais (administrativos e ficha clínica) dos seus doentes.
 Cada médico - através da Internet - preenche as fichas dos seus doentes, podendo aceder às respectivas fichas mediante autenticação com certificado digital.
@@ -110,7 +109,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, consigna-se, nos termos e para os efeitos do artigo 27° e 30.º da Lei 67/98, o seguinte:
 1. Responsável: NetSaúde - Gestão e Prestação de Serviços na Área da Saúde Via
-INTERNET, SA e a Dra. Helena Maria Simões Vaz dos Santos 2. Categorias de dados pessoais tratados: Os indicados em anexo ao fórmulário.
+INTERNET, SA e a Dra. [nome] 2. Categorias de dados pessoais tratados: Os indicados em anexo ao fórmulário.
 3. Finalidade: prevenção, diagnóstico, prestação de cuidados de saúde e gestão dos serviços de saúde.
 4. Entidades a quem podem ser transmitidos: Não há transmissão de dados 5. Forma de exercício do direito de acesso e rectificação: Por solicitação ao médico responsável.
 6. Eventuais interconexões: Não há.

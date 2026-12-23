@@ -4,9 +4,9 @@ id: pt:dre:610712:por
 title: Portaria n.º 151/2010
 short_title: null
 summary: Desanexa da zona de caça turística da Herdade de Pães-Água e Apariça (processo n.º 1726-AFN) vários prédios rústicos
-  sitos nas freguesias de Entradas e São Marcos da Ataboeira, município de Castro Verde, e concessiona a José Francisco Figueira
-  Lampreia a zona de caça turística Pães, Água e Apariça pelo período de 12 anos, constituída por vários prédios rústicos
-  sitos nas mesmas freguesias e município (processo n.º 5308-AFN)
+  sitos nas freguesias de Entradas e São Marcos da Ataboeira, município de Castro Verde, e concessiona a [nome] a zona de
+  caça turística Pães, Água e Apariça pelo período de 12 anos, constituída por vários prédios rústicos sitos nas mesmas freguesias
+  e município (processo n.º 5308-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -121,7 +121,7 @@ validation:
 
 de 10 de Março
 
-Pela [Portaria n.º 772/2005](https://diariodarepublica.pt/dr/detalhe/portaria/772-2005-142130), de 5 de Setembro, corrigida pela [Portaria n.º 290/2006](https://diariodarepublica.pt/dr/detalhe/portaria/290-2006-667715), de 22 de Março, foi renovada até 16 de Maio de 2017 a zona de caça turística da Herdade de Pães-Água e Apariça (processo n.º 1726-AFN), situada no município de Castro Verde, concessionada a São José do Marco - Agro-Pecuária, Silvicultura e Caça, Lda., que requereu agora a desanexação de alguns prédios rústicos da referida zona de caça, tendo, em simultâneo, José Francisco Figueira Lampreia requerido a concessão de uma zona de caça turística que englobasse os terrenos objecto da desanexação acima referida.
+Pela [Portaria n.º 772/2005](https://diariodarepublica.pt/dr/detalhe/portaria/772-2005-142130), de 5 de Setembro, corrigida pela [Portaria n.º 290/2006](https://diariodarepublica.pt/dr/detalhe/portaria/290-2006-667715), de 22 de Março, foi renovada até 16 de Maio de 2017 a zona de caça turística da Herdade de Pães-Água e Apariça (processo n.º 1726-AFN), situada no município de Castro Verde, concessionada a São José do Marco - Agro-Pecuária, Silvicultura e Caça, Lda., que requereu agora a desanexação de alguns prédios rústicos da referida zona de caça, tendo, em simultâneo, [nome] requerido a concessão de uma zona de caça turística que englobasse os terrenos objecto da desanexação acima referida.
 
 Assim, com base no disposto no artigo 46.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, e com a alteração do [Decreto-Lei n.º 9/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2009-396926), de 9 de Janeiro, com fundamento no artigo 47.º, na alínea a) do artigo 40.º e no n.º 1 do artigo 118.º, todos do diploma acima identificado, consultado o Conselho Cinegético Municipal de Castro Verde, de acordo com a alínea d) do artigo 158.º do mesmo diploma, e no uso das competências delegadas pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas pelo despacho n.º 78/2010, de 5 de Janeiro, e as delegadas pela Ministra do Ambiente e do Ordenamento do Território pelo despacho n.º 932/2010, de 14 de Janeiro:
 
@@ -133,7 +133,7 @@ São desanexados da zona de caça turística da Herdade de Pães-Água e Apariç
 
 ###### Artigo 2.º — Concessão
 
-É concessionada a zona de caça turística Pães, Água e Apariça (processo n.º 5308-AFN) a José Francisco Figueira Lampreia, com o número de identificação fiscal 102559708 e sede social na Rua da Metalúrgica Alentejana, 29, 7800 Beja, pelo período de 12 anos, renovável automaticamente por um único e igual período, constituída por vários prédios rústicos sitos nas freguesias de Entradas e de São Marcos da Ataboeira, município de Castro Verde, com a área de 595 ha, conforme a planta anexa a esta portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística Pães, Água e Apariça (processo n.º 5308-AFN) a [nome], com o número de identificação fiscal [número] e sede social na [morada], pelo período de 12 anos, renovável automaticamente por um único e igual período, constituída por vários prédios rústicos sitos nas freguesias de Entradas e de São Marcos da Ataboeira, município de Castro Verde, com a área de 595 ha, conforme a planta anexa a esta portaria e que dela faz parte integrante.
 
 ###### Artigo 3.º — Condicionamento parcial
 

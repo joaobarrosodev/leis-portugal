@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23172-1933-328646
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23172-1933-328646
+  content_url: https://files.diariodarepublica.pt/1s/1933/10/24300/17891789.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:32:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bb371539cc350f4b9ddbdbe9bb41a9b9ca4eddaa5cfdf87f3be2ec5128398fcd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:32:29Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23172
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/24300/17891789.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/24300/17891789.pdf)
+
+Sucedendo terem sido julgadas incapazes pelas juntas de alguns serviços próprios dêste Ministério várias pragas de marinhagem que pretendiam nôles ingressar em concorrência com outras, sem que as mesmas juntas tenham justificado a resolução tomada;
+
+Convindo, portanto, evitar os inconvenientes de tais resoluções, por não fazer sentido que uma praça não esteja capaz de prestar tais serviços e possa estar apta para continuar ao serviço efectivo da marinha de guerra;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 108.º da Constituição, o Govêrno decreta 6 eu promulgo o seguinte:
+
+Artigo único. Sempre que o pessoal militar da armada fôr submetido a junta de inspecção dependente do Ministério da Marinha diferente da Junta de Saúde Naval, deverá aquela junta, quando opine pela incapacidade física de qualquer inspeccionado, propô-lo à apreciação da Junta de Saúde Naval para que esta resolva em definitivo sôbre a aptidão ou inaptidão para o serviço de que se tratar, bem como para o militar.
+
+Poblique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Outabro de 1933. — António Óscar DE FRAGoso CARMONA — Anibal. de Mesquita Guimardis.
+
+ELEGE ALICATES COESO SOTO

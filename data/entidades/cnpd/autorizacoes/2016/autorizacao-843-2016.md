@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:86874
 title: Autorização da CNPD n.º 843/2016
 short_title: null
-summary: Lara Manuela Guedes de Pinho — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Lara Manuela Guedes de Pinho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 843 12015
 I. Pedido
-Lara Manuela Guedes de Pinho, no âmbito de Doutoramento em Psicologia na
+[nome], no âmbito de Doutoramento em Psicologia na
 Universidade de Aveiro, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre ‚¿Qualidade de Vida dos doentes com Esquizofrenia e a sua relação com os afetos e a satisfação com o suporte social".
 Trata-se de projeto de investigação que pretende adaptar e validar um instrumento de avaliação da qualidade de vida para doentes com esquizofrenia, bem como relacionar a qualidade de vida com o suporte social e as emoções.
 Serão participantes no estudo doentes com o diagnóstico de esquizofrenia (com capacidade cognitiva para compreender os questionários), dos seguintes centros:
@@ -131,7 +131,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo n.° 14836/2015 | 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição acima referida, a CNPD autoriza o tratamento de dados supra referido, consignando o seguinte:
-Responsável pelo tratamento: Lara Manuela Guedes de Pinho;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre "Qualidade de Vida dos doentes com Esquizofrenia e a sua relação com os afetos e a satisfação com o suporte social";
 Categoria de Dados pessoais tratados: código de participante; questionário sociodemográfico (distrito e concelho de residência, sexo, idade, estado civil, escolaridade, agregado familiar, situação laboral, outras atividades/ocupações, diagnóstico, internamentos em Psiquiatria, tipo de medicação, tipo de terapia, consumo de substâncias); Questionário de Qualidade de Vida; Escala de Satisfação com o suporte social; escalas de Afecto Positivo Afectivo;
 Entidades a quem podem ser comunicados: Não há.

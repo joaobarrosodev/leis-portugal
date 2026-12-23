@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12481-1926-159343
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12481-1926-159343
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/22800/15341535.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:54:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: af147bded57c0429308451593eb9c25128766e3a8f55d6352073a0fdc52d073e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:54:34Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12481
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/22800/15341535.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/22800/15341535.pdf)
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º O artigo 37.º do regulamento disciplinar dos funcionários civis de 22 de Fevereiro de 1913 e seu parágrafo passam a ficar assim redigidos :
+
+Artigo 37.º O funcionário implicado em qualquer processo disciplinar poderá ser desligado do serviço, e, quando o fôr, ser-lhe há pago o vencimento total de categoria e correspondente melhoria até julgamento final, -
+
+§ único. A perda do vericimento de exercício e mais abonos, sejam de que natureza forem, será reparada, confirmada ou levada em conta na decisão final do processo.
+
+Art. 2.º Todos os funcionários implicados em processos disciplinares ainda não resolvidos e a quem não te- .. bham sido pagos os vencimentos de categoria e correspondentes melhorias, na sua totalidado, serão imediatamente abonados dessa totalidade ou da diferença que têm deixado de receber, a contar de 1 de Julho de 1926, sendo para isso incluídos na primeira fôlha de vencimentos a processar dos respectivos quadros.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 13 de Outubro de 1926. — António Óscar de Fragoso Carmona — Manuel Rodrigues Júnior — Jodo José Sinel de Cordes— Jaime Afreixo — Antônio Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa. º .
+
+am DI memta

@@ -100,7 +100,7 @@ O conselho directivo delibera designar o licenciado António Marciano Graça Lop
 
 ## ANEXO — Sinopse curricular
 
-António Marciano Graça Lopes, natural de Vila Verde de Ficalho - Serpa, nascido em 30 Janeiro de 1958, residente em Beja
+António Marciano Graça Lopes, natural de Vila Verde de Ficalho - Serpa, nascido em [data], residente em Beja
 
 I - Habilitações
 

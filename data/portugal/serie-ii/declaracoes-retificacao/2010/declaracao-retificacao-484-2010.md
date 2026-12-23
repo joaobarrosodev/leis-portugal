@@ -97,7 +97,7 @@ Nacionalidade: Portuguesa.
 
 Naturalidade: Lisboa.
 
-Data de nascimento: 23 de Fevereiro de 1969.
+Data de nascimento: [data].
 
 Categoria profissional: técnica superior principal da carreira técnica superior.
 

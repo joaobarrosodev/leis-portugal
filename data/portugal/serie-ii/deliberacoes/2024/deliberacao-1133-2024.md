@@ -121,7 +121,7 @@ Nome: Luís Miguel Coelho Baltazar
 
 Naturalidade: Lisboa
 
-Data de Nascimento: 23/09/1966
+Data de Nascimento: [data]
 
 Habilitações Académicas:
 

@@ -86,6 +86,6 @@ validation:
 
 # Edital n.º 299/2001 (2.ª série)
 
-Edital n.º 299/2001 (2.ª série). - Ficam notificados os Drs. Isabel Urbano (C. P. 3170 C) e Rui Augusto Fernandes Andrade (C. P. 1839 C), advogados na comarca de Cantanhede, de que, por despacho de 14 de Março de 2001 do bastonário da Ordem dos Advogados e ao abrigo do disposto no artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e no artigo 10.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, ficam suspensos do exercício da advocacia, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 299/2001 (2.ª série). - Ficam notificados os [nome] (C. P. [número]) e [nome] (C. P. [número]), advogados na comarca de Cantanhede, de que, por despacho de 14 de Março de 2001 do bastonário da Ordem dos Advogados e ao abrigo do disposto no artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e no artigo 10.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, ficam suspensos do exercício da advocacia, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 17 de Abril de 2001. - O Bastonário, António Pires de Lima.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3750-1918-404515
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3750-1918-404515
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/01100/00340034.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b01b69ca328abb41c22b5591f5fbacb788882a65d1c207de31abf12ed107b3a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:25Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3750
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01100/00340034.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01100/00340034.pdf)
+
+No intuito de melhorar os vencimentos dos oficiais de todos os quadros coloniais, foi publicado em 28 do Novembro de 1914 o deereto n.º 1:151, modificando os vencimentos então cm vigor.
+
+Como se verificasse não ter êsse diploma satisfeito plenamente o fim em vista, foi publicado o decreto n.º 2:638$, do 18 de Setembro de 1916, equiparando o serviço prestado pelos mesmos oficiais nos distritos de Tete e Lourenço Marques, na província de Moçambique, ao desempenhado nas províncias da Guiné e S. Tomé e Príncipe, para efeito de abono da gratificação dé serviço colonial;
+
+Tendo-se suscitado dúvidas sobre a execução dos referidos decretos é convindo fixar a doutrina resolvendo essas dúvidas:
+
+Em nome da Nação, o Govêrno da República Portaguesa decreta, € eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os oficiais europeus dos quadros coloniais (quadro ocidental, de Moçambique, da.Índia, de Macan e Timor e privativo) «e do quadro de administração de saúde das colónias e os oficiais médicos e farmacêuticos dos quadros do serviço de saúde colonial, quando em serviço militar ou desempenhando comissão militar nos distritos de Tete e Lourenço Marques, da província do Moçambique, ttm direito às gratificações de serviço colonial consignadas no decreto de 28 de Novembro de 1914 para os oficiais do mesmo quadro prestando serviço nas províncias da Guiné e S. Tomé e Príncipe, em substitulcão daquelas que o mesmo decreto lhes fixara,
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm,
+
+O Ministro das Colônias o faça publicar, Paços do Goxvêrno da República, 11 de Janeiro de 1918. — Sidónio Pais — António Maria de Azevedo Machado Santos — Alberto Moura Pinto -— António dos Santos Viegas — Antómio Aresta Branco — Francisco Xavier Esteves — Jodo Tamagnini de Sousa Barbosa— José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.

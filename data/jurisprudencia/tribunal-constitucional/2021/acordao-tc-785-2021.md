@@ -93,7 +93,7 @@ I – Relatório
 
 «Excelentíssimo Conselheiro Presidente, do Tribunal Constitucional
 
-Hernâni Branco Fernandes, NIF 237701634, residente na Rua de Ploumagoar n.º 3, 1.º- A, 5200-290 Mogadouro, na qualidade de Mandatário da Candidatura do Partido Socialista, para as eleições dos titulares dos órgãos das autarquias locais de 26 de setembro de 2021 no concelho de Mogadouro, estando em tempo e por ter legitimidade, vem ao abrigo do disposto no artigo 156º da Lei Orgânica Doc. 1/2001, de 14 de agosto e posteriores alterações, que regula a eleição dos titulares dos órgãos das autarquias locais, interpor
+Hernâni Branco Fernandes, NIF [número], residente na [morada], na qualidade de Mandatário da Candidatura do Partido Socialista, para as eleições dos titulares dos órgãos das autarquias locais de 26 de setembro de 2021 no concelho de Mogadouro, estando em tempo e por ter legitimidade, vem ao abrigo do disposto no artigo 156º da Lei Orgânica Doc. 1/2001, de 14 de agosto e posteriores alterações, que regula a eleição dos titulares dos órgãos das autarquias locais, interpor
 
 RECURSO CONTENCIOSO PARA O TRIBUNAL CONSTITUCIONAL
 
@@ -127,7 +127,7 @@ Assim,
 
 4. De referir que levanta suspeitas a emissão do elevado número de atestados médicos justificativos de apoio de terceiros para exercício de direito de voto emitidos manualmente pela médica de serviço (Docs. 6 e 7) e alguns a utentes com demência;
 
-5. No decurso do ato eleitoral, ocorrido no passado dia 26 de setembro do corrente ano, pelas 19:00 horas, na seção de voto n.º 5, sita na localidade de Figueira, da União de Freguesias de Mogadouro, Valverde, Vale de Porco e Vilar de Rei, apresentou-se na referida mesa de voto o Sr. Frederico dos Santos Aleixo Costa, portador do C.C. nº 13099226 7ZX8, acompanhado pelo candidato do PSD - Partido Social Democrata à Câmara Municipal de Mogadouro Sr. António Joaquim Pimentel, persuadindo e convencendo a mesa de voto para que o referido eleitor Frederico votasse nas referidas eleições.
+5. No decurso do ato eleitoral, ocorrido no passado dia 26 de setembro do corrente ano, pelas 19:00 horas, na seção de voto n.º 5, sita na localidade de Figueira, da União de Freguesias de Mogadouro, Valverde, Vale de Porco e Vilar de Rei, apresentou-se na referida mesa de voto o Sr. Frederico dos Santos Aleixo Costa, portador do C.C. nº [número], acompanhado pelo candidato do PSD - Partido Social Democrata à Câmara Municipal de Mogadouro Sr. António Joaquim Pimentel, persuadindo e convencendo a mesa de voto para que o referido eleitor Frederico votasse nas referidas eleições.
 
 É do conhecimento da mesa e do público geral que o referido eleitor goza de incapacidade eleitoral e encontrando-se desta forma impedido de exercer o direito de voto.
 

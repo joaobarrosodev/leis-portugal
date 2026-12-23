@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14285-1953-527061
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14285-1953-527061
+  content_url: https://files.diariodarepublica.pt/1s/1953/03/04100/04370437.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:10:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aca99fd0b16d2c9a5e9ca890f775e6a78753192c9c83a0eb6a67422794dbbbb1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:10:50Z'
+  checked_at: '2026-12-23T14:49:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14285
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/03/04100/04370437.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/03/04100/04370437.pdf)
+
+Foram entre si anexados, pela Portaria n.º 13 813, de 23 de Janeiro de 1952, os serviços do registo civil e do registo predial no concelho de Cabeceiras de Basto.
+
+Verificou-se, porém, ulteriormente a inconveniência de continuar entregue a um só funcionário a chefia desses serviços, por virtude do estado anormal em que os mesmos se encontram, resultante do facto de um “ incêndio ali ocorrido haver destruído as instalações das Conservatórias do Registo Civil e do Registo Predial, com perda total do arquivo da primeira e parcial inutilização dos livros de registo da segunda.
+
+Nestes térmos:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Justiça, que, enquanto se não normalizar a situação, sejam desanexados os serviços de registo no concelho de Cabeceiras de Basto, passando os actuais ajudantes a fazer parte do quadro das Conservatórias a que anteriormente pertenciam.
+
+Ministério da Justiça, 3 de Março de 1953. — O Ministro da Justiça, Manuel Gonçalves Cavaleiro de Fer-

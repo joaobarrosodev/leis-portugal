@@ -34,7 +34,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:401708:por#art-unico'
     detail: É revogado o [Decreto n.º 27491], de 16 de Janeiro de 1937.
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -53,13 +56,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27491-1937-422398
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27491-1937-422398
+  content_url: https://files.diariodarepublica.pt/1s/1937/01/01300/00380038.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:21:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5bf2b1252b0c581036bc5679655c6103a7b8d5da73ef92a24a2b37e5274ebc0c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:21:31Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27491
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/01/01300/00380038.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/01/01300/00380038.pdf)
+
+Considerando que os caminhos de ferro de algumas colónias não dispõem de carruagens de 3.º classe próprias para nelas poderem viajar os cabos e soldados europeus, tornando-se por isso necessário providenciar por forma a evitar que aquelas praças viajem em promiscuidade com os indígenas durante largos períodos de muitas horas;
+
+Tendo já o governador geral do Estado da Índia querido providenciar sôbre a matéria, a fim de ser mantida a dignidade da farda, mas não podendo subsistir o respectivo diploma por ser da exclusiva competência do Ministro das Colónias estabelecer, alterar ou revogar as normas respeitantes a passagens;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida no n.º 2.º do artigo 10.º e seu § 2.º da Carta Orgânica do Império Colonial Português, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. Os cabos e soldados europeus, quando viajem, por motivo de serviço, em caminho de ferro onde as respectivas carruagens de 3.º classe não possuam compartimentos especiais para europeus, sendo apenas destinadas a indígenas, têm direito ao transporte em 2.º classe.
+
+§ único. Quando, pelo número de cabos e soldados europeus, hoaver possibilidade e conveniência de se reservar para ôles a lotação completa de uma carruagem de 3.º classe, ou mesmo um compartimento especial, o transporte será feito nessa classe.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 16 de Janeiro de 1937. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado.

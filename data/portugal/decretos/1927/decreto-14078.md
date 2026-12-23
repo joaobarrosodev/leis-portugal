@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14078-1927-690594
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14078-1927-690594
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/17200/16141614.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:38:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0fcd9cbc805c38a267b498f367099b773b65eacd76c964e0eabc2b704e0d109f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:38:51Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14078
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17200/16141614.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17200/16141614.pdf)
+
+Determinando o artigo 2.º do decreto n.º 13:844, de 28 de Junho de 1927, que no orçamento do Instituto de Seguros Sociais Obrigatórios e de Providência Geral para o ano econômico de 1927-1928 fôsse inscrita a verba de 120.000$ para ser paga em duodécimos à Sociedade da Cruz Vermelha Portuguesa, o que se não fez por terem transitado para o Ministério do Interior os serviços de assistência; .
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do do Interior, um crédito especial da quantia de 120.000$ destinada a subsidiar a Sociedade da Cruz Vermelha Portuguesa no corrente ano económico, que ficará inscrita no orçamento do segundo dos citados Ministérios para 0 ano económico de 1927-1928, no capitulo 13.º da despesa extraordinaria, sob a rubrica «Subsídio à Cruz Vermelha Portuguesa».
+
+Art. 2.º À citada importância será paga em duodécimos à aludida instituição.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórga de lei prrtencor o cumpram e façam cumprir e guardar tam inteiramente como uêle se contém,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 11 de Agosto de 1927. — AxTÓNIO OsCAR DE Fragoso Carmoxa — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Vauldes de Passos e Sousa — Jaime Afreizro — António Muria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+RED DDD DDT 277

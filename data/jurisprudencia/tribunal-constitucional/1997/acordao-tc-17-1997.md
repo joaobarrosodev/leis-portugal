@@ -161,7 +161,7 @@ que a cicatriz tenha carácter de parmanência;
 
 que as lesões hajam causado um período de doença de mais de 15 dias com incapacidade para o trabalho;
 
-que o ofendido estivesse munido de espingarda caçadeira a proferir ameaças de morte contra o Santos Rodrigues;
+que o ofendido estivesse munido de espingarda caçadeira a proferir ameaças de morte contra o [nome];
 
 que o Cabo tivesse informado o ofendido das consequências que poderiam advir da sua recusa em fornecer a identificação;
 

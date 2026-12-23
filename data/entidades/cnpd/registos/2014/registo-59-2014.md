@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67482
 title: Registo da CNPD n.º 59/2014
 short_title: null
-summary: PATRÍCIA TELES DE NORONHA RODRIGUES — Cartão Farminveste - Gestão do módulo local do Programa Farmácias Portuguesas
+summary: '[nome] — Cartão Farminveste - Gestão do módulo local do Programa Farmácias Portuguesas'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PATRÍCIA TELES DE NORONHA RODRIGUES'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Proc.n.º 10550/ 2014
 Registo n.º 59/ 2014
-PATRÍCIA TELES DE NORONHA RODRIGUES notificou um tratamento de dados pessoais com a finalidade de adesão do Programa Farmácias Portuguesas (Módulo local) na farmácia
-Rua de Santo António, s/n, 9700-587 São MateusSanta Casa da Misericórdia de Angra do
+[nome] notificou um tratamento de dados pessoais com a finalidade de adesão do Programa Farmácias Portuguesas (Módulo local) na farmácia
+[morada]
 Heroísmo .
 O Programa Farmácias Portuguesas é um projecto de fidelização de clientes às farmácias aderentes, associadas da ANF.
 Pretende-se com o Programa conferir vantagens aos clientes das farmácias aderentes, no âmbito dos contratos celebrados ou a celebrar entre a Farminveste e cada uma das farmácias aderentes, com o objectivo de aumentar o seu universo de clientes divulgando os seus produtos junto dos clientes das farmácias.
@@ -126,7 +126,7 @@ Quanto ao direito de informação, deve o responsável garantir, no momento da r
 O titular dos dados tem acesso à informação por consulta ao sítio do Programa, na parte reservada a cada titular, por contacto com o call center, e por pedido directo ao responsável.
 De igual modo pode exercer os direitos de rectificação e eliminação.
 Assim, regista-se, nos termos dos artigos 27º n.º 1 e 30º n.º 1 da Lei n.º67/98, de 26 de Outubro, o tratamento, nos seguintes termos:
-Responsável – PATRÍCIA TELES DE NORONHA RODRIGUES
+Responsável – [nome]
 Morada -
 Categoria de dados pessoais tratados – Nome, n.º de pessoas do agregado familiar, endereço de e-mail, nome a gravar no cartão, data de nascimento, sexo, n.º de documento de identificação (BI/Autorização de Residência/Passaporte), morada, telefone, telemóvel, farmácia preferida, data, hora, valor da venda, produtos adquiridos, preço, pontos atribuídos, pontos rebatidos, saldo e pontos a caducar.
 Finalidade – Gestão do módulo local do Programa Farmácias Portuguesas

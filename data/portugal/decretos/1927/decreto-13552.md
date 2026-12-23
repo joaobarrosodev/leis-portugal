@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13552-1927-468241
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13552-1927-468241
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/08900/06740675.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:19:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7cfc8240b6ff50092e977b4083798ded2777b164048c2d4708da3d9c2f1682f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:19:22Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13552
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/08900/06740675.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/08900/06740675.pdf)
+
+Considerando que o Presidente da República 6 assistido, em muitas. das diversas cerimónias oficiais, o bem assim acompanhado, nas suas viagens dentro do País, por entidades que não pertoncom à Socretaria da Presidência da Ropública;
+
+Considorando que a verba de 78.200$, inscrita no capítulo 2.º, artigo 19.º, do orçamento do Ministério das Finanças decretado para o ano económico do 1926-1927, sob a epigrafo «Despesas eventnais de representação a ofectuar com as cerimónias oficiais na Presidência da República, viagens do Chefe do Estado no Pais, abonos o ajudas do custo ao pessoal da Presidência da Repáblica», não pormito o pagamento do outras despesas quo não sejam aquelas que digam respeito a 8, Ex.? o ao aludido pessoal;
+
+Convindo porém providenciar de forma a obviar a tal inconveniento;
+
+Usando da faculdade que me eonfore o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro do 1926, sob proposta dos Ministros do todas as Repartições:
+
+Hei por bom decretar, para valer como lei, o seguinte: Artigo 1.º A rubrica «Despesas eventuais. do represontação a ofectuar com as corimónias oficiais da Presidência da República, viagens do Chefo do Estado no País, abonos e ajudas do custo ao pessoal da Prosidência da República», do capitulo 2.º, artigo 19.º, do orçamento do Ministério das Finanças para o ano económico do 1926-1927, passa a ter a seguinto redacção: «Despesas eventuais do representação a ctectuar. com as cori-. mónias oficiais na Presidência da República, viagens do Chefe do Estado no País, transportes, ajudas do custo, outros abonos o despesas do pessoal da Prosidência da República o do outras entidades quo oficialmente o acompanhem bas aludidas corimónias c viagens».
+
+Art. 2.º Este decreto entra imediatamento em vigor 6 revoga a legislação em contrário, sendo a sua doutrina aplicável a partir do 1 de Julho do 1926.
+
+Determina-so portanto à todas as autoridades a quem o conhecimento e execução do presento decreto com fôrça do lei pertencer o campram e façam cumprir e guardar tam inteiramente como nêlo so contém. .
+
+Os Ministros do todas as Repartições o façam imprimir, publicar o correr. Dado nos Paços do Govêrno da república, em 2 de Maio de 1927. — Anxtôxio Oscar DE Fragoso CarmoNA— Adriano da Costa Macedo — deunuel Irodrigues Júnior — João José Sinel de Cordes— «Abilio Augusto Valdês de Passos e Sousa — Jaime Afreiro— Jntónio Muria de Bettencourt Rodrigues — Júlio Cesar de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

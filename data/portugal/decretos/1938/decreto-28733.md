@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28733-1938-366780
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28733-1938-366780
+  content_url: https://files.diariodarepublica.pt/1s/1938/06/12800/09390940.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 677d84f67644de4f7555f2c016dfbda5bec2612849bdba04373dc1ceb2b0e2c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,74 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:49Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28733
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/06/12800/09390940.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/06/12800/09390940.pdf)
+
+Com fundamento no artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno décreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Justiça, um crédito especial de 416.000$, devendo a mesma importância ser adicionada, da forma que adiante se menciona, às seguintes verbas do capítulo 5.º do orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios:
+
+Cadeias Civis Centrais de Lisboa
+
+(Cadeias do Limoeiro, Móônicas, Monsanto e Caxias)
+
+Despesas com o material:
+
+Artigo 150.º — Aquisições de utilização permanente :
+
+2) Aquisição de móveis:
+
+d) Mobiliário . . ...... 20.000$00 e) Outros móveis ce. 10.000$00 30.000$00 Artigo 151.º — Despesas de conservação e aproveitamento do material: ' -
+
+1) De imóveis:
+
+db) Para reparações nas estradas/de Monsantoe Caxias. ......... 10.000$00 2) De semoventes :
+
+b) Veiculos com motor. . .......
+
+3) De móveis:
+
+a) Máquinas, aparelhos, instrumentos e utensílios 3.000$00 e) Outros móveis ..... 1.000$00
+
+Artigo 152.º— Material de consumo corrente :
+
+2) Impressos .....ccccrecc. :
+
+3) Diversos não especificados Ed Art. 2.º São anuladas as seguintes importâncias no capítulo 5.º do mesmo orçamento:
+
+. Pagamento de serviços:
+
+Artigo 153.º— Despesas de higiene, saúde e confórto:
+
+1) Serviços clínicos e de hospitalização . ... 75000400 1] Dm
+
+Diversos encargos:
+
+Artigo 157.º— Encargos administrativos :
+
+1) Alimentação e vestuário dos presos. . +... 341.000$00
+
+416.000$00 Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Junho de 1938. — AnTóNIO ÓSCAR DE FRrAGoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Beitencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Dugue.
+
+ESCS ODATOCSOCOCSCOIORTOALOAICICACOTTAS; ICO

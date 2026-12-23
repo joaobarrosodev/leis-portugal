@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40796-1956-298428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40796-1956-298428
+  content_url: https://files.diariodarepublica.pt/1s/1956/10/22000/16151616.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:07:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d96915b544dbeba1e46e198270d9d10dca31d0981488a04d90b1dae1f6800656
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:07:56Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40796
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/10/22000/16151616.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/10/22000/16151616.pdf)
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º E autorizada a prestação de serviço no Subsecretariado de Estado da Aeronáutica aos oficiais do Exército, na situação de reserva, que forem requisitados ao Ministério do Exército e cuja requisição merecer despacho favorável do Ministro do Exército.
+
+§ 1.º Os oficiais do Exército, na situação de reserva, que, nos termos deste artigo, vierem a prestar serviço no Subsecretariado de Estado da Aeronáutica ficarão na situação de «em diligência» e serão abonados da sua pensão de reserva pelo Ministério do Exército, o sômente da importância correspondente à gratificação legalmente devida pela prestação de serviço pelo Subsecretariado de Estado da Aeronáutica.
+
+§ 2.º As verbas a despender com as gratificações legalmente devidas pela prestação de serviço pelos oficiais do Exército, na situação de reserva, nos termos do corpo deste artigo serão suportadas pelo orçamento do Subsecretariado de Estado da Aeronâutica.
+
+Art. 2.º É autorizada a prestação de serviço no Ministério do Exército aos oficiais das forças aéreas, na situação de reserva, que forem requisitados ao Subse-AOLO DDD >> —— cretariado de Estado da Aeronáutica e cuja requisição merecer despacho favorável do Subsecretário de Estado da Aeronáutica.
+
+§ 1.º Os oficiais das forças aéreas, na situação de reserva, que, nos termos deste artigo, vierem a prestar ser-“viço no Ministério do Exército ficarão na situação de «em diligência» e serão abonados da sua pensão de reserva pelo Subsecretariado de Estado da Aeronáutica, e sômente da importância correspondente à gratificação legalmente devida pela prestação de serviço pelo Ministério do Exército.
+
+S 2.º As verbas a despender com as gratificações legalmente devidas pela prestação de serviço dos oficiais das forças aéreas, na situação de reserva, no Ministério do Exército serão suportadas pelo orçamento do Ministério do Exército, nos termos da alinea 9) do n.º 3.º do artigo 2.º do Decreto n.º 28 403, de 31 de Dezembro de 1937.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Outubro de 1956. — Fraxcisco Hrerxo Cravemo Lopes — António de Oliveira Salazar — Fernando dos Santos Costa — Ántónio Manuel Pinto Barbosa.
+
+ICGGGGGSSSSISS OSSOS SSSSSSOSSSSSSSSGSSSSSGHL

@@ -133,7 +133,7 @@ Presidência do Conselho de Ministros, 4 de abril de 2019. - O Primeiro-Ministro
 
 Carlos Alberto Couto da Silva
 
-Data de nascimento: 25 de abril de 1964
+Data de nascimento: [data]
 
 Naturalidade: Grijó - V. N. Gaia e Residente: Alvarelhos-Trofa
 
@@ -149,7 +149,7 @@ Outros:
 
 Presidência e Direção de diversas Coletividades; membro da Direção das Ligas de Amigos dos Hospitais de Santo Tirso e Santo António, entre outros.
 
-Cármen Filipa Ribeiro Dias Carneiro - Data de nascimento 26-10-1968
+Cármen Filipa Ribeiro Dias Carneiro - Data de nascimento [data]
 
 Habilitações Literárias:
 
@@ -183,7 +183,7 @@ Membro de várias Comissões Hospitalares nomeadamente, Comissão Oncológica, Q
 
 André da Fonseca e Silva
 
-Data de Nascimento: 5 de outubro de 1970
+Data de Nascimento: [data]
 
 Naturalidade: África do Sul e Residente: Rio Mau - Penafiel
 
@@ -205,7 +205,7 @@ De 1996 a 2001: Inspetor de Finanças do Quadro da Inspeção-Geral de Finanças
 
 De 1994 a 1996: Quadro superior do Banco Nacional Ultramarino (Grupo Caixa Geral de Depósitos) na área de empresas.
 
-Augusta Maria Pires Fernandes Morgado, nascida em 16 de novembro de 1979 em Lisboa.
+Augusta Maria Pires Fernandes Morgado, nascida em [data] em Lisboa.
 
 Habilitações Académicas
 
@@ -235,7 +235,7 @@ Integrou o grupo de trabalho, liderado pela Unidade Missão, para a formulação
 
 José Ribeiro da Costa Nunes
 
-Data de nascimento: 16 de abril de 1965
+Data de nascimento: [data]
 
 Naturalidade: Travanca - Amarante e Residente: Paranhos - Porto
 

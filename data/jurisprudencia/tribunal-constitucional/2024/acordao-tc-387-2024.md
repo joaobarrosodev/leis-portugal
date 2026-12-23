@@ -95,7 +95,7 @@ I - Relatório
 
 «(…)
 
-A. solteiro, maior, residente na Rua …, Lote …, …. Lisboa, Recorrente nos Autos à margem identificados, não se conformando com o Acórdão proferida pelo douto Tribunal, em que manteve a Decisão proferida pelo Tribunal da 1.a Instância, vem assim interpor o presente recurso para o Tribunal Constitucional, o que faz nos seguintes termos:
+A. solteiro, maior, residente na [morada], Recorrente nos Autos à margem identificados, não se conformando com o Acórdão proferida pelo douto Tribunal, em que manteve a Decisão proferida pelo Tribunal da 1.a Instância, vem assim interpor o presente recurso para o Tribunal Constitucional, o que faz nos seguintes termos:
 
 - O recurso é interposto ao abrigo da alínea b) do n.º 1 do artigo 70.º da Lei n.º 28/82, de 15 de novembro, na redação dada pela Lei n.º 85/89, de 07 de setembro;
 

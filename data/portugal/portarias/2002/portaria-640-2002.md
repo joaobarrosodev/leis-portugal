@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:146971:por
 title: Portaria n.º 640/2002
 short_title: null
-summary: Concessiona, pelo período de seis anos, a Luís Pereira Dias a zona de caça turística das Barradas, englobando vários
-  prédios rústicos sitos na freguesia e município de Grândola
+summary: Concessiona, pelo período de seis anos, a [nome] a zona de caça turística das Barradas, englobando vários prédios
+  rústicos sitos na freguesia e município de Grândola
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -116,7 +116,7 @@ Ouvido o Conselho Cinegético Municipal de Grândola:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a Luís Pereira Dias, entidade equiparada a pessoa colectiva com o n.º 803555210 e sede no Jardim Jacinto Neves, 14, Grândola, a zona de caça turística das Barradas (processo n.º 2880-DGF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Grândola, com uma área de 938,3365 ha.
+1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada], a zona de caça turística das Barradas (processo n.º 2880-DGF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Grândola, com uma área de 938,3365 ha.
 
 2.º A presente concessão fica condicionada, conforme parecer emitido pela Direcção-Geral do Turismo, à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra, no prazo de 12 meses a contar da data da notificação da aprovação do citado projecto, à verificação da conformidade da obra com o projecto aprovado e à legalização dos quartos previstos no pavilhão de caça.
 

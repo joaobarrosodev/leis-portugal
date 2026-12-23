@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10982-1925-211995
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10982-1925-211995
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/16800/08510851.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f79d21a2f7a5d24ecaa29ea200d968464ba1ec6c5d147a9bffdbfd135903908a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:41Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10982
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16800/08510851.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16800/08510851.pdf)
+
+Sob proposta do Ministro dos Negócios Estrangeiros, tendo ouvido o Conselho de Ministros e com fundamento no n.º 5.º do artigo 25.º da carta de lei de 9 de Setembro de 1908: hei por bem decretar que na proposta orcamental do Ministério dos Negócios Estrangeiros, mundada vigorar para o ano económico de 1924-1925, se efectuem as seguintes transferências:
+
+No capítulo 2.º do artigo 11.º «Despesas diversas das Legações...», para a rubrica 4.º do artigo 5.º «Despesas de expediente da secretaria e diversas. ..», à quantia de 23.000$.
+
+No capítulo 8.º do artigo 29.º «Despesas secretas indispensáveis à defesa nacional, vigilância de emigração e outras imprevistaso, para o artigo 31.º «Aquisição de mobiliário e outras despesas de instalação do Ministério no Palácio das Necessidades», 9.000$.
+
+Este decreto foi registado na Direcção Geral da Contabilidado Pública, nos termos do referido n.º 5.º do artigo 25.º da carta de lei de 9 de Setembro de 1908.
+
+O Presidente do Ministério e Ministro da Guerra e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Julho de 1925. — MAanvEL TerxEIRA Gomes — Ántónio Maria da Silva — Germano Lopes Martins — Augusto Casimiro Alves Monteiro — Eduardo Alberto Lima Basto — Fernando Augusto Pereira da Silva -— António Joaquim Machado do Lago Cerqueira — Manuel Gaspar de Lemos — Filemon da Silveira Duarte de Almeida — Eduardo Ferreira dos Santos Silva — António Alberto Torres Garcia. .

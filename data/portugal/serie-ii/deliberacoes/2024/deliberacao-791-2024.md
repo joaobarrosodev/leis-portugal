@@ -115,7 +115,7 @@ Nota curricular
 
 Nome: Sónia da Gama Pimentel de Paulo Soares.
 
-Data de nascimento: 17 de dezembro de 1970.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e formação:
 

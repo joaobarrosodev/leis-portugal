@@ -4,7 +4,7 @@ id: pt:dre:374038:por
 title: Decreto do Presidente da República n.º 62-G/2001
 short_title: null
 summary: Indulta, na parte não cumprida, pelo esforço desenvolvido na sua reinserção social por via de recuperação da toxicodependência,
-  a pena de prisão aplicada a Alexandre Antunes Alves
+  a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Alexandre Antunes Alves, de 33 anos de idade, no processo n.º 571/96 do 1.º Juízo Criminal de Competência Especializada do Tribunal Judicial da Comarca de Santarém, pelo esforço desenvolvido na sua reinserção social por via da recuperação da toxicodependência.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 33 anos de idade, no processo n.º [número] do 1.º Juízo Criminal de Competência Especializada do Tribunal Judicial da Comarca de Santarém, pelo esforço desenvolvido na sua reinserção social por via da recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

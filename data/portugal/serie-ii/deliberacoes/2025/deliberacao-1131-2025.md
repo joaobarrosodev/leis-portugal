@@ -113,7 +113,7 @@ Nome: Ruben Gonçalo Pacheco David.
 
 Nacionalidade: Portuguesa.
 
-Data de Nascimento: 27 de agosto de 1998.
+Data de Nascimento: [data].
 
 2 - Habilitações Académicas:
 

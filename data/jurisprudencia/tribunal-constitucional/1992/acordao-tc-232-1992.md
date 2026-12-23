@@ -109,7 +109,7 @@ Pelo exposto, anulo o acto recorrido.
 
 2 — Inconformada co­m esta sentença, a autoridade recorrida interpôs recurso para a 1.ª Secção do Supremo Tribunal Administrativo. Nas suas alegações sustentou que a interpretação da norma da alínea b) do n.º 2 do artigo 2.º do Decreto-Lei n.º 382/84 acolhida na sentença impugnada era ilegal, na medida em que o legislador teria querido corrigir a injustiça cometida relativamente aos primeiros-sargentos que se tinham visto impedidos de frequentar o curso de promoção a sargentos-ajudantes «por limitações de ordem etária impostas em outros dispositivos legais (Decretos-Lei n.os 920/78 e 941/76, ambos de 31 de Dezembro)» (a fls. 64). A expressão «desistência» abrangeria a desistência do curso após o início da frequência, bem como a desistência do próprio curso, antes do início da frequência do mesmo.
 
-Nas alegações do recorrido Alves Amorim, sustentou-se a correcção da interpretação formulada na 1.ª instância, considerando-se que a sentença sob recurso havia feito justiça, com base na correcta interpretação e aplicação das normas legais em causa, nomeadamente a do artigo 2.º, n.º 2, alínea b), do Decreto-Lei n.º 382/84. Pode ler-se aí:
+Nas alegações do recorrido [nome], sustentou-se a correcção da interpretação formulada na 1.ª instância, considerando-se que a sentença sob recurso havia feito justiça, com base na correcta interpretação e aplicação das normas legais em causa, nomeadamente a do artigo 2.º, n.º 2, alínea b), do Decreto-Lei n.º 382/84. Pode ler-se aí:
 
 Ora, nos termos do disposto no artigo 266.º da Constituição a actividade administrativa tem limites materiais internos, estando a Administração Pública obrigada a agir com justiça e imparcialidade, já que só desse modo pode ser cumprido o princípio constitucional da igualdade (a fls. 67 v).
 
@@ -133,7 +133,7 @@ Com efeito, se o sentido desse trecho fosse o de afastar as situações ocorrida
 
 O legislador não quis, certamente, solução tão aberrante. Em suma, a sentença recorrida, ao anular o despacho contenciosamente impugnado, errou, na interpretação e aplicação do artigo 2.º, n.º 2, alínea b), do Decreto-Lei n.º 382/84 (a fls. 79 a 81 v).
 
-3 — Desta decisão interpôs recurso para o Tribunal Constitucional o referido Alves Amorim, ao abrigo do artigo 70.º, n.º 1, alínea b), da Lei n.º 28/82, de 15 de Novembro, invocando que o acórdão do Supremo Tribunal Administrativo admitiu não ser inconstitucional, com referência aos artigos 13.º e 266.º da Constituição, a norma do artigo 2.º, n.º 2, alínea b), do Decreto-Lei n.º 382/84, de 4 de Dezembro.
+3 — Desta decisão interpôs recurso para o Tribunal Constitucional o referido [nome], ao abrigo do artigo 70.º, n.º 1, alínea b), da Lei n.º 28/82, de 15 de Novembro, invocando que o acórdão do Supremo Tribunal Administrativo admitiu não ser inconstitucional, com referência aos artigos 13.º e 266.º da Constituição, a norma do artigo 2.º, n.º 2, alínea b), do Decreto-Lei n.º 382/84, de 4 de Dezembro.
 
 O recurso veio a ser admitido, após o recorrente ter esclarecido, a convite do relator naquele Supremo Tribunal, que havia suscitado a questão de inconstitucionalidade daquela norma «na aplicação que dela faz o acto impugnado, por via do tratamento discriminatório que o prejudica quer na petição do recurso, quer, com expressa referência aos preceitos constitucionais dos artigos 13.º e 266.º, nas alegações perante a 1.ª instância (cfr. conclusões VII e VIII) e perante o STA (cfr. VII e IX)» (a fls. 87).
 

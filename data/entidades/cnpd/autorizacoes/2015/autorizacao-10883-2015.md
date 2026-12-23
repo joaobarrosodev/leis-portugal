@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:84038
 title: Autorização da CNPD n.º 10883/2015
 short_title: null
-summary: 'Guida Maria Baptista Marcelino da Ponte — Estudo intitulado "Psico-Oncologia: a influência de uma intervenção psicossocial
-  na Qualidade de Vida e Evolução do Cancro".'
+summary: '[nome] — Estudo intitulado "Psico-Oncologia: a influência de uma intervenção psicossocial na Qualidade de Vida e
+  Evolução do Cancro".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Guida Maria Baptista Marcelino da Ponte'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,13 +81,13 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 10993
 /2015
-Guida Maria Baptista Marcelino da Ponte notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Psico-Oncologia: a influência de uma intervenção psicossocial na
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Psico-Oncologia: a influência de uma intervenção psicossocial na
 Qualidade de Vida e Evolução do Cancro".
 Analisado o processo, foi proferido o Projeto de Autorização n.º 37/2015, de 29 de setembro de 2015, que determinava que o dado relativo ao número da habitação não poderia ser recolhido, pois era suscetível de identificar os seus residentes.
 Notificada para exercer o direito de audição que lhe assistia, nos termos do artigo 100.° do Código do Procedimento Administrativo aprovado pelo Decreto-Lei n.º 442/91, de 15 de novembro e revisto pelo Decreto-Lei n.º 6/96, de 31 de janeiro, a responsável pelo tratamento veio pronunciar-se declarando que concordava com os termos do Projeto.
 Deste modo, a CNPD vem converter em Autorização o Projeto supra mencionado.
 I. Pedido
-Guida Maria Baptista Marcelino da Ponte, no âmbito de Doutoramento em Psico-
+[nome], no âmbito de Doutoramento em Psico-
 Oncologia, na área da Psiquiatria, pela faculdade de Medicina de Lisboa, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Psico-Oncologia: a influência de uma intervenção psicossocial na Qualidade de Vida e Evolução do Cancro".
 Trata-se de investigação destinada a determinar a relação entre a melhoria da qualidade de vida e a evolução biológica do cancro, através da adaptação e validação
@@ -163,7 +163,7 @@ do mesmo artigo) e não é excessiva.
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Guida Maria Baptista Marcelino da Ponte;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Psico-Oncologia: a influência de uma intervenção psicossocial na Qualidade de Vida e Evolução do Cancro";
 Categoria de Dados pessoais tratados: código de participante; idade, género, raça, local de nascimento, área de residência, escolaridade, ocupação, estado civil, data do diagnóstico oncológico, localização do cancro, tratamentos, idas ao psiquiatra, medicação, outras doenças, instrumentos de avaliação psicológica (Performance status- índice de Karnofsky, Termómetro de Distress, Hospital Anxiety and Depression
 Rua de São Bento, 148-3° • 1200-821 LISBOA

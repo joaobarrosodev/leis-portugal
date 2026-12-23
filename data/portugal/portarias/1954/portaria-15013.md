@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15013-1954-639122
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15013-1954-639122
+  content_url: https://files.diariodarepublica.pt/1s/1954/08/19100/09570957.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:48:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 47983ec0191f1ec7908c0b3c166493995740a3822b7c9d71dc26c25ea5790670
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:48:37Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15013
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/19100/09570957.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/19100/09570957.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, ao abrigo do n.º 11 da base xcir da Lei Orgânica do Ultramar Português, aprovada pela Lei n.º 2066, de 27 de Junho de 1953, e nos termos. do § 1.º do artigo 156.º da Carta Orgânica em vigor, autorizar o Governo-Geral de Moçambique a substituir: a quantia de 10:000.000$, integrada na receita prevista na alínea c) do n.º 2) do artigo 121.º da tabela da. receita extraordinária do orçamento geral para 1953, aprovada pela Portaria n.º 14 398, de 22 de Maio domesmo ang, por igual importância dos saldos de exercícios findos, para compensação do crédito especial constante do capítulo 12.º, artigo 1270.º, n.º 1), alínea d), 2.º «Despesa extraordinária — Plano de Fomento — Pro-“grama de execução da 1.º fase, 1953 (Lei n.º 2058, de 29 de Dezembro de 1952) — Aproveitamento de recursos e povoamento — Transporte de energia eléctrica do Revué para a Beira», da tabela de despesa extraordinária do mesmo orçamento geral, revalidado pelo n.º 5) da Portaria n.º 14 700, de 9 de Janeiro de 1954. Este crédito destina-se a suportar o encargo relativo às obrigações da Sociedede Hidroeléctrica do Revué, autorizadas pelo artigo único do Decreto n.º 39 292, de 25 “de Julho de 1953.
+
+Ministério do Ultramar, 30 de Agosto de 1954. — Pelo Ministro do Ultramar, Raul Jorge Rodrigues Ventura, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de Mocambique.— E. Ventura.

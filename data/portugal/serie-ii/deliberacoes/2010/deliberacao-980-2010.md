@@ -109,9 +109,9 @@ Nota curricular
 
 Nome: Marta Isabel Cândido Dias Basto da Silva.
 
-Cartão do cidadão n.º 9457303.
+Cartão do cidadão n.º [número].
 
-Data de nascimento: 25 de Agosto de 1971.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 

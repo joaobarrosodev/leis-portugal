@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:81629
 title: Autorização da CNPD n.º 8679/2015
 short_title: null
-summary: Sara Raquel Lemos Rocha — Estudo sobre a "Prevalência da Enurase no Concelho de Chaves".
+summary: '[nome] — Estudo sobre a "Prevalência da Enurase no Concelho de Chaves".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sara Raquel Lemos Rocha'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 96 79/2015
 I. Pedido
-Sara Raquel Lemos Rocha notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre a "Prevalência da Enurese no Concelho de Chaves".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre a "Prevalência da Enurese no Concelho de Chaves".
 O objetivo principal do estudo consiste em descrever e analisar a prevalência da enurese na comunidade em idade escolar e avaliar a proporção de pais de crianças enuréticas que procuraram auxílio nos Cuidados de Saúde Primários.
 O estudo decorrerá nas Escolas do Ensino Básico públicas pertencentes aos três agrupamentos de escolas e escolas privadas de Chaves e consistirá na aplicação de um questionário aos pais/encarregados de educação que consintam na participação.
 Os questionários serão objeto de codificação, ficando a chave na posse da responsável.
@@ -130,7 +130,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição acima fixada, consignando-se o seguinte:
-Responsável pelo tratamento: Sara Raquel Lemos Rocha;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre a "Prevalência da Enurese no Concelho de Chaves";
 Categoria de Dados pessoais tratados: código de participante; Prevalência de enurese; mês e ano de nascimento da criança; Sexo; Ano de Escolaridade; Escola;
 Profissão Mãe; Profissão Pai; Escolaridade dos pais/cuidadores; Número de irmãos mais velhos/novos; História de enurese nos pais; Presença de queixas urinárias diurnas na criança, Tipo de queixa apresentada, História de enurese na criança, Idade em que deixou de ser enurético, Frequência com que tem perdas noturnas, Duração do período em que houve perdas, Reação dos irmãos perante a enurese, Idade do irmão mais novo, Voltar a ter enurese após 6 meses secos Razões propostas para voltar a molhar a cama, Comportamento da criança perante a enurese, Alteração da relação com os pares Forma como a relação é afetada, Preocupação gerada nos pais pela enurese, Motivo da ausência de preocupação, Motivo da presença de preocupação, Causa apontada para a enurese, Mantém a enurese em segredo, Sente-se responsabilizado pela enurese, Sente-se aliviado quando fala sobre a enurese,

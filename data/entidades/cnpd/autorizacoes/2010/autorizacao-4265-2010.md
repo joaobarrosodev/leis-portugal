@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25443
 title: Autorização da CNPD n.º 4265/2010
 short_title: null
-summary: PEDRO MIGUEL AGUIAR MARTINS — Videovigilância - Instalações - Rua do Pilar - Fajá de Cima - Ponta Delgada
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PEDRO MIGUEL AGUIAR MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 6838/09
-AUTORIZAÇÃO N.° 4265/2010 1. Pedro Miguel Aguiar Martins veio notificar os tratamentos de videovigilância.
+AUTORIZAÇÃO N.° 4265/2010 1. [nome] veio notificar os tratamentos de videovigilância.
 (Rua do Pilar n°24 - Fajã de Cima - Ponta Delgada)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras no bar e sala.
@@ -99,7 +99,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (?).
 As câmaras no bar devem apenas dirigir-se à zona de pagamento sem que se capte nunca as zonas de mesas.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.° 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Pedro Miguel Aguiar Martins.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

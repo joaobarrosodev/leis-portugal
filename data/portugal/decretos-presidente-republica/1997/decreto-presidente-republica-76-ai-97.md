@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:189875:por
 title: Decreto do Presidente da República n.º 76-AI/97
 short_title: null
-summary: Revoga, por indulto, a pena acessória de demissão aplicada a Celestino Alvelos
+summary: Revoga, por indulto, a pena acessória de demissão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de demissão aplicada a Celestino Alvelos, de 51 anos de idade, no processo n.º 251/84 do 1.º Juízo Criminal do Tribunal Judicial de Matosinhos é revogada, por indulto.
+A pena acessória de demissão aplicada a [nome], de 51 anos de idade, no processo n.º [número] do 1.º Juízo Criminal do Tribunal Judicial de Matosinhos é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1997.
 

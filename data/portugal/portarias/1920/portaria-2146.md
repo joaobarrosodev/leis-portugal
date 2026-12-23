@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2146-1920-633364
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2146-1920-633364
+  content_url: https://files.diariodarepublica.pt/1s/1920/02/02800/02490249.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:40:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e693b2c7d6fdf4aae6fc4a2138a2381bfb9f5373d257dc34d5c8580fb5d7591
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:40:42Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2146
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/02800/02490249.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/02800/02490249.pdf)
+
+Tendo pela lei n.º 400, de 31 de Agosto de 1915, revertido para o Estado, como compensação dos aumentos de vencimento por êle concedidos aos funcionários das secretarias dos governos civis, os emolumentos cobrados nessas secretarias; e tendo o decreto com fórça de lei n.º 4:115, de 20 de Abril de 1918, restabelecido o regime anterior à mencionada lei consignando a partilha, polos aladidos funcionários, em metade dos emolumentos cobrados nas mesmas secretarias conforme o estabelecido no capítulo 4.º da tabela aprovada por lei de 23 de' Agosto do 1887, elevados, porêm, a0 dôbro, menos, contudo, quanto ao de passaportes, que nessa tabela era já de mais do dôbro do emolumento fixado na lei de 27 de Abril de 1907, mantendo-se não obstante a aludida compensação, por que mantidos permaneceram os referidos aumontos de vencimento, pois a metade restante continua à reverter para o Estado ao qual, no regime da-lei n.º 400, competia o encargo das despesas do expediente das secretarias dos governos civis, despesas quo pela ceita de emolumentos a partilhar polos funcionários, o uo não tem sido observado; e sendo insistentes os podidos dos governos civis para refórço, nos futuros orcamentos, da respectiva verba de expediente: manda o Govêrno da República Portuguesa, pelo Ministro do Tnterior, declarar que as aludidas despesas serão pagas de harmonia com o estabelecido na referida tabela, só depois sendo divisíveis pelos funcionários os emolumentos cobrados, nos termos do artigo 2.º do decreto n.º 4115 e mesma tabela, mantendo-se como subsídios concedidos pelo Estado para tais despesas em cada govêrno civil as verbas quo a elas tenham sido respectivamente consignadas no orçamento para o ano econômico do 1917-1918.
+
+Paços do Govêmo da República, 7 de Fevereiro de 1920.— O Ministro do Interior, Domingos Leite Pereira.

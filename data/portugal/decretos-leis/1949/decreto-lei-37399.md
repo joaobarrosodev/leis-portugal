@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37399-1949-385653
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37399-1949-385653
+  content_url: https://files.diariodarepublica.pt/1s/1949/05/09300/03100310.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:23:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b3170bd55e36d8d4ee6bccfcc5cca5906484974fd8a8eadcd4674df72f50cd54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,56 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:23:37Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37399
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/05/09300/03100310.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/05/09300/03100310.pdf)
+
+Com a publicação das Leis n.ºº 2:014, de 27 de Maio de 1946, e 2:017, de 25 de Junho de 1946, e demais legislação complementar, foram largamente ampliadas as funções da Junta de Colonização Interna, o que levou a reorganizar os seus serviços pelo Decreto-Lei n.º 36:053, de 19 de Dezembro de 1946.
+
+Não era fácil prever com exactidão os meios de acção com que a Junta devia ser dotada para bem desempenhar as tarefas que lhe eram confiadas, pelo que, principalmente no que se refere a pessoal administrativo, não se foi além do julgado indispensável de momento.
+
+Quase um ano decorrido, com o regime estabelecido pela lei de melhoramentos agrícolas, em pleno funcionamento, e com a execução do plano geral de aproveitamento dos baldios reservados, que se encontra em curso, reconhece-se que as necessidades de pessoal são reais, e adiar a revisão do assunto seria comprometer a realização dos planos superiormente aprovados, e que se consideram de grande importância para o fomento económico do País.
+
+Por outro lado, considera-se aconselhável rever algumas disposições que a prática revelou não se adaptarem às necessidades dos serviços especiais da Junta.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O presidente da Junta de Colonização Interna pode autorizar despesas da classe «Despesas com o material» até 20.000$ e da classe «Pagamento de serviços e diversos encargos» até 5.000, para cada espécie ou natureza de despesa e em cada mês.
+
+Art. 2.º À função atribuída ao conselho técnico pelo n,º 2.º do artigo 17.º do Decreto-Lei n.º 36:053, de 19 de Dezembro de 1946, passa a ser exercida pelo çonselho administrativo.
+
+Art. 3.º No quadro do pessoal da Junta de Colonização Interna são feitos os seguintes aumentos:
+
+Unidades Categorias Vencimento
+
+1 Inspector à... J 1 jCbefedesecção. .. 12.120 0100... 3 1 Segundo-ofieial 1... 0.0... N 1 Terceiro-oficial à... 12000... Q 1 Ajudante de tesoureiro à... 1.0.1.0... Ss: 2 Escriturários de 1.º classe. 1... 1... Ss 4 Escriturários de 2.º classe. 1... 1... v 6 Dactilógrafos . . ... - O U 1 Continuo de 2.º classe... 1... 1... x Art. 4.º O inspector será escolhido pelo Ministro da Economia de entre os chefes de secção licenciados em Ciências Económicas e Financeiras, sobre proposta do presidente da Junta.
+
+Art. 5.º Quando não haja funcionários reunindo as condições legais, o Ministro da Economia poderá nomear para os lugares de inspector e chefe de secção, sobre proposta do presidente da Junta, indivíduos licenciados em Ciências Económicas e Financeiras ou em Direito.
+
+Art. 6.º Aplica-se ao inspector o disposto no artigo 37.º do citado Decreto-Lei n.º 36:053.
+
+Art. 7.º O lugar de tesoureiro passa a ser incluído no grupo N do artigo 12.º do Decreto-Lei n.º 26:115, de 23 de Novembro de 1935, continuando o seu actual titular nele provido sem mais quaisquer formalidades.
+
+Art. 8.º Os lugares de tesoureiro e ajudante de tesoureiro serão providos por nomeação do Ministro da Economia, sobre proposta do presidente da Junta.
+
+Art. 9.º Aos concursos de admissão do pessoal, regulamentados pelo Decreto n.º 36:113, de 23 de Janeiro de 1947, só podem concorrer indivíduos do sexo masculino, excepto se se destinarem aos lugares de escriturários de 2.º classe e'de dactilógrafos.
+
+Publique-se € cumpra-se como nele se contém.
+
+Paços do Governo da República, 4 de Maio de 1949. — AnTÓNIO ÓscAR DE FrAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite— Fernando dos Santos Costa— Américo Deus Rodrigues Thomas — José Caeiro da Matta— José Frederico do Casal Ribeiro Ulrich— Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

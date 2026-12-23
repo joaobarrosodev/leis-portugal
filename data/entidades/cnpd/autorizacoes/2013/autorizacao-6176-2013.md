@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:56709
 title: Autorização da CNPD n.º 6176/2013
 short_title: null
-summary: Maria Lúcia Casal Bernardo — Formulário de Notificação Geral Processo Notificação Geral - criado electrónicamente
-  pelos formulários Finalidade Prescrição medicamentosa electrónica…
+summary: '[nome] — Formulário de Notificação Geral Processo Notificação Geral - criado electrónicamente pelos formulários
+  Finalidade Prescrição medicamentosa electrónica…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Lúcia Casal Bernardo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.9 7915/2013 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 6/76 / 2013 1. O pedido
-Maria Lúcia Casal Bernardo notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico, utilizando a aplicação da MedicineOne®, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os setores e etapas de atendimento do utente, nas quais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico, utilizando a aplicação da MedicineOne®, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os setores e etapas de atendimento do utente, nas quais se incluem:
 1. Registo dos dados administrativos do utente;
 2. Registo da atividade clínica relacionada com cada episódio;
 3. Prescrição medicamentosa eletrónica;
@@ -173,7 +173,7 @@ DE PROTECÇÃO DE DADOS
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento, é a esta que cabe assegurar o resultado da efetiva segurança da informação e dos dados tratados.
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos n.°s 1 e 4 do artigo 27.°, alínea a) do artigo 28.° e 30.° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites supra fixados, regista-se o tratamento de dados pessoais nos seguintes termos:
-1. Responsável: Maria Lúcia Casal Bernardo 2. Categorias de dados pessoais tratados: Nome, n.º do processo, n.º de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica, diagnóstico, prognóstico, referenciação a especialidades, baixas, atos de enfermagem, dados dos MCDT's, dados sobre os medicamentos prescritos, identificação do prescritor, código do local de prescrição e dados da receita (número da receita, data da prescrição, tipo de receita - renovável/ não renovável) - regime especial de comparticipação, dados de marcação de consultas e de faturação.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Nome, n.º do processo, n.º de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica, diagnóstico, prognóstico, referenciação a especialidades, baixas, atos de enfermagem, dados dos MCDT's, dados sobre os medicamentos prescritos, identificação do prescritor, código do local de prescrição e dados da receita (número da receita, data da prescrição, tipo de receita - renovável/ não renovável) - regime especial de comparticipação, dados de marcação de consultas e de faturação.
 3. Finalidade: Gestão do processo clínico e prescrição medicamentosa eletrónica.
 4. Entidades a quem podem ser transmitidos:
 - ACSS, no âmbito do Sistema de Conferência de Faturas de Medicamentos, sem transmissão de dados pessoais dos utentes;

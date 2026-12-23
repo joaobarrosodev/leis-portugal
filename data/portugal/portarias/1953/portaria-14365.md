@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14365-1953-528872
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14365-1953-528872
+  content_url: https://files.diariodarepublica.pt/1s/1953/05/09100/07140714.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:13:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e0c1dfae48ae36d970aadf8f9fa1631b992210f95a386c1dcb5e3a5b95db384
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:13:26Z'
+  checked_at: '2026-12-23T14:49:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14365
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/05/09100/07140714.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/05/09100/07140714.pdf)
+
+O artigo 14.º do Decreto-Lei n.º 38 701, de 28 de -Março de 1952, determina que os preços e qualidades de açúcar para venda ao público deverão ser fixados, para cada ano cultural, por portaria do Ministério da Economia,
+
+A política de estabilidade seguida não consente, por agora, a alteração dos preços e condições gerais de abastecimento fixados pela Portaria n.º 13 907, de 28 de Março de 1952.
+
+Entretanto, em face dos stocks existentes, é possível facultar ao público a 6560 por quilograma o acúcar cristal ultramarino, passando, assim, o consumidor a, ter à sua disposição um açúcar de qualidade superior, ao preço mais reduzido do areado branco:
+
+Nestes termos: ,
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia: .
+
+1.º Continuam livres, no continente, o consumo e a cireulação do açúcar;
+
+2.º Conjuntamente com os açúcares areado branco e areado corrente, aos preços estabelecidos pela Portaria n.º 13007, de 28 de Março de 1952, poderá ser lançado no consumo açúcar cristal para ser vendido ao. público ao mesmo preço do areado branco ;
+
+3.º O Grémio dos Armazenistas de Mercearia, com a colaboração dos três Grémios dos Retalhistas, promoverá o abastecimento do País quanto a açúcar e, através da delegação do Governo junto dos mesmos Grémios e dos organismos disciplinadores das indústrias que utilizam aquele produto como matéria-prima, promoverá também o abastecimento dessas indústrias, dentro do sistema até agora seguido, mantendo-se à obrigatoriedade estabelecida pelo n.º 4.º da citada portaria ;'
+
+4.º Mantém-se o preço fixado para os açúcares cristal e granulado quando destinados a fins industriais ;
+
+5.º À contravenção ao disposto na Portaria n.º 13 907, na parte em que a presente a não altera e, «lesignadamente, no que respeita às infracções do sistema de abastecimento em vigor, sujeita os infractores a procedimento criminal, nos termos do Decreto-Lei n.º 35 809, de 16 de Agosto de 1946. .
+
+Ministério da Economia, 4 de Maio de 1953.— 0 Ministro da Economia, Ulisses Cruz de Aguiar Cortês.

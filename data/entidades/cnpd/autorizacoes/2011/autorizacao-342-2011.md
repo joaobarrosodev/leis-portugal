@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26981
 title: Autorização da CNPD n.º 342/2011
 short_title: null
-summary: CÁTIA CRISTINA PEIXINHO REIS — Estudo (Tese de Mestrado) acerca da Artitre Reumatóide
+summary: '[nome] — Estudo (Tese de Mestrado) acerca da Artitre Reumatóide'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CÁTIA CRISTINA PEIXINHO REIS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 332/2011
 AUTORIZAÇÃO N.° 312 12011
-Cátia Cristina Peixinho Reis, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar as variáveis genéticas, demográficas, hormonais, ambientais, critérios clínicos e doenças associadas à artrite reumatóide na população portuguesa.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar as variáveis genéticas, demográficas, hormonais, ambientais, critérios clínicos e doenças associadas à artrite reumatóide na população portuguesa.
 Serão incluídos no estudo os doentes com a patologia em estudo e doentes com Osteoartrose
 - que constituirão o grupo de controlo - seguidos pelo Dr. Mário Vieira Queiroz.
 O médico assistente, investigador no estudo, solicitará consentimento, cuja declaração deverá ser arquivada no processo clínico do doente.
@@ -101,7 +101,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim, nos termos dos n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art.
 30º da Lei de Protecção de Dados autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Cátia Cristina Peixinho Reis
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para avaliar as variáveis genéticas, demográficas, hormonais, ambientais, critérios clínicos e doenças associadas à artrite reumatóide na população portuguesa.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (sexo, dade, naturalidade, zona onde reside, peso, altura, classe social, anos de escolaridade, meio urbano/rural), critérios de diagnóstico, dados clínicos, factores de risco genéticos/hormonais/dietéticos/outros, factores de protecção, doenças como factores de risco, factores desencadeantes e doenças associadas.
 Entidades a quem podem ser comunicados: Não há.

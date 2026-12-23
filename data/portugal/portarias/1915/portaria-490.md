@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Por lapso o diário n.º 199 do ano 1915 foi impresso com o ano 1916.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/490-1915-415036
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/490-1915-415036
+  content_url: https://files.diariodarepublica.pt/1s/1915/10/19900/10511051.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:11:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 80e15296d3d78551dd3ce0fdbe036eb92c438c79a11da51f3f6288e72e261060
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:11:01Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 490
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/10/19900/10511051.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/10/19900/10511051.pdf)
+
+Atendendo ao pedido da Câmara Municipal de Vonzela, para que lhe seja/cedida a avenida. que dá acesso à estação de caminhos de ferro daquela vila, e qué está a cargo da companhia concessionária do caminho de ferro do Vale do Vouga, bem como parte do talude -do terrapleno da estação para q substituir par um muro de suporte para melhor comunicação com o caminho público que atravessa a linha na passagem superior ao quilóme-. tro 106,230:
+
+Manda o Govêrno da República Portuguesa, conformando-se com o parecer do Conselho Superior de Obras Públicas e Minas, que se faça à referida Câmara Municipal a cedência pedida, visto; ser considerado sobrante o talude "do terrapleno da estação, observando-se, porém, as seguintes condições:
+
+1.º Que a avenida fique encorpórada na viação municipal e sua conservação a cargo da Câmara.
+
+2.2 Que o muro seja construido no limite da faixa cedida, assentando-se sôbre"êle uma vedação que assegure o isolamento e resguardo da estação, devendo prolongar-se transversalmente à avenida para serem colocadas às cancelas de maneira a vedar o pátio.
+
+- 8.º Que esta obra seja feita pela Camara de acôrdo com o serviço de via é obras da: companhia.
+
+4.º Finalmente, que o projecto das obras á executar seja próviamente apresentado. para ser apreciado.
+
+Dada nos Paços do Governo da República 'em 28 de Setembro e publicada em 1 de Ontubro de 1915. O Ministro do Fomento, Manuel Monteiro.
+
+Y Pira o Director Fiscal de Exploração de Caminhos de Ferro.

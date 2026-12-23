@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15070-1928-646932
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15070-1928-646932
+  content_url: https://files.diariodarepublica.pt/1s/1928/02/04500/03680368.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:42:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2eef6aabd415a544443e45b743ec025b7960a86424ff9c77a92822441ca5c699
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:42:12Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15070
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/04500/03680368.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/04500/03680368.pdf)
+
+Considerando que as disposições do decroto n.º 14:613 são somente aplicáveis aos engenheiros do quadro do Ministério do Comércio e Comunicações em comissão na Direcção Geral de Caminhos de Ferro;
+
+Considerando que nesta Direcção Geral estão em comissão de serviço engenheiros pertencentes a outros quadros, em especial do quadro privativo dos Caminhos do Ferro do Estado, a quem assiste todo o direito em aproveitar das disposições do referido decreto;
+
+Usando da faculdade quo me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Ropartições :
+
+Hei por bem decretar, para valer como lei, o seguinto:
+
+* Artigo 1.º São extonsivas aos engenheiros c agentes * técnicos de engenharia quo prestarem serviço na Direcção Geral de Caminhos de Ferro as disposições do deereto n.º 14:613, de 19 de Novembro de 19927.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Dotermina-se portanto a todas as autoridades a quem o conhecimento o execução do presente decreto com força de lei pertoncer o cumpram o façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar o correr. Dado nos Paços do Govêrno da República, em 14 do Fevereiro de 1928. — AxTóNIO ÔScar DE Fragoso Carmoxa— José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa— Agnelo Portela — António Maria de Bettencourt Rodrigues — Alfredo-Augusto de Oliveira Machado e Costa — Artur Ivens Ferraz— José Alfredo Mendes de Magalhães — Felisberto: Alves Pedrosa.
+
+, opa
+
+Divisão €6 Exploração Vs

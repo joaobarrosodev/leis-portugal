@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:89003
 title: Autorização da CNPD n.º 2917/2016
 short_title: null
-summary: Rosa Maria Rufino Figueiredo — Sondagens e Inquéritos de opinião
+summary: '[nome] — Sondagens e Inquéritos de opinião'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rosa Maria Rufino Figueiredo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 29/7 12016
 I. Pedido
-Rosa Maria Rufino Figueiredo, no âmbito de Mestrado em Ciências da Educação -
+[nome], no âmbito de Mestrado em Ciências da Educação -
 Educação Especial, notificou à Comissão Nacional de Protecção de Dados (CNPD), um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado iPerceções dos pais e dos professores das crianças com autismo na relação escola/família".
 O objetivo principal do estudo consiste em conhecer a perceção dos pais e dos professores (ensino regular e educação especial) sobre a relação escola/família na promoção da inclusão dos alunos com autismo
 Os participantes no estudo serão os pais e professores de alunos com autismo da
@@ -116,7 +116,7 @@ Processo N.° 1821/2015 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Rosa Maria Rufino Figueiredo;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Perceções dos pais e dos professores das crianças com autismo na relação escola/família";
 Categoria de Dados pessoais tratados: voz; imagem; opiniões.
 Entidades a quem podem ser comunicados: Não há.

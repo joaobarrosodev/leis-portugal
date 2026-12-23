@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10340-1943-594132
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10340-1943-594132
+  content_url: https://files.diariodarepublica.pt/1s/1943/02/04300/01490150.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:10:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4850fc610efe7090f2e4e5d107e5b81d8f54bd3e44f740be8a797b561b6787a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:10:27Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10340
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/04300/01490150.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/04300/01490150.pdf)
+
+Considerando que as circunstâncias do momento não justificam que se mantenham em vigor as disposições dos artigos 53.º e 76,º da tarifa geral aprovada pelo decreto n.º 12:863, de 7 de Dezambro de 1926, com a redacção que posteriormente lhes foi dada pelo decreto n.º 18:880, de 22 de Setembro de 1930, sôbre transporte de veículos acondicionados ou não ;
+
+Convindo, por outro lado, estabelecer doutrina quanto às taxas a aplicar a tais transportes quando constituam um só volume por agrupamento ou sobreposição :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do artigo 2.º do decreto-lei n.º 27:665, de 24 de Abril de 1937, que a actual redacção dos artigos 53.º, 16.º, Ti.º é 79.º da tarifa geral para transportes em grande e pequena velocidade, aprovada pelo decreto n.º 12:863, de 7 de Dezembro de 1926, seja substituída pela se-" guinte:
+
+Artigo 53.º Os veículos, acondicionados ou não, de pêso superior a 3:000 quilogramas e bem assim os de comprimento superior a 6”,5 nas linhas de via larga e a 5 metros nas de via reduzida só podem ser aceitos a transporte, em grande velocidade, mediante ajuste prévio.
+
+§ único. A doutrina dêste artigo é ainda de aplicar ao volume em que dois ou mais veículos tenham sido agrupados, e cujo pêso exceda 3:000 quilogramas ou cujo comprimento seja superior a 6”,5 nas linhas de via larga e a 5 metros nas de via reduzida.
+
+Artigo 76.º Os veículos cujo transporte exija o emprêgo de mais de um vagão são taxados por tantas unidades (veículos) quantos os vagões empregados.
+
+8 único. A doutrina dêste artigo é ainda de aplicar a cada um dos veículos que forem apresentados a despacho agrupados em um mesmo volame cujo transporte exija o emprêgo de mais de um vagão.
+
+Artigo 77.º São taxados a pêso, como simples mercadoria da 1.º classe, nas condições estipuladas no capítulo xH, os veículos cujo pêso unitário exceda 3:000 quilogramas por vagão empregado. Dl] mea
+
+§ único. A doutrina dêste artigo é ainda de apli-. car ao volume em que dois ou mais veícalos tenham sido agrupados, ficando neste caso cada veículo que constitua o volume sujeito ao mínimo de cobrança correspondente a 3:000 quilogramas por vagão empregado.
+
+Artigo 79.º Os veículos de pêso superior a 20:000 quilogramas e bem assim os de comprimento superior a 21 metros na via larga e a 16 na via reduzida só podem ser aceites a transporto mediante ajuste prévio.
+
+§ único. A doutrina dêste artigo é ainda de aplicar ao volume em que dois ou mais veículos tenham sido agrupados e cujo pêso exceda 20:000 quilogramas ou cujo comprimento seja. superior a 67,6 nas linhas de via larga e a 5 metros nas de via reduzida.
+
+Ministório das Obras Públicas e Comunicações, 23 de Fevereiro de 1943. Pelo Ministro das Obras Públicas e Comunicações, Roberto Espregueira Mendes, Sub-Secretário de Estado das Obras Públicas e Comunicações. IOOOGOCLOOGOGOGOO0C000090000000000000000)000000G

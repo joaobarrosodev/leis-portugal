@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6450-1929-290410
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6450-1929-290410
+  content_url: https://files.diariodarepublica.pt/1s/1929/11/25400/22832284.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:30:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ffcfa4481386c1f09e950c4f6a654926450a865b786c9b854cd6c9569aca8e8c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:30:15Z'
+  checked_at: '2026-12-23T14:49:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6450
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/25400/22832284.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/25400/22832284.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que, ao abrigo do n.º 4.º do artigo 31.º da organização dos serviços postais, telegr áficos, telefônicos, semafóricos e da fiscalizacão das “Indústrias eléctricas em vigor, seja aberta à exploração a linha: telefónica Castelo Branco-Covilhaã, e que às comunicações trocadas com a rêde da Covilhã e com o pôsto público do Teixoso sejam aplicadas as seguintes taxas:
+
+- Entro Covilhã ou Teixoso e Castelo Branco 3550
+
+De Covilhã ou-de Teixoso para:
+
+Abrantes, Alforrarede, Alvega, Rossio de
+
+Abrantes, Rio de Moinhos, Praia, Constância e Barquinha .'.... . 5500 Outras localidades do distrito dé “Santarém 6500 Elvas e Arronches . ... cc 6550 Outras localidades do distrito “de Portalegre 5550. Localidades do distrito de Viseu e Coimbra 5350 Localidades do distrito do Leiria . .. 6500 Localidades dos distritos de Lisboa e Setúbal 7500 Localidades dos distritos do Pôrto e Aveiro 7500 . Localidades dos distritos de Viana do Castelo, Braga e Vila Real. +... . 0... 8500 “Paços do Governo da República, 30 do. Outubro de 1929. — O Ministro do Comércio e Comunicações, João Antunes Guimarães,
+
+- Para o engenheiro administrador geral dos correios e telégratos.

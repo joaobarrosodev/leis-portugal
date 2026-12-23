@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8774-1937-427638
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8774-1937-427638
+  content_url: https://files.diariodarepublica.pt/1s/1937/08/18300/08030803.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:21:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9487086f4b44971a55a22c963254e73372f1ce39e6a9fbe974e325e3edeec1cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:21:02Z'
+  checked_at: '2026-12-23T14:49:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8774
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18300/08030803.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18300/08030803.pdf)
+
+Pretendendo a comissão administrativa da Câmara Municipal da Azambuja construir uma estrada que ligue as povoacões de Alcoentre a Manique do Intendente, necessita que a lesma estrada atravesse terrenos pertencentes a êste Ministério, destinados à Colónia Penitenciária de Alcoentre, oferecendo em troca o caminho que ali passa e que ficará inutilizado.
+
+Verificando-se que a referida Colónia receberá sobeja compensação com a dita troca e que os terrenos solicitudos se encontram muito distantes do centro das edificações e do movimento do futuro estabelecimento pristonal:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça, que sejam cedidos à Câmara Municipal do concelho da Azambuja os terrenos absolutamente indispensáveis para a construção de uma estrada que ligue as povoações de Alcoentre e Manique do Intendente, que se encontram na posse dâste Ministério e se acham destinados à instalação da Colônia Penitenciária de Alcoentre, o que será feito por permuta com o cami. nho que ali existe e que é cedido pela aludida Câmara Municipal, ficando o director da Colónia Penal Agrícola António Macieira, de Sintra, a cargo de quem está provisóriamente a administração e exploração das propriodades do Estado àquele fim destinadas, incumbido de, como representante deste Ministério, intervir em todas as diligências tendentes à efectivação da citada permuta.
+
+Ministério da Justiça, 7 de Agosto de 1937. - O Ministro da Justiça, Manuel Rudriques Júnior.
+
+er SK, DECO CAD AD DCD CA nim

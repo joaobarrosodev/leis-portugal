@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10459-1925-436414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10459-1925-436414
+  content_url: https://files.diariodarepublica.pt/1s/1925/01/01000/00510051.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:37:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3fc138620a5dea0fadf9f8d270016dedf9af4027d53f1a3d67e63bdd1e35f8a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:37:33Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10459
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01000/00510051.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01000/00510051.pdf)
+
+Considerando que, por decreto de 3 de Outubro de 1913, publicado no Diário do Govêrno n.º 235, de 8 do mesmo mês e ano, foram cedidos, a título de arrendamento, à Câmara Municipal do concelho de Pombal, para instalação de escola oficial de ensino primário, a antiga residôncia e passal do pároco da freguesia do Louriçal, do referido concelho ;
+
+Atendendo a que a Câmara cessionária nunca utilizou os bens cedidos e antos os arrendou a um par.icular, contra O que expressamente dispõe a segunda parte do artigo 6.º da lei n.º 420, de 11 de Setembro de 1915;
+
+Sob proposta do Ministro da Justiça e dos Cultos e nos termos do citado artigo 6.º da lei n.º 420, de 11 de Setembro de 1915:
+
+Hoi por bem decretar que seja declarado nulo e sem efeito o decreto de 3 de Outubro de 1913, publicado no Diário do Govêrno n.º 235, de 8 do mesmo mês é ano, cedeudo à Câmara Municipal do coneriho de Pombal, distrito de Leiria, a título de arrendamento, para instalação da escola de ensino primário geral da freguesia do Louriçal, do mencionado concelho, a antiga residência e passal do pároco da citada freguesia e que estos bens sejam definitivamento encorporados nos próprios da Fazenda Nacional.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Governo da República, 14 de Janeiro de 1925. ManugL TerxeIRA GOMES — Pedro Augusto Pereira de Castro.

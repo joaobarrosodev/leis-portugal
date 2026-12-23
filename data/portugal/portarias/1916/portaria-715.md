@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/715-1916-270226
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/715-1916-270226
+  content_url: https://files.diariodarepublica.pt/1s/1916/07/13900/06980698.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 87a2070a9bd056ab44bda291c2440d0607f06defd18d63eedd256a962c275b62
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:05Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 715
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/13900/06980698.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/13900/06980698.pdf)
+
+Atendendo ao agravamento dos encargos, provenientes da guerra europeia, que sôbre-modo influem nos prodatos necessários para a exploração dos caminhos de ferro; k« Considerando que, por portarias de 28 de Fevereiro é 2 de Março do corrente ano, foi autorizada & aplicação de uma sobretaxa até 25 por cento sôbre a maioria das tarifas, com o fim de não só atenuar o agravamento dos encargos da exploração mas também de beneficiar o pessoal ferro-viário :
+
+Manda o Govêrno da República Portuguesa, tendo em vista os pareceres do Conselho de Tarifas e da Repartição de Caminhos de Ferro, que, durante o prazo de um - ano, seja autorizada a Companhia Nacional de Caminhos de Ferro a aplicar a sobretaxa de 25 por cento nas' mesmas condições e com.as mesmas isenções em que foi concedido para as linhas do Estado e Companhias sem subvenção, sendo metade da referida sobretaxa escriturada como receita fora do tráfego.
+
+Paços do Govêrno da República, 12 de Julho de 1916. — O Ministro .do. Trabalho e Previdência Social, António Maria da Silva. — ist

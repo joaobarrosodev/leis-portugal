@@ -146,7 +146,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos denominados «Quinta de Cima», «Herdade do Alto», «Courela Sanchares» e «Sanchares», sitos na freguesia do Torrão, município de Alcácer do Sal, com uma área de 953,5006 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de seis anos, a José Manuel Sena de Oliveira, entidade equiparada a pessoa colectiva com o n.º 807134090 e sede na Quinta Bacelos do Gato, Rua da Liberdade, 71, Casal do Marco, Seixal, a zona de caça turística da Quinta de Cima e outras (processo n.º 2570-DGF).
+2.º Pela presente portaria é concessionada, pelo período de seis anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Quinta de Cima e outras (processo n.º 2570-DGF).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra no prazo de 12 meses a contar da data de notificação da aprovação do projecto, à verificação da conformidade da obra com o projecto aprovado e à conclusão do procedimento relativo à legalização do alojamento previsto para o Monte de Sanchares.
 

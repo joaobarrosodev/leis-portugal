@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/882-1917-263022
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/882-1917-263022
+  content_url: https://files.diariodarepublica.pt/1s/1917/02/02600/01100110.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f4db7aef808a6a6e2c15bfaf632b71785a38af23a0d1cd4c79d1034e157e43a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:47Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 882
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/02600/01100110.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/02600/01100110.pdf)
+
+Tendo sido suspensa, até ulterior resolução, por portaria de 28 de Dezembro de 1914, publicada com o n.º 279 no Diário do Govêrno n.º 242, da 1.º série, de 24 do mesmo mês e any, a execução do disposto na que foi expedida em 2 é publicada, com o n.º 275, no Diário do Govêrno n.º 234, 1.º série, de 12, pelo qual o Govêrno, baseado nas disposições da carta de lei de 21 de Junho de 1913, e usando da autorização concedida pelo artigo 8.º da mesma lei, mandou que as tabelas que regulavam as portagens a cobrar nas pontes de Abrantes sôbre o Tejo e na de D. Luís [em Santarêm, sóbre o mesmo rio, fôssem substituídas pela que da dita portaria, n.º 275, ficava fazendo parte integrante ;
+
+Considerando que a Procuradoria Geral da República, ouvida sôbre o mesmo assunto, por despacho de 24 de Março de 1915, se pronunciou no sentido de poder o Govêrno prevalecer-se da autorização que lhe foi concedida pelo artigo 8.º da referida lei de 21 de Junho de 1913, para alterar as tabelas de portagem, como o fez pela citada portaria de 2 de Dezembro de 1914, de acôrdo com os interessados, porque as tabelas são condições de contrato;
+
+Considerando que, dêste modo, arredadas devem ficar as dúvidas suscitadas, que determinaram a portaria mencionada de 23 de Dezembro de 1914;
+
+Tendo, pois, em atenção que a referida portaria de 2 de Dezembro de 1914, publicada no Diário do Govêrno, 1.º sério, de 12 do mesmo mês e ano, foi lavrada de conformidade com a lei:
+
+Manda o Govêrno da República Portuguesa que a esta portaria seja restituída toda a sua validade, para que sejam executadas as suas disposições, devendo a nova tabela entrar em vigor no dia 15 de Março do corrente ano.
+
+Paços do Govêrno da República, 19 de Fevereiro de 1917. — O Ministro do Fomento, Francisco José Fernandes Costa.
+
+Para o Engenheiro Director Geral das Obras Públicas e Minas. — soe

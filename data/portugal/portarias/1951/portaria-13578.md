@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13578-1951-583657
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13578-1951-583657
+  content_url: https://files.diariodarepublica.pt/1s/1951/06/12400/04500450.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:53:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 02348678150067b3aaf3f1f144444ef026e1d6444f77edef2931008c61ddd74b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:53:42Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13578
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/06/12400/04500450.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/06/12400/04500450.pdf)
+
+Manda 6 Governo da República Portuguesa, pelo Ministro do Ultramar, abrir os seguintes créditos especiais :
+
+|) Na provinçia ultramarina de Cabo Verde
+
+Nos termos do artigo 17.º do Decreto n.º 35:770, de' 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos :
+
+a) Um de 20.000$, destinado a custear as despesas a efectuar durante o ano corrente com o censo da população.
+
+- 2) Na provincia ultramarina de Angola
+
+Nos termos do artigo 6.º do Decreto n.º 85:770, de 29 de Julho de 1946, com contrapartida no excesso de cobrança sobre a previsão total das receitas orçamentadas: , a) Um de ang. 597.962,06, destinado a reforçar a verba do capítulo 4.º, artigo 55.º, n.º 4) «Serviços de administração civil — Despesas com o pessoal — Remunerações acidentais — Encargos administrativos — Participação em receitas — Percentagem relativa ao lançamento e cobrança da taxa pessoal para os funcionários do quadro administrativo», da tabela de despesa ordinária do orçamento geral de 1950; .
+
+b) Um de ang. 7.039,80, destinado a reforçar a verba “do capítulo 9.º, artigo -1020.º, n.º 2), alínea a) «Servigos de marinha — Capitania dos portos — Despesas com o pessoal — Remunerações acidentais — Encargos administrativos — Participação em receitas — Percentagem de pilotagem, nos termos do Diploma Legislativo n.º 184, de 15 de Outubro de 1929», da tabela de despesa ordinária do orçamento geral de 1950. o ' c) Um de ang. 78.159,35, destinado a reforçar a verba, - do capítulo 10.º, artigo 1077.º, n.º 34), alínea á) «Enchrgos gerais = Diversas despesas — Participações em' receitas — Fundos municipais — Percentagem sobre o imposto indígena cobrado nos concelhos e circunscrições onde haja câmaras municipais», da tabela de despesa ordinária do orçamento geral de 1950. -
+
+3) Na provincia ultramarina de Moçambique
+
+Nos termos do artigo 17.º do Decreto n.º 35:770, de, 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos:
+
+a) Um de 5:800.000$, para compra de mobiliário, aparelhagem laboratorial, material didáctico e outras aquisições destinadas às novas instalações do Liceu Salazar, em Lourenço Marques.
+
+4) Na provincia ultramarina de Macau
+
+. Nos termos do artigo 8.º do Decreto n.º 35:770, de 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos:
+
+a) Um de 82.250.00, destinado a reforçar a verba do capítulo 10.º, artigo 210.º, n.º 14) «Encargos gerais — Diversas: despesas — Para pagamento de prémios de seguro de prédios do Estado», da tabela de despesa ordinária do orçamento geral em vigor.
+
+Ministério do Ultramar, 19 de Junho de 1951. — O Ministro do Ultramar, Manuel Maria Sarmento Rodrigues.
+
+Para ser publicada no :Boletim Oficidl de Cabo - Verde, Angola, Moçambique e Macau. — MZ. 2/.
+
+Sarmento Rodrigues.

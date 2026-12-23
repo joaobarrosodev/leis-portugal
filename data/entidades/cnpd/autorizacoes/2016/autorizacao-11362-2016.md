@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:97452
 title: Autorização da CNPD n.º 11362/2016
 short_title: null
-summary: Raunan Martins Romanini — Gestão de processos clínicos e prescrição eletrónica de medicamentos.
+summary: '[nome] — Gestão de processos clínicos e prescrição eletrónica de medicamentos.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Raunan Martins Romanini'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 11362/2016
 I - O Pedido
-RAUNAN MARTINS ROMANINI notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Como dados pessoais registados são indicados os seguintes:
 Dados dos utentes: nome, data de nascimento, NIF, n.° de BI, n.° de beneficiário e data de validade, n.° SNS, NISS, n.º Apólice, n.° CESD, patologias.
@@ -142,7 +142,7 @@ Quanto à conservação dos dados, os processos clínicos e demais documentos de
 Portaria n.º 247/2000, de 8 de maio, alterada pela Portaria n.° 157/2014, de 19 de agosto. Quanto à conservação dos dados de prescrição deve o requerente respeitar o prazo máximo de 30 dias ou 6 meses, consoante se aplique o n.° 1, 2 ou 3 do art.° 13.° da Portaria.
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.° 103/2015, de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: RAUNAN MARTINS ROMANINI
+Responsável: [nome]
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: Dados dos utentes: nome, data de nascimento, NIF, n.º de Bl, n.º de beneficiário e data de validade, n.º SNS, NISS, n.°
 Apólice, n.º CESD, patologias, e os demais dados enunciados no artigo 9.° n.º 1 da

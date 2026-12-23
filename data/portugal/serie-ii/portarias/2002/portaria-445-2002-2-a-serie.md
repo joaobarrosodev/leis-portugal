@@ -111,7 +111,7 @@ validation:
 
 Portaria n.º 445/2002 (2.ª série). - Ao abrigo da delegação de competências prevista pelo despacho n.º 16 181/2001, de 3 de Agosto, do Ministro da Cultura, e nos termos dos artigos 22.º do [Decreto-Lei n.º 16/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-1993-584777), de 23 de Janeiro, e 16.º, 17.º, 18.º, 28.º e 80.º a 83.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, conjugados com as alíneas g), h) e i) do n.º 1 do artigo 3.º do [Decreto-Lei n.º 60/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-1997-518266), de 20 de Março, declaro:
 
-1.º A classificação dos documentos abaixo discriminados, propriedade, por via da sucessão hereditária, de Rui Salazar de Lucena e Melo, residente na Avenida do Prof. Doutor António de Oliveira Salazar, Vimieiro, Santa Comba Dão:
+1.º A classificação dos documentos abaixo discriminados, propriedade, por via da sucessão hereditária, de [nome], residente na [morada]
 
 Caixa n.º 1:
 
@@ -147,7 +147,7 @@ Datas extremas: 1839-1972.
 
 Caixa n.º 5:
 
-Assuntos: discursos políticos; correspondência particular recebida de diversas personalidades nacionais e estrangeiras; cartões pessoais enviados a Salazar; documentação financeira e notarial relativa à família de Salazar; papéis pessoais; apontamentos manuscritos de Salazar; documentação iconográfica composta por fotografias da família e amigos de Salazar, visitas oficiais com Américo Tomás, reportagens fotográficas sobre os colonos portugueses em São Vicente, postais ilustrados diversos; documentos oficiais, dirigidos a Salazar enquanto Presidente do Conselho, relativos a assuntos de política interna e externa do Governo Português: informações, ofícios, relatórios confidenciais; informações do SPN à imprensa; monografias, periódicos e recortes de imprensa; guerra colonial: folhetos de propaganda;
+Assuntos: discursos políticos; correspondência particular recebida de diversas personalidades nacionais e estrangeiras; cartões pessoais enviados a Salazar; documentação financeira e notarial relativa à família de Salazar; papéis pessoais; apontamentos manuscritos de Salazar; documentação iconográfica composta por fotografias da família e amigos de Salazar, visitas oficiais com [nome], reportagens fotográficas sobre os colonos portugueses em São Vicente, postais ilustrados diversos; documentos oficiais, dirigidos a Salazar enquanto Presidente do Conselho, relativos a assuntos de política interna e externa do Governo Português: informações, ofícios, relatórios confidenciais; informações do SPN à imprensa; monografias, periódicos e recortes de imprensa; guerra colonial: folhetos de propaganda;
 
 Número de documentos: 1446;
 

@@ -107,7 +107,7 @@ V. O vicio da inconstitucionalidade ora invocado foi expressamente arguido na mo
 
 31. "Para que o agente possa ser jurídica e penalmente responsabilizado tem que tal crime ser provado em Audiência de julgamento sob pena de violar o princípio da imediação.
 
-32. Considera-se que a manifesta ausência prova produzida em sede de audiência de julgamento bem como a duvida relativa à identidade do proprietário/possuidor da mochila, e a identidade de quem fez o transporte da mesma bem como a deixou dentro de casa do co arguido José Nogueira, a nunca poderia ter levado o tribunal a quo a dar como provados os pontos 18, 20, 21, 23, 24, 25, 27, 29 supra expostos supra da matéria de facto, reiterando- se in totum o supra alegado.
+32. Considera-se que a manifesta ausência prova produzida em sede de audiência de julgamento bem como a duvida relativa à identidade do proprietário/possuidor da mochila, e a identidade de quem fez o transporte da mesma bem como a deixou dentro de casa do co arguido [nome], a nunca poderia ter levado o tribunal a quo a dar como provados os pontos 18, 20, 21, 23, 24, 25, 27, 29 supra expostos supra da matéria de facto, reiterando- se in totum o supra alegado.
 
 33. Ao dar como provados os factos aqui impugnados do acórdão recorrido, o mesmo viola o princípio da livre apreciação da prova plasmado no artigo 127° do CPC.
 

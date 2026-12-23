@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2248-1920-630826
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2248-1920-630826
+  content_url: https://files.diariodarepublica.pt/1s/1920/04/08100/06050605.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:39:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6f1f73dff046ea08ecaf543e509befba6197ef186f7d915dc79a58888917a52b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:39:28Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2248
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/08100/06050605.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/08100/06050605.pdf)
+
+Sendo necessário regulamentar os artigos 4.º e 6.º do decreto n.º 6:144, de 1 de Outubro de 1919, sôbre a exportação de lã churra:
+
+Manda o Govêrno da República Portuguesa que se observe o seguinte:
+
+Artigo 1.º Os honorários dos técnicos nomeados para assistir ao enfardamento, ensacamento e selagem da lã churra, e passarem os respectivos certificados, são fixados nas seguintes importâncias :
+
+a) Por cada 100 quilogramas de lã churra lavada, 880; b) Por cada 100 quilogramas de lã churra suja, 925. Art. 2.º O pessoal auxilíar para proceder às operações de enfardamento e ensacamento será contratado e pago pela casa exportadora.
+
+Art. 3.º O pessoal requisitado à Alfandega para a selagem dos fardos ou sacos será pago pela casa exportadora à razão de 405 por cada volume, alem das despesas de transporte.
+
+Art. 4.º O certificado a que se refere o § único do artigo 4.º do decreto n.º 6:144, para ser valido perante a estação aduaneira por onde se fizer a exportação, deverá ter a assinatura do técnico reconhecida por um notário da localidade. )
+
+Art. 5.º Estas disposições aplicam-se tambêm aos pagamentos dos peritos e mais pessoal, por serviços já prestados para a exportação das lãs cuja autorização foi gonçedida em virtude das disposições do decreto n.º 144,
+
+Paços do Govêrno da República, 19 de Abril de 1920. — Francisco de Pina Esteves Lopes — Anibal Lúcio de Azevedo.

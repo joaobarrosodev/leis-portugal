@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18191-1930-534255
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18191-1930-534255
+  content_url: https://files.diariodarepublica.pt/1s/1930/04/08400/06670667.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:26:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3a44ea62e85b6d407a52d9f8541258b997bc9e71aa6b523ab42490a4173e189e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:26:07Z'
+  checked_at: '2026-12-23T14:48:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18191
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/08400/06670667.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/08400/06670667.pdf)
+
+Considerando que, pelo decreto n.º 15:310, do 3 de Abril de 1928, foi definitivamente cedido à Sociedade Filarmónica. Alunos de Harmonia, com sede no Largo de Santo Amaro, 12, na freguesia de Alcântara, desta cidade de Lisboa, com a condição de aí ser construído um edificio escolar, o terreno de um quintal anexo à capela de Santo Amaro, com n superfício de 299 metros quadrados ; .
+
+Considerando que no artigo 2.º dêsso decreto se impunha à cessionária a obrigação de, no prazo de dois anos, contados da sua publicação, ser dada ao terreno a aplicação antoriormente consignada, sob pena de o decreto ser anulado e regressar o terreno à posse do Estado, sem indemnização ou restituição; mas
+
+Atendendo a que a cessionária veio requerer que êsse prazo fôsse prorrogado;
+
+Usando da faculdade que me “confere o n.º 2.º do ar-" tigo 2.º do decreto n.º 12:740, de 26 de Novembro de
+
+1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro da Justiça e dos Cultos: hei por bem decrotar que seja prorrogado até o fim do corrente ano de 1980 o prazo marcado no decreto n.º 15:310, de 3 de Abril de 1928, para a cessionária do terreno do quintal anexo à capela de Santo Amaro lhe dar a aplicação consignada no referido decreto.
+
+O Ministro da Justiça e dos Cultos assim o tenha entondido e faça executar. Paços do Govêrno da República, d. de Abril de 1930. — Axtoxio Óscar DE FRagoso Carmoxa — Luís Maria Lopes da Fonseca.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40588-1956-255838
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40588-1956-255838
+  content_url: https://files.diariodarepublica.pt/1s/1956/05/09000/04370438.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:08:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc85b1280e0fd698e839acf4a9b92fcc315e6f899785f554359c72b1c738cb4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:08:37Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40588
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/05/09000/04370438.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/05/09000/04370438.pdf)
+
+O serviço notarial de algumas comarcas do ultramar, por ter aumentado extraordinàriamente nos últimos anos, vem absorvendo demasiado tempo aos respectivos escrivães de direito, impossibilitando-os, assim, de desempenharem como convém as funções de escrivania,
+
+Além disso, as funções notariais estão a tornar-se no ultramar cada vez mais complexas, em consequência do crescente aumento de actividades comerciais, industriais e agricolas, exigindo já uma preparação jurídica que os escrivães de direito, em regra, não possuem.
+
+Estas circunstâncias impõem que nas referidas comarcas as funções notariais sejam separadas das da escrivania, criando-se em cada uma delas um lugar de notário.
+
+Assim :
+
+Ouvido o Conselho Ultramarino ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É criado um lugar de notário na sede de cada uma das comarcas de Moçambique, Nampula, Quelimane, Malanje, Huíla, Moçâmedes e Congo.
+
+Art. 2.º O provimento dos lugares referidos no artigo anterior será efectuado em conformidade com a legislação em vigor, tendo, contudo, preferência na primeira nomeação os escrivães de direito das respectivas comarcas que possuírem as habilitações literárias bastantes, embora sem o concurso de habilitação.
+
+Art. 3.º Enquanto se não fizer o primeiro provimento daqueles lugares, as funções notariais nas referidas comarcas continuarão a ser desempenhadas pelos respectivos escrivães.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 2 de Maio de 1956. — Francisco Hrgrno Craveiro Lopes — António de Oliveira Salazar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim Oficial de Angola e Moçambique. — R. Ventura.

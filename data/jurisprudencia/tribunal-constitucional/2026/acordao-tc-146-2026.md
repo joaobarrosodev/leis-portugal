@@ -223,7 +223,7 @@ XXII. Por todos estes motivos, a Decisão Sumária proferida deve ser alterada, 
 
 6. Notificado, o Ministério Público pronunciou-se, conforme consta de fls. 47-50 tc dos autos, nos seguintes termos:
 
-«O Magistrado do Ministério Público neste Tribunal, notificado da reclamação para a conferência apresentada por Ruben André Pinto Aguiar ao abrigo do disposto no artº 78º A, n. 3, da Lei do Tribunal Constitucional (LTC) vem pronunciar-se do seguinte modo:
+«O Magistrado do Ministério Público neste Tribunal, notificado da reclamação para a conferência apresentada por [nome] ao abrigo do disposto no artº 78º A, n. 3, da Lei do Tribunal Constitucional (LTC) vem pronunciar-se do seguinte modo:
 
 1. Objeto da reclamação é a Decisão Sumária n.º 829/2025 proferida nos autos que não conheceu do objeto do recurso de Acórdão do Supremo Tribunal de Justiça (STJ) que o ora reclamante havia interposto para o Tribunal Constitucional (TC).
 
@@ -235,7 +235,7 @@ XXII. Por todos estes motivos, a Decisão Sumária proferida deve ser alterada, 
 
 - O recurso não é útil, uma vez que a decisão recorrida se manteria ainda que fosse decidida a inconstitucionalidade da interpretação sindicada.
 
-3. Na sua reclamação, Ruben Aguiar não se conformou com a decisão sumária, referindo, em resumo:
+3. Na sua reclamação, [nome] não se conformou com a decisão sumária, referindo, em resumo:
 
 - que a interpretação sindicada constituiu uma decisão-surpresa, porque não pode ter sido colocada antecipadamente e porque não era exigível a sua antecipação, pelo que não é aplicável o ónus de suscitação prévia;
 
@@ -243,7 +243,7 @@ XXII. Por todos estes motivos, a Decisão Sumária proferida deve ser alterada, 
 
 - que a decisão a proferir seria útil, porque o TC seria obrigado a analisar a questão do dolo, o que faria toda a diferença na defesa do recorrente.
 
-4. O também arguido Carlos Sales pronunciou-se sobre a reclamação, manifestando, em resumo, a sua integral concordância com a decisão sumária.
+4. O também arguido [nome] pronunciou-se sobre a reclamação, manifestando, em resumo, a sua integral concordância com a decisão sumária.
 
 5. O MP entende que ora reclamante não tem razão. Assim:
 

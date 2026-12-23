@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7253-1921-362519
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7253-1921-362519
+  content_url: https://files.diariodarepublica.pt/1s/1921/01/01800/00460047.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 485f599c3c3577d2cdaa3c251760450bf1ae78286434b48e658a2bafbe0e5fab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:31Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7253
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01800/00460047.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01800/00460047.pdf)
+
+Atendendo ao que expôs o director da Casa Pia de Lisboa acêrea da conveniência de serem aumentadas as mensalidades que pagam os pensionistas surdos-mudos internos e semi-internos o que carecem de ser actnalizadas de harmonia com o elevado preço que posterior-<—— e —————e e ———e ee ima meme Du mente atingiram todos os géneros e os artigos de consumo: hei por bem, sob proposta do Ministro do Trabalho, elevar, respectivamente, a 408 e 128 as mensalidades dos pensionistas surdos-mudos internos e semi-internos, acima referidos.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. — Paços do Govêrno da República, 26 de Janeiro de 1921.-— António JOSÉ DE ALMEIDA — José Domingues dos Santos.

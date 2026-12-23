@@ -4,8 +4,8 @@ id: pt:dre:196198:por
 title: Decreto do Presidente da República n.º 48-A/95
 short_title: null
 summary: Reduz, por indulto, em sete anos e cinco meses de prisão, por razões humanitárias, a pena residual de prisão aplicada
-  a Luís Ricardo Palma Manzarra Miguel no processo n.º 295/92 da 2.ª Secção, 6.ª Vara, do Tribunal Criminal da Comarca de
-  Lisboa. Revoga o Decreto do Presidente da República n.º 81-A/94, de 22 de Dezembro
+  a [nome] no processo n.º [número] da 2.ª Secção, 6.ª Vara, do Tribunal Criminal da Comarca de Lisboa. Revoga o Decreto do
+  Presidente da República n.º 81-A/94, de 22 de Dezembro
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -91,13 +91,13 @@ validation:
 
 de 21 de Abril
 
-Considerando que o [Decreto do Presidente da República n.º 81-A/94](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/81-a-1994-478784), de 22 de Dezembro, tinha por objectivo conceder o indulto a Luís Ricardo Palma Manzarra Miguel, por razões humanitárias, em medida que propiciasse a apreciação imediata da liberdade condicional;
+Considerando que o [Decreto do Presidente da República n.º 81-A/94](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/81-a-1994-478784), de 22 de Dezembro, tinha por objectivo conceder o indulto a [nome], por razões humanitárias, em medida que propiciasse a apreciação imediata da liberdade condicional;
 
 Considerando ter sido detectado um lapso no cálculo da redução da pena de prisão aplicada que, na prática, impede que tal objectivo seja alcançado:
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-1 - A pena residual de prisão aplicada a Luís Ricardo Palma Manzarra Miguel, de 23 anos de idade, no processo n.º 295/92 da 2.ª Secção, 6.ª Vara, do Tribunal Criminal da Comarca de Lisboa é reduzida, por indulto, em sete anos e cinco meses de prisão, por razões humanitárias.
+1 - A pena residual de prisão aplicada a [nome], de 23 anos de idade, no processo n.º [número] da 2.ª Secção, 6.ª Vara, do Tribunal Criminal da Comarca de Lisboa é reduzida, por indulto, em sete anos e cinco meses de prisão, por razões humanitárias.
 
 2 - Fica revogado o [Decreto do Presidente da República n.º 81-A/94](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/81-a-1994-478784), de 22 de Dezembro.
 

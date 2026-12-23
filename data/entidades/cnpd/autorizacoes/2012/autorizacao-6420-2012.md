@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46604
 title: Autorização da CNPD n.º 6420/2012
 short_title: null
-summary: Hélder Gabriel Teixeira de Aguiar — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Hélder Gabriel Teixeira de Aguiar'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.º: 4073/2012 |
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 6420 12012 1. Do Pedido
-Hélder Gabriel Teixeira de Aguiar, no âmbito da sua Tese de Mestrado, notificou à
+[nome], no âmbito da sua Tese de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o "Impacto de uma Equipa Domiciliária de Cuidados
 Paliativos (EDCP) no local de morte, quimioterapia, utilização dos serviços do Serviço
 Nacional de Saúde e custos associados em doentes com cancro terminal, numa área metropolitana de Portugal - estudo retrospetivo".
@@ -121,7 +121,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Actualmente, Portugal é dos países europeus com menor número de equipas de cuidados paliativos domiciliários e ainda não foi publicada evidência destas equipas na realidade portuguesa.
 O estudo "Impacto f a Home Paliative Care Team (HPCT) on place of death, chemotherapy and NHS resources use and costs for terminal cancer patients in a
-Portuguese Metropolitan Area", proposto por Hélder Aguiar, mestrando em Cuidados
+Portuguese Metropolitan Area", proposto por [nome], mestrando em Cuidados
 Paliativos no King's College London, pretende contribuir para a evidência do impacto de uma equipa portuguesa de cuidados paliativos domiciliária no local de morte, quimioterapia, utilizadas de recursos de saúde e custos associados.
 Pelas razões referidas, o estudo em questão reveste-se de interesse público nacional sendo do interesse a sua realização para a realidade portuguesa».
 Já no que concerne à impossibilidade de obtenção do consentimento, terá de ser demonstrada a verificação de uma situação especial, que não um caso de maior conveniência, vantagem ou facilidade, e que é evidente relativamente aos titulares de dados já falecidos.
@@ -129,7 +129,7 @@ Deste modo, fica justificada a dispensa do consentimento informado dos participa
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Hélder Gabriel Teixeira de Aguiar
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

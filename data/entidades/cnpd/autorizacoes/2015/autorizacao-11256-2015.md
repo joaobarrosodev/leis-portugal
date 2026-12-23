@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:84385
 title: Autorização da CNPD n.º 11256/2015
 short_title: null
-summary: Rui Sousa Damas — Estudo intitulado "Facilitadores e Barreiras à Inclusão de Pessoas com Deficiência no Desporto
-  e na Educação Física.
+summary: '[nome] — Estudo intitulado "Facilitadores e Barreiras à Inclusão de Pessoas com Deficiência no Desporto e na Educação
+  Física.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rui Sousa Damas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 11236 12015
 I. Pedido
-Rui Sousa Damas, no âmbito de Doutoramento na Faculdade de Motricidade humana, na área das Ciências da Motricidade - Reabilitação Psicomotora, notificou à Comissão
+[nome], no âmbito de Doutoramento na Faculdade de Motricidade humana, na área das Ciências da Motricidade - Reabilitação Psicomotora, notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Facilitadores e Barreiras à Inclusão de
 Pessoas com Deficiência no Desporto e na Educação Físicai
 Trata-se de projeto que pretende identificar as barreiras e facilitadores à participação das pessoas com deficiência no desporto, exercício físico e educação física no contexto português, através do questionamento aos principais intervenientes no processo.
@@ -140,7 +140,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.º 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Rui Sousa Damas;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Facilitadores e Barreiras à Inclusão de Pessoas com
 Deficiência no Desporto e na Educação Física";
 Categoria de Dados pessoais tratados: código de participante; - Dados biográficos:

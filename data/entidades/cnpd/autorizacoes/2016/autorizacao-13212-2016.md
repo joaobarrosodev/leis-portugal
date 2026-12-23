@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:99331
 title: Autorização da CNPD n.º 13212/2016
 short_title: null
-summary: 'Antonela Fernandes — Trabalho de Projeto para obtenção do Mestrado em Educação Especial: Domínio Cognitivo e Motor.
-  (Trabalho Académico)…'
+summary: '[nome] — Trabalho de Projeto para obtenção do Mestrado em Educação Especial: Domínio Cognitivo e Motor. (Trabalho
+  Académico)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Antonela Fernandes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Processo N.º 19057/2016 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 13212 12016 1. Pedido
-Antonela Fernandes, no âmbito de Mestrado em Educação Especial: Domínio
+[nome], no âmbito de Mestrado em Educação Especial: Domínio
 Cognitivo e Motor, notificou à Comissão Nacional de Protecção de Dados (CNPD), um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "LivroArte: Contributos para a Inclusão educativa no 1.° Ciclo do Ensino Básico".
 O objetivo principal do estudo consiste em compreender a importância da Literatura e das Expressões Artísticas, nomeadamente as Artes Plásticas, contribuem para a inclusão dos alunos com dificuldades no 1.° ciclo do Ensino Básico.
 A responsável organizará um atelier de apoio aos alunos, a partir de um livro infantojuvenil, com o intuito de trabalhar as artes Plásticas, seguindo um plano de intervenção de modo a trabalhar a interação, o desenvolvimento social de todos os alunos, mas focando especialmente os alunos que apresentem dificuldades cognitivas, criando um ambiente inclusivo.
@@ -146,7 +146,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Antonela Fernandes;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado ®LivroArte: Contributos para a Inclusão educativa no 1.°
 Ciclo do Ensino Básico";
 Categoria de Dados pessoais tratados: Código de participação; idade; ano de escolaridade; turma; necessidades especiais; Escala de Comportamento social; voz;

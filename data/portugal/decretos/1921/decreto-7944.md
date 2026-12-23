@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7944-1921-579731
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7944-1921-579731
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/25900/15891590.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:18:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c2465696a2ec38d6be7fa446776128f2239f7ab380d9583e08c27fee7b02f42
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:18:37Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7944
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25900/15891590.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25900/15891590.pdf)
+
+Tendo havido reclamações acêrea da falta de trigo para consumo do distrito do Funchal;
+
+Tomando em consideração a informação da respectiva * delegação da Direcção Geral do Comércio Agrícola, re-Jativa à quantidade do trigo exótico necessário a importar para cobrir o deficit cerealifero naquele distrito, em conformidade com o preceituado no artigo 37.º do decreto n.º 7:849, de 30 de Novembro último ;
+
+Tendo sido ouvidos os Conselhos Superiores de Agricultura e de Comércio e Indústria; e
+
+Usando da faculdade que me confere o n.º 3.º do ar» tigo 47.º da Constituição Política da República Portaguesa : ' =
+
+Hei por bem, sob proposta do Ministro da Agricaltura, decretar o seguinte:
+
+— Artigo 1.º E” autorizada, no distrito do Funchal, a importação de 8.000:000 de quilogramas de trigo exótico no corrente ano cerealífero, cujo despacho será efectuado pelos fabricantes e negociantes matriculados, nos termos do artigo 24.º do: decreto n.º 7:849, devendo os mesmos apresentar, prêviamente, além da certidão indicada nesse artigo, um têrmo de responsabilidade, obrigando-se a comprar toda a cota parte do trigo insular manifestado que ainda venha a caber em rateio.
+
+PV Cn çO Ss pq a sm O ma A PRATA MA NA
+
+Art. 2.º O rateio pelos referidos fabricantes e negociantes matriculados do trigo exótico quo haja de ser importado nos termos dêste decreto efectuar-se há segundo a tabela vigente.
+
+Art. 3.º De harmonia com o artigo 22.º do citado decreto n.º 7:849, o direito do trigo a importar será de . B00(1) por quilograma. .
+
+Os Ministros das Finanças e da Agricultura assim o tenham entendido e façam executar. Paços do Govêrno da República, 21 de Dezembro de 1921. — Antonio José DE ALMEIDA — Vitorino Máximo de Carvalho Quimardes — Mariano Martins.

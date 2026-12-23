@@ -99,7 +99,7 @@ Dados Pessoais:
 
 Nome: Sophie Vaz Patrício
 
-Data de nascimento: 09/07/1993
+Data de nascimento: [data]
 
 Habilitações Académicas:
 

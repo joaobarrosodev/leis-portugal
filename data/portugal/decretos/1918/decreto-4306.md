@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4306-1918-167447
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4306-1918-167447
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/11700/08360836.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:10:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 243b623446c307cf61118f1f0ccf2e53b9e826726cd03e12694e5b21d8807878
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:10:43Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4306
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/11700/08360836.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/11700/08360836.pdf)
+
+Considerando que a lei n.º 409, de 31 de Agosto de . 1915, pelo seu artigo 4.º, colocou em igualdade de circunstâncias, quanto a vencimentos de subsídio de embarque, os oficiais prestando serviço no quartel de marinheiros, no Hospital da Marinha e nos navios de guerra a leste da tôrre de Belêm;
+
+Considerando que o decreto com fôrça de lei n.º 3:142, de 17 de Maio de 1917, no seu artigo 4.º, tornou extensiva aos oficiais prestando serviço no quartel de marinheiros, nos navios de guerra em completo.armamento no Tejo, Escolas Práticas de Artilharia Naval e de Electricidado e Torpedos e de Alunos Marinheiros do Norte e Sul, a doutrina do decreto n.º 2:291, de 20 de Março de 1916, deixando de manter a igualdade estabelecida pela lei n.º 409 entre 8sses oficiais e os do Hospital da Marinha, sem razão justificativa, pois se é certo que para, os dêsses navios e estabelecimentos navais as consequências da guerra tinham aumentado o serviço, não menos o tinham aumentado para os do Hospital:
+
+. Em nome da Nação, o Govêrno da República Portuguesa decieta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Desde 1 de Maio do corrente ano, e emquanto se mantiver o estado de guerra, será extensiva aos oficiais prestando serviço no Hospital da Marinha a doutrina do decreto n.º 2:291, de 20 de Março de 1916.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a .quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o campram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Secretário de Estado da Marinha o faça publicar. Paços do Govêrno da República, 24 de Maio de 1918. — Srpóxio Pais — João Tamagnini de Sousa Barbosa — Alberto Osório de Castro — Francisco Xavier Esteves — Amilcar Castro de Abreu e Mota—José Carlos da Maia — Joaquim do Espírito Santo Lima — Joaquim Mendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá-—-José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira — António Maria de Azevedo Machado Santos.

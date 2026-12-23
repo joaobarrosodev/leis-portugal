@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26172-1935-550388
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26172-1935-550388
+  content_url: https://files.diariodarepublica.pt/1s/1935/12/30400/19871988.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:42:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d5f8addfdacfd48a1647d7bc24ea77fad3ca2202a84514a0e1eeb9eb771d620b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:42:15Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26172
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/30400/19871988.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/30400/19871988.pdf)
+
+Tornando-se necessário repor no estado anterior ao. decreto que aprovou a tabela dé despesa ordinária do orçamento de Macau para o corrente ano económico a verba anual de $ 10.000,00 para se continuar a reconstrução do Colégio de Santa Rosa de Lima, até ficar solvido o encargo resultante do diploma legislativo m.º 40, de 3 de Outubro de 1925;
+
+Ouvido o Conselho Superior das Colónias;
+
+Usando da faculdade conferida pelo n.º 4.º do 8 1.º do artigo 10.º da Carta Orgânica do Império Colonial Portuguôs, o Ministro das Colónias decreta e eu promulgo o seguinte: “
+
+Artigo único. Na tabela da despesa ordinária do orçamento de Macau para o corrente ano económico é restabelecida a verba anual de g 10.000,00 para se continuar a reconstrução do Colégio de Santa Rosa de Lima, nos termos e dentro dos limites fixados pelo diploma legislaos da colónia de Macau n.º 40, de 3 de Outubro de
+
+§ único. Para efeito do disposto neste artigo a verba de $ 10.000,00 inscrita na alínea e) do n.º 7) do artigo 814.º do capítulo 10.º da referida tabela, destinada ao «Subsídio para passagens aos alunos europeus que pretendam frequentar o Seminário de Macau», passa a ter a seguinte redacção: «Ao Colégio de Santa Rosa de Lima, para reconstrução do respectivo edifício (diploma legislativo n.º 40, de 3 de Outubro de 1925)».
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da ecolónia de Macau.
+
+Paços do Govêrno da República, 31 de Dezembro de 1935. —- Anróxio Óscar DE FRAGOSO CARMONA — Antónto de Oliveira Salazar — José Silvestre Ferreira Bossa. DOSES CECOCSGDIGIS CO GDS SOCOS

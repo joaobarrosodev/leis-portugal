@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:64294
 title: Autorização da CNPD n.º 4024/2014
 short_title: null
-summary: 'Maria do Céu Teixeira Salvador — Tratamento de dados pessoais. Estudo observacional sobre a "Ansiedade Social em
-  Adolescentes : Avaliação e Tratamento".'
+summary: '[nome] — Tratamento de dados pessoais. Estudo observacional sobre a "Ansiedade Social em Adolescentes : Avaliação
+  e Tratamento".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria do Céu Teixeira Salvador'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N. 9: 608/2014| 1 K
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 4024 12014 1. Do Pedido
-Maria do Céu Teixeira Salvador notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Ansiedade Social em adolescentes: Avaliação e
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Ansiedade Social em adolescentes: Avaliação e
 Tratamento".
 O estudo pretende incluir aproximadamente novecentos alunos com idades compreendidas entre os quatorze e os dezoito anos, que frequentem escolas do 3.° ciclo e ensino secundário de variadas regiões de Portugal Continental. Serão sujeitos ao estudo alunos dos 9.°, 10.°, 11.° e 12.° anos, cujas turmas sejam indicadas pelas escolas como passíveis de colaborar no mesmo.
 A participação no estudo consistirá no preenchimento, em contexto escolar, de questionários em papel pelos alunos sobre ansiedade e fobia social em dois momentos temporais: num primeiro momento todos os alunos da amostra responderão ao questionário, procedendo-se num segundo momento a uma passagem de dois questionários a duzentos alunos (voluntários), com o objectivo de estudar a estabilidade temporal dos mesmos.
@@ -99,7 +99,7 @@ DE PROTECÇAO DE DADOS
 No "caderno de recolha de dados" não há identificação nominal do titular, sendo aposto um código de participante. A chave desta codificação só pode ser conhecida da equipa de investigação.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que hes respeitem.
 Os representantes legais dos menores poderão ter acesso aos resultados dos instrumentos preenchidos pelos seus educandos, caso o pretendam.
-A segurança das informações é garantida pela manutenção dos dados em local de acesso reservado, designadamente o gabinete pessoal da pessoa responsável pela recolha e tratamento dos dados, a Prof.ª Dr.ª Maria do Céu Salvador.
+A segurança das informações é garantida pela manutenção dos dados em local de acesso reservado, designadamente o gabinete pessoal da pessoa responsável pela recolha e tratamento dos dados, a Prof.ª Dr.ª [nome].
 II. Da Análise
 Porque em grande parte referentes à saúde e à vida privada, os dados recolhidos pela requerente têm a natureza de sensíveis, razão pela qual o respetivo tratamento só pode basear-se no consentimento expresso, esclarecido e livre dos titulares dos dados, ou dos seus legais representantes nos termos do disposto no n.º 2 do artigo 7.° da Lei n.° 67/98, de 26 de outubro (Lei de Proteção de Dados - LPD).
 Por esta razão é necessário o «consentimento expresso do titular», entendendo-se por consentimento qualquer manifestação de vontade, livre, específica e informada, nos termos da qual o titular aceita que os seus dados sejam objeto de tratamento, o qual deve ser obtido através de uma "declaração de consentimento informado " onde seja utilizada uma linguagem clara e acessível.
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria do Céu Teixeira Salvador
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Ansiedade Social em Adolescentes:
 Avaliação e Tratamento".
 Categoria de Dados pessoais tratados: código de participante; dados sociodemográficos (género, mês e ano de nascimento, idade, turma e ano de escolaridade, escola, número de reprovações, concelho e distrito de residência);
@@ -144,7 +144,7 @@ Transferência de dados para países terceiros: Não há.
 Prazo de conservação dos dados: A chave da codificação deve ser destruída um mês após o fim do estudo.
 Lisboa, 22 de abril de 2014
 Luís Barroso (relator), Ana Roque, Helena Delgado António, Luís Paiva de Andrade,
-Maria Cândida Guedes de Oliveira
+[nome] Cândida Guedes de Oliveira
 Filipa Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

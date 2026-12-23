@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18615
 title: Autorização da CNPD n.º 3774/2009
 short_title: null
-summary: MARIA ISABEL B.A. TENDINHA — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ISABEL B.A. TENDINHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 119/08
-AUTORIZAÇÃO N.° 3774 /2009 1. Maria Isabel B.A. Tendinha veio notificar os tratamentos de videovigilância. (Corcovada Clube - Areias de S. João)
+AUTORIZAÇÃO N.° 3774 /2009 1. [nome] veio notificar os tratamentos de videovigilância. (Corcovada Clube - Areias de S. João)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras nas portas/janelas, local onde as crianças brincam e o balcão.
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -99,7 +99,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Não se autoriza a recolha de imagens no local de lazer para crianças (onde elas brincam), já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade das mesmas.
 Contudo, a CNPD ressalva a possibilidade de captação de imagens na zona supra citada fora do horário normal de funcionamento das instalações, isto é, no período nocturno.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Isabel B.A. Tendinha.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

@@ -137,7 +137,7 @@ Presidência do Conselho de Ministros, 1 de agosto de 2019. - Pelo Primeiro-Mini
 
 Rui Nuno Machado Guimarães
 
-Nascido em Coimbra a 15 de outubro de 1976, pai de 3 filhos, médico anestesiologista.
+Nascido em Coimbra a [data], pai de 3 filhos, médico anestesiologista.
 
 Habilitações académicas:
 
@@ -247,7 +247,7 @@ Tesoureira e membro do Comité Executivo do Permanent Working Group of European 
 
 Paulo Filipe de Almeida e Silva Diz
 
-Nascido em Coimbra, a 5 de agosto de 1979.
+Nascido em Coimbra, a [data].
 
 Habilitações académicas:
 
@@ -267,7 +267,7 @@ Professor Convidado na Universidade Lusófona do Porto (em acumulação de funç
 
 Daniela Carla Mendonça Carvalho da Silva Maia
 
-Casada, nascida a 21 de outubro de 1970.
+Casada, nascida a [data].
 
 Habilitações académicas:
 
@@ -291,7 +291,7 @@ De 1996 a março de 2003: Administradora Hospitalar no Hospital Geral de Santo A
 
 Ana Patrícia Santos Cardoso
 
-Nascida em 30 de julho de 1976, na Covilhã.
+Nascida em [data], na Covilhã.
 
 Habilitações académicas:
 

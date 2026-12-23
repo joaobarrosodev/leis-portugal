@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5286-1919-205057
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5286-1919-205057
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/05900/04520453.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d1289dd5b092d5959d9834642b32add1ea762fd94f4989f46b6eaa2e4e5a2573
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,100 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:43Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5286
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05900/04520453.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05900/04520453.pdf)
+
+Com fundamento no artigo 296.º do decreto n.º 5:029, de 1 de Dezembro de 1918, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte: '
+
+Artigo 1.º É aberto no Ministério das Finanças a favor do do Comércio, um crédito especial de 92.618$16, cor. respondente ao aumento de encargos derivados da reforma dos Institutos Superiores Técnico e do Comércio, ao desdobramento da antiga Escola de Construções, Indústria e Comércio nos actuais Institutos Industrial e Comercial de Lisboa e das Escolas Industriais e Comerciais.
+
+Art. 2.º A importância deste crédito será descrita no orçamento em vigor para o segundo dos referidos Ministérios pela forma seguinte:
+
+Instituto Superior Técnico :
+
+Capítulo 6.º — Artigo 56.º:
+
+Pessoal do quadro . . 23.408$59
+
+Capitulo 6.º — Artigo 56.º-A :
+
+Pessoal na disponibilidade e em serviço. . 385400
+
+Capítulo 6.º — Artigo 57.-A: .
+
+3.791$66
+
+Subsídios ..,v ... 27 85H25
+
+Instituto Superior do Comércio :,
+
+Capítulo 6.º — Artigo 60.º:
+
+Pessoal do quadro . . 11.571$78
+
+Capítulo 6.º — Artigo 62:
+
+Material e diversas despesas. . cc. vs 700800 12.271$78
+
+Instituto Industrial de Lisboa:
+
+Capítulo 6.º — Artigo 63.º:
+
+Pessoal do quadro . - 16.951$63
+
+Capítulo 6.º — Artigo 64.º:
+
+Abonos variáveis . . 700800
+
+Capítulo 6.º — Artigo 64-A :
+
+Operários. . . ... 1.750$00
+
+Capítulo 6.º — Artigo 65.º:
+
+Material e despesas di-
+
+Versas. . 333834
+
+Capítulo 6.º — Artigo 65.A :
+
+Instalação, conservação, laboração de laboratórios, gabinetes e oficinas +... cc... 18.416$66 33.151$68
+
+Instituto Comercial de Lisboa:
+
+"Capítulo 6.º — Artigo 65.º-B:
+
+Pessoal do quadro . . 11.376$17
+
+Capítulo 6.º — Artigo 65.º-0:
+
+Pessoal contratado 1.400$00
+
+Capítulo 6.º — Artigo 65.º-D:
+
+Material e diversas despesas. «cc. 5.833$33 18.609$50
+
+Escolas Industriais e Comerciais
+
+Capítulo 6.º — Artigo 75.º:
+
+Ajudas de custo e despesas de transporte. . +. ... 1.000$00
+
+92.618$16 Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm. Paços do Govêrno da República, 21 de Março de 1919. — João po Canto E CASTRO SILVA ANTUNES — José Relvas — Fran-. cisco Manuel Couceiro da Costa — António de Paiva Gomeg — António Maria de Freitas Soares — Tito Augusto
+
+453. de Morais — Júlio do Patrocínio Martins — Domingos Leite Pereira — Augusto Dias da Silva — Jorge. de -Vasconcelos Nunes. o SEDESOSDESDCSDOS SD DDD

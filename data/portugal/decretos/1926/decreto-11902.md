@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11902-1926-163871
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11902-1926-163871
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/15400/08190819.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:06:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c48d1f738fe4a0b5d41c1d0c949f799bf9a38657e26ff893ac3cd0717295c7de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:06:02Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11902
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15400/08190819.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15400/08190819.pdf)
+
+Sendo de elementar justiça regularizar a situação de seis auxiliares de estatística que há quási oito anos vêm
+
+Imprensa Nactonar DE LIssoA prestando serviço por contrato no Ministério da Agricultura, com elogiosas referências dos seus superiores não só quanto à sua competência, como ao zélo e assiduidade que têm dispensado no serviço público, sem que se tenha tornado a sua nomeação vitalícia, à semelhança do procedimento adoptado noutros Ministérios com funcionários em igualdade de circunstâncias;
+
+Atendendo a que no quadro do pessoal administrativo do mesmo Ministério existem nove lugares vagos de terceiros oficiais, nos quais os citados auxiliares podem ingressar, sendo extintas as vagas restantes donde resultaria uma deminuição de despesa;
+
+Sendo igualmente um acto moralizador e absolutamente - dontro do espírito dos diplomas que regem a fixação dos vencimentos e abonos ao funcionalismo púlico a equiparação dos vencimentos do primeiro oficial chefa dos serviços administrativos e de contabilidade da Escola Superior de Medicina Veterinária ao do seu colega do Instituto Superior de Agronomia, a quem pelo artigo 14.º e seu 8 2.º do decreto n.º 10:106, de 19 de Setembro de 1924, foi atribuída a categoria de chefe de secção: .
+
+Em nome da Nação, o Govêrno da República Portaguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Ingressam imediatamente nas vagas de terceiros oficiais existentes no quadro do pessoal administrativo do Ministério da Agricultura, com aquela categoria, os seis auxiliares de estatística agrícola contratados do mesmo Ministério.
+
+§ único. E eliminada a verba de 3.240$ descrita no capítulo 14.º, artigo 56.º, do orçamento em vigor no corrente ano econômico de 1926-1927, por onde aqueles funcionários eram abonados, e extintas três vagas de terceiros oficiais no referido quadro do pessoal administra tivo.
+
+Art. 2.º Para todos os efeitos legais serão considerados em igualdade de condições de categoria (chefes de secção) e vencimentos os primeiros oficiais chefes de secção de contabilidade e tesouraria do Instituto Superior de Agronomia e Escola Superior de Medicina Veterinária.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 17 de Julho de 1926. — António Oscar de Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo— Antómo Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

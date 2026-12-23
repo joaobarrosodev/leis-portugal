@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39018-1952-669981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39018-1952-669981
+  content_url: https://files.diariodarepublica.pt/1s/1952/12/27100/12301230.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 44e105b677dd03f48ee53727662af41400de00651e9f2d442d0d05dd71fc66bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +90,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:48Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39018
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/12/27100/12301230.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/12/27100/12301230.pdf)
+
+O Decreto n.º 20 599, de 30 de Novembro de 1931, estabeleceu que o serviço prestado por funcionários públicos em certos organismos internacionais (Sociedade das Nações, Repartição Internacional do Trabalho e Tribunal Permanente de Justiça Internacional) fosse contado como prestado nos quadros do Ministério a que pertencerem, para não serem prejudicados nas suas regalias por um afastamento, que o próprio Governo reputa útil e autoriza, dos serviços nacionais.
+
+Recentemente o Decreto-Lei n.º 38 263, de 23 de Maio de 1951, mandou aplicar este regime 20 serviço prestado no exercício de certos cargos da zona internacional de Tânger, e o Decreto-Lei n.º 38 792, de 21 de Junho de 1952, isentou os funcionários do Ministério dos Negócios Estrangeiros nas situações acima referidas da aplicação de certas disposições relativas ao regime de disponibilidade.
+
+Considerando que o desenvolvimento constante das relações internacionais, especialmente no que respeita à criação e importância crescente de novos organismos de carácter internacional, tornou cada vez mais frequentes os casos em que há reconhecida utilidade na colocação de funcionários portugueses nesses organismos, cumpre generalizar agora o regime instituído por aqueles diplomas a todos os casos em que funcionários públicos sejam superiormente autorizados a prestar serviço em organismos internacionais.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O serviço prestado, com aprovação do Governo, pelos funcionários de qualquer Ministério ou outro serviço público nos quadros do pessoal de qualquer organismo internacional será considerado, para efeitos de antiguidade, acesso, promoção, aposentação ou reforma, como prestado no quadro do serviço público a que o funcionário pertencer.
+
+Art. 2.º A colocação de cada funcionário em determinado organismo internacional dependerá de autorização concedida por despacho conjunto do Ministro da respectiva pasta e do Ministro dos Negócios Estrangeiros.
+
+Art. 3.º Aos casos previstos no presente decreto-lei é aplicável a doutrina do artigo 5.º do Decreto-Lei n.º 38 728, de 24 de Abril de 1952, e, em relação aos funcionários do Ministério dos Negócios Estrangeiros, o disposto no Decreto-Lei n.º 38 793, de 21 de Junho de 1952.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 3 de Dezembro de 1952. — Francisco Higino Craverro Lopes — Antómio de Oliveira Salazar —- João Pinto da Costa Leite -— Hernando dos Santos Costa — Joaquim Trigo de Nesrewos — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Irederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Para ser presenté à Assembleia Nacional.

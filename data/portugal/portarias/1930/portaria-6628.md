@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6628-1930-532016
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6628-1930-532016
+  content_url: https://files.diariodarepublica.pt/1s/1930/01/02100/01690169.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:17:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 054d7ab73415e1caf873631445525f93dc9f95523d008e9410fe1dfc7f9b53a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:17:42Z'
+  checked_at: '2026-12-23T14:48:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6628
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/02100/01690169.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/02100/01690169.pdf)
+
+Atendendo ao que me representou o governador civil “do distrito de Faro, no sentido de se tornar extensiva ao concelho de Vila do Bispo a dontrina das portarias n.ºº 6:194, 6:220, 6:280 e 6:308, porquanto são idênticos os motivos que deram lugar às suas publicações, e sendo o intendento geral da segurança, pública de pa-Tecer que as razões expostas pelo citado magistrado administrativo são de todo o ponto justas, e conseqien-.
+
+ao concelho de Vila do Bispo, do distrito de Faro,.a doutrina dis citadas portarias n.º 6:194, 6:220, 6:280 “e 6:303, que determinaram que deixasse de ser obrigatório nos: distritos e concelhos a que dizem respeito o - uso de travão nos carros agrícolas e a que se.refere o artigo 14.º do Código da Estrada.
+
+"Paços do Govêrno: da República, 23 de Janeiro de 1930. — O Ministro do Interior, António Lopes Mateus.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8221
 title: Autorização da CNPD n.º 1859/2008
 short_title: null
-summary: FERNANDO MANUEL RIBEIRO LAMPREIA — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO MANUEL RIBEIRO LAMPREIA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,8 +78,8 @@ validation:
 COMISSÃO NACIONAL
 DE PROTEEÇAO DE DADOS
 Processo n.° 1591/2007
-AUTORIZAÇÃO N.° 1859/2008 1 - Pedido 1. Fernando Manuel Ribeiro Lampreia veio notificar junto da Comissão
-Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância nas suas instalações, sitas na Rua Dr. Serrão Martins, em Mértola.
+AUTORIZAÇÃO N.° 1859/2008 1 [nome] veio notificar junto da Comissão
+Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância nas suas instalações, sitas na [morada]
 2. O responsável, armeiro, pretende instalar uma câmara fixa, que procede à gravação de imagem e que capta a porta de entrada, o espaço de exposição, o balcão e a passagem para a sala do cofre.
 3. Não existe Comissão de Trabalhadores
 II - Análise 4. O responsável pretende instalar uma câmara fixa nas suas instalações, com a finalidade de obtenção de alvará para o exercício da actividade de armeiro.
@@ -113,7 +113,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 III - Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.º 6 e 117.°, n.º 2, alínea a), da Lei n.° 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de
 Setembro e, ainda, artigos 8.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.° 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Fernando Manuel Ribeiro Lampreia.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 () O artigo 8.° n.º 2 obriga, como condição a ponderar pela CNPD, a que anão prevaleçam os direitos, liberdades e garantias dos titulares dos dados». Em termos de investigação criminal, o êxito das diligências de observação e vigilância está dependente da ignorância por parte do visado do facto de que está a ser objecto de escutas, de gravação de som e imagem.
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
@@ -153,11 +153,11 @@ DE PROTEÇÃO DE DADOS
 À consideração do Senhor Dr. Luís Lingnau da Silveira
 INFORMAÇÃO
 Processo n.°: 1591/2007
-Assunto: Autorização - Fernando Manuel Ribeiro
+Assunto: Autorização - [nome]
 Submeto à consideração de V.Exa., para apreciação, uma proposta de Autorização que junto em anexo, relativo ao processo identificado em epígrafe.
 Lisboa, 29 de Agosto de 2008.
 A Jurista
-Isabel Ribeiro (Isabel Ribeiro)
+Isabel [nome] (Isabel [nome])
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt

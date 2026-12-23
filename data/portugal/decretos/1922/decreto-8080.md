@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8080-1922-542584
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8080-1922-542584
+  content_url: https://files.diariodarepublica.pt/1s/1922/03/06200/03600360.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:32:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d134ec9bc5b79696227372fe4b627984f8275f13d7e95682a3b1ebf9a750173f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:32:39Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8080
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/06200/03600360.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/06200/03600360.pdf)
+
+Atendendo a que o decreto n.º 7:851, de 30 de Novembro de 1921, que manteve a proibição da venda da baga de sabugueiro po país e nas províncias ultramarinas, consignada no artigo 45.º da carta de lei de 18 de Setembro de 1908, e que igualmente proibiu o trânsito " é a exportação do mesmo produto, não estabeleceu disposição transitória relativa à venda e exportação da roferida baga da última colheita; .
+
+Atendendo a que ao Govêrno se afiguram justas as reclamações quo nesse sentido lho têm sido dirigidas, quer pelos produtores quer pelos exportadores, uns € outros alegando que até a data daquele decreto nenhuma disposição legal se opunha ou contrariava a que os primeiros cultivassem a baga e a que os segundos firmassem contratos para a saida para o estrangeiro dessa mercadoria, vindo a proibição inesperada não só prejudicá-los nos interêsses, mas colocá-los múl perante os seus contratantes; .
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, hei por bem, sob proposta do Ministro da Agricultura, decretar o seguinte:
+
+Artigo 1.º É permitida até 30 de Junho do corrente ano a exportação de baga de sabugueiro da última colheita, e consegiientemente o trânsito do referido produto no país e nas províncias ultramarinas.
+
+Art. 2.º ste decreto entra imediatamente em vigor e suspende a execução das disposições dos artigos 1.º o 2.º do decreto n.º 7:851, de 30 de Novembro de 1921, ató o mencionado dia 30 de Junho do ano corrente.
+
+O Presidente do Ministério. e Mihistro do Interior e os Ministros da Justiça, Finanças c Agricultura assim o tenham entendido e façam executar. Paços do Govêrno da República, 28 de Março de 1922. — AxTÓxIO Josk DE ALMEIDA— António Maria da Silva — João Catanho de Meneses — Albano Augusto de Portugal Durão — Ernesto Júlio Navarro.
+
+DD ADAM EPI PI RU A RA

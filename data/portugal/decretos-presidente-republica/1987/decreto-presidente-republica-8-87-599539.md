@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:599539:por
 title: Decreto do Presidente da República n.º 8/87
 short_title: null
-summary: Reduz, por indulto, em cinco anos de prisão a pena residual de prisão aplicada a Sílvia da Silva Lima no processo
-  n.º 2471/84 da 2.ª Secção do Tribunal Judicial da Comarca de Elvas
+summary: Reduz, por indulto, em cinco anos de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número]
+  da 2.ª Secção do Tribunal Judicial da Comarca de Elvas
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -93,7 +93,7 @@ de 9 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Sílvia da Silva Lima, de 21 anos de idade, no processo n.º 2471/84 da 2.ª Secção do Tribunal Judicial da Comarca de Elvas é reduzida, por indulto, em cinco anos de prisão.
+A pena residual de prisão aplicada a [nome], de 21 anos de idade, no processo n.º [número] da 2.ª Secção do Tribunal Judicial da Comarca de Elvas é reduzida, por indulto, em cinco anos de prisão.
 
 Assinado em 22 de Dezembro de 1986.
 

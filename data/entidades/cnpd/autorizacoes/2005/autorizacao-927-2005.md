@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6972
 title: Autorização da CNPD n.º 927/2005
 short_title: null
-summary: JOSÉ LUÍS RODRIGUES GUEDES — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ LUÍS RODRIGUES GUEDES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 2050/05
 AUTORIZAÇÃO N. 927/2005
-I. José Luís Rodrigues Guedes veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua moradia situada no concelho de Valongo nos termos que identifica nos autos.
+[nome] veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar na sua moradia situada no concelho de Valongo nos termos que identifica nos autos.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir in concreto os pressupostos aludidos na citada Deliberação da CNPD.
@@ -120,8 +120,8 @@ Lisboa, 7 de Novente d 2005
 Amadeu Guerra
 Alexandre Pinheiro
 Eduardo Campos
-Luís Barroso
-Luís Lingnau da Silveira (Presidente)
+[nome] Barroso
+[nome] Lingnau da Silveira (Presidente)
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt
 Internet: http://www.cnpd.pt 3

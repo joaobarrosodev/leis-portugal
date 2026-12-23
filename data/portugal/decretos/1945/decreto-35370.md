@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35370-1945-463800
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35370-1945-463800
+  content_url: https://files.diariodarepublica.pt/1s/1945/12/28300/11701171.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:09:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 106704d5d0364576fd79c3a89f63bf6a91d48449afcfe86c5d3c0476350fa615
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:09:49Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35370
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28300/11701171.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28300/11701171.pdf)
+
+Com fundamento no artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e na alínea e) do artigo 35.º do decreto n.º 18:381, de 24 de Maio de 1930, depois - de ouvido o Ministro das Finanças, nos termos da primeira das citadas disposições legais e do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1938;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: '
+
+Artigo 1.º É aberto no Ministório das Finanças, a favor do das Obras Públicas e Comunicações, um crédito - especial da quantia de 53.000$, que reforçará pela forma abaixo indicada as seguintes dotações do capítulo 1.º «Gabinete do Ministro» do actual orçamento do segundo dos referidos Ministérios:
+
+Artigo 4.º — Aquisições de utilização permanente:
+
+1) Móveis. ....ccccclc cs
+
+———————————e O ————eem e —————m——————————e e Tn cms
+
+Artigo 5.º — Despesas de conservação e aproveitamento do material:
+
+1) De semoventes: .
+
+a) Veiculos com motor:
+
+Despesas com a conservação e reparação dos automóveis:
+
+Do Ministro . .. 15.900$00
+
+Dos Sub-Secretários de Estado 26.400$00
+
+2) De móveis:
+
+b) Consêrto de mobiliário. . 600800
+
+42.900$00 Artigo 6.º — Material de consumo corrente:
+
+2) Artigos de expediente e diverso material não especificado :
+
+a) Livros de escrita, etc. +... ..... 7.000$00 Artigo 8.º — Despesas de comunicações :
+
+1) Correios e telégrafos ..... 300500
+
+2), alínea a) Telefones. . .... 300400 600400
+
+Total como acima +. ..... 53000800 Art. 2.º No referido orçamento é reduzida de 53.000$ a verba do capitulo 3.º, artigo 51.º, n.º 1).
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º .18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Dezembro de 1945. — António Óscar DE FRAGoso CARMONA — Ántónio de Oliveira Salazar — Júlio Carlos Alves Dias * Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa ——- Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

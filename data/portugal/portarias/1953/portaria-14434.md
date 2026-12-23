@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14434-1953-640624
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14434-1953-640624
+  content_url: https://files.diariodarepublica.pt/1s/1953/06/13300/08740874.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:50:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 71ba96b881ec13b3dadbfe3fbb026cdf5838d84f04c4b692f46b0f36d93b71aa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:50:44Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14434
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/06/13300/08740874.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/06/13300/08740874.pdf)
+
+Estabelece o Regulamento para a Admissão e Promoção do Pessoal Auxiliar do Quadro dos Serviços Externos da Direcção-Geral da Aeronáutica Civil, nos seus artigos 9.º e 15.º, a constituição dos júris para os “diferentes concursos de admissão e promoção.
+
+Acontece, porém, que a execução prática de tais determinações se mostra incompatível com as exigências resultantes de outras atribuições que aos funcionários que constituem os júris estão cometidas, e ainda que, por vezes, é manifestamente impossível, nos concursos de promoção, pelas perturbações que à execução dos serviços acarretaria a deslocação do pessoal de determinada categoria e classe, a centralização do pessoal para efeito de prestação de provas, além dos encargos que tal forma de concursos representa, uma vez que, conforme estabeleco o artigo 29.º do Decreto-Lei n.º 36 619, de 24 de Novembro de 1947, o pessoal que se desloque para efeito de concursos terá direito a transportes. .
+
+Nestes termos :
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações :
+
+1.º Os júris para os concursos de admissão e promoção do pessoal auxiliar dos serviços externos da Direcção-Geral da Aeronáutica Civil serão designados pelo director-geral da Aeronáutica Civil.
+
+2.º Considera-se revogado o disposto nos artigos 9.º e 15.º do Regulamento para a Admissão e Promoção do Pessoal Auxiliar do Quadro dos Serviços Externos da Direcção-Geral da Aeronáutica Civil.
+
+Ministério das Comunicações, 25 de Junho de 1953. — O Ministro das Comunicações, Manuel Gomes de Araújo.

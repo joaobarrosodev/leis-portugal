@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41700-1958-353126
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41700-1958-353126
+  content_url: https://files.diariodarepublica.pt/1s/1958/06/13800/05380538.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:06:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 11188fcce33335eaec5fc4cd3d1f22f26d669833cd4b8c8ef5c904a40fe17793
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:06:03Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41700
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/13800/05380538.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/06/13800/05380538.pdf)
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Enquanto não forem substituídos os textos dos livros únicos do ensino primário considera-se em vigor para os concursos 2 realizar o disposto no artigo único do Decreto-Lei n.º 41 170, de 1 de Julho de 1957.
+
+Art. 2.º Se os livreiros editores não devolverem imediatamente, ao termo do prazo fixado no n.º 5 do artigo 16.º do Decreto-Lei n.º 30 660, de 20 de Agosto de 1940, um exemplar das guias de receita, averbado do pagamento, ser-lhes-á a falta notificada em ofício registado, com aviso de recepção.
+
+Art. 3.º À cobrança coerciva referida no § 3.º do artigo 7.º do Decreto-Lei n.º 40 362, de 20 de Outubro de 1955, é aplicável a todas as receitas do livro único.
+
+§ único. O prãzo de trinta dias para a comunicação ao tribunal das execuções fiscais conta-se da data da recepção indicada no aviso a que se refere o artigo anterior.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Junho de 1958. — Francisco HiGINO ICRAVEIRO LOPES — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Paulo Arsénio Viríssimo Cunha — Eduardo de Avantes e Oliveira — Raul J orge Rodriques Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Mucedo.

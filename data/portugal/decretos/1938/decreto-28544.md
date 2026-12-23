@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28544-1938-229275
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28544-1938-229275
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/06800/05980598.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:40:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ee252635e97b00d3d906200bd1ba9cc5552a341c72416c1660ec28f6ba556864
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:40:20Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28544
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06800/05980598.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06800/05980598.pdf)
+
+A fim de se prover à falta de trocos na colónia de Angola, da qual resulta graves inconvenientes para o seu comércio ;
+
+Atendendo ao que propôs o govêrno geral da colônia de Angola;
+
+Ouvido o Conselho do Império Colonial;
+
+- Tendo em vista o disposto no artigo 28.º do Acto Colonial; -
+
+Usando da faculdade conferida pelo artigo 10.º da Carta Orgânica do Império Colonial Partuguês, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º F autorizado o govêrno geral da colônia de Angola a pôr em circulação, provisoriamente, emo a b .. k, 2 Ho : b) quanto não houver suficiente moeda metálica, cédulas de 1,0 Ags. e 2,5 Ags. da extinta Junta da Moeda, até à importância de 5:000.000$, em troca de igual montante de notas do Banco de Angola, que serão depositados neste à ordem do govêruo da colónia, em conta especial. o
+
+Art. 2.º É igualmente autorizado o govêrno geral da colónia de Angola a pôr em circulação, nas condições. do artigo anterior, 470.000$ de espécies de valor inferior a 1,0 Ags. actualmente depositados no Banco de Angola à ordem do Ministério das Colónias, nos termos do artigo 4.º do decreto n.º 16:520, de 22 de Fevereiro de 1929.
+
+Art. 3.º Éste decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Angola.
+
+Paços do Govêrno da República, 24 de Março de 1938. — Axróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado.
+
+TED DCD DD DC re
+
+MUNISTÉRIO DO COMÉRCIO E INDÚSTRIA

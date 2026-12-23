@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:97578
 title: Autorização da CNPD n.º 11489/2016
 short_title: null
-summary: Filipe Cabral Taveira — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Filipe Cabral Taveira'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 16961/ 2016 1
 Autorização n.º 11489/ 2016
-Filipe Cabral Taveira notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de realizar um Estudo Clínico com
 Intervenção, denominado A 3-day Versus 1-day Low Residue Diet to Improve
 Colonoscopy Preparation Result and Patient Tolerability, a Prospective, Randomized,
@@ -95,7 +95,7 @@ O fundamento de legitimidade é o consentimento do titular.
 Proc. n.º 16961/ 2016 2
 A informação tratada é recolhida de forma lícita, para finalidade determinada, explícita e legitima e não é excessiva – cf. alíneas a), b) e c) do n.º 1 do artigo 5.º da LPD.
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – Filipe Cabral Taveira
+Responsável – [nome]
 Finalidade – Estudo Clínico com Intervenção, denominado A 3-day Versus 1-day Low
 Residue Diet to Improve Colonoscopy Preparation Result and Patient Tolerability, a
 Prospective, Randomized, Single-blinded, Controlled Trial , com o Protocolo n.º

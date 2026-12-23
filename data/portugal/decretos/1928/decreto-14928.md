@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14928-1928-652489
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14928-1928-652489
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/01700/01750176.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:53:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7671c9af2ce986ee45fd05007c2a8e4e9c63133727a09c31a972bffc537aa65c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:53:01Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14928
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01700/01750176.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01700/01750176.pdf)
+
+Considerando que pelo. decreto n.º 14:832, de 26 de - Dezembro de 1927, publicado em 7.do corrente, foi declarada de utilidade pública a expropriação, pelo Govêrno Português, das propriedades denominadas Lugar de Baixo e Lombada dos Esmeraldos; sitas'na freguesia e concelho de Ponta do Sol, distrito de Funchal, Ilha da Madeira, pertencentes à firma A. Giorgi & 0.º, com todos os direitos que lhe são inerentes;
+
+Considerando que o Govêrno Português poderá tomar imediatamente posse das ditas propriedades indemnizando pelo seu valor a firma expropriada, com dispensa de formalidades e prazos estabelecidos nas leis;
+
+Considerando que o encargo da expropriação não excederá a soma de 6:900.000$;
+
+Mas, atendendo a que no Orçamento Geral do Estado nio se encontra dotação alguma à conta da qual possa ser levada a importância referida e que se torna portanto indispensável habilitar o Govêrno a fazer face às despesas resultantes da expropriação de que se trata, inserevendo no orçamento a verba necessária ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926:
+
+Hei por bem, sob proposta dos Ministros de todas as Repartições, decretar, para valer como lei, o seguinto:
+
+Artigo 1.º É aberto no Ministério das Finanças, e a seu favor, um crédito especial da quantia de 6:900.000$, -a descrover no respectivo orçamento, decretado para O corrente ano económico, em «Despesa extraordinária», em novo capítulo e artigo, numerados respectivamente 43.º e 121.º, e sob a rubrica: «Para pagamento da iademnização pela expropriação, por utilidade pública, de harmonia com o decreto n.º 14:832, de 26 de Dezembro de 1927, publicado em 7 de Janeiro de 1928, das propriedadês-a que o mesmo decreto'se refere e bem assim de-quaisquer ontras despesas. quer de material, quer de pessoal, que se relacionem com à mesma expropriação».
+
+Art. 2.º Ficam dispensadas em relação ao processo é autorização das importâncias que fôr necessário despender, quer designadamente -com a expropriação; quer com . Quaisquer outros: encargos de pessoal e material que .se- jam considerados inerentes à mesma expropriação,. todos os preceitos legais da contabilidade pública, incluindo os exigidos pela legislação referente ao, Conselho Superior de Finanças, procedendo-se, sem mais formalidades, à - autorização das aludidas despesas pela competente repartição da Direcção Geral. da Contabilidade Pública tam somente em face de fólhas de liquidação processadas pela Secretaria Geral do Ministério das Finanças é devidamente aprovadas e despachadas pelo Ministro das -Finanças.
+
+Art. 3.º No orçamento da receita para o-corrente ano económico será inscrita no capítulo 9.º, artigo 179.º=A, a-quantia de 2:300.000$, sob: a rubrica de: «Parte do produto da venda e rendas em atraso das propriedades expropriadas na Ilha da Madeira em execução do decreto n.º 14:837, de 26 do Dezembro de 1927, publicado em 7 de Janeiro de 1928».
+
+Art. 4.º Ésto decreto entra imediatamente em vigiar - e:rovoga a legislação em contrário.
+
+” Determina-se portanto a todas as autoridades a quem o “conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram é façam' cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nes Paços do Govêrno da República, em 21 de Janeiro de 1928. — AntóNIO Ôs-CaR DE FRAGOSO CARMONA — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa Agnelo Portela — António Maria de Bettencourt Rodrigues — Al-“fredo Augusto de Oliveira Machado e Costa — Artur Jvens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

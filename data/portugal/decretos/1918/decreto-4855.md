@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4855-1918-176698
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4855-1918-176698
+  content_url: https://files.diariodarepublica.pt/1s/1918/09/21300/17421742.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:23:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: be359c1af3b405916a43f05627db512b3d4a84e96d039b25848813b280b59d57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:23:23Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4855
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/21300/17421742.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/21300/17421742.pdf)
+
+Considerando que pelo decreto n.º 4:641, de 13 de Julho último, foram encorporados na Secretaria de Iistado do “Lrabalho os serviços de assistência pública e de saúde, que estavam a cargo da Secretaria do listado do Interior, não tendo ficado expressamente designado no referido diploma que os Hospitais Civis de Lisboa e a respectiva. Direcção Cicral devessem tambêm transitar para aquela Secretaria de Estado ;
+
+* Usando da faculdade que me confere a lei n.º 373, de 2.de Setembro de 1915:
+
+tim nome da Nação, o Govêrno*da República Portuguesa decreta, € eu promulgo, para valer como lei, o seguinto:
+
+Artigo 1.º Ficam dependentes da Secretaria do Estado do 'Vrabalho os Hospitais Civis de Lisboa, que continuo rão a regcr-se pelo decreto com fórça Jo lei n.º 4:503, de 9 de .Julho de 1918, em tudo quanto não é momncado pelo presente diploma.
+
+§ único. A Dirceção Geral dos Hospitais Civis de Lisbon ficará agregada à Secretaria de listado do Trabalho, com cujo Secretário de Estado o director geral despachará.
+
+Art. 2.º Fica revogada a legislação cm contrário. Determina-se portanto a todas as autoridados, a quem o conhecimento c execução do presento decreto com força du lei pertencer, que 0 cumpram e guardem e façam cumprir € guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 30 de Setembro de 1918. — Simoxio Pais — João Tamaynrini de Sousa Barbosu — Alberto Osório de Custro — Jouquim Mendes do Amurul — Amilcar de Custro Abreu e Mota — João do Canto e Custro Silva Antunes — Joaquim do Espirito Sunto Lima — Alexandre José Botelho de Vusconcelos e Sá-— José Alfredo Mendes de Magalhies — Ienvique Forbes de Bessa — Edunrdo Fernandes de Oliveira. TDT TOCO TO ODDS Cx ED»

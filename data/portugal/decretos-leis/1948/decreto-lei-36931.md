@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36931-1948-386429
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36931-1948-386429
+  content_url: https://files.diariodarepublica.pt/1s/1948/06/14400/05450545.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:24:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2a509289843c01e1c4e24db72d974006401379a2eaa63d76afeea1fb472cc546
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:24:18Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36931
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/14400/05450545.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/14400/05450545.pdf)
+
+Considerando necessário que a distribuição de ramas de açúcar pelas fábricas de refinação se oriente no sentido da progressiva uniformização das condições de preço em que essas ramas são fornecidas às refinarias, enquanto for julgado conveniente manter o condicionamento a que a referida distribuição está sujeita;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Ártigo 1.º As ramas de açúcar importadas no continente para preenchimento das quotas de rateio estabelecidas aos produtores coloniais serão por estes postas à ordem do Grémio dos Armazenistas de Mercearia, competindo à Intendência CGteral dos Abastecimentos proceder à sua distribuição, tendo em conta a capacidade de laboração das diversas refinarias e as necessidades do abastecimento público.
+
+Art. 2.º As infracções ao disposto no artigo anterior serão punidas com as penas estabelecidas para o crime de açambarcamento.
+
+S§ único. À infracção ao estabelecido em matéria de preços será punida com as penas do crime de especulação.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Junho de 1948. — AxnTÓNXIO Óscar DE Fragoso CaraoNAa — Adntónio de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira —— João Pinto da Costu Leite Fernando dos Santos Custa — Américo Deus Rodrigues Thomaz - -— LT osé Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de TâAma Daniel Maria Vietra Barbosa —— Manuel Gomes de Araújo.

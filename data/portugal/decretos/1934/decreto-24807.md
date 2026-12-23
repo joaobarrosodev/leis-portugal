@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24807-1934-435844
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24807-1934-435844
+  content_url: https://files.diariodarepublica.pt/1s/1934/12/30000/21452145.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:35:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a71434ab98f0aa2a842a6cbf6073d5fefdaebb0cb68ade3dd11522050a2ea62
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:35:50Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24807
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/30000/21452145.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/30000/21452145.pdf)
+
+Atendendo à proposta do conselho escolar da F'aculdade. de Medicina da Universidade de Lisboa para que ao Instituto de Farmacologia e Terapêutica Geral seja concodido o título de Instituto de Investigação Científica; - .
+
+Atendendo ainda aos pareceres favoráveis do Senado Universitário e da secção do ensino superior do Conselho Superior de Instrução Pública ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+“ Artigo único. E concedido o título de Instituto de Investigação Científica ao Instituto de Farmacologia e Tera-Dêutica Geral da Faculdado de Medicina da Universidade de Lisboa.
+
+Pabligne-se e cumpra-se como nêle se contém.
+
+Paços do Govgrno da República, 22 de Dezembro de 1934. — Axtóxio Óscar DE Fragoso CARMONA — Eusébio Tamagnini de Matos Encarnação.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6406-1920-633743
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6406-1920-633743
+  content_url: https://files.diariodarepublica.pt/1s/1920/02/03700/02860286.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:30:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 33137a4ceae97816a01b5755fbd88ab67943e83e3f631d51db66b7ac007feff0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:30:04Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6406
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/03700/02860286.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/03700/02860286.pdf)
+
+Atendendo ao parecer da Comissão Central de Pescarias, é ao já determinado no regulamento geral da pesca da sardinha, de 14 de Maio de 1903, e usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte: .
+
+Artigo 1.º O comprimento da tralha das cortiçadas das rêdes dos cercos americanos e doutras artes de pesca semelhantes não poderá, em caso algum, exceder o máximo de 1:200 metros.
+
+Art. 2.º Nos usos da pesca não são permitidos aparelhos novos, cujo emprêgo não seja já conhecido ou que não tenham ainda sido experimentados entre nós, e sôbre cujo funcionamento não tenha sido ouvida a Comissão Central de Pescarias.
+
+Art. 3.º As rêdes e aparelhos encontrados em contravenção dos artigos anteriores serão apreendidos e os contraventores serão punidos com a multa de 108.
+
+6 1.º As rêdes apreendidas em conformidade com êste artigo serão reduzidas às dimensões regulamentares, é depois disso vendidas em hasta publica, tendo o seu produto, depois de descontadas as despesas desta redução, a mesma aplicação que a muita.
+
+Art. 4.º Compete às capitanias dos portos a aplicação das penas de que trata o artigo antecedente, seguindo-se na forma e trâmites do processo o que se acha prescrito no regulamento geral das capitanias e de mais legislação em vigor.
+
+Art. 5.º Fica revogada a legislação em contrário. Paços do Govêrno da República, 20 de Fevereiro de 1920. — AxtónIO José DE ALMEIDA — António Joaquim Ferreira da Fonseca — Celestino Germano Pais de Almeida.
+
+ESDESLDSOSAS CHOCADA

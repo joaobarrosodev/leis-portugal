@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:79009
 title: Autorização da CNPD n.º 6080/2015
 short_title: null
-summary: PAULO ALEXANDRE FERREIRA MARTINS — Estudo (Um clima motivacional promotor de aprendizagem e emancipação dos jovens
-  na Educação Física".
+summary: '[nome] — Estudo (Um clima motivacional promotor de aprendizagem e emancipação dos jovens na Educação Física".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO ALEXANDRE FERREIRA MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO NO 6080 12015
 I. Pedido
-Paulo Alexandre Ferreira Martins, no âmbito de Tese de Doutoramento em Educação
+[nome], no âmbito de Tese de Doutoramento em Educação
 Física e Desporto sujeita ao tema "Um clima motivacional promotor da aprendizagem e emancipação dos jovens na Educação física", notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de um estudo.
 A participação no estudo consiste na realização de entrevistas semi-estruturadas a professores de educação física e aplicação de questionários a alunos.
@@ -118,7 +117,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Paulo Alexandre Ferreira Martins;
+Responsável pelo tratamento: [nome];
 Finalidade: realização de um estudo no âmbito de Doutoramento com o tema "Um clima motivacional promotor da aprendizagem e emancipação dos jovens na
 Educação física";
 Categoria de Dados pessoais tratados: ano de nascimento; sexo; estatura; peso; ano de escolaridade; experiências de educação física; prática de atividade física extracurricular; Satisfaction of the Basic Psychological Needs in Physical Education;

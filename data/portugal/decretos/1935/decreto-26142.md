@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26142-1935-538975
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26142-1935-538975
+  content_url: https://files.diariodarepublica.pt/1s/1935/12/28800/18781878.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:30:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4e842cbbd1741501b00bb7e01f760e95c6e7c6076b2da566660a93e2b8ff1764
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:30:32Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26142
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/28800/18781878.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/12/28800/18781878.pdf)
+
+Devendo em breve realizar-so o Cruzeiro Aéreo às Colónias e tornando-se necessário providenciar sôbre a dispensa das imposições fiscais de diverso material que “da metrópole e do estrangeiro deverá ser enviado para as colónias para serviço do referido Cruzeiro;
+
+Por motivo de urgência e usando da faculdade conferida pelo artigo 28.º do Acto Colonial e artigo 171.º da Carta Orgânica do Império Colonial Português, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º As mercadorias que forem exportadas da metrópole em regime de exportação temporária e as que seguirem directamente do estrangeiro para as colónias, destinadas aos serviços do Cruzeiro Aéreo às Colônias, ficam isentas de direitos aduaneiros e de todas e quaisquer outras imposições.
+
+Art. 2.º Os governos coloniais determinarão as necessárias providências a fim de que as mercadorias a que se refere o artigo anterior que não sejam utilizadas possam regressar às alfândegas da metrópole dentro do mesmo regime de exportação temporária em que foram colocadas, salvo as mercadorias que tiverem seguido directamente do estrangeiro, as quais ficarão submetidas ao regime ordinário nas alfândegas da metrópole.
+
+Publique-se e cumpra-se como nêle se contém.
+
+(Para ser publicado nos «Boletins Oficiais» de
+
+Cabo Verde, Guiné, 8. Tomé e Principe, Angola e Moçambique).
+
+Paços do Govêrno da República, 11 de Dezembro de 1935. — AxTÓxIO OsCAR DE FRrAGosO CARMONA — António de Oliveira Salazar — José Silvestre Ferreira Bossa.

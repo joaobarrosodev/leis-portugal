@@ -18,7 +18,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Vítor Manuel Vieira, de 35 anos de idade, no processo n.º 41/97 da 2.ª Secção da 2.ª Vara do Tribunal Criminal de Lisboa é reduzida, por indulto, em um ano de prisão.
+A pena residual de prisão aplicada a [nome], de 35 anos de idade, no processo n.º 41/97 da 2.ª Secção da 2.ª Vara do Tribunal Criminal de Lisboa é reduzida, por indulto, em um ano de prisão.
 
 > Alterado pelo/a [Declaração de Rectificação n.º 3/98](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-1998-230077), publicado em 1998-02-09.
 

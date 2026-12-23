@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38961
 title: Autorização da CNPD n.º 12174/2011
 short_title: null
-summary: António Gil Pereira de Castro — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Gil Pereira de Castro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 12842/2011
 AUTORIZAÇÃO N.° | 2174 12011
 I. Do Pedido
-António Gil Pereira de Castro notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para identificar as variantes moleculares humanas associadas com a resistência ou susceptibilidade à tuberculose.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para identificar as variantes moleculares humanas associadas com a resistência ou susceptibilidade à tuberculose.
 O projecto pretende pesquisar as diferenças genéticas responsáveis por produzir respostas imunológicas distintas, que modificam o curso da infecção por Mycobacterium tuberculosis.
 Serão incluídos no estudo indivíduos em diferentes estádios de infecção, assim como um grupo de controlo, recrutados no Hospital de São João e Hospital Joaquim Urbano do Porto e do
 Centro de Diagnóstico Pneumonológico de Vila Nova de Gaia.
@@ -109,7 +109,7 @@ Salienta-se, que havendo absoluta necessidade de se usarem amostras identificada
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: António Gil Pereira de Castro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para identificar as variantes moleculares humanas associadas com a resistência ou susceptibilidade à tuberculose.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (data de nascimento e sexo), tabagismo, alcoolismo, epidemiologia, antecedentes, medicação, BCG,
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17702-1929-289247
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17702-1929-289247
+  content_url: https://files.diariodarepublica.pt/1s/1929/12/27800/24562457.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:50:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b22fda184f2f8c0fedea380d445fbd4ff726eb9f09d341a47c5ac270a64704c4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,166 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:50:39Z'
+  checked_at: '2026-12-23T14:48:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17702
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/12/27800/24562457.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/12/27800/24562457.pdf)
+
+Sendo de toda a conveniência actualizar desde já algus mas das disposições do regulamento para a instrução do “exército metropolitano ;
+
+Considerando que a doutrina do artigo 53.º da parte IL do referido regulamento se encontra manifestamente antiquada, visto não só não mencionar certas especialidades “a arma de engenharia cuja existência a prática e muito specialmente a última guerra demonstraram ser absoluamente indispensáveis, mas também por a sistematizaão das especialidades feita no mesmo artigo não corresponder às exigências dos exércitos modernos;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1
+
+926, por força do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Mi-» nistro da Guerra:
+
+Hei por bem decretar:
+
+Artigo 1.º O artigo 53.º da parte II do regulamento da instrução do exército metropolitano passa a ter a redacção seguinte: ,
+
+Artigo 53.º As especialidades a considerar para efeito da instrução ministrada, para os fins do ar- tigo 11.º, são:
+
+4) Especialidades comuns a todas as unidades
+
+D) — Especialidades gerais:
+
+Maqueiros ;
+
+Metralhadores:
+
+Clarins;
+
+Ferradores;
+
+Rancheiros.
+
+1) — Especialidades de engenharia:
+
+Pirotécnicos (a);
+
+Telefonistas-sinaleiros ;
+
+Artífices (0);
+
+Mecânicos (b).
+
+6) — Especialidades das unidades das tropas de pioneiros e.
+
+1) — Regimento de sapadores mineiros:
+
+a) Companhias de sapadores mineiros:
+
+“Entivadores-barraneiros.
+
+b) Companhia de sapadores de corpo:
+
+intivadores-barraneirós ;
+
+Cantoneiros.
+
+c) Companhia de sapadores de praça:
+
+* Entivadores-barraneiros;
+
+Cantoneiros.
+
+d) Companhia de mineiros:
+
+Sondadores; -Escutadores.
+
+e) Companhia de pontes divisionárias:
+
+“Timoneiros (e). +
+
+11) -— Batalhão de pontoneiros:
+
+Timoneiros (c); .
+
+Maquinistas-fluviais 3
+
+Lança-torpedos, fundeadores (d).
+
+O) — Especialidades das unidades das tropas de comunicação D— Regimento de sapadores de caminhos de ferro:
+
+a) Companhias de construção :
+
+Assentadores, b) Companhias de exploração e tracção:
+
+Chefes de estação; :
+
+Factores;
+
+Manobreiros;
+
+Maquinistas;
+
+Fogueiros..
+
+o DE DEZEMBRO DE 1929
+
+II) — Regimento de telegrafistas :
+
+a) Companhias de T. P. F,:
+
+Guarda-fios ;
+
+Montadores ;
+
+Telegrafistas ;
+
+Colombófilos.
+
+b) Companhia de T. S. F.:
+
+Radiotelegrafistas ;
+
+Radiomotoristas;
+
+Badiogoniometristas.
+
+c) Companhia de electro-mecânicos :
+
+Electricistas ;-
+
+Mecânico-motoristas.
+
+d) Companhia de projectores:
+
+Electricistas ;
+
+Operadores-observadores;
+
+Chaujfeurs-motoristas.
+
+HI -— Batalhão de automobilistas:
+
+Chauffeurs-meçcânicas;
+
+Chaufreurs ; -
+
+Motociclistas.
+
+(a) Praças adestradas no manejo e emprêgo de explosivos, estabelecimento dos meios de transmissão de fogo pirotécnicos e eléctricos, destruições de toda a espécie e estabelecimento, pcs» quisa e neutralização de minas e torpedos terrestres.
+
+(b) Variáveis com as unidades.
+
+(c) Praças adestradas no serviço de navegação fluvial, condução de barcos, pontes volantes, vai-vens, barcas de passagem 6 manobra de portadas.
+
+(d) Praças adestradas no estabelecimento, neutralização e dese truição de barragens fizas e flutuantes, lançamento e funciona» mento de torpedos aquáticos.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 83 de Dezembro de 1929. António Óscar DE Fragoso CaR-MoNA — Hamilcar Barcínio Pinto.

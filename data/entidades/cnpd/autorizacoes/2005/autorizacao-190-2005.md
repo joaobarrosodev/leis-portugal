@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7621
 title: Autorização da CNPD n.º 190/2005
 short_title: null
-summary: MAGDA MÓNICA MARTINS ROCHA — Tese de doutoramento, relações interpessoais adolescentes, quetionários
+summary: '[nome] — Tese de doutoramento, relações interpessoais adolescentes, quetionários'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MAGDA MÓNICA MARTINS ROCHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc 140/2005
 Autorização n° 190 /2005
 I) O pedido
-A Lic. Magda Mónica Martins Rocha vem notificar um tratamento de dados pessoais respeitante à tese de doutoramento que está a preparar no âmbito da Faculdade de Psicologia e Ciências da Educação da
+A [nome] vem notificar um tratamento de dados pessoais respeitante à tese de doutoramento que está a preparar no âmbito da Faculdade de Psicologia e Ciências da Educação da
 Universidade do Porto.
 Esse estudo incide sobre o modo como funcionam as relações inter pessoais dos adolescentes (que frequentam o 8° ano de escolaridade, por isso no início da adolescência) nas constelações relacionais com pais, pares e par romântico (nestas idades, como facilmente se depreende, relações amorosas imaginadas ou de facto)."
 Com este objectivo, apresenta uma série de cinco declarações, cada uma relativa a um certo questionário, a saber: vinculação ao pai e à mãe;
@@ -138,7 +138,7 @@ De todo o modo, tem sentido adoptar ainda outras duas, a saber:
 A destruição física dos documentos de resposta aos questionários, após validação dos dados integrados no tratamento.
 III) Conclusão
 A CNPD autoriza, pois, o tratamento de dados declarado, nas seguintes condições:
-1. Responsável: Magda Mónica Martins Rocha 2. Finalidade: Trabalho de investigação, destinado a tese de doutoramento, sobre o modo como funcionam as relações interpessoais de adolescentes que frequentam o 8° ano de escolaridade, nas suas relações com os pais, pares e pares românticos".
+1. Responsável: [nome] 2. Finalidade: Trabalho de investigação, destinado a tese de doutoramento, sobre o modo como funcionam as relações interpessoais de adolescentes que frequentam o 8° ano de escolaridade, nas suas relações com os pais, pares e pares românticos".
 3. Categorias de dados pessoais tratados: Identificação dos titulares mediante código numérico; informações relativas às relações com os pais, pares e pares românticos constantes dos questionários anexos à declaração.
 4. Entidades às quais os dados podem ser comunicados: não há.
 5. Entidade encarregue do processamento dos dados: a responsável.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1653-1919-207671
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1653-1919-207671
+  content_url: https://files.diariodarepublica.pt/1s/1919/01/01700/01510151.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8a50f8dc55798ef1ca65809c7e724165f95e21c2b4d1b179f8a091ecbcfed8ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:30Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1653
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/01700/01510151.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/01700/01510151.pdf)
+
+Tendo a Sociedade Anónima de Responsabilidade Limitada Estoril, com sede em Lisboa, pedido autorização para emitir 1:530.000$ em obrigações do valor nominal de 908, do juro de 6 por cento ao ano, pagável em 81 de Outubro de cada ano e amortizáveis ao par, por sorteio, todos os dias 31 de Março;
+
+Tendo sido apresentado pela requerente vs documen- tos exigidos pelv § 1.º do artigo 7.º do regulamento da lei de 3 de Abril de 1896, aprovado por decreto de 27 de Agosto do mesmo ano;
+
+Visto o artigo daquela lei e observado o disposto ho § único do artigo 9.º do seu regulamento:
+
+Concede o Govêrno da República Portuguesa à Sociedade Anónima de Responsabilidade Limitada Estoril, com sede em Lisboa, autorização para emitir 1:530.000$ em obrigações do valor nominal de 908, do juro de 6 por cento ao ano, pago anualmente em 31 de Outubro de cada ano, amortizáveis em trinta anos por sorteios anuais, a realizar em todos os dias 81 de Março, com a faculdade de antecipação.
+
+Esta autorização é dada nas seguintes condições:
+
+1.º Da emissão nenhuma responsabilidade de qualquer natureza resultará para o Estado; .
+
+2.º A emissão só poderá realizar-se depois de dar entrada na Repartição do Comércio o documento comprovativo de ter sido feito o competente registo no Tribunal do Comércio, como preceitua o n.º 6.º do artigo 49.º do Código Comercial;
+
+3.º Nos termos da lei de 29 de Julho de 1899, a Sociedade ficará obrigada ao pagamento do imposto de rendimento de todas as obrigações que criar e emitir, pagamento a que não poderá por motivo algum eximir-se.
+
+Paços do Govêrno da República, 17 de Janeiro de 1919. — O Ministro do Comércio, João Alberto Pereir de Azevedo Neves.

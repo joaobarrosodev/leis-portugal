@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10359-1924-561375
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10359-1924-561375
+  content_url: https://files.diariodarepublica.pt/1s/1924/12/26900/18131813.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:00:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b26d9e4cd802adea3c0270e1873e81f48983e0666bf37f2aec6d218160d43523
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:00:04Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10359
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/26900/18131813.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/26900/18131813.pdf)
+
+Considerando que a lei n.º 1:452 foi aplicada desde Juneiro de 1928 a todo o funcionalismo público, excepto ao pessoal técnico do Ministério do Comércio e Comunicações;
+
+Considerando quo a portaria n.º 3:838 não pode alterar uma lei;
+
+Conformando-me com os pareceres das comissões a que se refere o artigo 9.º do decreto n.º 8:396, aprovados em Conselho de Ministros de 20 de Novembro do 1924;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguosa:
+
+Hei por bem, sob proposta dos Ministros das Finanças e do Comércio e Comunicações, decretar que aos funcionários dos quadros tévnicos do serviço de obras públicas sejuu pagas, nos termos da relação publicada pela 8.º Repartição da Direcção Geral da Contabilidade Pública em Janeiro de 1924, as diferenças de melhoria que ainda não receberam referentes ao período de 1 de Janeiro a 30 de Junho de 1924. .
+
+Os Ministros das Finanças e do Comércio e Comunicações assim o tenham enterídido e façam executar. Paços do Govêrno da República, 3 de Dezembro do 1924, — ManxvEL TEIXEIRA Gomes — Manuel Gregório Pestanu Júnior — Plínio Octávio de Sant'Ana e Silva.

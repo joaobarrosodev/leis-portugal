@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7112-1920-395169
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7112-1920-395169
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/23000/15691569.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:54:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b7aa8a65e9d533e53f1515d91277729db4d4db472e335a78755157429937752
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:54:10Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7112
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23000/15691569.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23000/15691569.pdf)
+
+Com fundamento no § único do decreto n.º 7:088, de 4 do corrente mês e sob proposta do Ministro do Comércio e Comunicações: hei por bem decretar o seguinte regime de subvenções diferenciais aos funcionários abaixo designados do Ministério do Comércio e Comunicações :
+
+Engenheiros:
+
+Administradores gerais de estradas e turismo, serviços hi-
+
+“dráulicos, edifícios e monumentos nacionais e engenheiros inspectores. . . ... co. cr. o + 360800 Engenheiros civis de 1.º classe . . . cc. cc cc. 320800 Engenheiros civis de 2.º classe cc cc css -. 270800
+
+Arquitectos:
+
+Arquitectos de 1.º classe +... ..crccrses « - 295800 Arquitectos de 2.º classe . +. «cu. c cc rca 260500 Arquitectos de 3.º classe .. cc. cc crer. 215300
+
+Engenheiros auxiliares:
+
+Engenheiros auxiliares de 1.º classe. . . . .. cc... 295500 Engenheiros auzsiliares de 2.º classe. . « . . . «0... «- 260800 Engenheiros auxiliares de 3.º classe. . . . «cr... 215800
+
+Desenhadores :
+
+Desenhadores de liclasse . . . cc. ccccurc. 240800 Desenhadores de 2º classe . ........ . « « 215800 Desenhadores de 3.º classe . cc cerca. .. - 180800
+
+Chefes de conservação:
+
+Chefes de conservação . . . . cerva cao 180300
+
+Escriturários : : Escriturários de Ia classe . . cc. ccrcccsaso 180400 Escriturários de 2.º classe +... cccccccrero 170400
+
+Apontadores :
+
+Apontadores de 1.º classe. . cascata. 170800 Apontadores de 2.º classe. . . . ..... - - 160300
+
+Pagadores: .
+
+Tesoureiro pagador e pagadores de 1.º classe. . . . . . 216800 Pagadores E E classe. . ecc. 180300
+
+Pessoal das oficinas da Administração Geral dos Serviços Geodésicos, Topográficos e Cadastrais :
+
+Gravador chefe . ..cccccrcere es +. 260800 Gravadores de 1.º classe « . .. . cc cet. “ 215800 Gravadores de 2.º classe . . . «cu. cs. PRE 180500 Gravadores de 3.º classe . . cc cc cc cce 170500 Aspirante a gravador. . . cce cce cce 160300 Fotogravador . . «cc recentes 215800 Estampador de 1.º classe. . .. ..... . 180300 Estampadores de 2.º classe . decr cce 170800
+
+Administração dos Armazêns Gerais Indastriais :
+
+Administrador. - . . cc cccrcccrce res 260500 Chefes de armazêm +... ....ccrcccrrcoa 215500 Fiéis de armazêm +... .ccclccrc cs. - - 180800 Amanuenses. ..ccccrrcccrarc a... - 170400
+
+O Ministro do Comércio e Comunicações assim o tenha entendido o faça executar. Paços do Govêrno da República, 13 de Novembro de 1920. — ANTÓNIO José DE ALMEIDA — Francisco Gonçalves Velhinho Correia.

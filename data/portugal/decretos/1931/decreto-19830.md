@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19830-1931-525582
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19830-1931-525582
+  content_url: https://files.diariodarepublica.pt/1s/1931/06/12800/10461047.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:07:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cebf98b0981aa2fb8008baf9b1dbaffe81ccc058135e85e4e52924d96c1617ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:07:53Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19830
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/12800/10461047.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/12800/10461047.pdf)
+
+Subsistindo as razões que motivaram a publicação do decreto n.º 19:408, de 2 de Março de 1981, quanto à colocação do milho nacional;
+
+'* Considerando que se torna necessário portanto manter | as disposições do respectivo decreto, que deveriam caducar em 81 do corrente mês, e facilitar ainda o incitamento ao consumo por parte das populações rurais das . regiões produtoras daquele cereal;
+
+Usando da faculdade que me confere o n.º 2.º do ar: tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º No pão fabricado em todos os estabelecimentos civis e militares do Estado, para fornecimentos: oficiais, é obrigatória a incorporação de farinha de milho nacional em percentagem não inferior a 20 por cento.
+
+§ único. Exceptnam-se os fornecimentos para hospitais, que poderão continuar a ser feitos com o pão tipo " único, estabelecido na legislação em vigor.
+
+Art. 2.º Sob proposta dos administradores de concelho, câmaras municipais ou sindicatos agrícolas das regiões onde seja abundante a existência de milho, centeio ou cevada e tenha sido usual o seu consumo na panificação, o Ministro da Agricultura poderá tornar obrigatória a venda exclusiva de pão de farinha de milho e de centeio ou cevada em lote ou em separado, ou ainda com a adição de farinha de trigo, durante períodos determinados em harmonia coni as condições locais.
+
+Art. 3.º São autorizadas as fábricas de pão de todo o: País a fabricar e vender ao público pão nas condições. do artigo anterior, podendo para êsse ofeito comprar e . armazenar as quantidades de farinha necessárias.
+
+"S único. Às padarias que fabricarem exclusivamente: êsto pão não serão exígidas as condições de instalação e fabrico a que estão sujeitas as fábricas de pão de trigodo tipo legal. :
+
+Art. 4.º O preço dêste pão será fixado pelo Ministro | - da Agricultura, sob a proposta a que se refere o ar- tigo 2.º. .
+
+Art. 5.º fiste decreto entra imediatamente em vigor e . revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e excenção do presente decreto com fórça.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

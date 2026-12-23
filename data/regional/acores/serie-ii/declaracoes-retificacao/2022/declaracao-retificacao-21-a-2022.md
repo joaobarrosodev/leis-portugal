@@ -4,7 +4,7 @@ id: pt:dre:182870093:por
 title: Declaração de Rectificação n.º 21-A/2022
 short_title: null
 summary: Retifica o Despacho n.º 721/2022, de 28 de abril, publicado no Jornal Oficial, II Série, n.º 82, de 28 de abril de
-  2022 (Exonera do cargo de secretária pessoal do Gabinete do Presidente do Governo Regional, Célia Maria Machado Carreiro.)
+  2022 (Exonera do cargo de secretária pessoal do Gabinete do Presidente do Governo Regional, [nome].)
 jurisdiction: regional
 territory: acores
 document_type: declaracao-retificacao
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

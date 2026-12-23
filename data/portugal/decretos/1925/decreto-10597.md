@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10597-1925-436664
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10597-1925-436664
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/04900/02720272.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:38:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cefd2daf057ebf2b0a4ec468ced6e239bf39cf0d3937d4038a54a5d9d08dcc3e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:38:24Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10597
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/04900/02720272.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/04900/02720272.pdf)
+
+Atendendo à necessidade e urgência de se fazer uma revisão dos programas do ensino primário geral e primário superior de modo a obter-se um maior rendimento do trabalho produzido pelos respectivos professores e bem assim a ligação lógica e natural entre estes dois graus de ensino;
+
+Convindo, simultâneamente, estabelecer as bases e consignar cuidadosamente os preceitos a que devem subordinar-se as obras didácticas a adoptar nas escolas primárias ;
+
+Usando da faculdade que me confere o n.º 8.º do artigo 47.º da Constituição Política da República Portuuesa :
+
+é Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte :
+
+“Artigo 1.º A fim de se proceder à revisão dos progra- . "mas do ensino primário .geral e primário superior, dos diplomas que regulam a distribuição dos serviços de regência nas várias escolas e bem assim a fiscalização e estabelecimento de normas a seguir para a adopção dos livros de ensino, será nomeada pelo Govêrno uma comissão que fancionará junto da Direcção Geral do Ensino Primário e Normal.
+
+Art. 2.º Desta comissão, a qne presidirá o respectivo director geral, farão parto os directores das Escolas Normal Superior e Normal Primária de Lisboá, um inspector escolar, um professor de ensino primário 'supe-.Tior e dois professores de ensino primário geral.,
+
+Art. 3.º Aos membros desta comissão, quando no exercício das suas funções no Ministério, serão aplicadas «as disposições contidas no artigo 167.º do regulamento aprovado .pelo decreto n.º 7:558, de 18 de Junho de -1921, excepto na parte referente a ajudas de custo, que em caso algum poderão ser abonadas.
+
+§ único. Aos professores de qualquer grau de ensino, quando em serviço na comissão, será aplicada a deutrina consignada no artigo 235.º do citado regulamento.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 5 do Março de 1925. MAnveL TEIXEIRA GoMEs — Rodolfo Xavier da Silva.

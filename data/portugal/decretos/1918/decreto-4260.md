@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4260-1918-167975
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4260-1918-167975
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/10300/07500750.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:11:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b8d03aad891d70c4d6a893f59267a0afd3e3bd85b93ad6fdf9ebe568025a927f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:11:48Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4260
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10300/07500750.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10300/07500750.pdf)
+
+Considerando que o & 2.º do artigo 1.º do decreto n.º 4:161, de 27 de Abril último, determina que os cônsules de 1.º classe e primeiros secretários que sejam conselheiros de legação, com vinte anos de serviço nos quadros do Ministério, dos quais cinco de exercício no estrangeiro, sejam equiparados, para os cfeitos de categoria e vencimentos, aos primeiros oficiais chefes de secção da Secretaria;
+
+Considerando que é de curial justiça tornar esta garantia extensiva aos funcionários que, naquelas condições, estão servindo na Secretaria, por não poderem ir para os seus postos por motivo da guerra e por virtude do disposto no artigo 1.º da lei n.º 448, de 18 de Setembro de 1915, porquanto, se assim não. for, eles ficarão privados de um benefício que aproveita a funcionávios com menor número de anos de serviço: o Governo da República decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Deve ser contado, para os efeitos do § 2.º do artigo 1.º do decreto n.º 4:161, de 27 *de Abril de 1918, o tempo de serviço que tenham na Secretaria os funcionários que aí se encontram em obediência 20 disposto no artigo 1.º da lei n.º 448, de 18 de Setembro de 1915,
+
+Art. 2.º Fica revogada a legislação em contrário. Detormina-se portanto que todas as antoridades, a quem o conhecimento e execução do presente decreto com fôrga de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro dos Negócios Estrangeiros o faça publicar. Paços do Govêrno da República, 4 de Maio de 1918. — Simóxio Pars— Henrigue Fordes de Bessa— Martinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Maia-— João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — António Maria de Azevedo Muchado Santos.
+
+A O ge AIN A ay DOC = a SDS 04% vosks

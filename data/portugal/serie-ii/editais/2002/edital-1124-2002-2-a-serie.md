@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 1124/2002 (2.ª série)
 
-Edital n.º 1124/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Pleno do Conselho de Deontologia de Lisboa no processo disciplinar n.º 99/D/2000, foi aplicada ao Dr. João António Lima das Neves, que também usa João Lima das Neves, titular da cédula profissional n.º 1707 L, a pena disciplinar de um ano de suspensão, por violação do disposto nos artigos 76.º, n.º 1, 78.º, alíneas b) e c), e 79.º, alínea a), do Estatuto da Ordem dos Advogados.
+Edital n.º 1124/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Pleno do Conselho de Deontologia de Lisboa no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de um ano de suspensão, por violação do disposto nos artigos 76.º, n.º 1, 78.º, alíneas b) e c), e 79.º, alínea a), do Estatuto da Ordem dos Advogados.
 
 O início desta pena passará a ser contado a partir do dia seguinte àquele em que tiver lugar o levantamento da suspensão da sua inscrição, situação em que, presentemente, se encontra.
 

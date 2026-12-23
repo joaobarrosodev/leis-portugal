@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10077-1924-555457
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10077-1924-555457
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/20300/12781278.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:46:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fd7a7ec9cd5c6fffe19a3ca54715a8be9e60fe7f1114f6147a415cef3952954c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:46:27Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10077
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/20300/12781278.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/20300/12781278.pdf)
+
+Considerando que o decreto n.º 9:646, de 6 de Maio de 1924, que altera as taxas estabelecidas na lei de minas n.º 677 e no decreto n.º 5:787-F, de águas minerais, de 10 de Maio de 1919, não salvaguarda, por lapso, os interôssos do Estado, quando se refere às modificações do decreto n.º 5:787-F, acima citado, não modificando o que prescreve o seu § 2.º do artigo 23.º;
+
+Considerando que a quantia de 508 paga pelo interessado pela nova verificação da planta, a que o mesmo se refere, é absolutamente insuficiente para satisfazer os encargos que ela traz, tais como transportes e outros;
+
+Considerando que a nova verificação de planta referente a pedidos de concessões de minas foi alterada pelo decreto n.º 9:646, já citado; e
+
+Considerando que não foram alteradas as multas indicadas no artigo 54.º do regulamento para o aproveitamento das águas minero-medicinais, aprovado por decreto de 5 de Julho de 1894; é
+
+Considerando que pelo mesmo decreto n.º 9:646 não foi alterado o depósito de 50g estabelecido pelo 8 3.º do artigo 28.º do regulamento para aproveitamento das substâncias minerais, aprovado pelo decreto de 5 de Julho de 1894:
+
+Hei por bem, sob proposta do Ministro das Finanças, decretar o seguinte:
+
+Artigo 1.º O depósito a efectuar no Baneo de Portugal determinado pelo & 2.º do artigo 23.º do decreto de águas minerais n.º 5:787-F, de 10 de Maio de 1919, passa a ser de 6004.
+
+Art. 2.º As multas indicadas no artigo 54.º do regulamento para o aproveitamento das águas mínero-medicinais aprovado por decreto de 5 de Julho de 1894 variarão de 1808 a 1.500$, sendo dobradas pela reincidência.
+
+Art. 3.º O depósito indicado no § 3.º do artigo 28.º do regulamento para o aproveitamento das substâncias minerais aprovado pelo mesmo decreto de 5 de Julho de 1894 passará a ser de 6008.
+
+. Art. 4.º Pica revogada a legislação em contrário.
+
+O Presidente do Ministório e Ministro do Interior é os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 8 de Setembro de 1924. —ManveL TEIXEIRA GOMES— Alfredo Rodrigues Gaspar — João Catanho de Meneses — Daniel José Rodrigues — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva — Vitorino Henriques Godinho — Henrique Sátiro Lopes Pires Monteiro — Álvaro António de Bulhão Pato — António de Abranches Ferrão — Rodolfo Xavier da Silva — António Alberto Torres Garcia.

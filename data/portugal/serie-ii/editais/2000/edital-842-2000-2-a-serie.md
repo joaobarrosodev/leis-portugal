@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 842/2000 (2.ª série)
 
-Edital n.º 842/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital de Lisboa, no processo disciplinar n.º 338/D/1996, foi aplicada à Dr.ª Luísa M. Fonseca Rodrigues, a pena disciplinar de um ano de suspensão, pela prática das condutas violadoras dos artigos 76.º, n.º 3, e 78.º, alíneas a) e b), e 79.º, alínea a), todos do Estatuto da Ordem dos Advogados. O cumprimento da pena aplicada iniciar-se-á a partir do dia imediato àquele em que tiver lugar o levantamento da suspensão da sua inscrição como advogada estagiária, situação em que presentemente se encontra.
+Edital n.º 842/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital de Lisboa, no processo disciplinar n.º [número], foi aplicada à Dr.ª [nome], a pena disciplinar de um ano de suspensão, pela prática das condutas violadoras dos artigos 76.º, n.º 3, e 78.º, alíneas a) e b), e 79.º, alínea a), todos do Estatuto da Ordem dos Advogados. O cumprimento da pena aplicada iniciar-se-á a partir do dia imediato àquele em que tiver lugar o levantamento da suspensão da sua inscrição como advogada estagiária, situação em que presentemente se encontra.
 
 15 de Dezembro de 2000. - O Bastonário, António Pires de Lima.

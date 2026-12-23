@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31101-1941-414835
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31101-1941-414835
+  content_url: https://files.diariodarepublica.pt/1s/1941/01/01100/00250025.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:12:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4cf9661762c08b2406135411048c2c71c47f889aede1b4ee417a703fbfb87050
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:12:25Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31101
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/01/01100/00250025.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/01/01100/00250025.pdf)
+
+Atendendo ao que requereram a Imperial Airways
+
+Limited e a British Overseas Airways Corporation, pedindo autorização para transferir da primeira para a segunda os direitos e obrigações resultantes do acôrdo, relativo a navegação aérea na colónia de Moçambique, que aquela celebrou com o Govêrno Português em 14 de
+
+Julho de 1937, publicado no Diário do Govêrno n.º 173,
+
+2.º série, de 27 do mesmo mês;
+
+Impnensa NacroNaL DE LISBOA ' Considerando que a execução do referido acôrdo nos territórios sob a administração da Companhia de Mocambique foi regulada pelo acôndo celebrado entre o Govêrno Português e a dita Companhia em 23 de Fevereiro de 1938 e pode manter-se nos mesmos termos ;
+
+Usando da faculdade conferida pelo artigo 10.º da Carta Orgânica do Império Colonial Português, e nos termos do § 2.º do mesmo artigo, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Imperial Airways Limited a transferir, com consentimento do Govêrno Português, para a British Overseas Airways Corporation todos os direitos e obrigações resultantes do acôrdo sôbre navegação aérea na colónia de Moçambique, que celebrou com o Govêrno Português em 14 de Julho de 1937 e foi publicado no Diário do Govêrno n.º 173, 2.º série, de 27 do mesmo mês.
+
+§ único. O consentimento do Govêrno Português será prestado pela outorga do Ministro das Colónias ou de um seu representante no respectivo contrato de cessão ou transferência.
+
+Amt. 2.º Continua em vigor o acôrdo celebrado entre o Govêrno Português e a Companhia de Moçambique em 23 de Fevereiro de 1938 regulando a execução, nos territórios por ela administrados, do referido acôrdo de 14 de Julho de 1937, bastando notificar oportunamente à mesma. Companhia a substituição da Imperial Airways Limited pela British Overseas Airways Corporation.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colómia de Moçambique.
+
+Paços do Govêrno da República, 14 de Janeiro de 1941. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Francisco José Vieira Machado.

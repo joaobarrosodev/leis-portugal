@@ -134,7 +134,7 @@ Presidência do Conselho de Ministros, 20 de setembro de 2018. - Pelo Primeiro-M
 
 Elsa Maria Baião Ferreira Airoso Banza
 
-Data de nascimento: 14 de fevereiro de 1974
+Data de nascimento: [data]
 
 Experiência profissional:
 
@@ -170,7 +170,7 @@ Nas áreas de coordenação e gestão de pessoas/equipas, planeamento, análise 
 
 Francisco Javier San Martín y Sánchez
 
-Data de nascimento: 17 de fevereiro de 1976 - 42 anos
+Data de nascimento: [data] - 42 anos
 
 Naturalidade: Santiago de Compostela - Galiza - Espanha
 
@@ -206,7 +206,7 @@ Autor e coautor de diversas publicações científicas, comunicações orais e p
 
 Distinções: distinguido com a Insígnia de ouro do Colégio Manuel Peleteiro (1994).
 
-Pedro Miguel Fernandes Morais, nascido a 8 de fevereiro de 1971
+Pedro Miguel Fernandes Morais, nascido a [data]
 
 Formação Académica: Lic. em Economia - Univ. Católica Portuguesa - Lisboa - F.C.E.E. - (1989-1994);
 
@@ -230,7 +230,7 @@ Outras Habilitações: Contabilista Certificado n.º 45 778.
 
 Ivo Dinis de Oliveira
 
-Data de nascimento: 26/08/1981
+Data de nascimento: [data]
 
 Atividade profissional:
 
@@ -260,7 +260,7 @@ Mestrado em Economia das Organizações - Universidade de Trás-os-Montes e Alto
 
 Licenciatura em Economia - Faculdade de Economia do Porto (2004)
 
-Maria de Lurdes dos Santos Luís Ponciano, nascida a 20 de dezembro de 1960, em Arneiro, concelho de Alenquer, Portugal
+Maria de Lurdes dos Santos Luís Ponciano, nascida a [data], em Arneiro, concelho de Alenquer, Portugal
 
 Habilitações Académicas e Formação Profissional Complementar:
 

@@ -119,7 +119,7 @@ g) Em 17/8/2021, pelas 11H00, foram afixadas as listas de candidaturas admitidas
 
 h) Por mail enviado a 17/8/2021, pelas 16:18, que deu entrada no Tribunal Judicial da Guarda em 18/8/2021 (cf. fl. 403), Nuno Manuel Matos Soares, candidato à Câmara Municipal de Manteigas pelo Partido Social Democrata, apresentou dois requerimentos dirigidos ao Tribunal Judicial da Comarca da Guarda, com o seguinte teor (cf. respetivamente, fls. 404 e 405):
 
-- «Nuno Manuel Matos Soares, portador do Cartão do Cidadão nº 10350577 6 ZY3, vem, na qualidade de candidato cabeça de lista à Câmara Municipal de Manteigas pelo Partido Social Democrata, requerer, no âmbito do processo eleitoral das autarquias locais, concelho de Manteigas, sob o nº 1073/21.8T8GRD, que seja rejeitada a lista à Assembleia de Freguesia de Sameiro apresentada pelo grupo de cidadão eleitores denominado "Manteigas 2030", por não respeitar a lei da paridade, violando o nº 2 do artigo 2º, da Lei Orgânica n.º 3/2006, na sua redação atual,
+- «Nuno Manuel Matos Soares, portador do Cartão do Cidadão nº [número], vem, na qualidade de candidato cabeça de lista à Câmara Municipal de Manteigas pelo Partido Social Democrata, requerer, no âmbito do processo eleitoral das autarquias locais, concelho de Manteigas, sob o nº 1073/21.8T8GRD, que seja rejeitada a lista à Assembleia de Freguesia de Sameiro apresentada pelo grupo de cidadão eleitores denominado "Manteigas 2030", por não respeitar a lei da paridade, violando o nº 2 do artigo 2º, da Lei Orgânica n.º 3/2006, na sua redação atual,
 
 "2 – Para cumprimento do disposto no número anterior, não podem ser colocados mais de dois candidatos do mesmo sexo, consecutivamente, na ordenação da lista.”
 
@@ -129,7 +129,7 @@ Manteigas, 17 de agosto de 2021
 
 O Requerente»;
 
-- «Nuno Manuel Matos Soares, portador do Cartão do Cidadão nº 10350577 6 ZY3, vem, na qualidade de candidato cabeça de lista à Câmara Municipal de Manteigas pelo Partido Social Democrata, requerer, no âmbito do processo eleitoral das autarquias locais, ao concelho de Manteigas, sob o nº 1073/21.8T8GRD, que seja rejeitada a lista à Câmara Municipal de Manteigas apresentada pelo grupo de cidadão eleitores denominado "Manteigas 2030", por violar n.º 3 do artigo 199, da Lei Orgânica n.º 1/2001, de 14/08, na sua redação atual,
+- «Nuno Manuel Matos Soares, portador do Cartão do Cidadão nº [número], vem, na qualidade de candidato cabeça de lista à Câmara Municipal de Manteigas pelo Partido Social Democrata, requerer, no âmbito do processo eleitoral das autarquias locais, ao concelho de Manteigas, sob o nº 1073/21.8T8GRD, que seja rejeitada a lista à Câmara Municipal de Manteigas apresentada pelo grupo de cidadão eleitores denominado "Manteigas 2030", por violar n.º 3 do artigo 199, da Lei Orgânica n.º 1/2001, de 14/08, na sua redação atual,
 
 "3 - Os proponentes devem subscrever declaração de propositura da qual resulte inequivocamente a vontade de apresentar a lista de candidatos dela constante."
 
@@ -175,7 +175,7 @@ Notifique.»
 
 j) Em 20/8/2021, Luís Miguel Gaspar Matos Soares, candidato à Assembleia Municipal de Manteigas pelo Parido Social Democrata, apresentou dois requerimentos dirigidos a este Tribunal, em e-mails enviados às 13H13 (cf. fls. 408 e 410 ), com o seguinte teor (cf., respetivamente, fls. 409 e 411):
 
-- «Luís Miguel Gaspar Matos Soares, portador do Cartão do Cidadão n.º 142407925ZX5, vem, na qualidade de candidato à Assembleia Municipal de Manteigas pelo Partido Social Democrata, requerer, no seguimento da notificação ontem recebida, do indeferimento da reclamação agora recorrida, no âmbito do processo eleitoral das autarquias locais, concelho de Manteigas, sob o nº 1073/21.8T8GRD, que seja rejeitada a lista à Assembleia de Freguesia de Sameiro apresentada pelo grupo de cidadão eleitores denominado "Manteigas 2030", por não respeitar a lei da paridade, violando o n.º 2 do artigo 2.º, da Lei Orgânica n.º 3/2006, na sua redação atual,
+- «Luís Miguel Gaspar Matos Soares, portador do Cartão do Cidadão n.º [número], vem, na qualidade de candidato à Assembleia Municipal de Manteigas pelo Partido Social Democrata, requerer, no seguimento da notificação ontem recebida, do indeferimento da reclamação agora recorrida, no âmbito do processo eleitoral das autarquias locais, concelho de Manteigas, sob o nº 1073/21.8T8GRD, que seja rejeitada a lista à Assembleia de Freguesia de Sameiro apresentada pelo grupo de cidadão eleitores denominado "Manteigas 2030", por não respeitar a lei da paridade, violando o n.º 2 do artigo 2.º, da Lei Orgânica n.º 3/2006, na sua redação atual,
 
 "2 - Para cumprimento do disposto no número anterior, não podem ser colocados mais de dois candidatos do mesmo sexo, consecutivamente, na ordenação da lista”
 
@@ -185,7 +185,7 @@ Manteigas, 20 de agosto de 2021
 
 O Requerente»;
 
-- «Luís Miguel Gaspar Matos Soares, portador do Cartão do Cidadão nº 142407925ZX5, vem, na qualidade de candidato à Assembleia Municipal de Manteigas pelo Partido Social Democrata, requerer, no seguimento da notificação ontem recebida, do indeferimento da reclamação agora recorrida, no âmbito do processo eleitoral das autarquias locais, concelho de Manteigas, sob o n.º 1073/21.8T8GRD, que seja rejeitada a lista à Câmara Municipal de Manteigas apresentada pelo grupo de cidadão eleitores denominado "Manteigas 2030", por violar o n.º 3 do artigo 19.º, da Lei Orgânica n.º 1/2001, de 14/08, na sua redação atual,
+- «Luís Miguel Gaspar Matos Soares, portador do Cartão do Cidadão nº [número], vem, na qualidade de candidato à Assembleia Municipal de Manteigas pelo Partido Social Democrata, requerer, no seguimento da notificação ontem recebida, do indeferimento da reclamação agora recorrida, no âmbito do processo eleitoral das autarquias locais, concelho de Manteigas, sob o n.º 1073/21.8T8GRD, que seja rejeitada a lista à Câmara Municipal de Manteigas apresentada pelo grupo de cidadão eleitores denominado "Manteigas 2030", por violar o n.º 3 do artigo 19.º, da Lei Orgânica n.º 1/2001, de 14/08, na sua redação atual,
 
 "3 - Os proponentes devem subscrever declaração de propositura da qual resulte inequivocamente a vontade de apresentar a lista de candidatos dela constante”
 
@@ -207,7 +207,7 @@ O Requerente».
 
 l) No exercício do contraditório, o Grupo de Cidadãos Eleitores "Manteigas 2030”, representado pelo seu Mandatário, Albino Saraiva Cardoso, veio responder nos seguintes termos (cf. fls. 412-417):
 
-«Albino Saraiva Cardoso, 63 anos, Cartão de Cidadão n.º 04325444 válido até 16/06/2030, aposentado, natural da Freguesia de São Pedro, Concelho de Manteigas, com morada em Urbanização do Souto Grande 6, 6260-059 Manteigas, na qualidade de Mandatário do Grupo de Cidadãos Eleitores Manteigas 2030, vem nos termos da Lei, exercer o seu direito ao contraditório, em face dos recursos interpostos por Luís Miguel Gaspar Matos Soares, o que o faz nos seguintes termos:
+«Albino Saraiva Cardoso, 63 anos, Cartão de Cidadão n.º [número] válido até [número], aposentado, natural da Freguesia de São Pedro, Concelho de Manteigas, com morada em [morada], na qualidade de Mandatário do Grupo de Cidadãos Eleitores Manteigas 2030, vem nos termos da Lei, exercer o seu direito ao contraditório, em face dos recursos interpostos por Luís Miguel Gaspar Matos Soares, o que o faz nos seguintes termos:
 
 1. O Grupo de Cidadãos Eleitores Manteigas 2030 apresentou candidatura a todos os órgãos autárquicos do concelho de Manteigas para as eleições a realizar em 26/09/2021;
 

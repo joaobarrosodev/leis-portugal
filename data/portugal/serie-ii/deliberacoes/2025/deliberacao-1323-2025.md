@@ -106,7 +106,7 @@ I - Dados pessoais
 
 Nome: Sílvia Maria dos Santos Beato
 
-Data de nascimento: 16 de novembro de 1969 Naturalidade: Lisboa
+Data de nascimento: [data] Naturalidade: Lisboa
 
 II - Habilitações Académicas
 

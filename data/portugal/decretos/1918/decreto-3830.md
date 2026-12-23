@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3830-1918-404955
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3830-1918-404955
+  content_url: https://files.diariodarepublica.pt/1s/1918/02/02700/00900090.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:06:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0cad36480e9f1b47f89f82d9d100f364541cffe84137602fbaf18a4d21516a20
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:06:07Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3830
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02700/00900090.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02700/00900090.pdf)
+
+Com fundamento no disposto nos artigos 6.º e 7.º da lei orçamental do Ministério das Colónias, de 30 de Junho de 1913,:e em vista das disposições contidas no artigo 4.º do decreto n.º 3:409, de 28 de Setembro último : hei por bem decretar, sob proposta do Ministro das Colónias, o seguinte: .
+
+Artigo 1.º A quantia do 1:000.000$ inscrita no orçamento do Ministério das Colônias, aprovado por lei de 6 de Setembro de 1917, como subvenção para ocorrer aos deficits coloniais: é definitivamente distribuída no preseúto ano económico. de conformidade com Os deficits acusados nos respectivos orçamentos, pela seguinte forma: Cabo Verde. +. ..ccccc cc. 3241289 Angola. .i. cc css. “+ 610.589$70 Índia ..ccclcc Ss cs cv 219.975$08 Timor . ... . 166.243$38 vo! o...
+
+- Art. 2.º Para os efeitos do artigo anterior e em vista: da distribuição efectuada provisóriamente no artigo 1.º do decreto n.º 3:409, de 28 de Setembro último, serão realizadas as transferências que se julguem necossárias para os depósitos das colónias deficitárias.
+
+Art. 3.º A cota nos 50 por cento com que, na proporcão das suas receitas ordinárias as colónias são obrigadas a contribuir, em virtude do disposto no artigo 7.º da citada lei de 30 de Junho de 1913, para as despesas de administração geral, inscritas no capítulo 2.º do orçamento do respettivo Ministério para o actual ano ceconómico de 1917-1918, e para as despesas especiais que do mesmo capítulo saíram e continuam a cargo do Ministério de Instrução Pública, é definitivamente fixada no presente ano económico da seguinte forma :
+
+Cabo Verde . ....... 6.457$91 Guiné. . cc... o. 6.378$29
+
+“o a oa
+
+S. Tomé o Príncipe. . +... 2... 0... 12.050$11 Angola . .. cc cce o + 47.768$06 Moçambique . +... cc cc. 68.322$32 udia. cce cc cce o + + 13.866$57 Macau +... Cc. 16.899$38 Timor ....ccccc. 2.767$80 | Art. 4,º Fica revogada a legislação em contrário. -O Ministro das Colônias o faça publicar. Paços do Govêrno da República, 9 de Fevereiro do 1918, — Sidónio Pais — João Tamagnini de -Sousa Barbosa.

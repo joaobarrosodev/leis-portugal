@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3077-1917-270264
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3077-1917-270264
+  content_url: https://files.diariodarepublica.pt/1s/1917/04/05400/02290229.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:31:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1c6d3533424fd961e820be9d31a5218a161b737a2621d634a803b7be16874073
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:31:59Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3077
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05400/02290229.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05400/02290229.pdf)
+
+Sob proposta do Ministro de Instrução Pública, com fundamento na autorização concedida ao Instituto Superior de Agronomia pela lei n.º 660, de 20 de Março de 1917, concernente à conelusão do edifício destinado ao funcionamento dêste estabelecimento scientífico, instalação do seu anfiteatro, biblioteca, laboratórios, maseus, aulas e oficinas;
+
+Usando da faculdade concedida ao Governo pela alínea k) do n.º 10.º do artigo 34.º da terceira carta de lei de 9 de Setembro de 1908, e nos termos do artigo 4.º da lei de 29 de Abril de 1918:
+
+Jei por bem, tendo ouvido o Conselho de Ministros, decretar que no Ministério das Finanças, guardadas as prescrições do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, seja aberto, a favor do Ministério de Instrução Pública, um crédito especial, devidamente registado na Direcção Geral da Contabilidade Pública, da quantia de 70.000$, importância do empréstimo contraído na Caixa Geral de Depósitos, nos termos da citada lei n.º 660, de 20 de Março de 1917, que será entregue no Banco de Portugal, como Caixa Geral do Tesouro, a fim de ocorrer, no ano económico de 1916-1917, às despesas com a conclusão do editício do Instituto Superior de Agronomia, instalação do seu anfiteatro, biblioteca e demais dependências do mesmo estabelecimento.
+
+À importância deste crédito será descrita no capi-. tulo 15.º, artigo 119.º, da despesa extraordinária do orcamento do Ministério de Instrução Pública, aprovado para o ano económico de 1916-1917, sob a rubrica seguinte: '
+
+«Conclusão do edificio do Instituto Superior de Agronomia . +. +... . 2... +... 70.000$00» devendo escriturar-se em receita a importância correspondente às despesas que mensalmente se forem efectuando sob a seguinte epígrafe: «Produto do empréstimo realizado pelo contrato de 31 de Março de 1917, nos termos da lei n.º 660, de 20 de Março de 1917»,
+
+O Conselho Superior da Administração Financeira do Estado julgou ôste crédito nos termos legais de ser decretado.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 6 de Abril de 1917. — BerNARDINO MACHADO — António José de Almeida — Brás Mousinho de Albuquerque — Luís de Mesquita Carvalho — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José Fernandes gasta — Joaquim Pedro Martins — António Maria da Silva.

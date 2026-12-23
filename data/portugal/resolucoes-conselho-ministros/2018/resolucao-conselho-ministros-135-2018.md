@@ -135,7 +135,7 @@ Presidência do Conselho de Ministros, 4 de outubro de 2018. - O Primeiro-Minist
 
 ## ANEXO — Nota curricular
 
-Ana Luísa Portela Gonçalves Bastos, nascida a 20 de agosto de 1968, residente em Guimarães.
+Ana Luísa Portela Gonçalves Bastos, nascida a [data], residente em Guimarães.
 
 Formação académica: Mestrado em Direção e Chefia dos Serviços de Enfermagem pela Escola Superior de Enfermagem do Porto, Pós-Graduação em Gestão da Qualidade e Auditoria em Saúde pelo Instituto Politécnico de Saúde do Norte, Curso de Estudos Superiores Especializados em Enfermagem de Saúde Infantil e Pediátrica pela Escola Superior de Enfermagem de Viana do Castelo, Licenciatura em Enfermagem pela Escola Superior de Enfermagem Calouste Gulbenkian de Braga.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:56786
 title: Autorização da CNPD n.º 6263/2013
 short_title: null
-summary: Teresa Sofia de Jesus Sancho — Ensaios clinícos (intervencionais)
+summary: '[nome] — Ensaios clinícos (intervencionais)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Teresa Sofia de Jesus Sancho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO NO 6263
 /2013 1. Do Pedido
-Teresa Sofia de Jesus Sancho, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo intervencional sobre a "Promoção da alimentação saudável e da atividade física em crianças do pré-escolar para prevenir a obesidade: estudo randomizado controlado".
 O estudo pretende incluir aproximadamente duzentas e setenta e cinco crianças de turmas do ensino pré-escolar da rede pública do concelho de Faro, divididas entre grupo de intervenção e grupo de controlo.
 A participação no estudo consistirá na avaliação antropométrica, do comportamento alimentar, da atividade física e no impacto de uma intervenção realizada junto das crianças durante doze meses.
@@ -132,7 +132,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Proc. N.º: 6267/2013 | 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: Teresa Sofia de Jesus Sancho
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo intervencional sobre a "Promoção da alimentação saudável e da atividade física em crianças do pré-escolar para prevenir a obesidade: estudo randomizado controlado".
 Categoria de Dados pessoais tratados:
 - dos alunos: código de participante, dados sociodemográficos (género, mês e ano de nascimento, língua falada em casa), peso à nascença, amamentação, idade de introdução de outros alimentos, hábitos de sono, meio de deslocação para a escola, atividade física, frequência de cuidados (cuidados informais, cuidados em família, ama, pré-escola), limitação física ou médica que impeça a atividade física, ocupação de tempos livres, atividade no último fim-de-semana, questionário de comportamento alimentar, questionário das refeições em casa, diário alimentar durante 3 dias, antropometria, impacto da intervenção de educação para a saúde em alimentação e atividade física;

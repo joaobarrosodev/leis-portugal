@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9168
 title: Autorização da CNPD n.º 542/2003
 short_title: null
-summary: ANA ISABEL LEITE FREITAS PEREIRA — tese de doutoramento, inquérito, escolas, relações afectivas crianças
+summary: '[nome] — tese de doutoramento, inquérito, escolas, relações afectivas crianças'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA ISABEL LEITE FREITAS PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 2289103 us
-AUTORIZAÇÃO N.º542 /2003 1. Ana Isabel Leite de Freitas Pereira veio notificar o tratamento que serve de suporte à sua dissertação de doutoramento em Psicologia Clínica na Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra.
+AUTORIZAÇÃO N.º542 /2003 1. [nome] veio notificar o tratamento que serve de suporte à sua dissertação de doutoramento em Psicologia Clínica na Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra.
 É realizado inquérito a crianças do 3.°, 4. e 5.° ano de escolaridade e suas famílias, com o objectivo de «conhecer de que forma as relações afectivas e interpessoais que a criança estabelece com diferentes pessoas e em diferentes contextos (família, escola, professores e pares) influenciam o seu bem-estar e sucesso académico".
 São feitos questionários de caracterização da criança, da família, da turma e da escola.
 A recolha de dados é feita em duas fases (1.ª e 2.ª avaliação - com intervalo de 1 ano), razão pela qual é necessária a recolha de informação nominativa. A recolha de dados é feita com recursos a 3 fontes: os alunos, os professores e os pais.
@@ -96,7 +96,7 @@ DE PROTECÇAO DE DADOS titulares dos dados (cf. artigo 35.° n.º 3 da Constitui
 Lei 67/98). Este «consentimento» deve ser dado pelos legais representantes em relação a menores (cf. artigo 124.° do Código Civil).
 A responsável pelo tratamento cumpriu essas obrigações, o que permite reconhecer que estamos perante um tratamento que observa os pressupostos da Lei 67/98.
 Assim, nos termos do artigo 28.º n.º 1 al. a) da Lei 67/98, de 26 de Outubro, a CNPD autoriza o tratamento agora notificado, consignando-se para os fins do artigo 30.° da Lei 67/98 o seguinte:
-1. Responsável: Ana Isabel Leite de Freitas Pereira 2. Categorias de dados pessoais tratados: Os indicados no anexo ao quadro 5 do formulário.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Os indicados no anexo ao quadro 5 do formulário.
 3. Finalidade: Dissertação de doutoramento em Psicologia Clínica - inquérito a crianças do 3.°, 4.º e 5.º ano de escolaridade e suas famílias, com o objectivo de «conhecer de que forma as relações afectivas e interpessoais que a criança estabelece com diferentes pessoas e em diferentes contextos (família, escola, professores e pares)
 influenciam o seu bem-estar e sucesso académico".
 4. Entidades a quem podem ser transmitidos: Não há comunicação de dados.

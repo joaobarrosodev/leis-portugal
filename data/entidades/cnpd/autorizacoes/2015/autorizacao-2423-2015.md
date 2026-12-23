@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:75269
 title: Autorização da CNPD n.º 2423/2015
 short_title: null
-summary: JOÃO PEDRO BAPTISTA — Estudo farmacocinético prospectivo em doentes a fazer diálise contínua 2 (Sampling Antibiotics
-  in Renal Replacement Therapy, a Multi-national Prospective Pharmacokinetic Study - SMARRT Study).
+summary: '[nome] — Estudo farmacocinético prospectivo em doentes a fazer diálise contínua 2 (Sampling Antibiotics in Renal
+  Replacement Therapy, a Multi-national Prospective Pharmacokinetic Study - SMARRT Study).'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO PEDRO BAPTISTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 423 12015
 I. Pedido
-João Pedro Baptista notificou à Comissão nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um ¿Estudo farmacocinético Prospectivo em Doentes a Fazer Diálise Contínua2 (Sampling
+[nome] notificou à Comissão nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um ¿Estudo farmacocinético Prospectivo em Doentes a Fazer Diálise Contínua2 (Sampling
 Antibiotics in Renal Replacement Therapy, a Multi-national Prospective
 Pharmacokinetic Study - SMARRT Study)
 O estudo visa perceber de que modo a diálise afeta o comportamento de alguns antibióticos em doentes internados em Serviços de Cuidados Intensivos, uma vez que parte deles são eliminados, para tentar aferir a dose correta para um tratamento eficaz. O objetivo principal do estudo consiste, então, em desenvolver esquemas de tratamento com doses ajustadas que orientem os médicos no tratamento de infecções muito graves em doentes nos Cuidados Intensivos sujeitos a hemodiálise.
@@ -142,7 +142,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo° N.º 5262/2014 5
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: João Pedro Baptista;
+Responsável pelo tratamento: [nome];
 Finalidade: "Estudo farmacocinético Prospectivo em Doentes a Fazer Diálise
 Contínua2 (Sampling Antibiotics in Renal Replacement Therapy, a Multi-national
 Prospective Pharmacokinetic Study - SMARRT Study);

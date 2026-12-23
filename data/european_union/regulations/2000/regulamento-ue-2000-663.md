@@ -1,0 +1,217 @@
+---
+schema_version: '1.0'
+id: eu:celex:32000R0663:por
+title: Regulamento (CE) n.° 663/2000 da Comissão, de 30 de Março de 2000
+short_title: null
+summary: Regulamento (CE) n.° 663/2000 da Comissão, de 30 de Março de 2000, que fixa as restituições aplicáveis à exportação
+  dos produtos transformados à base de cereais e de arroz
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 2000/663
+official_date: null
+publication_date: '2000-03-31'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 80 de 31.3.2000
+  number: '80'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/d7c71a2f-cf28-4410-954e-967a1cee16a8.0002.01/DOC_1
+entry_into_force_dates:
+- '2000-03-31'
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 32000R0663
+  eli: http://data.europa.eu/eli/reg/2000/663/oj
+  oj: oj:JOL_2000_080_R_0019_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:32000R0663:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A32000R0663
+  metadata_url: http://publications.europa.eu/resource/cellar/d7c71a2f-cf28-4410-954e-967a1cee16a8.0002
+  content_url: http://publications.europa.eu/resource/cellar/d7c71a2f-cf28-4410-954e-967a1cee16a8.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:25Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-03-18T11:48:49.991+01:00'
+integrity:
+  source_sha256: adc2bc293d1572ccbead96753fcfd7af29ebd53faeec3447baeb9a3a1796d96b
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:25Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- arroz
+- produto à base de cereais
+- restituição à exportação
+relationships:
+- type: based_on
+  target: celex:31992R1766
+  label: null
+  source: http://publications.europa.eu/resource/cellar/c81c8de9-03ec-4db6-bf30-7cd8758c85cd
+  date: '1992-07-01'
+- type: cites
+  target: celex:31995R1517
+  label: null
+  source: http://publications.europa.eu/resource/cellar/cc637bfc-2128-4916-b528-fea1b3d922ba
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:25Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CE) n.° 663/2000 da Comissão, de 30 de Março de 2000
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/d7c71a2f-cf28-4410-954e-967a1cee16a8.0002.01/DOC_1).
+
+REGULAMENTO (CE) N. o 663/2000 DA COMISSÃO de 30 de Março de 2000 que fixa as restituições aplicáveis à exportação dos produtos transformados à base de cereais e de arroz
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS, | (4) | É conveniente graduar a restituição a atribuir a determi-
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) n. o 1766/92 do Conselho, de 30 de Junho de 1992, relativo à organização comum dos mercados no sector dos cereais ( 1 ), com a última nados produtos transformados, conforme os produtos, em função do seu teor em cinzas, em celulose bruta, em tegumentos, em proteínas, em matérias gordas ou em amido, sendo este teor particularmente significativo da quantidade de produto de base incorporado, de facto, no produto transformado.
+
+redacção que lhe foi dada pelo Regulamento (CE) n. o 1253/ | (5) | No que diz respeito às raízes de mandioca e outras
+
+/1999 ( 2 ), e, nomeadamente, o n. o 3 do seu artigo 13. o ,
+
+Tendo em conta o Regulamento (CE) n. o 3072/95 do Conselho, de 22 de Dezembro de 1995, relativo à organização comum do mercado do arroz ( 3 ), com a última redacção que lhe foi dada pelo Regulamento (CE) n. o 2072/98 ( 4 ), e, nomeadamente, o n. o 3 do seu artigo 13. o ,
+
+Considerando o seguinte:
+
+(6) raízes e tubérculos tropicais, bem como às suas farinhas, o aspecto económico das exportações que poderiam ser previstas, tendo em conta sobretudo a natureza e a origem destes produtos, não necessita actualmente de fixação de uma restituição à exportação. Em relação a determinados produtos transformados à base de cereais, a fraca importância da participação da Comunidade no comércio mundial não torna actualmente necessária a fixação de uma restituição à exportação.
+
+A situação do mercado mundial ou as exigências especí-
+
+(1) | Nos termos do artigo 13. o do Regulamento (CEE) n. o | ficas de determinados mercados podem tornar necessária
+
+1766/92 e do artigo 13. o do Regulamento (CE) n. o 3072/95, a diferença entre as cotações ou os preços no mercado mundial dos produtos referidos no artigo 1. o a diferenciação da restituição, em relação a certos produtos, segundo o seu destino.
+
+destes regulamentos e os preços destes produtos na | (7) | A restituição deve ser fixada uma vez por mês; que pode
+
+Comunidade pode ser coberta por uma restituição à exportação.
+
+(8) ser alterada no intervalo.
+
+Certos produtos transformados à base de milho podem
+
+(2) | Por força do artigo 13. o do Regulamento (CE) n. o 3072/ | ser submetidos a um tratamento térmico que pode dar
+
+/95, as restituições devem ser fixadas tomando em consideração a situação e as perspectivas de evolução, por um lado, das disponibilidades em cereais, em arroz e em trincas de arroz, bem como o seu preço no mercado da Comunidade, e, por outro lado, os preços dos cereais, do arroz, das trincas de arroz e dos produtos do sector origem à concessão de uma restituição que não corres- ponde à qualidade do produto. É conveniente especificar que estes produtos, que contêm amido pré-gelatinizado, não podem beneficiar de restituições à exportação.
+
+dos cereais no mercado mundial. Por força dos mesmos | (9) | As medidas previstas no presente regulamento estão em
+
+artigos, importa também assegurar aos mercados dos cereais e do arroz uma situação equilibrada e um desen- volvimento natural no plano dos preços e das trocas comerciais e, por outro, ter em conta o aspecto econó- mico das exportações em questão e o interesse em evitar perturbações no mercado da Comunidade.
+
+conformidade com o parecer do Comité de Gestão dos Cereais,
+
+(3) | O Regulamento (CE) n. o 1518/95 da Comissão ( 5 ), alte- | ADOPTOU O PRESENTE REGULAMENTO:
+
+rado pelo Regulamento (CE) n. o 2993/95 ( 6 ), relativo ao regime de importação e de exportação dos produtos transformados à base de cereais e de arroz, definiu, no seu artigo 4. o , os critérios específicos que se devem ter em conta para o cálculo da restituição em relação a estes produtos.
+
+###### Artigo 1.º
+
+As restituições aplicáveis à exportação dos produtos referidos
+
+| ( 1 ) JO L 181 de 1.7.1992, p. 21. | no n. o 1, alínea d), do artigo 1. o do Regulamento (CEE) n. o |
+| --- | --- |
+| ( 2 ) JO L 160 de 26.6.1999, p. 18. | 1766/92 e no n. o 1, alínea c), do artigo 1. o do Regulamento |
+| ( 3 ) JO L 329 de 30.12.1995, p. 18. | (CE) n. o 3072/95 e submetidos ao Regulamento (CE) n. o 1518/ |
+| ( 4 ) JO L 265 de 30.9.1998, p. 4. | /95 são fixadas em conformidade com o anexo do presente |
+
+( 5 ) JO L 147 de 30.6.1995, p. 55.
+
+( 6 ) JO L 312 de 23.12.1995, p. 25. | regulamento.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor em 31 de Março de 2000.
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
+
+Feito em Bruxelas, em 30 de Março de 2000.
+
+ANEXO
+
+Pela Comissão Franz FISCHLER Membro da Comissão do regulamento da Comissão, de 30 de Março de 2000, que fixan as restituições à exportação dos produtos transformados à base de cereais e de arroz (Em EUR/t) (Em EUR/t)
+
+Código do produto | Montante das | Código do produto | Montante das
+
+restituições restituições
+
+| 1102 20 10 9200 ( 1 ) | 57,64 | 1104 23 10 9100 | 61,76 |
+| --- | --- | --- | --- |
+| 1102 20 10 9400 ( 1 ) | 49,40 | 1104 23 10 9300 | 47,35 |
+| 1102 20 90 9200 ( 1 ) | 49,40 | 1104 29 11 9000 | 35,54 |
+| 1102 90 10 9100 | 40,20 | 1104 29 51 9000 | 34,84 |
+| 1102 90 10 9900 | 27,34 | 1104 29 55 9000 | 34,84 |
+| 1102 90 30 9100 | 78,28 | 1104 30 10 9000 | 8,71 |
+| 1103 12 00 9100 | 78,28 | 1104 30 90 9000 | 10,29 |
+| 1103 13 10 9100 ( 1 ) | 74,11 | 1107 10 11 9000 | 62,02 |
+| 1103 13 10 9300 ( 1 ) | 57,64 | 1107 10 91 9000 | 47,70 |
+| 1103 13 10 9500 ( 1 ) | 49,40 | 1108 11 00 9200 | 69,68 |
+| 1103 13 90 9100 ( 1 ) | 49,40 | 1108 11 00 9300 | 69,68 |
+| 1103 19 10 9000 | 46,09 | 1108 12 00 9200 | 65,87 |
+| 1103 19 30 9100 | 41,54 | 1108 12 00 9300 | 65,87 |
+| 1103 21 00 9000 | 35,54 | 1108 13 00 9200 | 65,87 |
+
+1108 13 00 9300 65,87
+
+| 1103 29 20 9000 | 27,34 | 1108 19 10 9200 | 53,20 |
+| --- | --- | --- | --- |
+| 1104 11 90 9100 | 40,20 | 1108 19 10 9300 | 53,20 |
+| 1104 12 90 9100 | 86,98 | 1109 00 00 9100 | 0,00 |
+| 1104 12 90 9300 | 69,58 | 1702 30 51 9000 ( 2 ) | 82,74 |
+| 1104 19 10 9000 | 35,54 | 1702 30 59 9000 ( 2 ) | 63,34 |
+| 1104 19 50 9110 | 65,87 | 1702 30 91 9000 | 82,74 |
+| 1104 19 50 9130 | 53,52 | 1702 30 99 9000 | 63,34 |
+| 1104 21 10 9100 | 40,20 | 1702 40 90 9000 | 63,34 |
+| 1104 21 30 9100 | 40,20 | 1702 90 50 9100 | 82,74 |
+| 1104 21 50 9100 | 53,60 | 1702 90 50 9900 | 63,34 |
+| 1104 21 50 9300 | 42,88 | 1702 90 75 9000 | 86,70 |
+| 1104 22 20 9100 | 69,58 | 1702 90 79 9000 | 60,17 |
+| 1104 22 30 9100 | 73,93 | 2106 90 55 9000 | 63,34 |
+
+( 1 ) Não é concedida qualquer restituição para os produtos que tenham sido sujeitos a um tratamento térmico que provoque uma pré-gelatinização do amido.
+
+( 2 ) As restituições são concedidas em conformidade com o Regulamento (CEE) n. o 2730/75 do Conselho (JO L 281 de 1.11.1975, p. 20), alterado.
+
+NB: Os códigos dos produtos, incluindo as remissões em pé-de-página, são definidos no Regulamento (CEE) n. o 3846/87 da Comissão (JO L 366 de 24.12.1987, p. 1), alterado.

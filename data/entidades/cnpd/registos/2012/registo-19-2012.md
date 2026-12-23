@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40643
 title: Registo da CNPD n.º 19/2012
 short_title: null
-summary: NUNO MANUEL MENDES DA CRUZ DAVID — Revista electronica ops! - opinião socialista
+summary: '[nome] — Revista electronica ops! - opinião socialista'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: NUNO MANUEL MENDES DA CRUZ DAVID'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 1 de 1 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,14 +79,14 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 10854/2008
 REGISTO N.° 14 12012
-Nuno Manuel Mendes da Cruz David notificou um tratamento de dados pessoais com a finalidade de gestão de notificações da revista OPS!
+[nome] notificou um tratamento de dados pessoais com a finalidade de gestão de notificações da revista OPS!
 Os dados recolhidos são pertinentes, adequados e não excessivos face à finalidade declarada (cf. al. b) do artigo 5.° da Lei 67/98, de 26.10)
 O fundamento de legitimidade é o interesse do responsável previsto na al. e) do artigo 6° da
 LPD.
 Assim, regista-se nos termos dos artigos 27.° n.º 1 e 30.° n.º 1.° da Lei 67/98, de 26 de Outubro nos seguintes termos:
 Responsável
 Finalidade
-Nuno Manuel Mendes da Cruz David
+[nome]
 Gestão de notificações da revista OPS!
 Categoria de dados pessoais tratados
 Forma de exercício do direito de acesso e rectificação
@@ -103,7 +103,7 @@ Cinco anos após o fim da relação
 Aos titulares dos dados deve ser garantido o direito de informação previsto no artigo 10.°da Lei n.° 67/98, de 26 de Outubro.
 Lisboa, 2/1/2012
 A Secretária da CNPD,
-Delo (Isabel Cristina Cruz)
+Delo (Isabel Cristina [nome])
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

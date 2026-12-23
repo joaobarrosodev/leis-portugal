@@ -1,0 +1,142 @@
+---
+schema_version: '1.0'
+id: eu:celex:31998D0208:por
+title: '98/208/CE: Decisão da Comissão de 3 de Março de 1998'
+short_title: null
+summary: '98/208/CE: Decisão da Comissão de 3 de Março de 1998 respeitante a um pedido de derrogação introduzido pelo Luxemburgo
+  por força do n° 2, alínea c), do artigo 8º da Directiva 70/156/CEE do Conselho relativa à aproximação das legislações dos
+  Estados-membros respeitantes à recepção dos veículos a motor e seus reboques (Apenas faz fé o texto em língua francesa)'
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1998/208
+official_date: null
+publication_date: '1998-03-17'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 79 de 17.3.1998
+  number: '79'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/17979ca9-77f9-45e0-8e55-241e87de9289.0011.02/DOC_1
+entry_into_force_dates:
+- '1998-03-04'
+end_of_validity_date: '2000-03-04'
+legal_status: not_in_force
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31998D0208
+  eli: http://data.europa.eu/eli/dec/1998/208/oj
+  oj: oj:JOL_1998_079_R_0024_011
+  dre: null
+  dre_path: null
+  internal: eu:celex:31998D0208:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31998D0208
+  metadata_url: http://publications.europa.eu/resource/cellar/17979ca9-77f9-45e0-8e55-241e87de9289.0011
+  content_url: http://publications.europa.eu/resource/cellar/17979ca9-77f9-45e0-8e55-241e87de9289.0011.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:15Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-04T00:02:11.504+02:00'
+integrity:
+  source_sha256: 27211f592c35cd421660b7a2b772fcac47136eb170483fa420d4407d4639675b
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:15Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- Luxemburgo
+- derrogação ao direito da UE
+- dispositivo de sinalização
+- regulamentação técnica
+- veículo de carga
+- veículo motorizado
+relationships:
+- type: based_on
+  target: celex:31970L0156
+  label: null
+  source: http://publications.europa.eu/resource/cellar/33214808-2cf0-4970-9dec-8f8843c3468d
+  date: '2002-12-05'
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:15Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# 98/208/CE: Decisão da Comissão de 3 de Março de 1998
+
+DECISÃO DA COMISSÃO de 3 de Março de 1998 respeitante a um pedido de derrogação introduzido pelo Luxemburgo por força do nº 2, alínea c), do artigo 8º da Directiva 70/156/CEE do Conselho relativa à aproximação das legislações dos Estados-membros respeitantes à recepção dos veículos a motor e seus reboques (Apenas faz fé o texto em língua francesa) (98/208/CE)
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta a Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-membros respeitantes à recepção dos veículos a motor e seus reboques (1), com a última redacção que lhe foi dada pela Directiva 97/27/CE do Parlamento Europeu e do Conselho (2), e, nomeadamente, o nº 2, alínea c), do seu artigo 8º,
+
+Considerando que o pedido introduzido pelo Luxemburgo em 6 de Novembro de 1997 e recebido pela Comissão em 10 de Novembro de 1997 era acompanhado de um relatório que incluía os elementos requeridos no nº 2, alínea c), do artigo 8º; que esse pedido diz respeito a um tipo de lâmpada de descarga em gás a instalar em quatro tipos de faróis;
+
+Considerando que as informações comunicadas pelo Luxemburgo demonstram que a técnica e o princípio desses novos tipos de lâmpada de descarga em gás e de farol não satisfazem as exigências de regulamentação comunitária; que, todavia, as descrições dos ensaios, com os respectivos resultados, bem como as medidas adoptadas no sentido de garantir a segurança rodoviária, são satisfatórias e garantem um nível de segurança equivalente ao das lâmpadas e faróis que são objecto das exigências das directivas em vigor, e, em particular, da Directiva 76/761/CEE do Conselho, de 27 de Julho de 1976, relativa à aproximação das legislações dos Estados-membros respeitantes aos faróis para veículos a motor com função de máximos e/ou de médios, assim como às lâmpadas eléctricas de incandescência para esses faróis (3), com a última redacção que lhe foi dada pela Directiva 89/517/CEE da Comissão (4);
+
+Considerando que esses novos tipos de lâmpada de descarga em gás e esses novos tipos de faróis satisfazem as exigências do Regulamento ECE (Comissão Económica das Nações Unidas para a Europa) nº 98; que se justifica, portanto, permitir aos dois elementos que são objecto do pedido de derrogação, ou seja, o tipo da lâmpada de descarga em gás e os quatro tipos de faróis munidos com esses tipos de lâmpadas, que beneficiem da concessão de uma recepção CE;
+
+Considerando que as directivas comunitárias envolvidas serão objecto de alterações a fim de permitir a colocação no mercado de lâmpadas de descarga em gás provenientes dessa nova tecnologia e de faróis equipados com essas lâmpadas;
+
+Considerando que a medida prevista na presente decisão está em conformidade com o parecer do Comité de Adaptação ao Progresso Técnico instituído pela Directiva 70/156/CEE,
+
+ADOPTOU A PRESENTE DECISÃO:
+
+###### Artigo 1º
+
+É aprovado o pedido de derrogação do Luxemburgo em favor de um tipo de lâmpada de descarga em gás a instalar em quatro tipos de faróis.
+
+###### Artigo 2º
+
+O Grão-Ducado do Luxemburgo é o destinatário da presente decisão.
+
+Feito em Bruxelas, em 3 de Março de 1998.
+
+Pela Comissão
+
+Martin BANGEMANN
+
+Membro da Comissão
+
+(1) JO L 42 de 23. 2. 1970, p. 1.
+
+(2) JO L 233 de 25. 8. 1997, p. 1.
+
+(3) JO L 262 de 27. 9. 1976, p. 96.
+
+(4) JO L 265 de 12. 9. 1989, p. 15.

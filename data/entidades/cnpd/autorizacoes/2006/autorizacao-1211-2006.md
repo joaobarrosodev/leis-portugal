@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:4640
 title: Autorização da CNPD n.º 1211/2006
 short_title: null
-summary: MARIA TERESA CORREIA C. PEREIRA TOMÉ-(MÉDICA-PROJECTO CONSULTÓRIO MÓVEL) — Videovigilância
+summary: '[nome]-(MÉDICA-PROJECTO CONSULTÓRIO MÓVEL) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA TERESA CORREIA C. PEREIRA TOMÉ-(MÉDICA-PROJECTO CONSULTÓRIO MÓVEL)'
+- 'Entidade: [nome]-(MÉDICA-PROJECTO CONSULTÓRIO MÓVEL)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

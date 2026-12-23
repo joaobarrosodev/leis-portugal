@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25557
 title: Autorização da CNPD n.º 4380/2010
 short_title: null
-summary: CARLOS CABRAL PIMENTEL — Videovigilância - Restauração - Rua Maria Reis Machado - Nordeste
+summary: '[nome] — Videovigilância - Restauração - Rua Maria Reis Machado - Nordeste'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS CABRAL PIMENTEL'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 4048/08
-AUTORIZAÇÃO N.º 4380 /2010 1. Carlos Cabral Pimentel veio notificar os tratamentos de videovigilância. (Rua
+AUTORIZAÇÃO N.º 4380 /2010 1. [nome] veio notificar os tratamentos de videovigilância. (Rua
 Maria Reis Machado 13 - Nordeste)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na cozinha, bar, caixa e sala de estar.
@@ -101,7 +101,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 De igual modo, não se autoriza a recolha de imagens na zona de mesas (sala de estar), já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Contudo, a CNPD ressalva a possibilidade de captação de imagens no acesso à zona de mesas (sala de estar) e acesso à cozinha. Possibilita-se, ainda, a captação de imagens no na zona de mesas (sala de estar) e interior da cozinha fora do horário normal de funcionamento do estabelecimento de restauração.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Carlos Cabral Pimentel.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

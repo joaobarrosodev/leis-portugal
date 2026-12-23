@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15660-1955-246293
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15660-1955-246293
+  content_url: https://files.diariodarepublica.pt/1s/1955/12/27800/12071207.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e9853e9216fea4139ecd70945d6cd2eaf352da40aa03ddfe1570606b553f1d54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,110 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:58Z'
+  checked_at: '2026-12-23T14:49:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15660
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/12/27800/12071207.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/12/27800/12071207.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, aumentar ao efectivo dos navios da Armada em 12 de Dezembro de 1955, na situação de armamento normal, um navio patrulha com a designação de Porto Santo e com a seguinte lotação provisória:
+
+. Oficiais
+
+Capitão-tenente .
+
+Primeiro-tenente
+
+Segundo-tenente Ce
+
+Segundo-tenente auxiliar condutor.
+
+Sargentos e praças do Corpo de Marinheiros
+
+1.º brigada
+
+Segundo-sargento artilheiro
+
+Cabo artilheiro . A R
+
+Marinheiros artilheiros
+
+Grumetes artilheiros o.
+
+2.º brigada
+
+Segundo-sargento artífice electricista .
+
+ppa
+
+Primeiro-sargento artífice condutor de máquinas
+
+Segundos-sargentos artífices condutores de máquinas ..cclccccc cc.
+
+Cabo fogueiro motorista. ...
+
+Marinheiros fogueiros motoristas
+
+Grumetes fogueiros motoristas .
+
+- Cabo radiotelegrafista . ...
+
+Marinheiros radiotelegrafistas .
+
+Cabo radarista . ...
+
+Marinheiro radarista
+
+Grumete radarista fa SD OO DO pi pi ja fa pi pá fi GO BO (O DO a
+
+Cabo electricista . .
+
+Marinheiros electricistas .
+
+Grumete electricista . Cr
+
+Segundo-sargento torpedeiro detector . .
+
+Cabo torpedeiro detector ......
+
+Marinheiros torpedeiros detectores
+
+Grumetes torpedeiros detectores
+
+3.º brigada
+
+Segundo-sargento de manobra
+
+Marinheiros de manobra . A
+
+Cabo sinaleiro ....cclccccc....
+
+Marinheiro sinaleiro.
+
+Grumete sinaleiro. .
+
+pa pus pi pus pd ed pá fd a O
+
+Segundo-sargento enfermeiro . .
+
+Primeiro-cozinheiro . .
+
+Segundo-cozinheiro . +. .....
+
+Primeiro-criado. . +... .....
+
+Segundo-criado. . cc... cc...
+
+Total ..ccccc004 Ministério da Marinha, 21 de Dezembro de 1955. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

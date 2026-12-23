@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38460-1951-592345
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38460-1951-592345
+  content_url: https://files.diariodarepublica.pt/1s/1951/10/21000/08920892.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:39:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f9ada37b55840a1a4c7ec6a7af58f9dd980b37b8ab4c9135820f7ee22ea09a9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:39:46Z'
+  checked_at: '2026-12-23T14:49:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38460
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/10/21000/08920892.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/10/21000/08920892.pdf)
+
+Considerando que foi adjudicada à sociedade Construções e Arruamentos, L.º?, a empreitada de construção da estrada de acesso à barragem do Maranhão;
+
+Considerando que para a execução de tais obras, como se verifica. do respectivo caderno de encargos, está fixado o prazo de duzentos dias, que abrange parte do ano económico de 1951 e do de 1952;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto-Lei n.º, 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral dos Servicos Hidráulicos a celebrar contráto com a sociedade Construções e Arruamentos, L.!2, para a execução da empreitada de construção da estrada de acesso à harragem do Maranhão, pela importância de 898.013$40.
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Direcção-Geral dos Serviços Hidráulicos despender com pagamentos relativos às obras executadas, por virtude do contrato, mais de 800.000$ no corrente ano e 98.013$40, ou o que se apurar como saldo, no ano de 1952.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Outubro de 1951. — Fraxcisco Hreixo CraveIrRO LOPES — António de Oliveira Salazar — Artur Águedo de Oliveira — José Frederico do Casal Ribeiro Ulrich.

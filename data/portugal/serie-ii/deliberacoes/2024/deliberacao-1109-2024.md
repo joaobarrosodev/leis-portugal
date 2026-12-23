@@ -121,7 +121,7 @@ Dados pessoais
 
 Nome: Cristiana Silva Gomes
 
-Data de nascimento: 04 de julho de 1983
+Data de nascimento: [data]
 
 Habilitações literárias
 

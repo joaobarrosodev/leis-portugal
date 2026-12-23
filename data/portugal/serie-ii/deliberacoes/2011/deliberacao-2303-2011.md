@@ -107,7 +107,7 @@ A presente deliberação produz efeitos a 2 de Novembro de 2011
 
 Nota curricular
 
-António Manuel Pinto Brochado Moreira de Morais, nascido em Cinfães em 11 de Fevereiro de 1960, residente em Coimbra, casado.
+António Manuel Pinto Brochado Moreira de Morais, nascido em Cinfães em [data], residente em Coimbra, casado.
 
 Habilitações académicas:
 

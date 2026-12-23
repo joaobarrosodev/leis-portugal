@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:275795:por
 title: Decreto do Presidente da República n.º 138-AF/2006
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Zhechko Atanasov Uzunov
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Zhechko Atanasov Uzunov, de 56 anos de idade, no processo n.º 97/02.9JAPDL, da Secção Única do Tribunal Judicial de Vila do Porto, é reduzida, por indulto, em 2 anos e 6 meses de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 56 anos de idade, no processo n.º [número], da Secção Única do Tribunal Judicial de Vila do Porto, é reduzida, por indulto, em 2 anos e 6 meses de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

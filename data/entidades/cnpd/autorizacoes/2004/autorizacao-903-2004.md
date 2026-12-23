@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8380
 title: Autorização da CNPD n.º 903/2004
 short_title: null
-summary: DÉBORA MARQUES DA COSTA VINHA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: DÉBORA MARQUES DA COSTA VINHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1885/2003
-AUTORIZAÇÃO N.° 903 12004 1. A Dr. Débora Marques da Costa Vinha veio notificar o tratamento de videovigilância instalado na sua farmácia.
+AUTORIZAÇÃO N.° 903 12004 1. A Dr. [nome] veio notificar o tratamento de videovigilância instalado na sua farmácia.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 Efectivamente, justifica-se que sejam utilizados estes meios de prevenção nas farmácias, não só no âmbito da protecção de pessoas e bens mas para prevenir actos de violência em relação ao furto de certos medicamentos (v.g. psicotrópicos). Acresce, por outro lado, que o facto de as farmácias estarem abertas ao público durante a noite («farmácias de serviço») é um factor de risco que justifica a colocação destes meios de dissuasão.

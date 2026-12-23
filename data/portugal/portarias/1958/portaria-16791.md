@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16791-1958-351571
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16791-1958-351571
+  content_url: https://files.diariodarepublica.pt/1s/1958/08/16700/07250726.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:20:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2538199338b0a802693295c33669e0d0ddda10c9a1f4fb507b90d76b5f88d3ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:20:27Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16791
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/16700/07250726.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/08/16700/07250726.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa, Nacional, que, nos termos do § 4.º do artigo 48.º do Decreto-Lei n.º 40 949, de 28 de Dezembro de 1956, os conselhos administrativos das unidades e estabelecimentos da Força Aérea a seguir indicados sejam autorizados a sacar em conta do capítulo 2.º do orçamento ordinário dos encargos gerais da Nação em vigor as importâncias que lhes vão designadas: Artigo 84.º, n.º 3), alinea a):
+
+Base abreanºL......cccccc.. 1.897$40 Base aérea n.º 2. ........ Ve. 30.5603800 Basc aérea n.º 3. .. cv. .... . 492800 Artigo 84.º, n.º 3), alínea 5):
+
+Base aérea n.º 1. .... cerco ic ca 1.892$70 Base aérea n.º 2. ...... Ce. 72.870$70 Base atreanº3.«..ccrccc e. E 25.136$20 Artigo 84.9, n.º 3), alinea e):
+
+Baseaéreanºl......cccclcc. 268.865$80 Base aérea n.º 3. .. cce. 500860 Artigo 87.º, n.º 2), alinea a):
+
+Baseaérean. 6... ....cc.c.c..s . 8.920$00 Artigo 87.º, n.º 4), alínea a):
+
+Baseabreanº2....cccrccrcca. 82.700$40 Artigo 89.º, n.º 1):
+
+Depósito Geral de Material da Força Aérea. . 388850 Artigo 90.9, n.º 3):
+
+Base aérean.º 4. .......c... ... 3.038$10 Artigo 91.º, n.º 1):
+
+Comando da zona aérea dos Açores . . ... 289.917$60 Artigo 93.º, n.º 2):
+
+Base aéreanº 4. ....cccclcc o. 1.600$00 Presidência do Conselho, 1 de Agosto de 1958. — O Subsecretário de Estado da Aeronáutica, Kaulza Oliveira de Arriaga. Loo

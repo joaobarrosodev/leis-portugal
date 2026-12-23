@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2933-1917-227991
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2933-1917-227991
+  content_url: https://files.diariodarepublica.pt/1s/1917/01/00700/00370037.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:40:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e1d3552220a2b7c6a87e9e1326a8299d6b5c2e05c4ae55bebbd34b262bc184b3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:40:09Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2933
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/00700/00370037.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/00700/00370037.pdf)
+
+- Preceitua o § 2.º do artigo 11.º do regulamento de 23 de Dezembro de'1899 que a contribuição de registo correspondento à transmissão de bens por meio de arrematação judicial ou administrativa vu por adjudicação seja sempre calculada sôbre o preço por que elas foram feitas. Esta disposição, porim, permite verdadeiras fraudes em prejuízo da Fazenda Nacional, porque, mercê de conluios entre os diversos concorrentes ou intoressados, não raro a arrematação ou adjudicação se realiza por valores muito inferiores ao valor real do prédio assim transmitido.
+
+Tem-se verificado tambêm que nas avaliações requeridas para determinação do valor sôbre que-tem do incidir a contribuição de registo nas transmissões por título gratuito ou oneroso, os louvados deduzem por vezes, do valor atribuído ao prédio, percentagens injustificadamente elevadas para despesas de conservação ou depreciação dos materiais com que elo foi construído;
+
+Torna-se urgento evitar a continuação de tais abusos, o, como das disposições sôbre impostos só so consideram matéria legislitiva, segundo a expressa determinação da base 7.º, da lei de 13 de Maio de 1901, as referentes a taxas uu adicionais, quadro ou vencimentos de empregados: A
+
+Hei por bem, usando da faculdade que me confere o bliea Portuguesa, sob proposta do Ministro das Finanças, decretar o seguinte:
+
+Artigo 1.º Quando a transmissão se efectuar por meio do arrematação judicial ou administrativa ou adjudicação judicial, a contribuição de registo será calculada sôbre o - preço da arreinatação ou valor da adjudicação, não sendo êle inferior ao rendimento colectável do prédio transmitido, porque, se o fôr, a liquidação far-se há segundo este rendimento, sem prejuízo do direito de avaliação por parto da Fazenda, contormo o artigo 22.º do regulamento de 23 de Dezembro de 1899.
+
+§ 1.º Quando o contribuinte julgar excessivo o rendimento colectável, poderá requerer a avaliação, nos termos do artigo 20.º do citado regulamento.
+
+§ 2.º Se o prédio transmitido fôr omisso na matriz, procuder-se há análogamente ao estabelecido no artigo 25.º do mesmo diploma.
+
+“Art. 2.º Nas avaliações de prédios, para os efeitos do pagamento da contribuição do registo, observar-se hão os Nreceitos do artigo 173.º do Código da Contribuição Preial.
+
+Art. 3.º Fica per esta forma revogado o § 2.º do artigo 11.º do regulamento de 23 de Dezembro de 1899, e modificado em parte o § 1.º do artigo 55.º do mesmo regulamento.
+
+Paços do Govêrmo da República, 15 de Janeiro de 1917. — BeexarDiNO MacHaDO — Afonso Costa.

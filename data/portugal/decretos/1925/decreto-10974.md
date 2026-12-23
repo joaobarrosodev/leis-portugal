@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10974-1925-211666
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10974-1925-211666
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/16700/08450846.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7cdd7962fe36685acf7cf78474e6fd87d5f63fd08b5b57250ad011b8cfd35f1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:40Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10974
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16700/08450846.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16700/08450846.pdf)
+
+Considerando que a verba de 108:000.000$, a que se refero o artigo 24.º da lei n.º 1:668, de 9 de Setembro de 1924, era destinada a ser dividida pelos diferentes Ministérios para encargos resultantes de melhorias ;
+
+Considerando que pelos decretos n.º* 10:488 e 10:791, respectivamente de 27 de Janeiro e 25 de Maio do corrente ano, foi feita a distribuição da importância dos 108:000.000$, conforme o que na ocasião se julgou necessário, e reconhecendo-se presentemente que é necessário reforçar a verba do Ministério da Agricultura é que existe sobra disponível na do Mimstério da Guerra :
+
+Hei por bem, usando da faculdade que é concedida ao Govêrno no n.º 8.º do artigo 47.º da Constituição Polftica da República Portuguesa, tendo ouvido o Conselho de Ministros, decretar o seguinte :
+
+Artigo único. É anulada a quantia de 100.000$ no total da verba inscrita no capítulo 2.º da despesa extraordinária do Ministério da Guerra para o ano económico de 1924-1925, e reforçada com igual quantia a verba do capítulo 14.º, artigo 48.º, da despesa extraordinária do ————————— eta eee ema rr Ministério da Agricultura, referente ao mesmo ano económico.
+
+O Presidente do Ministório o Ministro da Guerra e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da Repáblica, 29 de Julho de 1925. — ManueL TEIXEIRA GoNEs— António Maria da Silva — Germano Lopes Martins — Augusto Casimiro Alves Monteiro — Eduardo Alberto Lima Basto — Fernando Augusto Pereira da Silva — António Joaquim Machado do Lago Cerqueira — Manuel Gaspar de Lemos — Filemon da Silveira Duarte de Almeida — Eduardo Ferreira dos Santos Silva — Antônio Alberto Tôrres Garcia.

@@ -258,7 +258,7 @@ Síntese curricular
 
 Nome: António Pedro Pinto Machado de Eça Pinheiro.
 
-Data de nascimento: 13.06.1960.
+Data de nascimento: [data].
 
 Graus Académicos:
 

@@ -143,7 +143,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos, cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Castro Marim, com uma área de 230,83 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de seis anos, a Maria José Palma Santos, entidade equiparada a pessoa colectiva com o n.º 815273355 e sede em Rio Seco, Castro Marim, a zona de caça turística do Rio Seco (processo n.º 2526 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de seis anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede em [morada], a zona de caça turística do Rio Seco (processo n.º 2526 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra no prazo de 12 meses a contar da data da notificação da aprovação do citado projecto, à verificação da conformidade da obra com o projecto aprovado e à legalização do alojamento proposto.
 

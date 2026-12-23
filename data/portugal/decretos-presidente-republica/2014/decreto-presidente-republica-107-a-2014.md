@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:65983194:por
 title: Decreto do Presidente da República n.º 107-A/2014
 short_title: null
-summary: Revoga por indulto a pena acessória de expulsão do País aplicada a Carlos Júlio Wong
+summary: Revoga por indulto a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Carlos Júlio Wong, de 59 anos de idade, no Proc. n.º 34/12.2SFPRT, da 4.ª Vara Criminal do Porto, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 59 anos de idade, no Proc. n.º [número], da 4.ª Vara Criminal do Porto, é revogada, por indulto, por razões humanitárias.
 
 Assinado em 22 de dezembro de 2014.
 

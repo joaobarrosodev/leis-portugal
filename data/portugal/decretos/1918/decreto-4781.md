@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4781-1918-169404
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4781-1918-169404
+  content_url: https://files.diariodarepublica.pt/1s/1918/09/19200/15901590.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:14:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6b8a858fb981df5da57225fcd5d6c06cfdb6e44c4b5ede768553ce8cb49c1509
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:14:03Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4781
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/19200/15901590.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/19200/15901590.pdf)
+
+Convindo proceder desde já à organização dos lançacamentos das contribuições gerais do Estado às quais têm de ser adicionadas as percentagens do imposto especial municipal com aplicação ao pagamento das despesas do ensino primário nos diferentes concelhos do conti-
+
+Dente e ilhas adjacentes, e encontrando-se ainda em via de organização o orçamento dessas despesas segundo o qual serão fixadas as percentagens quo devem incidir
+
+PANDA PDD 404 8 LESS ILSISLA SDS DDS O o a
+
+FMPnENSA NACIONAL DE LISBOA sobre as referidas contribuições gerais do Estado, em harmonia com as disposiçõos do artigo 4.º do decreto n.º 4:594, .de 12 de Julho de 1918:
+
+Reconhecendo-se a impossibilidade dc concluir aquele orçamento a tempo de ser utilizado para a fixação oportuna e em época adequada daquelas percentagens;
+
+Hei por bem decretar, sob proposta dos Secretários de Estado, interino, das Finanças e da Instrução Pública, o seguinte:
+
+Artigo 1.º O produto do imposto especial municipal pura despesas da instrução primária, lançado sôbre as contribuições gerais directas do Estado, a cobrar no ano de 1919, será regulado pelas percentagens-que as câmaras municipais já tenham comunicado às inspecções de finanças e, na falta de comunicação, pelas que foram adicionadas às contribuições" respeitantes ao ano de 191%. - § único. Se posteriormente se reconhecer a*insuficiência do produto dessas percentagens, para ocorrer ao pagamento dos encargos a que se destina ao referido imposto, até o limite máximo fixado no artigo 4.º do decreto n.º 4:594, de 12 de Julho de 1918, proceder-se há no ano civil seguinte à necessária rectificação da percentagem. para compensação da despesa que a mais tiver sido realizada pelo Tesouro, por virtude da referida insuficiência. ,
+
+Art. 2.º Às percentagens fixadas com aplicação ao pagamento dos vencimentos do professorado primário, durante o ano civil de 1919, acrescerão aquelas que, pelos * decretos n.º 3:998, de 20 de Marco de 1918, n.º* 4:315 e 4:326, de 25 e 27 de Maio de 1918, e pela portaria n.º 1:435, de 27 de Junho de 1918, foram promalgadas para ocorrer ao pagamento das subvenções do mesmo professorado desde 1 de Setembro de 1917 a:31 de Dezembro de 1918.
+
+Art. 3.º Em relação aos encargos obrigatórios de instrução primária que devem ser directamente subsidiados pelas receitas gerais dos municípios, deverão as câmaras municipais declarar, conforme a solicitação das inspecções de finanças, qual a importância das dotações correspondentes ao segundo semestre do corrente ano civil que dererio ser descontadas das mesmas receitas gerais.
+
+§ único. Quanto às câmaras municipais que directamente arrecadarem as receitas que lhes são próprias, promoverão estas a entrega das respectivas quantias nos coíres das tesourarias de finanças logo que pelus'inspec-' ções de finanças lhes seja solicitado o seu pagamento.
+
+O Secretário dc Estado, interino, das Finanças co da Instrução Pública o façam publicar. Paços do Govêrno da República, 31 de Agosto de 1918. — Srmmóxio Pais — Joaquim Mendes do Amaral — José Alfredo Mendes de -Magalhies.

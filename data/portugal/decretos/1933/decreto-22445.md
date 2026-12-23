@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22445-1933-255072
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22445-1933-255072
+  content_url: https://files.diariodarepublica.pt/1s/1933/04/08200/06260626.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:07:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2ec2074593cca40134cec4e8ba123ddfe93cc00b978b04aed044a3a6197dea6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:07:37Z'
+  checked_at: '2026-12-23T14:48:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22445
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/04/08200/06260626.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/04/08200/06260626.pdf)
+
+O Estado, no intuito de proteger o patrimônio histórico e artístico da Nação, tem destinado iltimamente importantes verbas para construção e restauração de palácios e monumentos nacionais.
+
+Sucede porém que alguns dêsses edifícios se encontram, no todo ou em parte, arrendados a particulares, o que, além de ter prejudicado gravemente, até hoje, a sua conservação, contribue para deteriorar as obras que vão sendo feitas e dificulta ainda, em muitos casos, a abertura dos trabalhos que o Govêrno pretende levar a efeito.
+
+Tornam-se portanto desaconselháveis tais arrendamentos, o mesmo se verificando quanto aos de edifícios públicos onde funcionam estabelecimentos escolares ou hospitalares, asilos e Misericórdias, que, sujeitos a êste regime, não podem instalar e adaptar convenientemente os seus serviços.
+
+Nestes termos:
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto com fôrça de lei n.º 12:740, de 26 de Novembro do 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Consideram-se feitos a título precário todos os arrendamentos, efectuados pelo Estado, de palácios e monumentos nacionais e seus anexos, e bem assim de edifícios é suas dependências onde funcionem estabelecimentos escolares ou hospitalares, asilos e Misericórdias.
+
+Art. 2.º O Estado, pelos organismos competentes, . pode rescindir, a todo o tempo, os arrendamentos referidos no artigo anterior que como senhorio celebrou com particulares, devendo, para êsse efeito, prevenir o arrendatário com três meses do antecedência.
+
+S único. Os arrendatários deverão entregar os prédios que ocuparem adentro do prazo fixado neste artigo, sendo os despejos, findo êsse prazo, efectuados pela autoridade policial ou administrativa.
+
+Art. 3.º Os despejos efectuados pelo Estado ao abrigo dêste decreto com fôrça de lei não obrigam a qualquer indemnização, salvo se o arrendatário explorar no prédio algum estabelecimento comercial ou industrial.
+
+§ único A importância da indemnização prevista neste artigo será fixada, conforme as circunstâncias, por acôrdo, mas não pode, em caso algum, exceder dez vezes o valor da renda anual.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 8 de Abril de 1933. — Axtóxio Oscar DE Fragoso CarMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Aníbal de Mesquita Guimaráis — Cesar de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Iamos — Sebastião Garcia Ramires.

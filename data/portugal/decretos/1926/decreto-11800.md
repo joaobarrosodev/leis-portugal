@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11800-1926-153927
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11800-1926-153927
+  content_url: https://files.diariodarepublica.pt/1s/1926/06/13900/06430643.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:49:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 89134aabb1685d257186c621f0ffe24a193ca2ba66a98640ad90da8b47bb398c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:49:03Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11800
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13900/06430643.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13900/06430643.pdf)
+
+Tornando-se necessário, a bem dos interêsses do Estado, exigir a prova de quê as embarcações que se declaram saídas sem lastro é vazias de portos estrangeiros para ao continente da República. e ilhas adjacentes, às guais não pode ser exigido o certificado de jastro determinado pelas disposições legais em vigor, partiram efectivamento sem carga de qualquer natureza dos portos de. procedência, e bem assim evitar que as embarcações em lastro deixem de apresentar os certificados que a lei preceitua: o Govêrno da República Portaguesa, sob proposta dos Ministros das Finanças e dos Negócios Estrangeiros, decreta, de harmonia com e & único do artigo 2.º do decreto n.º 4:560, é usando da autorização concedida pelo artigo 11.º da tabela de emolumentos <consúlaros de 12 de Dezembro de 1921, mantida em vigor pelo decreto n.º 7:985, de 23 de Janeiro de 1922, o seguinte :
+
+" Astigo 1.º Os capitães ou mestres das embarcações saídas de portos estrangeiros para os do continente da República e ilhas adjacentes sem carga e sem lastro são obrigados a apresentar às êstâncias alfandegárias tespectivas, juntamente com os documentos determinados pelo decreto n.º 6:970, de 14 de Setembro de 1920, certificado do cônsul português do pôrto-de procedência, provando que a embarcação satu sem carga de qualquer natureza. . '
+
+Art. 2.º Os funcionários consulares passarão o certificado de que trata o artigo que antecede em face de documento bastante da autoridade aduaneira do pôrto de partida, ou, na sua falta, da, autoridade maritima competente. Este certificado é compreendido entre os documentos de despacho de navio para que o n.º 72 da tabela de emolumentos consulares designa a taxa aplicável.
+
+Art. 3.º A inobservância do que dispõe o-artigo 1.º será considerada como transgressão dos regulamentos fiscais e punida-com multa de 5008 a 10.000$ e da mesma forma será panida a falta de certificado de lastro quanto às embarcações que o devam apresentar.
+
+-Art. 4.º Não serão aceites os certificados de que tratam os artigos antecedentes quando passados depois da saída do navio do pôrto de procedência.
+
+: Art. 5.º Quando não sejam apresentados os certificados a que se refere o artigo 3.º será logo dado conheci: mento do facto pela alfândega competente ao cônsul de Pórtugal do pôrto de procedência do navio.
+
+Art. 6.º As disposições deste decreto entram em vigor no dia 1 de Agosto do presente ano. |
+
+Art. 7.º Fica revogada a legislação em contrário. 1 Os Ministros das Finanças e dos Negócios Estrangeiros assim o tenham entendido e fiçam executar. Paços do Govôrno da República, 28 de Junho de 1926. Ma-«uel. de. Oliveira G'omes da Costa — Kilomeno da Câmara Melo Cabral — António r de Fragoso Carmona. DELTA DDDDODOSSDOIDODD LDO DO OSSOS

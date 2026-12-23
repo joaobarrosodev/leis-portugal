@@ -133,7 +133,7 @@ A arguida foi condenada, por um crime de roubo p. p. pelo art. 210º, nº 1 do C
 
 O arguido foi condenado, por um crime de sequestro, p. p. pelo art. 158°, nº 1 e 2, b) do CP, na pena de 3 anos de prisão; por dois crimes tentados de coacção grave, p. p. pelos arts. 154°, nº 1, 155°, nº 1, a) e 22° e 23° do CP, na pena de 2 anos por cada um: e ainda por um crime de detenção de munições proibidas. p. p. pelo art. 275°, nº 3 e 4 do CP, conjugado com os arts. 1°, nº 1 e 6°, nº 1 da Lei nº 22/97, de 27-6, na pena de 3 meses de prisão; sendo, em cúmulo, condenado na pena unitária de 5 anos de prisão.
 
-Desse acórdão recorreram ambos para a Relação, subindo com esses recursos o recurso intercalar interposto do despacho que ordenou o afastamento dos arguidos e do público da audiência quando da prestação dos depoimentos das testemunhas Mónica Alexandre e Hélder Jorge.
+Desse acórdão recorreram ambos para a Relação, subindo com esses recursos o recurso intercalar interposto do despacho que ordenou o afastamento dos arguidos e do público da audiência quando da prestação dos depoimentos das testemunhas [nome].
 
 A Relação do Porto negou provimento a todos os recursos interpostos.
 

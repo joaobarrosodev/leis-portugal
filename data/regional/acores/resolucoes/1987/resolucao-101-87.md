@@ -3,10 +3,10 @@ schema_version: '1.0'
 id: pt:dre:30961960:por
 title: Resolução n.º 101/87
 short_title: null
-summary: "Adjudica a elaboração dos seguintes projectos: \"execução de um projecto modelo Açores, para a Escola da Madalena\
-  \ do Pico\" ao Arqtº. Paulo Gouveia. \"execução de um projecto modelo Açores, para a Escola da Maia em S. Miguel\" ao Arqtº.\
-  \ Farelo Pinto. Programa base e estudos prévios de um projecto modelo Açores para as Escolas destinadas a dois níveis de\
-  \ ensino, Preparatório e Secundário Unificado, a Arqta. Maria da Conceição Brás Oliveira.\0"
+summary: 'Adjudica a elaboração dos seguintes projectos: "execução de um projecto modelo Açores, para a Escola da Madalena
+  do Pico" ao Arqtº. [nome]. "execução de um projecto modelo Açores, para a Escola da Maia em S. Miguel" ao Arqtº. [nome].
+  Programa base e estudos prévios de um projecto modelo Açores para as Escolas destinadas a dois níveis de ensino, Preparatório
+  e Secundário Unificado, a Arqta. [nome].'
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -30,6 +30,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

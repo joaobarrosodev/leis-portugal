@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20633-1931-506235
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20633-1931-506235
+  content_url: https://files.diariodarepublica.pt/1s/1931/12/29200/27302730.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:47:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec85b98d3909279569d1f6375e5a83cb51fe8bf33659ce957f877c0ce9d4084c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:47:52Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20633
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/29200/27302730.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/29200/27302730.pdf)
+
+Considerando que a Câmara Municipal de Odemira fez a montagem da rêde de distribuição de água à custa dos mais pesados . sacrifícios, visto “ter sido. necessário contrair um empréstimo cujos encargos anuais são muito elevados ;
+
+Considerando que a obrigatoriedade da ligação dos “domicílios à rêdo de distribuição, com pagamento de consumo míuimo, foi decretado para outros concelhos em iguais circunstâncias;
+
+Considerando ainda que, nas mesmas casas onde porventura haja água própria, essa obrigatoriedade se deve estabelecer para garantia da higiene da água do consumo e facilidade da vigilância;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:531, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como léi, o seguinte:
+
+Artigo 1.º E obrigatório dentro da área da vila de Odemira, onde se encontra estabelecida a rêde de canalização de água, a instalação de canalização em todos os prédios cujo rendimento colectável seja igual ou superior a 4085, sob pena de sanção prescrita pelo artigo 28.º do decreto n.º 13:166.
+
+S único. À medida que forem terminando as canalizações nas ruas ainda não abastecidas, a Câmara Municipal mandará afixar editais estabelecendo o prazo para ” os respectivos moradores cumprirem o disposto neste artigo.
+
+“Art. 2.º A obrigação de que trata 0 artigo 1.º per- . tence sempre aos proprietários, ainda que o prédio se encontre sob o regime de usufruto.
+
+Art. 3.º Os moradores dos prédios nas condições do artigo 1.º são obrigados ao pagamento! do mínimo de consumo mensal de duis metros cúbicos de água, quer dela se utilizem,ou não.
+
+§ único.'O mínimo de consumo mensal poderá ser roduzido quando a Câmara Municipal o entender.
+
+Art: 4.º No caso de o rendimento não estar inscrito, na matriz, por omissão da propriedade ou por ampliação ou reconstrução, servirá de base o rendimento declarado pelo contribuinte em cumprimento do disposto nos artigos 7.º e 8.º do decreto n.º 16:731, de 13 de Abril de 1930.
+
+§ único. Exceptuam-se os prédios que constem de contrato ou de condições de licenças passadas pela Cãmara.
+
+Art. 5.º O actual regulamento do abastecimento de águas da vila de Odemira será alterado tendo em atenção o disposto neste diploma.
+
+Art. 6.º É revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 16 de Dezembro de 1931.— AnTóxio Ós-CAR DE FRAGosO CARMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa -—- José de Almeida Eusébio — Antônio de Oliveira Salazar — Antônio - Lopes Mateus — Luiz António de Magalháis Correia —
+
+Fernando Augusto Branco — João Antunes Cuimarãis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+EXE CEA DCD DO >

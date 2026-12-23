@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30855-1940-201217
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30855-1940-201217
+  content_url: https://files.diariodarepublica.pt/1s/1940/11/25800/12681269.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:46:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15a5dc8b8f96188440337d29a06b5d209cafe6edb37666435040277e6db0f59c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,84 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:46:48Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30855
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/25800/12681269.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/25800/12681269.pdf)
+
+Com fundamento nas disposições da alinea c) do artigo 35.º do decreto-lei n.º 18:381, de 24 de Maio de 1930, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-“lei n.º 22:470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º K aberto no Ministório das Finanças, a favor do Ministério da Guerra, um crédito especial da quantia de 800.000$, a qual reforça a verba da alínea a) «Despesas de transportes, quer do pessoal do Ministério da Guerra, incluindo o pagamento de percursos feitos pela via ordinária, quer do material na posse dos serviços, unidades e estabelecimentos do mesmo Ministério, compreendendo as respectivas despesas ulfandegárias e dos portos resultantes dêsses transportes» do n.º 9) «Transportes» do artigo 99.º «Despesas de comunicações», capítulo 5.º «Serviços Gerais do Ministério da Guerra» (Despesas Gerais), do orçamento do segundo dos referidos Ministérios em vigor no corrente ano ecanúmico,
+
+Art. 2.º O refôrço autorizado pelo artigo anterior é compensado com as quantias abaixo descritas, na soma de 800.000$, as quais são anuladas nas seguintes verbas do orçamento do Ministério da Guerra decretado para 1940:
+
+CAPÍTULO 5.º
+
+Serviços Gerais do Ministério da Guerra
+
+Despesas Gerais
+
+Artigo 87.º — Despesas de conservação e aproveitamento do maerial:
+
+2) De semoventes:
+
+a) Animais:
+
+4.026:000 rações de forragens para
+
+11:000 selípedes, a 5880 . . ... 300.000$
+
+CAPÍTULO 11.
+
+Arma de Cavalaria
+
+Oficiais
+
+Artigo 243.0 -— Remunerações certas ao pessoal em exercicio :
+
+1) Pessoal dos quadros aprovados por lei 100.000$
+
+CAPÍTULO 18.º
+
+Arma de Aeronáutica
+
+Oficiais Aviadores
+
+Artigo 322.º -— Remunerações certas ao pessoal em exercício :
+
+1) Pessoal dos quadros aprovados porlei. ... cc. cc» 80.000$
+
+Artigo 823.º— Remunerações acidentais:
+
+2) Gratificação pelo desempenho de serviço aéreo ce de funções especiais. . cc. 50.000$
+
+Praças
+
+Artigo 326.º — Remunerações certas ao te) Ea 5 pessoal em exercicio:
+
+1) Pessoal dos quadros aprovados porlei. . . cc... e.
+
+CAPÍTULO 22.º
+
+Pessoal de Quadros Extintos
+
+Extinto Quadro Especial de Oficiais Milicianos da Arma de Infantaria
+
+Artigo 604.º — Remunerações certas ao pessoal em exercicio :
+
+1) Pessoal de nomeação vitalícia além dos quadros. ..... ... . 50.000$

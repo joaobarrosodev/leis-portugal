@@ -113,7 +113,7 @@ Curriculum vitae
 
 Nome: Rui Manuel Leão Martinho.
 
-Data de nascimento: 24 de Julho de 1949.
+Data de nascimento: [data].
 
 Estado civil: casado.
 

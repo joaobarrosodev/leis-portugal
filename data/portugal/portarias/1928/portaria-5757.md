@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5757-1928-602333
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5757-1928-602333
+  content_url: https://files.diariodarepublica.pt/1s/1928/11/27300/23922392.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:19:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb305a9e85779cca2d9c900ea2a37a760f573d257b083a86631f67486d246f85
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:19:00Z'
+  checked_at: '2026-12-23T14:48:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5757
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/27300/23922392.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/27300/23922392.pdf)
+
+Manda o Govêrno da República Portuguesa, pelos Ministros da Guerra, Marinha e Colónias, autorizar a Emprêsa da Revista Militar a usar a bandeira da mesma emprêsa, que será de côr branca, tendo ao centro o emblema de côr verde escuro, espada e pena cruzadas e com o lago distintivo com a inscrição «Emprêsa da Revista Militar» e na parte inferior a tradicional divisa «Pró Pátria».
+
+Paços do Govêrno da República, 24 de Novembro de 1928. — O Ministro da Guerra, Júlio Ernesto de Morais Sarmento. — O Ministro da Marinha, Aníbal de Mesquita Guimarães — O Ministro das Colónias, José Bacelar Be-

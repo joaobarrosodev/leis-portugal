@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12911-1949-264765
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12911-1949-264765
+  content_url: https://files.diariodarepublica.pt/1s/1949/08/17100/05520552.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:12:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc8f3b43ff481e8560036553eb0bd68d50ba3fb40a0916c53981a1e7acd8f038
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:12:47Z'
+  checked_at: '2026-12-23T14:49:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12911
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/08/17100/05520552.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/08/17100/05520552.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 5.º do Decreto-Lei n.º 28:326, de 27 de Dezembro de 19837, abrir no Hospital Colonial de Lisboa os seguintes créditos especiais:
+
+1) Um de 50.000$, destinado a reforçar a verba do capítulo único, artigo 8.º, n.º 2) «Despesas de higiene, saúde e conforto — Dietas, combustível e utensílios de cozinha», da tabela de despesa do seu orçamento privativo, aprovado pela Portaria n.º 12:670, de 7 de Dezembro de 1948, por transferência de igual quantia a sair das verbas seguintes da mesma tabela de despesa:
+
+CAPÍTULO ÚNICO
+
+Artigo 1.º, n.º 1), alinea o) «Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados per lei — Vencimentos» 9.225$00 Artigo 11.º «Abono de familia» . . . .... 25.775$00 Do saido de exercicios findos . . ...... 15.000$00
+
+Soma ...ccccc(. 50.600$00 2) Um de 85.000$, destinado a reforçar a verba do capítulo único, artigo 8.º, n.º 4) «Despesas de higitne, saúde e conforto — Medicamentos, apósitos, vacinas, drogas, instrumentos cirúrgicos, utensílios de farmácia e aparelhos de laboratório», da tabela de despesa do seu orçamento privativo, aprovado pela Portaria n.º 12:670, de 7 de NPezembro de 1948, com contrapartida no saldo de exercícios findos.
+
+Ministério das Colónias, 4 de Agosto de 1949. — O Ministro das Colónias, Teófilo Duarte.

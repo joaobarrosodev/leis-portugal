@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1338-1915-284962
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1338-1915-284962
+  content_url: https://files.diariodarepublica.pt/1s/1915/02/03100/01770178.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 400bd2f6a0c7ec2ca5be0ff25ad74919f13d5a0c0e93309bfad729caedd0fe28
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:06Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1338
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/03100/01770178.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/03100/01770178.pdf)
+
+Tornando-se necessário reforçar, no orçamento da des-' pesa do Ministério do I'omento, relativo ao ano económico corrente, a verba para rendas de propriedades, con-«siguada no capítulo 8.º, e havendo disponibilidades na dotação, inscrita no mesmo capítulo, para salários, materiais e outras despesas: hei por bem, sob proposta do Ministro do Fomento, com fundamento no n.º 5.º do artigo 25.º da lei de 9:de Setembro. de 1908, e ouvido o Conselho de Ministros, decretar que seja transferida do artigo 41.º para “o artigo 40.º, no citado orçamento, à quantia de 2008, devendo no desenvolvimento respectivo, sob a rubrica «Direcções dos Serviços Agricolas», ser esta verba inscrita para pagamento da renda da propriedade, em Belém, onde está instalado o campo experimental da Direcção dos Serviços Agrícolas do Centro, e deduzida da dotação de 38.000$, descrita para material e outras despesas.
+
+fiste decreto será, antes de publicado no Diário do Govêrno, registado na Direcção Geral da Contabilidade Pública, em harmonia com o preceituado 'no mesmo n.º 5.º do artigo 25.º da citada lei. .
+
+O Presidente do Ministério, Ministro da Guerra, e, in-
+
+178 , Cie nim torino, dos Negócios listrangoiros, C 08 Ministros das demais Repartições, assim o tenham entendido e façam oxe-' eutar. Dado nos Paços do Govêrno da República cu 3) de Janeiro, o publicado. em 13 de Foverciro do 1915. — Manuel de «Irriaga — Joaquim Pereira Pimenta de Custro -— Pedro ((omes Teixeira — Cuilherme Alves Moreiru -— Ilercnlano Jorge (ialhardo — José Joaquim Na viar de Brito— José Nunes da Ponte Teúfilo José da Trindade — Munuel Gontart de Medeiros. na
+
+(Registado na Dirceção Ceral da Contabilidade Pública, em 12 de Peverciro de 1915).

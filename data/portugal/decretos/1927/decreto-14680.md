@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14680-1927-681242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14680-1927-681242
+  content_url: https://files.diariodarepublica.pt/1s/1927/12/27000/23082308.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:25:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 886b78f08b07ffb7b026d10414777fe23d3c43f14ae7541565945f7690873014
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:25:40Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14680
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27000/23082308.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27000/23082308.pdf)
+
+Considerando que pelo decreto n.º 10:242, de 1 de Novembro de 1924, parte da receita que constituía o fundo nacional de assistência era distribuída pelas comissões municipais de assistência ;
+
+Considerando que algumas comissões municipais de assistência não enviaram em devido tempo os respectivos orçamentos à aprovação do conselho de administracão do Instituto de Seguros Sociais Obrigatórios o de Providência Geral;
+
+Considerando que, por isso, a verba inscrita no orçamento dêste Instituto para o ano econômico de 1924 1925 não foi integralmente entregue às referidas comissões;
+
+Considerando que o saldo dessa verba se encontra ainda em poder do mesmo Thstituto ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartisões:
+
+Ilei por bem decretar, para valer como lei, 0 seguinto:
+
+Artigo 1.º É inscrita no capítulo 3.º, artigo 5.º, do orgamaento de receita do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral para o ano económico de 1927-1928, sob a rubrica «Importância para pagamento às comissões municipais do assistência que não receberam em devido tempo o subsídio respeitante ao ano econômico de 1924-1925», a quantia de 87.998$61.
+
+Art. 2.º E inscrita no capítulo 9.º, artigo 19.º, do orcâmento de despesa do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral para o ano económico de 1927-1928, sob a rubrica «Para pagamento às comissões municipais de assistência que nio receberam em devido tempo o subsídio respeitante ao ano econômico de 1924-1925», a quantia de 87.998$61.
+
+Art, 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem 9 conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar fam inteiramente como nêle so contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 28 de Novembro de 1927. — AntTÓNIO Oscar DE Fragoso Caxmona — José Vicente de Freitas — Blanuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Squsa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Artur Ivens Ferraz — Jôsó Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+to e > E mena cd

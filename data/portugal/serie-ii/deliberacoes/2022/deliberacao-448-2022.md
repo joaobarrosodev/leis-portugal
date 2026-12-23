@@ -112,7 +112,7 @@ I - Dados pessoais:
 
 Nome: Tiago Jorge Cavaco dos Santos
 
-Data de nascimento: 07/05/1982
+Data de nascimento: [data]
 
 II - Formação académica:
 

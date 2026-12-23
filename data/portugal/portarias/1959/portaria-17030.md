@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17030-1959-590771
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17030-1959-590771
+  content_url: https://files.diariodarepublica.pt/1s/1959/02/03100/01430144.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 286be2fac7781c5aede4e180569835058bede9fe8b321091c54d4e8b37fa46f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:43Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17030
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/03100/01430144.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/03100/01430144.pdf)
+
+Atendendo ao disposto na parte 11 da base xLvIm da Lei Orgânica do Ultramar Português e ao que representou a comissão municipal do -Chinguar;
+
+Considerando a particular devoção das populações locais por Nossa Senhora da Assunção, de que dá conhe-. cimento ao viandante a capela levantada em sua honra, no monte sobranceiro a 3 povoação:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, no uso da competência que lhe é conferida pela base x1 da citada Lei Orgânica do UItramar Português (Lei n.º 2066, de 27 de.Junho de - 1953) e pelo artigo 4.º das ordenações aprovadas pela Portaria n.º 8098, de 6 de Maio de 1935, que a constituição heráldica das armas, bandeira e selo da vila do Ohinguar, na província de Angola, seja a seguinte:
+
+“Armas. — Em campo de ouro a imagem de Nossa
+
+Senhora da Assunção, de vestes de prata, manto azul e sete estrelas de vermelho a circundar-lhe a cabeça. Em contrachefe um monte de verde. "Coroa mural de prata de quatro torres. Listel branco, levando, em caracteres negros, a inscrição «Vila do Chinguar».
+
+. Bandeira. — Esquartelada: de branco e azul. Cordões e borlas de prata € azul. Lança « e haste douradas.
+
+Selo. — Dentro de listel circular, com as ; palavras
+
+«Comissão Municipal do Chinguar», os elementos do brasão, sem os esmaltes.
+
+Ministério do Ultramar, 6 de Fevereiro de 1959. — O Ministro do Ultramar, Vasco Lopes Alves.
+
+Para ser publicada no Boletim Oficial de Am gola. — Vasco Lopes Alves.
+
+j 5) n a
+
+4 a
+
+À quo
+
+Ministério do Ultramar, 6 de Fevereiro de 1959. — O Ministro do Ultramar, Vasco Lopes Alves.
+
+MINISTÉRIO DA ECONOMIA '

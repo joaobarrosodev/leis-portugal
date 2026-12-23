@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2435-1920-345939
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2435-1920-345939
+  content_url: https://files.diariodarepublica.pt/1s/1920/09/18400/11471147.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4820ea9701a34ac1d02bde00c4446cb2f42bf5a5dba55de4387c5d4128f57a72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:44Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2435
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/18400/11471147.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/18400/11471147.pdf)
+
+Atendendo ao & único do artigo 2.º da lei n.º 677, de
+
+13 de Abril de 1917;
+
+Atendendo ao parecer do Conselho Superior de Mipas, de 19 de Agosto de 1920;
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que o caolino seja considerado como substância concessível, devendo os seus jazigos entrar no regime do registos, pesquisa e concessão estabelecido pela lei n.º 677, de 13 de Abril de 1917, .devendo os exploradores de jazigos de caolino em lavra à data desta portaria vir pedir, dentro, do prazo de sessenta dias, or intermédio da Direcção Geral de Minas e Serviços
+
+Beológicos, que lhes sejam garantidos os direitos de exploração, fazendo acompanhar o pedido com a planta
+
+UU GAS PIPA DOADA IDANDI DD exploração e juntando ao pedido o contrato com o senhorio, caso o requerente não seja proprietário do solo.
+
+Entende-se que findo ê&ste prazo e não tendo sido feito o pedido acima indicado fica o campo livre para registos. '
+
+Paços do Govêrno da República, 17 de Setembro de 1920. — O Ministro do Trabalho, Júlio Ernesto da Lima Duque.

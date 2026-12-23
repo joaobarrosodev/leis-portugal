@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15672
 title: Autorização da CNPD n.º 1732/2009
 short_title: null
-summary: HELENA MANUELA MARTINS DA CRUZ MAGALHÃES DO ROSÁRIO — Investigação Integrada no Programa de Doutoramento em Psicologia
+summary: '[nome] — Investigação Integrada no Programa de Doutoramento em Psicologia'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HELENA MANUELA MARTINS DA CRUZ MAGALHÃES DO ROSÁRIO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 8974/08
 AUTORIZAÇÃO N.° 13)12009
-Helena Manuela Martins da Cruz, no âmbito d seu doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo da elegibilidade para programas de intervenção precoce tendo por base a classificação internacional da funcionalidade, incapacidade e saúde (CIF)..
+[nome], no âmbito d seu doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo da elegibilidade para programas de intervenção precoce tendo por base a classificação internacional da funcionalidade, incapacidade e saúde (CIF)..
 A concretização do programa implica a aplicação de um questionário para a caracterização de crianças, entre os 0 e 3 anos de idade que frequentem o contexto de creche e suas famílias.
 Serão escolhidas instituições escolares para a aplicação do questionário. As educadoras que acedam participar no estudo deverão seleccionar aleatoriamente, uma criança de cada sala de cada faixa etária em estudo (entre os 0 e 1 ano, entre 1 e 2 anos, e entre os 2 e 3 anos).
 Será solicitado às familias dessas crianças o consentimento para a participação no estudo e a resposta a um questionário.
@@ -98,7 +98,7 @@ De acordo com a Deliberação supra referida, sempre que o estudo possa ser feit
 O fundamento de legitimidade será o consentimento expresso dos titulares dos dados e dos seus representantes legais. Atenta a natureza do estudo, o consentimento deverá revestir-se de especiais cuidados, designadamente deve ter sempre em conta o superior interesse da criança.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Helena Manuela Martins da Cruz
+Responsável pelo tratamento: [nome]
 Finalidade: estudo da elegibilidade para programas de intervenção precoce tendo por base a classificação internacional da funcionalidade, incapacidade e saúde (CIF)..
 Categoria de Dados pessoais tratados: código da criança, data de nascimento, sexo, data de inicio de frequência, idade do pai e mãe, profissão dos pais, escolaridade dos pais, n.º de irmãos, dados da educadora (idade, formação académica, anos de serviço, instituição e código) dados relativos às capacidades funcionalidades das crianças,
 Prematuridade, baixo peso à nascença, desnutrição, acidentes graves, hospitalizações, institucionalização, factores relacionados com a tipificação da família.

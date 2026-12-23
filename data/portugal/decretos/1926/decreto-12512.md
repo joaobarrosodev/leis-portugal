@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12512-1926-161759
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12512-1926-161759
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/23200/16421642.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:59:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a5d1b605e227631656fdb1dd8b33e1689344fe1eb9650eb81c4efe14a3c68a3b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:59:55Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12512
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23200/16421642.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23200/16421642.pdf)
+
+Considerando que se não compadece com a organização dos serviços do Estado, embora a cargo de quaisquer administrações autónomas, a obrigação de o mesmo - Estado: dover satisfazer nas alfândegas do continente quaisquer direitos ou impostos aduaneiros respeitantes a mercadorias que o mesmo Estado, por intermédio das referidas administrações, importe para quaisquer obras que porventura se proponha executar ;
+
+Considerando que a redacção do artigo 347.º do decreto n.º 8:924, de 18 de Junho de 1923, dados os termos em que essa redacção se encontra feita, tem dado lugar a dúvidas de interpretação que muito convém evitar;
+
+Considerando que as restrições que dôsse referido artigo 347.º se deduzem não tem a justificá-las qualquer razão ou fundamento aceitável;
+
+Considerando que muito convém evitar que as administrações dêsses serviços e nomeadamente a dos Caminhos de Ferro do Estado se vejam por vezes embaraçadas quando tenham de receber quaisquer artigos ou materiais que no estrangeiro tenham sido adquiridos com destino aos mesmos Caminhos de Ferro do Estado :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer cdmo lei, o seguinte:
+
+Artigo 1.º Todos os materiais que a Administração dos Caminhos de Ferro do Estado, por si du por intermédio das direcções dos Caminhos de Ferro do Sul e Sueste o dos Caminhos de Ferro do Minho e Douro, . adquira ou tenha adquirido no estrangeiro, com destino aos mesmos caminhos de ferro, gozarão de isenção de quaisquer impostos aduaneiros nas alfândegas ou estações aduaneiras do continente da República. o
+
+Art. 2.º Ficam revogadas todas as disposições em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento é execução do presente decreto com tôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de"todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 14 de Outubro de 1926. — António Óscar de Fragoso Carmona — Manuel Rodrigues «Júnior — João José Sinel de Cordes — Jaime Afreixo— António Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos. e Sousa João Belo— Artur Ricardo Jorge — “Felisberto Alves Pedrosa. RS

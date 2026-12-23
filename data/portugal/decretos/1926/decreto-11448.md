@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11448-1926-209429
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11448-1926-209429
+  content_url: https://files.diariodarepublica.pt/1s/1926/02/03500/01510151.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:13:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 116b04c1afe71d2d1203b499a5d756c199aee7f30bc6b740af21e1d084763c7e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:13:43Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11448
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/02/03500/01510151.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/02/03500/01510151.pdf)
+
+Considerando que o decreto n.º 11:020, de 20 de Junho de 1925, aprovou um regulamento dos meios de salvação a bordo, com earácter internacional, pará cos meçar a vigorar a partir de 1 de Março próximo;
+
+Considerando porém que as suas disposições só em Janeiro dêste ano puderam ser transmitidas ao Ministério dos Negócios Estrangeiros, em virtude de demoras havidas na sua tradução, não sendo portanto razoável dentro do curto prazo disponível exigir-se aos navios estrangeiros que frequentam os nossos portos o cumprimento exacto daquele decreto ;
+
+Considerando ainda que grande parte do material de salvação tem de ser importado, o que obriga os armadores a grandes demoras.para conseguirem pôr Os seus navios nas condições mencionadas no regulamento do decreto n.º 11:020:
+
+Hei por bem, sob proposta do Ministro da Marinha, tendo ouvido o Conselho de Ministros e usando da. faculdado que me confere o n.º 3.º do artigo 47.º da Constituição Politica da República Portuguesa, decretar 0 se- . guinte:
+
+Artigo 1.º O prazo-a que se refere o artigo 14.º e seu parágrafo do decreto n.º 11:020, de 20 de Junho de 1925, é prorrogado até 31 de Agosto de 1926.
+
+Art. 2.º O decreto n.º 11:020, de 20 de Junho de 1925, entrará definitivamente em vigor no dia 1 de Setembro de 1926.
+
+Art. 3.º Fica revogada a legislação em contrário. -O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 19 de Fevereiro de 1926. — BERNARDINO MACHADO — António Maria da Silva— João Catanho de Meneses— Armando Marques Guedes—José Esteves da Conceição Mascarenhas — Fermando Augusto Pereira da Silva— Vasco Borges — Manuel Gaspar de Lemos — Ernesto Maria Vieira da Bocha — Eduardo Ferreira dos Santos Silva — Antônio . Alberto Torres Garcia.

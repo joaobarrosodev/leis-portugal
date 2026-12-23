@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:237848:por
 title: Decreto do Presidente da República n.º 74-D1/90
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Manuel António Lopes
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Manuel António Lopes, de 30 anos de idade, no processo n.º 612/88 da 1.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca de Lisboa é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 30 anos de idade, no processo n.º [número] da 1.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca de Lisboa é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1990.
 

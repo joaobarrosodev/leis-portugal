@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1128
 title: Autorização da CNPD n.º 2001/2007
 short_title: null
-summary: MANUEL SANTIAGO HENRIQUES NUNES BERNARDINO SANTOS — Videovigilância, armeiro
+summary: '[nome] — Videovigilância, armeiro'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL SANTIAGO HENRIQUES NUNES BERNARDINO SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 1890/2007
 AUTORIZAÇÃO N.° Z004/2007
 I - Pedido
-Manuel Santiago Henriques Nunes Bernardino Santos, que se dedica à actividade de armeiro e comércio, veio notificar junto da Comissão Nacional de Protecção de
-Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na Rua Bombeiros Voluntários, 11.B, em Odivelas.
+[nome], que se dedica à actividade de armeiro e comércio, veio notificar junto da Comissão Nacional de Protecção de
+Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas na [morada]
 2. Segundo informações fornecidas pelo responsável pelo tratamento, o sistema é composto por três câmaras fixa, que procedem à captação e gravação de imagem.
 II - Análise 3. O responsável pelo tratamento pretende instalar três câmaras fixas nas suas instalações, com a finalidade de obtenção de alvará para o exercício da actividade de armeiro.
 4. A Lei n.º 5/2006, de 23 de Fevereiro, que aprovou o regime jurídico das armas e munições, faz depender a emissão de um alvará para o exercício da actividade de armeiro das condições de segurança regulamentadas por Portaria, a aprovar pelo
@@ -110,8 +110,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.º 6 e 117°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.° 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Manuel Santiago Henriques Nunes
-Bernardino Santos.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.° 67/98.

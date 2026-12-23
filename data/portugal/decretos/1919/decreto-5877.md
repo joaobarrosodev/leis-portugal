@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5877-1919-364275
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5877-1919-364275
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/11400/15791580.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d418fe275b5d22c509067ee686dbc2dcdd3aac8c69175d5d0f0c1f30078b1a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:15Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5877
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11400/15791580.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11400/15791580.pdf)
+
+Atendendo ao que representou a Faculdade de Direito da Universidade de Lisboa sôbre a necessidade de se adiarem por algum tempo as provas dos exanies de doutoramento;
+
+Usando da faculdade que me confere o n.º d.º do artigo 47.º da Constituição Política da República Portaguesa :
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar que a época dos exames de doutora- mento na Faculdade de Direito da Universidade de Lis-. boa fique este ano transferida para os meses de Novembro e Dezembro, devendo os candidatos cumprir até o tia 8 de Outubro o disposto no artigo 135.º do decreto n.º 4:874, de à de Outubro de 1915,
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 16 de Junho de 1919. — João po Caxto E CasTRO SiLvA ANTUNES — Leonardo José Coimbra,
