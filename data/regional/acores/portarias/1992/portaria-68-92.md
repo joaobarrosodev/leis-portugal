@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '985'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-1992-30944066
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-1992-30944066
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ab1344831473090e9753ce26f6425e1fadff652cff2b3d2466606b2f93efdd59
+  source_sha256: 41d17283e3bf21c20f0b40965f984ba44f2cb39991428e8f70ce43d27c1eb52d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:40Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 68/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-049-S0.pdf)
+
+Através da Portaria n.º 5/92, de 30 de Janeiro, foram definidos alguns aspectos da aplicação na Região do Subprograma de Estruturas de Desenvolvimento Experimental e Demonstração que careciam de regulamentação.
+
+Verificou-se, entretanto, ser necessário complementar aquele diploma com uma norma que clarifique, por um lado, quais os organismos ou serviços da administração regional elegíveis para efeito deste programa e, por outro, quem exerce, na Região, as competências cometidas à Comissão de Coordenação das Actividades de Desenvolvimento Experimental.
+
+Assim, manda o Governo da Região Autónomados Açores, pelo Secretário Regional da Agricultura e Pescas, ao abrigo do disposto no artigo 5.º do Decreto Legislativo Regional n.º 9/88/A, de 30 de Março, o seguinte:
+
+1.º-Os pontos 2.º, 3.ºe 4.º da Portaria n.º 5/92, de 30 de Janeiro, passam a ter a seguinte redacção:
+
+2.º - A execução do programa é da responsabilidade da direcção regional do Desenvolvimento Agrário (DRDA), a quem cabe exercer todas as competências cometidas às direcções regionais de Agricultura e à Comissão de Coordenação das Actividades de Desenvolvimento Experimental e de Demonstração, designadamente;
+
+a) Coordenar a aplicação do programa, assegurar o acompanhamento e controlo da execução dos projectos de investimento;
+
+b) Submeter a aprovação pelo Secretário Regional da Agricultura e Pescas os processo de candidatura de que seja promotora, executar os mesmos projectos e gerir as dotações financeiras que lhes forem atribuídas;
+
+c) Receber, informar e submeter a aprovação pelo Secretário Regional da Agricultura e Pescas os processos de candidutura das instituições públicas ou privadas que levem a efeito as actividades de DE edeD;
+
+d) Verificar a regular execução dos projectos do programa de que não seja promotora,
+
+e) Preparar os contratos de concessão de ajudas aos promotores relativamente aos projectos de-investimento aprovados;
+
+A --Enviarao IFADAP o dossier finalde cada projecto de investimento aprovado;
+
+9) Propor, se necessário, um Gestor do Programa, nos termos do artigo 6.º do Decreto Legislativo Regional n.º 9/88/A, de 30 de Março;
+
+WorçloroOID——— cem rr emmrm
+
+h) Exercer na Região Autónoma dos Açores todas as demais competências cometidas às DRA pela Portaria n.º 20/91, já referenciada, designadamente outorgar em representação da Regiãonos contratos de concessão de ajudas de que não seja ela própria promotora;
+
+.º - São elegíveis nos termos da alínea b) do ponto 5.º da Portaria n.º 20/91, de 10 de Janeiro, os serviços da Secretaria Regional da Agricultura e Pescas e os organismos dela dependentes.
+
+.º - Os processos de candidatura de que não seja proponente directa a DRDA serão apresentados nos serviços desta até ao último dia do mês de Fevereiro, e serão objecto de parecer por parte da mesma.
+
+2.º A presente portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 16 de Novembro de 1992.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

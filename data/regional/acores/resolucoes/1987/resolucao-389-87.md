@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '621'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/389-1987-30969000
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/389-1987-30969000
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f6f913234252fc97acc2fb8b8344a1af1a7421bcf01ab3e56beba8a282eb20c3
+  source_sha256: 7763358cc9831d4679a592833fdfe68829894c285fbfcf4bb1c76dff7b040e6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:00Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 389/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf)
+
+Considerando que importa reconhecer e incentivar as colectividades desportivas cujas finalidades estatutárias se desenvolvem no interesse geral e em cooperação com a Administração Pública;
+
+Considerando que o Sport Club Lusitânia tem vindo a desenvolver uma relevante actividade no âmbito do desporto há já sessenta e cinco anos contando com um vasto e rico historial em prol dos seus associados e da comunidade em geral;
+
+Assim e atendendo a que a declaração de utilidade pública visa minimizar os encargos daquela colectividade, através de certas reduções ou isenções de ordem fiscal.
+
+Nestes termos eao abrigo do disposto dos Decretos-“Leis nºs. 460/77, de 7 de Novembro, e 52/80, de 26 de Março.
+
+O Governo resolve:
+
+Declarar o Sport Club Lusitânia, com sedeem Angra do Heroísmo,..pessoa colectiva de utilidade pública.
+
+Aprovada em Conselho, Angra do Heroísmo, 30 de Outubro de 1987 - O Presidente do Governo, em exercício - Raul Gomes dos Santos.

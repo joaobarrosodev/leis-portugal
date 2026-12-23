@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '215'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/18-1987-30962705
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/18-1987-30962705
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 24fe5129441fda250650de3c05733a71c7fb91e1adab7f115a435e46225c4052
+  source_sha256: 18d21cde52e25f21c179b795dca54b0d46c9f11f4dbf753f87008e2e06f85532
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +74,59 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:50Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 18/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-016-S0.pdf)
+
+O Governo Regional dos Açores, através da Secretaria Regional da Agricultura e Pescas, por força da Portaria 55/82, tem vindo a fomentaras culturas sob coberto, nomeadamente a do ananás, através de incentivos financeiros, apoios de natureza técnicae factores de produção.
+
+Considerando os graves prejuizos causados pelo “acidente meteorológico" verificado no dia 23 de Fevereiro próximo passado, em parte da ilha de S.Miguel, que prejudicou fortemente os resultados daquelas acções de fomento, bem como reduziu à capacidade de produção e consequente exportação;
+
+Considerando que a área afectada é perfeitamente definida e localizada, sacrificando um número restrito de produtores;
+
+Considerando que a gravidade dos prejuízos tem um grau de incidência catastrófico nas explorações atingidas, tornando-as, mesmo, inviáveissob o ponto de vista económico;
+
+Considerando ainda a grande desvantagem dos produtores sinistrados perante os que ficaram incólumes.
+
+Urge criar um esquema de apoio que permita, de forma rápida e eficaz, auxiliar os produtores prejudicados a ultrapassar as graves dificuldades com que, agora, se vêem confrontados.
+
+Nestes termos, manda o Governo Regional dos Açores, pelos Secretários Regionais das Finanças e da Agricultura e Pescas, o seguinte:
+
+ARTIGO is.
+
+O presente diploma estabelece o regime de concessão de subsídios a fundo perdido para apoiar a recuperação das estruturas de produção (estufas) destinadas à cultura do ananás e afectadas pelo temporal verificado em 23 de Fevereiro de 1987, na ilha de S.Miguel.
+
+###### Artigo 2.º
+
+1. A reconstrução e reparação das estufas de vidro serão apoiadas pela atribuição de um subsídio não reembolsável até ao montante de 1.000$00 por metro quadrado de área danificada mediante parecer da Direcção de Serviços de Agricultura de Ponta Delgada.
+
+2. A substituição das estufas de plástico destruídas e destinadas à produção de plantio de ananás, será apoiada pelaatribuição de um subsídio não reembolsável, até ao montante de 500$00 por metro quadrado de área coberta danificada, mediante parecer da Direcção de Serviços de Agricultura de Ponta Delgada.
+
+###### Artigo 3.º
+
+Os apoios referidos no artigo anterior, deverão ser requeridos ao Secretário Regional da Agricultura e Pescas até 31 de Maio de 1987, eentregues na Direcção de Serviços de Agricultura de Ponta Delgada, ficando o seu pagamento dependente da conclusão das obras de recuperação, as quais deverão terminar necessariamente até 31 de Dezembro do mesmo ano.
+
+###### Artigo 4.º — As despesas resultantes da aplicação deste diploma
+
+serão suportadas por verbas inscritas no orçamento da Secretaria Regional da Agricultura e Pescas.
+
+###### Artigo 5.º
+
+O presente diploma entra em vigor na data da sua publicação.
+
+Secretarias Regionais das Finanças e da Agricultura e Pescas, 8 de Abril de 1987 - O Secretário Regional das Finanças - Álvaro Cordeiro Dâmaso - O Secrctário Regional da Agricultura e Pescas - Adolfo Ribeiro Lima.

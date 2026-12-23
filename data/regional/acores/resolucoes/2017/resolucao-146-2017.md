@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 2666-2666
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-121-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-121-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-2017-114289381
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-2017-114289381
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-121-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: da849f9b0640cc06ce4e5d062191d08e57af82cee73e1e93b1f7441f5f8d5044
+  source_sha256: 50fdef0500dc6514aab3791cee5fd97cd0ea4e5813f23f8ba9a962cfbb2fbce8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:08Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 146/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-121-S0.pdf)
+
+Considerando que a Agenda Açoriana para a Criação de Emprego e Competitividade Empresarial se assumiu como um documento orientador de um conjunto de medidas especificamente direcionadas para a criação de valor na economia regional, para a reorientação de algumas atividades empresariais e para a criação de dinâmicas económicas, ligadas ao empreendedorismo, à inovação e ao conhecimento, num ambiente de adversidade económica externa e de redução do financiamento bancário às empresas, que condicionou o rendimento das famílias e a atividade empresarial regional;
+
+Considerando que algumas medidas foram especificamente delineadas para apoiar setores que se confrontavam com situações de acentuada sazonalidade ou de redução da procura, tais como o turismo, a restauração, o comércio tradicional e a construção;
+
+Considerando que estão a ser implementados na Região instrumentos financeiros específicos para apoio direto às empresas e para apoio à reabilitação e revitalização urbanas;
+
+Considerando que presentemente se assiste a uma nova dinâmica na atividade económica regional, com repercussões na redução da taxa de desemprego, sobretudo nos mencionados setores, tornandose oportuno reequacionar algumas das medidas operacionalizadas no âmbito daquela Agenda, quando notoriamente se revelem desnecessárias face à atual conjuntura ou quando, de algum modo, possam condicionar o normal funcionamento do mercado de trabalho.
+
+Assim, nos termos das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 - Determinar que o prazo de apresentação de candidaturas ao Programa PME Formação, aprovado em Anexo à Resolução n.º 98/2013, de 3 de outubro, alterada pela Resolução n.º 16/2014, de 20 de fevereiro, termina a 31 de dezembro de 2017.
+
+2 - Restringir a vigência do Programa de Estabilização de Emprego, aprovado pela Resolução n.º 90 /2013, de 31 de julho, alterada pela Resolução n.º 58/2014, de 17 de março, até à data de 31 de dezembro de 2017.
+
+3 - Delimitar a vigência da Linha de Apoio à Reabilitação Urbana dos Açores, aprovada pela Resolução n.º 97/2013, de 3 de outubro, alterada pela Resolução n.º 125/2014, até à data de 31 de dezembro de 2017.
+
+4 - Estabelecer que a alteração do prazo de vigência dos programas mencionados nos pontos 1 a 3 não prejudica a sua aplicação às candidaturas aprovadas ou pendentes que se encontram em tramitação.
+
+5 - A presente resolução entra em vigor no dia seguinte à sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 20 de novembro de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

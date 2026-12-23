@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '38'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/19-2002-31075702
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/19-2002-31075702
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: daf37110d8daaf6e3ee76bf5893c06d8f871245268bfe8cae299bc132ce6321a
+  source_sha256: 84dcce2ec50a5b1a54b2a8b74bd4cebe01f50f2a3eaa891324df70f043a80a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:08Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 19/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf)
+
+Considerando que por Despacho, de 30 de Janeiro de 2001, do Secretário Regional da Agricultura e Pescas foi autorizada a abertura do concurso público internacional com vista à adjudicação do fornecimento dos bens e obras de remodelação do matadouro da ilha do Pico, pelo preço estimado de 200 000 000$;
+
+Considerando que a mais baixa das propostas apresentadas pelos concorrentes ultrapassa o preço base do concurso em
+
+Considerando que nos termos da alínea a) do n.º 1 do artigo
+
+57.º do Decreto-Lei n.º 197/99, de 8 de Junho, a entidade adjudicante não pode proceder à adjudicação quando todas as propostas ou a mais conveniente ofereçam um preço total consideravelmente superior ao preço base do concurso;
+
+Considerando que o Tribunal de Contas, para o regime de empreitadas de obras públicas, tem vindo a adoptar o entendimentoquetalsucederáquandoopreçobaseforultrapassado em mais de 25%, de acordo com o Acórdão n.º 18/01-Mar. 27--1.ª S/PL, do Tribunal de Contas, publicado na II série do Diário da Republica, n.º 94, de 21 de Abril de 2001 (pág. 7037 a 7039);
+
+E que tal entendimento também poderá ser adoptado, por analogia, ao regime de bens e serviços;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Nos termos da alínea a) do n.º 1 do artigo 57.º do Decreto-Lei n.º 197/99, de 8 de Junho, não adjudicar a execução dos trabalhos e aquisições de bens
+
+necessários à remodelação do Matadouro do Pico;
+
+2. Encarregar o Secretário Regional da Agricultura e Pescas de proceder às comunicações a que se refere o n.º 3 da disposição mencionada no número anterior;
+
+3. Encarregar o Secretário Regional da Agricultura e Pescas de realizar um estudo sobre o impacto ambiental do funcionamento do Matadouro no local onde se encontra implantado.
+
+Aprovada em Conselho do Governo, Ponta Delgada , 19 de Dezembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

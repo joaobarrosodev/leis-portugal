@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '667'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/160-1992-30942462
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/160-1992-30942462
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 63936053f97d30bf2609ed8c4a9a5662cd5e72c91c8a0db64614786357faace5
+  source_sha256: fe5439ff27db2c5f00bd0ad1c46faca3ae427b5ca09a3b09205d968be756d097
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:45Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 160/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-035-S0.pdf)
+
+Considerando que, pela Resolução n.º 105/92, de 11 de Junho, o Governo resolveu adjudicar ao Consórcio Construções Santos & Matos, Lda/Construção Ideal da Terceira, Lda., a empreitada de adaptação e ampliação do edifício Solar dos Remédios para os serviços da Secretaria Regional da Saúde e Segurança Social - Angra do Heroísmo, pelo preço base de 525 621 920$, acrescido de IVA à taxa de 12%, e com o prazo de execução de 24 meses.
+
+[WD SERIE -N$9S- 27e-1992
+
+Assim, no uso da faculdade que lhe é conferida pelo artigo
+
+56.º, alínea h), do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com o artigo 5.º do Decreto Regulamentar Regional n.º 19/89/A, de 22 de Maio, o Governo resolve:
+
+1 - Autorizar a celebração do contrato para a execução da citada obra, entre a referida adjudicatária e a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Obras Públicas.
+
+2- Aprovar a minuta do respectivo contrato.
+
+3- Delegar poderes no director regional dos Equipamentos Colectivos, Dr. Gualter José Cabral Correia, para outorgar no mencionado contrato, em -tepresentação da Região Autónoma dos Açores.
+
+Aprovada em Conselho, Ponta Delgada, 11 de Agosto de 1992. - O Presidente do Governo, João Bosco Mota Amaral.

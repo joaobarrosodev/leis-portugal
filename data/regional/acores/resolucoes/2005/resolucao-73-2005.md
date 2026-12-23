@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '353'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/73-2005-31246371
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/73-2005-31246371
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 727ae88714fd4f78f8e55f90674584e633f5324c592f703c7e98c50f6c01bb1b
+  source_sha256: 97c1745164168484a4874484bea7e02a35099eafe4d827b5714dca8077a12327
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:07Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 73/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf)
+
+A orla costeira das Velas, na ilha de São Jorge, entre o Hotel e o Centro Cultural, pela sua configuração, exposição e abrasão, sofre os efeitos da erosão marítima e, em situações de temporal, galgamentos.
+
+Considerando que estes galgamentos, para além das massas de água que lançam para a estrada e que afectam as habitações construídas ao longo da Avenida da Conceição, projectam grandes quantidades de pedras que impedem a circulação rodoviária nesta artéria, a qual constitui a passagem natural do tráfego com origem ou destino no Porto Comercial.
+
+Considerando que a Secretaria Regional do Ambiente e do Mar, através da Direcção Regional do Ordenamento do Território e dos Recursos Hídricos, tem vindo a executar, nos últimos anos, obras de protecção costeira nesta zona.
+
+A Secretaria Regional do Ambiente e do Mar pretende agora proteger o trecho da Avenida da Conceição entre o muro construído e as instalações da Lotaçor, E.P.
+
+Nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar a abertura de um concurso público para adjudicação da empreitada de “Protecção Costeira da Avenida da Conceição, Velas (Ilha de S. Jorge)”, com o preço base de €300.000 (trezentos mil euros) acrescidos de IVA e com o prazo de execução de seis meses, nos termos do disposto no artigo 4.º do Decreto-Lei n.º 197/99, de 8 de Junho, e nos n.ºs 1 e 2 do artigo 47.º e nos n.ºs 1 e 3, alínea b), do artigo
+
+48.º do Decreto-Lei n.º 59/99, de 2 de Março e na alínea e) do artigo 9.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro.
+
+2. Delegar, na Secretária Regional do Ambiente e do Mar, competências para autorizar a correspondente despesa, bem como aprovar a minuta do contrato a celebrar e nele outorgar em representação da Região e ainda para praticar todos os demais actos que, nos termos da lei, sejam cometidos à entidade adjudicante, ao abrigo da alínea a) do n.º 1 do artigo
+
+17.º do Decreto Regulamentar Regional n.º 9/2004//A, de 26 de Março, conjugado com o disposto no n.º 2 do artigo 9.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro e dos artigos 35.º e
+
+36.º do Código de Procedimento Administrativo e ainda dos artigos 4.º e 27.º do Decreto-Lei n.º 197//99, de 8 de Junho.
+
+3. A presente resolução entra em vigor no dia imediato ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas -
+
+- São Jorge, em 27 de Abril de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

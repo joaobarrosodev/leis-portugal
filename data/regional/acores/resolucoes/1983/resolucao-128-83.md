@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '194'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-026-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-026-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/128-1983-30978244
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/128-1983-30978244
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-026-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ac106ff7e03d687d20bf79dcc37a350b14b89d73cdf4e4242a97a067f0aac52e
+  source_sha256: f843dae44d3d05d9bccef1b8ffcff4ef69302751d4a429cf644903a545f9b52e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:49Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 128/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-026-S1.pdf)
+
+Nos termos e para efeitos do artigo 13.º do Decreto Regional N.º 17/82/A, de 11 de Agosto, o Governo Regional resolve:
+
+1 — Autorizar a Secretaria Regional do Equipamento Social a abrir concurso público para a venda de casas do Conjunto Habitacional de Santa Luzia, concelho de Angra do Heroísmo,
+
+ilha Terceira, composto por 97 moradias e 96
+
+2 — As condiçõe de ja € os critérios de classificação, na atribuição de habitações são os constantes do Decreto Regulamentar Regional N.º 27/83/A, de 25 de Junho.
+
+3 — O preço de venda de cada habitação terá como base a aplicação da fórmula: Pv = AbX Pc + Pt, sendo:
+
+Pv — preço de venda;
+
+Ab — área bruta definida nos termos do RG.EU.;
+
+Pc — preço atribuído por m2;
+
+Pt — preço atribuído ao terreno anexo à moradia.
+
+4 — Os preços de venda para o ano de 1983 são os constantes do quadro anexo.
+
+5 — Esta resolução produz efeitos a partir da data da sua aprovação.
+
+Aprovada em Conselho, em 30 de Junho de 1983. —
+
+O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+QUADRO ANEXO
+
+Moradias + +
+
+\+ Para candidatos cujos rendimentos não ultrapassam o limite máximo indicado no aviso do concurso.
+
+\+ + Comterrenos anexos

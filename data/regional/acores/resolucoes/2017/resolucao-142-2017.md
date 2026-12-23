@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 2640-2648
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-2017-114324278
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-2017-114324278
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b58c014e2f0ba1d92984f0cb8696b57fac829654ac62cd03ec6b68b11d309797
+  source_sha256: 81e6fbf1f01e9164a8fd4bc43bd81239f7ee79c438123e1d50d7790984ed7514
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:09Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 142/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho, que aprovou o Sistema de Incentivos para a Competitividade Empresarial, abreviadamente designado por COMPETIR+, visou promover o desenvolvimento sustentável da economia regional, reforçar a competitividade, a capacidade de penetração em novos mercados e a internacionalização das empresas regionais, assim como alargar a base económica de exportação da Região Autónoma dos Açores;
+
+Considerando que importa reforçar a política de crescimento, de emprego e de competitividade, colmatando ineficiências do modelo de crescimento e criando condições para um crescimento inteligente, sustentável e inclusivo, a fim de serem atingidos níveis elevados de emprego, de produtividade e de coesão social;
+
+Considerando que a regulamentação comunitária relativa à comparticipação das despesas com a criação de novos de postos trabalho prevê regras especiais nessa matéria e que importa agora criar mecanismos onde os mesmos possam ser aplicáveis à criação de emprego no âmbito dos diversos subsistemas de incentivos.
+
+Assim, no uso das competências que lhe são conferidas nos termos das alíneas ) e ) do n.º 1 do a d
+
+artigo 90.º do Estatuto-Político Administrativo da Região Autónoma dos Açores, dos artigos 2.º, alínea a ), 3.º alíneas, ), ) e ) e 16.º todos do Decreto Legislativo Regional n.º 24/2010/A, de 22 de julho, o b c h
+
+Conselho do Governo resolve:
+
+1 - Criar o Programa Emprego+, o qual tem por objetivo a promoção da criação de postos de trabalho através da comparticipação de custos salariais, atribuídos às entidades promotoras dos Subsistemas de Incentivos, inseridos no Sistema de Incentivos para a Competitividade Empresarial – Competir+.
+
+2 - São entidades promotoras as entidades beneficiárias do Sistema de Incentivos para a Competitividade Empresarial – Competir+.
+
+3 - São destinatários os desempregados inscritos, à data da oferta de emprego, nas Agências para a Qualificação e Emprego da Região Autónoma dos Açores.
+
+4 - Os encargos decorrentes da atribuição do apoio financeiro são suportados pelo orçamento do Fundo Regional do Emprego, podendo ser cofinanciados por verbas comunitárias.
+
+5 - É aprovado o regulamento do Programa Emprego+, o qual consta em anexo à presente resolução, da qual é parte integrante.
+
+6 - A presente resolução entra em vigor no dia 1 de janeiro de 2018.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 20 de novembro de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '191'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/12-1978-31006363
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/12-1978-31006363
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 37fdd7287f7508ca566299ab6440fc43d35f0541421f86d17bfab35b6a33a1ec
+  source_sha256: d22fc2764be8d9106e19e0448af51f16a2dc6d2fe8229db65cd0c07e95b71a6b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:21Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 12/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S0.pdf)
+
+1 — A Administração-Geral do Açúcar e do Alcool, E.P., deixou, por força do artº. 2º., nº 1, do Decreto-Lei nº 37/78, de 14 de Fevereiro, de exercer nos Açores as funções que lhe cabiam de coordenação da produção, abastecimento, controlo e fiscalização daqueles bens de consumo.
+
+2 — Ora, a produção de açúcar e alcool tem peso apreciável na economia regional; por outro lado, o abastecimento desses bens e a fiscalização da respectiva . distribuição, sobretudo no tocante ao alcool, requerem intervenção do poder público.
+
+3 — Assim, para evitar solução de continuidade e sem prejuízo de estruturação posterior em termos adequados, determino que as funções e poderes da AGA passem a ser exercidas, na Região, pela Secretaria Regional do Comércio e Indústria. .
+
+Presidência do Governo Regional, 30 de Março de 1978. — O Presidente do Governo Regional, João Bosco
+
+Mota Amaral.

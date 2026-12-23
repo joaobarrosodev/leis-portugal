@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '315'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/97-1983-30979527
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/97-1983-30979527
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 120fb84969b5fff9a81c8b123370f861af713038feb6ddc555c2260459f5e5f4
+  source_sha256: dac153b0ee8a9b43e726e0ea826f54ac243f2a66026de1c77d61a6251abef3f3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:41Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 97/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-039-S0.pdf)
+
+Considerando o O disposto no n.º 4 do artigo 17.º do Precio Legislativo Regional n.º 15/83/A, de 27 de il;
+
+Consi idorando a necessidade de concretizar a recon. ve
+
+da Secretaria Regional do Pod
+
+funcionário e agentes
+
+mércio e Indústria que estejam em determinadas condi-
+
+90es;
+
+Assim, e ao abrigo do n.º 4 do artigo 17.º do Decreto Legislativo Regional n.º 15/83/A, de 27 de Abril, deter-
+
+25.º do Decreto n.º 412-G/75, de 7 de Agosto, são reconvertidos.
+
+2— A reconversão traduzir-se-á, no provimento em
+
+vencimento seja igual ou imediatamente superior à letra de vencimento da categoria que presentemente possuam.
+
+Secretaria Regional da Administração Pública, 20 de Setembro de 1983. — O Secretário Regional da Administração Pública, Carlos Henrique Botelho Neves.

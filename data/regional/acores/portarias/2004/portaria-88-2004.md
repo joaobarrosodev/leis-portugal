@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1419'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-045-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/88-2004-31223910
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/88-2004-31223910
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ef1d808b8f20b96459c53fbcbb4f68e04a43d46442ef6c1e6acd239fb1dfcc80
+  source_sha256: 3c8ec09cc5d1b06ffdfd9635b3abf4374d04f0646a15efb54fbd589e99f25d31
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:58Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 88/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-045-S0.pdf)
+
+A concessão de paralelismo pedagógico aos estabelecimentos de ensino particular e cooperativo foi sendo feita
+
+por um conjunto de instrumentos normativos que importa uniformizar. Por outro lado, tratando-se de uma mera verificação do cumprimento de um conjunto de requisitos legalmente fixados, tal tarefa deve caber ao Director Regional que tenha a seu cargo os serviços competentes para a sua execução. Assim, no âmbito da repartição de competências entre serviços da Secretaria Regional da Educação e Cultura, tal função pode melhor ser exercida pelo Director Regional da Educação.
+
+Manda o Governo Regional, pelo Secretário Regional da Educação e Cultura, nos termos das alíneas c) e d) do n.º 1 do artigo 3.º do anexo ao Decreto Regulamentar Regional n.º 27/2003/A, de 28 de Agosto, o seguinte:
+
+1. Verificadas as condições legalmente fixadas, cabe ao Director Regional competente em matéria de educação a concessão, por despacho fundamentado, de paralelismo pedagógico aos estabelecimentos de educação e ensino integrados no sector e particular e cooperativo.
+
+2. O despacho a que se refere o número anterior é publicado na II série do Jornal Oficial.
+
+3. São revogados os seguintes diplomas:
+
+a) Portaria n.º 28/84, de 15 de Maio;
+
+b) Portaria n.º 83/84, de 31 de Dezembro;
+
+c) Portaria n.º 15/86, de 25 de Março;
+
+d) Portaria n.º 7/87, de 17 de Fevereiro;
+
+e) Portaria n.º 91/98, de 10 de Dezembro;
+
+f) Portaria n.º 86/99, de 23 de Dezembro;
+
+g) Despacho Normativo n.º 148/84, de 28 de Agosto;
+
+h) Despacho Normativo n.º 78/86, de 15 de Julho.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 14 de Setembro de 2004.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses.

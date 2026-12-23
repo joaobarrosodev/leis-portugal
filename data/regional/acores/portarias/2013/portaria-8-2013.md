@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '95'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-012-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8-2013-31940114
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8-2013-31940114
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0debf53b61d92fe92d72d0c814371c44f7c975a8d15f5260d7c8dd37a9d68f79
+  source_sha256: fd34f905b641ff415f34615dc1e36fb79c6c2475375907b62a2aec193f8ba72a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,65 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:06Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 8/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-012-S0.pdf)
+
+O Decreto Legislativo Regional nº 38/2012/A, de 18 de setembro, criou um regime de livre acesso e exercício de atividades económicas na Região Autónoma dos Açores, abrangendo a quase totalidade dos estabelecimentos de comércio, designadamente, estabelecimentos de comércio por grosso, de comércio a retalho, de restauração ou bebidas, e de prestação de serviços e de armazenagem.
+
+Aquele regime veio permitir a abertura imediata de estabelecimentos de restauração ou de bebidas, comércio de bens, de prestação de serviços ou de armazenagem, sem necessidade da emissão de outras licenças, autorizações, validações, autenticações, certificações, atos emitidos na sequência de comunicações prévias com prazo, registos, pagamento de taxas e outros atos permissivos, substituindo as licenças e autorizações administrativas por uma mera comunicação prévia ou comunicação prévia com prazo da informação necessária à verificação do cumprimento dos requisitos legais.
+
+O mesmo diploma também concentrou e sistematizou o regime de autorização de instalação e de modificação de estabelecimentos de comércio a retalho, simplificando o seu regime e tramitação.
+
+Porém, a entrada em vigor do Decreto Legislativo Regional n.º 38/2012/A, de 18 de setembro depende da aprovação, por portaria dos membros do Governo Regional com competência em matéria de administração local e de economia, dos modelos de impresso para a comunicação prévia, comunicação prévia com prazo, regime de autorização prévia de instalação de estabelecimentos de comércio a retalho, o que agora se concretiza, com a publicação do presente diploma.
+
+Assim, manda o Governo Regional dos Açores, pelo Vice-Presidente do Governo, ao abrigo do disposto no nº 2 do artigo 33º, do Decreto Legislativo Regional n.º 38/2012/A, de 18 de setembro, o seguinte:
+
+###### Artigo 1.º — Objeto
+
+1 - São aprovados os formulários de mera comunicação prévia, comunicação prévia com prazo e pedido de autorização prévia de instalação e modificação de estabelecimentos de comércio a retalho, conforme modelos anexos à presente portaria, da qual fazem parte integrante:
+
+a)Anexo I – Mera Comunicação Prévia de Instalação, Modificação e Encerramento de Estabelecimentos de Comércio, Restauração ou Bebidas, Armazenagem e Serviços;
+
+b)Anexo II – Comunicação Prévia com Prazo de Instalação ou Modificação de Estabelecimentos de Comércio, Restauração ou Bebidas, Armazenagem e Serviços;
+
+c)Anexo III – Comunicação Prévia com Prazo de Instalação ou Modificação de Prestação de Serviços de Restauração ou de Bebidas com Caráter não Sedentário;
+
+d)Anexo IV – Pedido de Autorização Prévia de Instalação e Modificação de Estabelecimentos de Comércio a Retalho.
+
+2 – Os elementos a que se refere a alínea a) do nº 1 do artigo 13º do Decreto Legislativo Regional nº 38/2012/A, de 18 de setembro, são os que constam do modelo mencionado na alínea d) do número anterior.
+
+###### Artigo 2.º — Norma transitória
+
+1 - Até à disponibilização do balcão único eletrónico, os formulários a que se referem as alíneas a), b) e c) do nº 1 do artigo anterior, são disponibilizados no Portal do Governo Regional dos Açores e remetidos por via eletrónica à Direção Regional de Apoio ao Investimento e à Competitividade, depois de devidamente assinados, que os remeterá, pela mesma via, à respetiva câmara municipal.
+
+2 – Para efeitos do disposto no número anterior, cada câmara municipal deverá disponibilizar um endereço de correio eletrónico para a receção dos formulários.
+
+3 – Os despachos de indeferimento por parte da câmara municipal são comunicados ao empresário e à entidade coordenadora.
+
+4 - O formulário a que se refere a alínea d) do nº 1 do artigo anterior, é disponibilizado no Portal do Governo Regional dos Açores, podendo ser apresentado em suporte eletrónico e remetido à Direção Regional de Apoio ao Investimento e à Competitividade, depois de devidamente assinado.
+
+###### Artigo 3.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidência do Governo, Emprego e Competitividade Empresarial.
+
+Assinada em 31de janeiro de 2013.
+
+O Vice-Presidente do Governo, Sérgio Humberto Rocha de Ávila.

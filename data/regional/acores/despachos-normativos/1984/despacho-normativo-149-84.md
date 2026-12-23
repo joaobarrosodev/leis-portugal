@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '420'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/149-1984-30985011
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/149-1984-30985011
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5446d3b67d35cde73584d10a0f6a87ae89b09bb4d907432fb59dce7e7aedc293
+  source_sha256: 1b877effe634ae2efa17f6205ce121e80b611f3dc95f9d089ba2efe2582d555f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:58Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 149/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-031-S0.pdf)
+
+O território da Região Autónoma dos Açores dispõe de condições preferenciais para a produção de «rainhas» de mel e de geleia real em termos que tornam viável a sua exportação.
+
+Deverá referir-se que a apicultura regista já um certo incremento no arquipélago; no entanto, os resultados poderão ser melhoradas face às potencialidades efectivas, sobretudo se se proporcionarem, às pessoas, que a essa actividade se vêm dedicando, os ensinamentos Correspondentes ao avanço tecnológico que nos grandes centros da especialidade se verificam.
+
+Por isso as Secretarias Regionais do Trabalho e da Agricultura e Pescas decidiram promover uma acção de formação Profissional na área da apicultura, destinada a aperfeiçoar os conhecimentos técnicos dos apicultores já existentes e a difundir os mesmos conheciteurnuiviiilln ae att
+
+mentos por potenciais apicultores.
+
+Esta acção de formação, a decorrer no arquipélago, será orientada sobretudo por técnicos estrangeiros, incidindo especialmente na criação de abelhas-rainhas, no aumento do volume de apiários, na produção de geleia real, no aproveitamento de resíduos serecicolas e no incremento de iniciativas com a actividade conexas.
+
+A Secretaria Regional do Trabalho concederá os apoios financeiros indispensáveis e a Secretaria Regional da Agricultura e Pescas fornecerá todo o suporte técnico necessário a esta acção de formação profissional.
+
+Assim, ao abrigo do disposto na alíne b) do Decreto Regional nº. 23/82/A, de 1 de Setembro, é concedido o apoio financeiro para os encargos emergentes da deslocação, estadia e honorários de técnicos formadores e da aquisição de material relacionado com a actividade de apicultura, destinado à referida acção de formação profissional.
+
+Estes encargos serão suportados pelo Gabinete Regional de Gestão do Fundo de Desemprego; nos termos da alínea a) do artº. 14º do diploma citado e da alínea d) do nº. 1 do artº. 10º. do Decreto Regulamentar Regional nº. 14/82/A, de 9 de Novembro, e distribuir-se ão pelos anos de 1984 a 1986, correspondendo a cada ano os montantes de 6000 000800 (seiscentos mil escudos), 2 000 000800 (dois milhões de escudos) e 1 000 000$00 (um milhão de escudos),
+
+respectivamente.
+
+Secretarias Regionais do Trababalho e da Agricultura e Pescas, 31 de Julho de 1984. — O Secretário Regional do Trabalho, Octaviano Geraldo Cabral Mota.
+
+— O Secretário Regional da Agricultura e Pescas Adolfo Ribeiro Lima

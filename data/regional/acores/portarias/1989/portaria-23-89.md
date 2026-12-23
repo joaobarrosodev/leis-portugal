@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '211'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-1989-30940978
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-1989-30940978
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 19400d1f710950fc24bdbae60ac7e6de0d5f994e24307333f0fb1a7beeca3238
+  source_sha256: 50e32ca8d1106cf790375493615a4b74b4bf97d7a1eabca80eaf98431ccaa080
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:29Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 23/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-021-S0.pdf)
+
+Considerando que o Gabinete paraas Infraestruturas de Transportes nas Ilhas das Florese Corvo foicriado pelo Decreto Regulamentar Regional nº. 38/88/A, de 21 de Julho, tendo em contaas áreas de competência do IIl Governo Regional que foram alteradas pela orgânica do IV, que atribui à Secretaria Regional da Habitação e Obras Públicas a responsabilidade pela execução das obras públicas da Administração Regional;
+
+Considerando a subsequente revogação daquele diploma e a inserção da execução das ditas infraestruturas na competência da referida Secretaria Regional;
+
+Considerando a necessidade de prosseguir a implementação do empreendimento e a vantagem de manter nas Flores, a tempo inteiro, um funcionário queassegurará, não só a gestão dos projectos respectivos, mas ainda os contactos e informações indispensáveis para as compras e expropriações dos terrenos a ocupar;
+
+Considerando a dificuldade de recrutar pessoal para aquele fim.
+
+Manda o Governo da Região Autónoma dos Açores, pelo seu Presidente, ao abrigo do artigo 5º. do Decreto Legislativo Regional nº. 2/84/A, de 13 de Janeiro, conjugado com o nº. 3 do artigo 4º. do Decreto Legislativo Regional nº. 36/88/A, de 28 de Novembro, por proposta do Secretário Regional de Habitação e Obras Públicas e ouvido o Secretário Regional da Administração Interna, o seguinte:
+
+Os funcionários que forem chamados a desempenhar funções no projecto de infraestruturas portuárias e aeroportuárias das Ilhas das Flores e do Corvo, com carácter de permanência, receberão como remuneração o vencimento do seu lugar de origem acrescido de 20%, bem como um quantitativo de montante correspondente às ajudas de custo.
+
+29 de Abril de 1989. O Presidente do Governo, João Bosco Mota Amaral.

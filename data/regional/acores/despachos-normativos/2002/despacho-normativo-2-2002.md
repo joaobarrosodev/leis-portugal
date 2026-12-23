@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '41'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-2002-31075707
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-2002-31075707
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 15d4a94b9411ce3636e60b1fe33650a835844a10487112d1408b06d784b66306
+  source_sha256: 84dcce2ec50a5b1a54b2a8b74bd4cebe01f50f2a3eaa891324df70f043a80a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:44Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 2/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf)
+
+Considerando que a resolução voluntária de conflitos individuais de trabalho, cometida ao Serviço Regional de Conciliação e Arbitragem do Trabalho (SERCAT), deve ser plenamente assegurada em sede de Comissões de Conciliação e Arbitragem;
+
+Considerando que para esse desiderato, importa garantir adequado acompanhamento por intérprete de empregadores e trabalhadores com actividade na Região, sempre que não dominem com suficiência o português;
+
+Considerando que a actividade dos intérpretes, importando disponibilidade pessoal e custos de deslocação, deve ser objecto de idêntica compensação;
+
+Determina-se, ao abrigo do artigo 30º, do Decreto Legislativo Regional n.º 24/88/A, de 19 de Maio, o seguinte:
+
+1. As despesas inerentes à deslocação de intérprete para acompanhamento de diligência das Comissões de Conciliação e Arbitragem são fixadas em 8% do índice 100 da escala salarial das carreiras de regime geral dos funcionários e agentes da Administração Pública, com arredondamento para o euro mais próximo, sendo para o superior quando igual a cinquenta cêntimos.
+
+2. O presente despacho normativo entra em vigor na data da sua publicação, produzindo efeitos a 2 de Dezembro de 2001.
+
+14 de Dezembro de 2001. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses.

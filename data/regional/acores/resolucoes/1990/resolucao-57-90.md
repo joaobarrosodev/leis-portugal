@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '243'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/57-1990-30935364
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/57-1990-30935364
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 11d3383f3891d0b8c933c10af8c0d3381db47a4246af34fbb5fcaece6da524ff
+  source_sha256: 849d19d50fdf58208cc4e6dd7fdf4c3c2193e58b1834371be493856dbf350b51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:01Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 57/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-014-S0.pdf)
+
+São puolicados na III série do Jornal Oficial da Região Autónoma dos Açores os documentos referentes a actos jurídicos entre particulares, cuja publicidade seja exigida por lei ou desejada pelas partes.
+
+A publicação em causa é feita mediante pagamento conforme as tabelas em vigor.
+
+Tem sido prática dos serviços da Secção de Apoio ao Jornal Oficial, à anos a esta parte e por orientação do Presidente do Governo, não exigir o pagamento
+
+. de publicações solicitadas por associações que não tenham por fim o lucro económico dos associados e sejam de interesse cultural, recreativo ou desportivo.
+
+Visando a digna publicitação com carácter genérico e abstracto, o Governo, através da presente Resolução, pretende confirmar aquela orientação.
+
+Assim, ao abrigo da alínea g) do n.º 1 do artigo
+
+229.8 da Constituição, o Governo resolve:
+
+Isentar de pagamento todas as publicações na [II série do Jornal Oficial da Região Autónoma dos Açores, solicitadas pelas associações que não tenham por fim o lucro económico dos associados e sejam de interesse cultural, educacional, recreativo ou desportivo, bem como as solicitadas pelas fundações de interesse social e cooperativas.
+
+Aprovada em Conselho, Ponta Delgada, 8 de Março de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

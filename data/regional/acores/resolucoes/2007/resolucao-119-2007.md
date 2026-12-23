@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '4513'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-096-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-096-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/119-2007-31452622
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/119-2007-31452622
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-096-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d10290b9f92c13ac6d69ea4dfd7d2bb032edf505a0556a30811619b20612b64d
+  source_sha256: 5b5422344e124bcaf1531793e63b9b587bc09027c85bdefa5a4c0839444df63d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:43Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 119/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-096-S0.pdf)
+
+Pela Resolução n.º 167/97, de 7 de Agosto, foi autorizada a alienação do conjunto habitacional do Centro de Formação Profissional dos Açores (CFPA), actualmente designado por Escola Profissional das Capelas;
+
+Considerando que, nos termos do n.º 2 da resolução anteriormente referida, tal alienação deverá ser feita em conformidade com o estipulado na Resolução n.º 35/97, de 13 de Março, ou seja, por hasta pública;
+
+Considerando que os imóveis que constituem o referido conjunto habitacional se encontram arrendados e que, por esse facto, se mostra como mais adequado que o processo de alienação observe o previsto no Decreto Regional n.º 17/82/A, de 11 de Agosto, alterado pelo Decreto Legislativo Regional n.º 20/89/A, de 13 de Novembro, e regulamentado pelo Decreto Regulamentar Regional n.º 27/83/A, de 25 de Junho;
+
+Considerando que, para o efeito, se torna necessário alterar o disposto no n.º 2 da Resolução n.º 167/97, de 7 de Agosto.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- O n.º 2 da Resolução n.º 167/97, de 7 de Agosto, passa a ter a seguinte redacção:
+
+«2. A Secretaria Regional da Habitação e Equipamentos promoverá os actos necessários à alienação do referido conjunto habitacional, em conformidade com o estipulado no Decreto Regional n.º 17/82/A, de 11 de Agosto, alterado pelo Decreto Legislativo Regional n.º 20/89/A, de 13 de Novembro, e regulamentado pelo Decreto Regulamentar Regional n.º 27/83/A, de 25 de Junho.»
+
+2- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Vila da Madalena – Pico, em 24 de Outubro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

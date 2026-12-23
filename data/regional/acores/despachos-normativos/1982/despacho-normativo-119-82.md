@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '387'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/119-1982-30997658
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/119-1982-30997658
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5d8cef8b7e46f6ca1f33f39680c6344de47f824b2667489427e6fd9dd329d7f7
+  source_sha256: 63b2a6c716ccbd28a74756b1706529abf42663268746bef946c364765fc993d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:44Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 119/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-037-S0.pdf)
+
+Considerando o teor do meu despacho normativo n.º 90--82. de 14 de Setembro:
+
+Considerando que os professores abrangidos pelo meu despacho normativo n.º 28-78, de 19 de Setembro, se encontram na situação de vinculados:
+
+Considerando-se necessário garantir uma maior qualidade no ensino da educação física, nos termos do artigo 3.º do Decreto Regulamentar Regional n.º 9-82-A. de 23 de Março.
+
+Determino:
+
+!. Para efeitos de execução do despacho normativo n.º
+
+90-82. de 14 de Setembro, consideram-se habilitações suficientes para a docência na disciplina de educação fisica as. exigidas pelo despacho normativo n.º 3-82, de 14 de Janeiro. publicado no Diário da República, I Série, n.º 11, de 14 de Janeiro.
+
+2. As propostas relativas a candidatos sem habilitação legal serão ordenadas de acordo com os seguintes critérios de prioridade:
+
+2.1 a) possuir o curso do magistério primário:
+
+b) possuir o curso complementar do ensino secundário e ter. pelo menos. 3 anos de leccionação na disciplina de educação fisica.
+
+3 Para os efeitos de execução do número anterior mantem-se a orientação definida pelo despacho normativo
+
+1.º 90-82. devendo também os conselhos directivos contactar os coordenadores de zona previstos no Decreto Regulamentar Regional n.º 8-79-A. de 12 de Março. publicado no Diário da República. T série n.º 59.
+
+Secretaria Regional da Educação e Cultura, 27 de Setembro de 1982. — O Secretário Regional da Educação e Cultura. José Guilherme Reis Leite.

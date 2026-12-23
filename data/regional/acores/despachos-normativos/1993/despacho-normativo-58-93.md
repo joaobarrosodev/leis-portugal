@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '228'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/58-1993-30921406
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/58-1993-30921406
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ec061350e2cca1c14866b8fce08deff5fe39b0ebb2afced313ee1d0368d1ce23
+  source_sha256: 1638240af91a6ce7758730165ccd0ebd921bda931b383cac65f524601f7db3b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:54Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 58/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-013-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º do Decreto Regulamentar Regional n.º 12/92/A, de 18 de Março e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional
+
+da Juventude e Recursos Humanos:
+
+OPINA En an nn armar can amaram een cercam arena nnna mn mama “D.C DS - - REFORÇOS -
+
+EA ID CE NA= DESIGNAÇÕES - ANULAÇÕES
+
+“P.P.U.U. - = INSCRICÕESCI) “
+
+rm 0 1 8 00 0 0 0 0 00 1 0 0
+
+“ N - - - -
+
+pa - - -
+
+-os = SECRETARIA REGIONAL DA JUVENTUDE E RECURSOS HUMANOS = - . - = .
+
+- o = DIRECÇÃO REGIONAL DO EMPREGO E FORMAÇÃO PROFISSIONAL = “ “ - = .
+
+. ot = CENTRO COMUM DA DIRECÇÃO REGIONAL DO EMPREGO E FORMAÇÃO PROFISSIONAL - “
+
+- p: pa -
+
+“ 01.00.00 = DESPESAS CON O PESSOAL: - -
+
+- 01.01.00 - CERTAS E PERMANENTES: - -
+
+- 01.01.01 « PESSOA DOS QUADROS = & BO
+
+“ 01.01.02 = PESSOA. ALEM DOS - 1 800 “
+
+“ - 01.01.08 = PESSOAL AGUARDANDO APOSENTAÇÃO 1 s 000 ”
+
+- = - -
+
+. = =
+
+” - TOTAL DA ALTERAÇÃO NR. 004
+
+o a 0 20 6 1 0 0 O 0 0 0 0 00 0 O 0 0 O 0 060 0 0
+
+26 de Fevereiro de 1993. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Gualter José Andrade Furtado.

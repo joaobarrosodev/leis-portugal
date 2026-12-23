@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '47'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/15-1991-30932929
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/15-1991-30932929
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 79270f02415a5e59006e2f90c1d82e40c6a1bbb3d426e8bcc32691bbba437890
+  source_sha256: 62c7093e49d4e170ab2191c134742797236d790d97d22ab482284ce419893834
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:42Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 15/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-004-S0.pdf)
+
+Considerando que a Resolução n.º 53-A4/89, de 20 de Junho, autorizou o Banco Comercial dos Açores a celebrar um acordo de gestão com a Caixa Económica da Misericórdia da Povoação, com vista à futura integração da mazma;
+
+Considerando que esta operação tem o acordo e apoio financeiro por parte do Banco de Portugal, bem como do Ministório das Finanças;
+
+Considerando que, por deliberação da Assembleia Geral da Caixa Económica da Misericórdia da Povoação, foi decidido integrar o activo e passivo daquela instituição de cródito no Banco Comercial dos Açores, instituição esta que dispõe de uma sólida estrutura económica e financeira;
+
+Considerando, finalmente, que o Governo Regional deve participar e contribuir activamente na resolução de situações que dizem respeito ao funcionamento do sistema monetário e financeiro da Região, garantindo a confiança e a transparência naqueles sectores de actividade.
+
+Assim, ao abrigo das alineas f, h) e o) do artigo 56.º do EPARAA, o Governo resolve:
+
+1 - Autorizar o Banco Comercial dos Açores a integrar todo o Activo e Passivo da Caixa Económica da Misericórdia da Povoação.
+
+2 - Atribuir uma comparticipação financeira àquele banco no montante de duzentos mil contos, para futuro aumento do capital social, após a conclusão do processo jurídico de integração e do recebimento dos apoios já aprovados pelo Banco de Portugal, com vista a minimizar ainda mais o impacto que a operação terá na sua estrutura económica e financeira.
+
+3 - Mandatar o Secretário Regional das Finanças e Planeamento para a prática de todos os actos necessários à efectivação do disposto no número anterior.
+
+Aprovada em Conselho, Ponta Delgada, 9 de Janeiro de 1991. - O Presidente do Governo, João Bosco Mota Amaral.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2235'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-110-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-110-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-2011-31810707
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-2011-31810707
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-110-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 720efdf838814b6c588725c80765f09e0ac9a696942130e939c92a881524b697
+  source_sha256: f2e602411acbbba413b3b33d915a2f1ea6e671c700eadff8f59d92a2c04b5e75
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,43 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:52Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 68/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-110-S0.pdf)
+
+Considerando que a Portaria n.º 31/2006, de 20 de Abril, veio estabelecer a atribuição de uma ajuda de 30,00€ por cabeça aos vitelos, criados em viteleiros, expedidos para o continente ou para a Região Autónoma da Madeira, antes de completarem a idade de 12 meses;
+
+Considerando que o apoio previsto na Portaria n.º 31/2006, de 20 de Abril poderá gerar conflitos ao coexistir com a ajuda prevista no POSEI nomeadamente na medida de apoio ao escoamento de jovens bovinos dos Açores;
+
+Considerando que, nesta data, existem condições de se proceder ao abate e desmancha de bovinos na Região de forma a potenciar a expedição em peças, facto que constitui uma mais-valia para os produtores regionais;
+
+Assim ao abrigo do disposto na alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e na alínea a) do artigo 15.º do Decreto Regulamentar Regional n.º 25/2008/A, de 31 de Dezembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo 1.º — É revogada a Portaria n.º 31/2006, de 20 de Abril
+
+###### Artigo 2.º
+
+1-.A presente portaria produz efeitos a 1 de Agosto de 2011.
+
+2-Para os animais entrados em viteleiro até 30 de Julho de 2011, a presente Portaria produz efeitos até 31 de Dezembro de 2011.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 15 de Julho de 2011.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

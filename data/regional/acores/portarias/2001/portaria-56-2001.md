@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '809'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/56-2001-31066179
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/56-2001-31066179
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 835b3ef09d6ebacfefed1bb9b3e4926bbd6ac9d7e56b6a62646ec390ae3f52a2
+  source_sha256: 85e273940a13d6b1569daab9b49dbd3b6829a379e4a50bf47dd5ba384c3b5d64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +74,59 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:25Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 56/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-035-S0.pdf)
+
+Considerando que, pela Portaria n.º 26/2001, de 10 de Maio, foi aprovado o regulamento de aplicação da Sub-Acção
+
+2.2.3.1 — Beneficiação do Sector Florestal, Acção 2.2.3 -
+
+- Apoio ao Sector Florestal, Medida 2.2 — Incentivos à modernização e diversificação do sector agro-florestal, Eixo 2 -
+
+- incrementar a modernização da base produtiva tradicional, do PRODESA - Programa Operacional para o Desenvolvimento Económico e Social dos Açores;
+
+Considerando a necessidade de introduzir algumas alterações ao referido regulamento, que visam, nomeadamente, permitir que as candidaturas de transição entre o lle o Ill Quadro Comunitário de Apoio e as novas candidaturas a apresentar no âmbito deste regime de ajudas possam ser devidamente formalizadas e analisadas.
+
+Assim, ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e na alínea a) do artigo 13.º do Decreto Regulamentar Regional n.º 33/2000/A, de 11 de Novembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+São alterados o n.º 2 do artigo 10.º e os n.ºs 1 e 3 do artigo 18.º do Regulamento anexo à Portaria n.º 26/2001, de 10 de Maio, referente à aplicação da Sub-Acção 2.2.3.1 -
+
+- Beneficiação do Sector Florestal, Acção 2.2.3 — Apoio ao Sector Florestal, Medida 2.2 — Incentivos à modernização e diversificação do sector agro-florestal, Eixo 2 — Incrementar a modernização da base produtiva tradicional, do PRODESA
+
+- Programa Operacional para o Desenvolvimento Económico e Social dos Açores, os quais passam a ter a seguinte redacção:
+
+“Artigo 10.º
+
+Apresentação das candidaturas
+
+2.0 período de candidatura às ajudas previstas no presente Regulamento decorrerá de Janeiro a Outubro de cada ano, com excepção do ano 2001, em que este período decorrerá de Setembro a Novembro.
+
+Artigo 18.º
+
+Disposições transitórias
+
+1. Os investimentos respeitantes a candidaturas à acção florestas do PEDRAA Il que tenham sido apresentadas à entidade receptora até 31 Dezembro de 1999, poderão beneficiar das presentes ajudas, desde que reunam as condições estabelecidas neste Regulamento. Os seus promotores, caso o entendam, podem proceder à respectiva reformulação até 30 de No-vembro de 2001.
+
+MN
+
+3. As despesas efectuadas após 19 de Novembro de 1999, relativamente a projectos cujas candidaturas ainda não foram apresentadas, poderão ser consideradas elegíveis, desde que os proponentes apresentem a respectiva candidatura até 30 de Novembro de 2001”
+
+14 de Agosto de 2001. - O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

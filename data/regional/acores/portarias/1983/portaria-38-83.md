@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '185'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/38-1983-30978221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/38-1983-30978221
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0585f60703436fe6f82adeafdc2266e2fa8499fc3a1a24d5d36a8ce798294e9c
+  source_sha256: d0a2eb5baa1ae67f8e77af59950e0e7c766cfdf0e7df4e6c21c676e03f6ef7c2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,107 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:13Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 38/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-025-S0.pdf)
+
+Tomando-se necessário corrigir os preços de venda de tabaco de forma consentânea com a evolução dos custos, procede-se à alteração da Portaria em vigor, mantando-se apenas os preços dos charutos e cigarrilhas.
+
+Nestes termos, manda o Governo Regional dos Açores, pelos Secretários Regionais das Finanças e do Comércio e Indústria, ao abrigo da alínea d) do art.º
+
+229.º da Constituição, o seguinte:
+
+1 — Otabaco manufacturado na forma de cigarros, picados e rapés para venda e consumo na Região fica sujeito aos preços de venda indicados nos quadros |, |l e Ill, anexos a esta Portaria e que dela fazem parte integrante.
+
+2 — Como receita do Fundo Regional de Abastecimento será cobrada uma taxa cujo valor se indica no Quadro IV anexo.
+
+3 — As dúvidas que se suscitarem na execução do presente diploma serão resolvidas por despacho conjunto dos Secretários Regionais das Finanças e do Comércio e Indústria.
+
+Este diploma entra em vigor no dia 15 de Julho de 1983
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, aos 4 de Julho de 1983. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.
+
+QUADRO |
+
+PREÇOS DE VENDA AO PÚBLICO DE CIGARROS
+
+PVP.
+
+QUADRO Il
+
+PREÇOS DE VENDA AO PÚBLICO DE PICADOS
+
+CATEGORIAS
+
+EMBALAGEM
+
+até 25 gramas
+
+mais de 25gr. Até 40gr.
+
+mais de 40gr. até 55»
+
+QUADRO IH
+
+PREÇOS DE VENDA AO PÚBLICO PARA RAPÉS EMBALAGENS CATEGORIA PREÇO
+
+Até 1Ogramas RF 10$00
+
+Mais de 20 a 25 gramas RD 14$50
+
+Mais de 25 a 50 gramas RC 21800
+
+Mais de 50 a 200 gramas RB 90$00
+
+Mais de 200 a 500 gramas RA 200$00
+
+QUADRO IV
+
+VALOR DA TAXA INDICADO NO PONTO 2 DA PRESENTE PORTARIA
+
+CATEGORIAS
+
+CHARUTOS
+
+Chi Ch2 Ch3 Ch4
+
+PICADOS
+
+Para cachimbo — Tipo |
+
+Mais de 25 a 40 gramas
+
+Mais de 40 a 55 gramas
+
+TIPO!
+
+Mais de 25 a 40 gramas
+
+Mais de 40 a 55 gramas
+
+PARA ENROLAR
+
+Rustioos
+
+Até 25 gramas
+
+Mais de 25 a 40 gramas
+
+FINOS
+
+Até 25 gramas
+
+Mais de 25 a 40 gramas

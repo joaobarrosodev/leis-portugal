@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '541'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/97-2001-31062329
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/97-2001-31062329
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8347c1aa3e969ff2fadd45cc103c0ccb90a6a94aeacbf3e0670bcfd15ae999fe
+  source_sha256: b087835b456a7021156b47b61871ff3b6e5f71077b67892f81bfa233bdf1fa50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,25 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:56Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 97/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-030-S0.pdf)
+
+Em reunião de 12 de Outubro de 2000, o Conselho Regional de Incentivos apreciou diversas candidaturas apresentadas ainda no âmbito do Sistema de Incentivos da Região Autónoma dos Açores (SIRAA), criado pelo Decreto Legislativo Regional n.º 2/95/A, de 20 de Fevereiro e regulamentado pelos Decretos Regulamentares Regionais n.º 13/95/A, n.º 6/99/A e n.º 19/99/A, respectivamente, de 28 de Julho, de 12 de Abril e de 21 de Dezembro, tendo considerado como elegíveis e, em consequência, seleccionado diversos projectos de investimento no âmbito daquele Sistema de Incentivos, Subsistema de Apoio à Actividade Local dos Açores (SIRALA).
+
+O referido sistema de incentivos foi, entretanto substituído pelo SIDER — Sistema de Incentivos para o Desenvolvimento Regional dos Açores, criado pelo Decreto Legislativo Regional n.º 26/2000/A, de 10 de Agosto, o qual, contém, no entanto, disposições transitórias aplicáveis às candidaturas apresentadas no âmbito do SIRAA e que não tivessem sido objecto de decisão.
+
+Assim, ao abrigo do n.º 3e don.º4 do artigo 22.º do

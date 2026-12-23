@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '105'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-1999-31013842
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-1999-31013842
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a5b806cfb631e7e3625a450b597176aacedb1b460b48b4b99b91984bfa047a52
+  source_sha256: dd256f54a0508c2506ebb1227d308218d4d9304e47e681b51cf6364d2b533fb4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:53Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 36/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf)
+
+O Despacho Normativo n.º 141/98, de 14 de Maio, criou um sistema de apoio financeiro aos comerciantes da freguesia da Ribeira Quente, consistindo na bonificação dos juros decorrentes do financiamento bancário à aquisição e manutenção de um stock de bens considerados de primeira necessidade, no período compreendido entre 1 de Maio e 31 de Dezembro de 1998.
+
+Nos termos do n.º 7.º do diploma acima mencionado, deveriam os comerciantes proceder à liquidação das respectivas contas correntes caucionadas perante a instituição de crédito envolvida na operação.
+
+Considerando, no entanto, as dificuidades de tesouraria sentidas pelo comércio retalhista da freguesia da Ribeira Quente, situação esta decorrente, em parte, das catástrotes naturais que assolaram aquela freguesia em 1996 e 1997;
+
+Assim, nos termos da alínea 0) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, determino:
+
+1- Oprazoaque se refere on.º 7 do Despacho Normativo n.º 141/98, de 14 de Maio, é prorrogado até 30 de Abril de 1999.
+
+2- É vedada a utilização das contas correntes caucionadas autorizadas ao abrigo desta linha de apoio, no período compreendido entre 1 de Janeiro e 30 de Abril de 1999.
+
+3- O presente despacho normativo entra imediatamente em vigor.
+
+11 de Janeiro de 1999.- O Secretário Regional da Economia, Duarte José Botelho da Ponte.

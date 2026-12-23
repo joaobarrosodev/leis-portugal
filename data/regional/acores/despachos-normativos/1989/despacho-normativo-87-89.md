@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '608'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/87-1989-30945224
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/87-1989-30945224
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 260489832092b4db9447e6b0727985b973f30560c095555d5892026aac4cc7f9
+  source_sha256: 72fe372cb6939252401803dac780f1c4bfcdd0f55cbb94915af24bcd9ede205a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:57Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 87/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf)
+
+Considerando que se torna necessário definir o programa de provas especiáis de admissão como Técnico Responsável de Instalações Eléctricas de Serviço Par-=—
+
+ticular (TRIESP), para aqueles indivíduos que não possuam as habilitações literárias suficientes.
+
+Determina-se, ao abrigo do disposto noartigo 4.º da Portaria n.º 64/88, de 23 de Agosto, edoartigo
+
+31.º do Despacho Normativo n.º 128/88, de 18 de Outubro:
+
+1 - O programa das provas especiais de admissão como técnico responsável de instalações eléctricas de serviço particular é O seguinte:
+
+a) Prova escrita:
+
+“\* — Electricidade:
+
+Conceito de: circuito eléctrico; corrente continua; tensão; intensidade de corrente; lei de . Ohm; corrente alternada; valor ef: içaz de tensão e de intensidade de corrente; potência activa; potência aparente; factor de potênciae instalação eléctrica.
+
+Cálculos de resistências, intensidades de corrente e de potências.
+
+- Tecnologia eléctrica:
+
+Escolha adequada de cabos e da respectiva secção com vista ao fornecimento de energia a receptores, atendendo às intensidades de corrente máximas admissíveis, às quedas de tensão, bem como às correntes de sobrecarga e de curto-circuito.
+
+Escola adequada de aparelhos de protecção.
+
+Utilização de normas e tabelas técnicas para apoio ao ponto anterior.
+
+Utilização do Regulamento de Segurança de Instalações de Utilização de Energia Eléctrica e do Regulamento de Segurança de Instalações Colectivas de Edifícios e Entradas, aprovados
+
+pelo Decreto-Lei n.º 704/74, de 26 de Dezembro, com particular relevo para a protecção das instalações e das pessoas (contactos director e indirectos).
+
+Conhecimento da constituição de equipamentos eléctricos típicos das instalações de utilização de energia eléctrica.
+
+- Desenho esquemático:
+
+Leitura e interpretação de esquemas eléctricos de projectos de baixa tensão.
+
+Execução de esquemas de parte ou do todo de instalações eléctricas de baixa tensão.
+
+b) Prova prática:
+
+Execução de partes de instalações de utilização de energia eléctrica.
+
+Detecção de avarias e recolocação em serviço.
+
+Descrição em pequeno relatório das actividades realizadas nos pontos anteriores.
+
+Os requisitos exigidos aos candidatos às provas previstas no ponto anterior, bem como os ulteriores termos de prestação e avaliação das mes— mas são os definidos na Portaria n.º 705/84, de 11 de Setembro, com as adequadas adaptações exigidas pelas competências dos órgãos regionais.
+
+31 de Agosto de 1989. - O Secretário Regional da Juventude e Recursos Humanos, Manuel Ribeiro Arruda. - O Secretário Regional da Educação e Cultura, Aurélio Henrique Silva Franco da Fonseca.
+
+- O Secretário Regional da Economia, Álvaro Cordeiro Dâmaso.
+
+Depósito legal - 18.190/89

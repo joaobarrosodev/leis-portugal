@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '812'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-036-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/41-2001-31066193
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/41-2001-31066193
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a6831481dd489e6b5415d172189e27562c3531aa3368c4cc7d1be5f302d483ce
+  source_sha256: 5523f5a0b7426ad1228a42ce6f1eb3f6128dc9073d40e6fdd17815171a02ecc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,25 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:40Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 41/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-036-S0.pdf)
+
+A fim de permitir o preenchimento dos lugares vagos no quadro de pessoal da Assembleia Legislativa Regional dos Açores, tendo em vista assegurar o regular funcionamento dos serviços deste organismo, torna-se necessário proceder ao descongelamento de admissão, de acordo com os artigos 12.º e 13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio.
+
+Assim, a Mesa da Assembleia Legislativa Regional, ao abrigo da alínea c), do n.º 1, do artigo 47.º da Resolução n.º 2/93/A, de 10 de Fevereiro, resolve:
+
+Descongelar e autorizar a admissão para o quadro de pessoal da Assembleia Legislativa Regional dos Açores, para o ano de 2001, de pessoal não vinculado à Administração, de acordo com o mapa seguinte:

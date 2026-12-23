@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '67'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/22-1990-30947044
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/22-1990-30947044
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a68a89b83052d1d5748e9837a05cf84f534acaa6d27f21f671c9d208db850ef6
+  source_sha256: 97374d3e0c607733461426b1851dfbdc1e451cb02a9092b3a76e1d3da9305c5f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,43 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:03Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 22/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-004-S0.pdf)
+
+Tendo em conta as novas disposições do artigo 30.º do Decreto Legislativo Regional n.º 18/87/A de 18 de Novembro, torna-se necessário proceder à adaptação do regulamento dos concursos para lugares de ingresso e acesso dos quadros de pessoal dos serviços e organismos da Secretaria Regional do Trabalho, aprovado pelo Despacho Normativo n.º 90/84, de 17 de Julho, com
+
+. as alterações introduzidas pelo Despacho Normativo
+
+n.º 151/86, de 31 de Dezembro.
+
+###### Artigo único
+
+O artigo 42.º do Despacho Normativo n.º 90/84, de 17 de Julho, com as alterações introduzidas pelo Despacho Normativo n.º 151/86, de 31 de Dezembro, passa a ter a seguinte redacção:
+
+###### Artigo 42.º
+
+1 - Os métodos de selecção a utilizar nos concursos
+
+para provimento nas categorias de promotor de emprego de 2.º classe, monitor de formação profissional de 2.º classe e técnico de emprego de 2.º! classe são os seguintes:
+
+a) Avaliação curricular, tendo em conta a nota de estágio;
+
+b) Entrevista.
+
+21 de Dezembro de 1989. - O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves. - O Secretário Regional da Juventudee Recursos Humanos, Manuel Ribeiro Arruda.

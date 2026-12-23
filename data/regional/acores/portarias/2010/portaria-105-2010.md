@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '3404'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-177-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-177-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/105-2010-31778137
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/105-2010-31778137
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-177-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c3f0a284f496c69e6a6faded988291ab3b88c1f3d7a0a1a5af2b775f9f758c5a
+  source_sha256: 003b1f9d38f5cb5f271f3f03de8e65f2895df82cd2cc1f9dd84bcc37d1c257bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,57 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:46Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 105/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-177-S0.pdf)
+
+A Portaria n.º 36/2008, de 9 de Maio, com as alterações introduzidas pelas Portarias nºs 13/2009, de 27 de Fevereiro, 33/2009, de 13 de Maio e 81/2010, de 20 de Agosto, aprovou em anexo, o Regulamento de aplicação da Medida 1.5 “Modernização das Explorações Agrícolas”, do Eixo 1 ”Aumento da Competitividade dos Sectores Agrícola e Florestal”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013, abreviadamente designado por PRORURAL;
+
+A experiência adquirida na aplicação do referido Regulamento demonstrou a necessidade de simplificar alguns procedimentos, para tornar mais célere o processo de aprovação dos pedidos de apoio;
+
+Deste modo torna-se indispensável introduzir alterações ao referido Regulamento, de modo a efectuar alguns ajustamentos ao regime anteriormente previsto;
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas, ao abrigo da alínea l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte
+
+###### Artigo 1.º
+
+O ponto 1 do anexo III do Regulamento de aplicação da Medida 1.5 “Modernização das Explorações Agrícolas”, do Eixo 1 ”Aumento da Competitividade dos Sectores Agrícola e Florestal”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013, aprovado pela Portaria n.º 36/2008, de 9 de Maio, com as alterações introduzidas pelas Portarias nºs 13/2009, de 27 de Fevereiro, 33/2009, de 13 de Maio e 81/2010, de 20 de Agosto:
+
+“Anexo III
+
+(…………….)
+
+1. Sector do leite
+
+No termo do projecto de investimento as explorações agrícolas devem:
+
+a) Deter capacidade para produzir forragens em quantidade suficiente para a cobertura de, pelo menos, 60% das necessidades alimentares dos efectivos, expressas em unidades forrageiras ou toneladas de matéria seca;
+
+b) Deter a quota leiteira necessária à produção prevista, sendo que, para efeitos de análise e aprovação dos pedidos de apoio também pode ser considerada como “quota leiteira” aquela
+
+que constar de contratos de promessa de transferência definitiva de quota, a efectivar até à data da apresentação do primeiro pedido de pagamento.”
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 2 de Novembro de 2010.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

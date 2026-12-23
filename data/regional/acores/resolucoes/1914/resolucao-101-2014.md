@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1134'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-064-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-064-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/101-2014-31999650
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/101-2014-31999650
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-064-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b832c97a83063f215c74d0781a5b65e6c133a98b741bae6980f8e2852823b92c
+  source_sha256: 9b05ebaccd84e480f6d2cc1f0b401d307c2ec024f30ad603f04e986c7a331ccf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:21Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 101/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-064-S0.pdf)
+
+A Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A. é uma pessoa coletiva de direito público de natureza empresarial, que tem como objeto principal a prestação de serviços de interesse económico geral na área da saúde, sendo seu objeto principal o planeamento e a gestão do sistema regional de saúde e dos respetivos sistemas de informação, infraestruturas e instalações.
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1- Autorizar a concessão de um aval à Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto, em 13 de maio de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+FICHA TÉCNICA
+
+Mutuante: Banco Santander Totta, S.A.;
+
+Mutuária: SAUDAÇOR – Sociedade Gestora de Recursos e Equipamentos de Saúde dos Açores, S.A.;
+
+Modalidade: Mútuo ou Programa de Papel Comercial;
+
+Montante: €5.000.000,00;
+
+Taxa de Juro: Euribor 3M+3,50% p.a.;
+
+Comissão Anual: 0,50%p.a.;
+
+Prazo: 5 anos;
+
+Carência: 1 ano, da data de formalização do contrato;
+
+Utilização: Em 4 tranches de €1.250.000,00/cada durante o ano de 2014;
+
+Rendas: Mensais a partir do 1.º ano;
+
+Garantia: Aval da Região Autónoma dos Açores;

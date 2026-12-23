@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '475'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/172-1995-30916020
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/172-1995-30916020
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 70e4a1485a7c272d004a047465db9f44d1f7fbfbbe9c079bc1295ba1de773de2
+  source_sha256: 072665db8de15112bb4ac6b5b0d8689b9b4f94a2c1d6224d90045a79b9a9411e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:48Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 172/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-029-S0.pdf)
+
+Considerando a necessidade de efectuar um ajustamento de verbas a nível de Projectos do Plano da Região para 1995, ao abrigo da alínea 9), do n.º 1, do artigo 229.º da Constituição, determinam-se as seguintes transferências:
+
+1 000 escudos
+
+Designação Reforço Anulação
+
+Programa 27 - Protecção Civil
+
+Projecto 27.1 - Infra-estruturas básicas 10 000
+
+Projecto 27.2 - Equipamentos
+
+E = RR 10 000 10 000
+
+10 de Julho de 1995. - O Presidente do Governo Regional, João Bosco Mota Amaral. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim Bastos e Silva.

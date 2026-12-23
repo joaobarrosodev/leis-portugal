@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '253'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/112-1997-30901641
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/112-1997-30901641
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 85cd3c4ec4f92362216ee5d865b3722b75fe25debec0d6f96fbefe81e5cdb678
+  source_sha256: d3fa2dc618a08b92c167a9397a7f038ca56fb7be9e284c89177300c272589bbe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:13Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 112/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf)
+
+Considerando a Portaria n.º 7/97, de 30 de Janeiro, que veio prolongar a caça ao coelho na ilha Graciosa até 31 de Março;
+
+Considerando ainda o Despacho Normativo n.º 39/97, de 30 de Janeiro, que veio autorizar a caça ao coelho com auxílio do candeio até 31 de Março;
+
+Com estes diplomas esperava-se que fosse conseguida uma redução acentuada na população do coelho, de modo a que as sementeiras de Primavera e outras culturas não fossem prejudicadas pela sua presença, salvaguardando deste modo os interesses económicos dos agricultores, situação que não se veio a verificar.
+
+Assim, ao abrigo do n.º 7 do artigo 13.º da Portaria n.º 8//94, de 21 de Abril, determino o seguinte:
+
+1. É permitida a caça ao coelho, até ao dia 30 de Junho, com utilização do candeio, todos os dias, sem limite de peças, em toda a ilha Graciosa.
+
+MM \<=".
+
+2. O presente diploma entra imediatamente em vigor.
+
+31 de Março de 1997. - O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

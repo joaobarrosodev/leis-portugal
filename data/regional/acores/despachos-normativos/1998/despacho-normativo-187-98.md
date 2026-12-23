@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '853'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/187-1998-31016853
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/187-1998-31016853
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e88f68396e472cc429a06b86e52564c558d8c050886738e35212d8ea58d3025d
+  source_sha256: 826c07e44ff50673b2ceafaa11d6df9944cd5e160eb4772cfd20aecb9ef03f13
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:07Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 187/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-031-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º, do Decreto Regulamentar Regional n.º 1-B/98/A, de 12 de Fevereiro autorizo
+
+a seguinte transferência de verbas no orçamento em vigor do Secretário Regional da Presidência para as Finanças e Planeamento:
+
+- e 0 O 0 0 00 ada
+
+” REFORÇOS ”
+
+“ DESIGNAÇÕES ANULAÇÕES «
+
+“ = INSCRIÇÕESCI) -
+
+A A O O 0 O 0 O 0 0 0 O O O 0 O O O 4 6 6 2 6 6
+
+SECRETÁRIO REGIONAL DA PRESIDÊNCIA PARA AS FINANÇAS E PLANEAMENTO o! GABINETE DO SECRETÁRIO
+
+ot CENTRO COMUM DO GABINETE DO SECRETÁRIO
+
+rrsasszasa
+
+AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES:
+
+BENS DURADOUROS :
+
+MATERIAL DE SECRETARIA 100
+
+BENS NÃO DURADOUROS:
+
+COMBUSTIVEIS E LUBRIFICANTES
+
+DIRECÇÃO REGIONAL DE ESTUDOS E PLANEAMENTO
+
+o
+
+[+]
+
+o1 CENTRO COMUM DA DIRECÇÃO REGIONAL DE ESTUDOS E PLANEAMENTO DESPESAS COM O PESSOAL:
+
+REMUNERAÇÕES CERTAS E PERMANENTES:
+
+PESSOAL DOS QUADROS
+
+PESSOAL EM QUALQUER OUTRA SITUAÇÃO
+
+DAMN UM A
+
+ERSSIRSALIARSEra rasas
+
+DECDANANNSU SGD RADM NA
+
+TOTAL DA ALTERAÇÃO NR. 061 = 1793 1793
+
+A A O O O A O O A 6 0 6 6 6 6 0
+
+ESSES
+
+2 de Julho de 1998. - O Director Regional do Orçamento e Tesouro, José António Gomes.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '441'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-1993-30923986
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-1993-30923986
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8dc3db22b991d230e4749ec86070e77b708de414add5510343e4265fc1815e16
+  source_sha256: 2273106d35a616dd2a296ae2319346382fc674f19461fe1562e8b1b78513e975
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,67 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:58Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 34/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-026-S0.pdf)
+
+Considerando o Regulamento (CEE) 1600/92 do Conselho, de 15 de Junho, que estabelece as medidas especificas relativas a determinados produtos agrícolas a favor dos Arquipélagos dos Açores e da Madeira.
+
+Considerando o Regulamento (CEE) 231/93 da Comissão, de 3 de Fevereiro que estabelece determinadas normas de execução relativas aos complementos do prémio especial a favor dos produtores de came de bovino e do prémio à manutenção do efectivo de vacas em aleitamento dos departamentos Franceses Ultramarinos, dos Açores e da Madeira, nos termos do n.22 do artigo 24.º do Regulamento 1600/92 do Conselho.
+
+O Govemo da Região Autónoma dos Açores pelo Secretário Regional da Agricultura e Pescas e ouvido o INGA, determina o seguinte:
+
+###### Artigo 1.º
+
+1. Os produtores de bovinos machos nados e criados durante um período mínimo de três meses nos Açores, que pretendam beneficiar da ajuda prevista no artigo 2.º do Regulamento (CEE) n.º 231/93, de 3 de Fevereiro devem apresentar os seus requerimentos de candidatura nos Serviços de Desenvolvimento Agrário da respectiva Ilha.
+
+2. Podem candidatar-se à ajuda os produtores que tenham procedido, em último lugar, à criação dos animais durante um periodo mínimo de dois meses.
+
+3. Os requerimentos serão apresentados em modelo próprio a fornecer por aqueles serviços.
+
+Artigo 2.2
+
+A apresentação de candidaturas verificar-seá nos oito dias que antecedem a saída dos animais do território da
+
+###### Artigo 32.º
+
+1. A concessão do prémio está subordinada à apresentação pelo produtor de uma declaração de compromisso em que se obriga a respeitar a legislação Nacional e Comunitária aplicável, designadamente o disposto no artigo 2º do Regulamento (CEE) n.º 231/93, de 3 de Fevereiro.
+
+2, Para além da exigência prevista no número anterior, os produtores deverão ainda juntar ao requerimento:
+
+a) Uma relação de identificação dos animais e respectivas idades;
+
+b) Declaração do expedidor, onde conste o destino dos animais;
+
+c) Documento sanitário de trânsito, específico para os animais expedidos, onde deve constar que os animais foram submetidos ao vazamento do pavilhão auricular direito.
+
+###### Artigo 4.º
+
+Os Serviços de Desenvolvimento Agrário procederão ao vazamento do pavilhão auricular direito dos animais expedidos, para evitar que os animais elegíveis beneficiem de novo, eventualmente na Madeira ou nas Canárias, da ajuda complementar.
+
+###### Artigo 5.º
+
+A presente portaria entra em vigor no dia a seguir ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 11 de Junho de 1993.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+—>——>——>—>——>>>— Yi UA

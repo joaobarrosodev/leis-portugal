@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '261'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/51-1980-30997642
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/51-1980-30997642
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3b65cde1352d5ea0369eccdac10956011acc901c62b563a18db9a8b33cd41103
+  source_sha256: f1c25895d262a5ba9291a7fd82e742e0e7af59c63dd270bd378bbe6e9f3b4e0a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:42Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 51/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf)
+
+Os “prejuízos, provocados; pelos coelhos, que se têm vindo a fazer sentir em várias propriedades das freguesias da Achadinha e dos Fenais da Ajuda, Concelho de Nordeste, justificam a adopção de medidas de correcção da densidade daqueles roedores, com vista a acautelar o bom resultado das sementeiras e culturas que se efectuam naquelas áreas e a evitar-se, deste modo, elevados prejuízos.
+
+Nestes termos, ao abrigo das disposições constantes do Decreto Regional n.º 17/79/A, de 18 de Agosto, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+Art. 1.º— É declarada livre a caça ao coelho, no Concelho de Nordeste, na zona delimitada a nascente e sul pela Estrada do Salto do Cavalo, a poente pelo Caminho da
+
+propriedade denominada Mato da Cruz e
+
+a Norte pela linha límice da parte superior do N Núdo Florestal da Lomba de S.
+
+Art. 2.º — O disposto no artigo anterior não prejudica o que se encontra legalmente estabelecido relativamente a processos e dias de caça.
+
+Art. 3.º — À autorização prevista nesta portaria vigora até à abertura geral da caça.
+
+Art. 4.º — A presente portaria produz efeitos a partir da data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas, 26 de Junho de 1980. — O Secretário Regional da Agricultura e Pescas, Ezequiel de Melo Moreira da Silva.
+
+CSS ereto VOS De ETTA DISSE TA a O A pt nm

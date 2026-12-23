@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '384'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-028-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-028-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/125-a-1997-30909118
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/125-a-1997-30909118
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-028-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: df7215176ee1dc3437bf3a520d27eb10520049c18aee2a33ca7651f120d5cebc
+  source_sha256: 14471710010ae0804c86e7f8e55c89f73764804266bcdf137343e17dc4aad8a5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:04Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 125-A/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-028-S1.pdf)
+
+Considerando que pela Resolução n.º 2/97, do Conselho de Ministros, foi declarada a situação de calamidade pública no arquipélago dos Açores, face aos efeitos dos temporais que se verificaram entre 9 de Novembro e 26 de Dezembro de 1996, por um período de dois anos;
+
+Considerando a criação, pelo Decreto-Lei n.º 85/97, de 18 de Abril, de um regime excepcional para execução de empreitadas necessárias realizar em consequência dos temporais que assolaram a Região Autónoma dos Açores no passado inverno;
+
+Considerando que por força do artigo 2.º do decreto-lei acima citado as empreitadas a que se aplica o regime excepcional criado pelo referido diploma, são detinidas por Resolução do Conselho do Governo Regional;
+
+Assim, nos termos da alínea h) e o) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, tendo em conta o disposto no artigo 2.º do Decreto-Lei n.º 85//97, de 18 de Abril, o Governo resolve:
+
+1. O procedimento a ser observado para encontrar o co-contratante empreiteiro na empreitada de execução da obra de melhoria do sistema de drenagem e remodelação do pavimento, troço Relva - Canada dos Pavões deverá ser o instituído pelo Decreto-Lei n.º 85/97, de 18 de Abril.
+
+Aprovada em Conselho de Governo Regional, Povoação, 4 de Julho de 1997.- O Presidente do Governo, Carlos Manuel Martins do Vale César.

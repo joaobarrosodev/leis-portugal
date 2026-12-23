@@ -19,17 +19,16 @@ official_date: '2020-01-06'
 publication_date: '2020-01-07'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 3/2020, de 2020-01-07, Pág. 186 - 186
-  number: 3/2020
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 3, de 2020-01-07, Pág. 186 - 186
+  number: '3'
   series: I
   supplement: null
   pages: 186-186
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2020/01/07/127899786.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -50,18 +49,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-2020-127899786
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:20:10Z'
+  retrieved_at: '2026-12-23T01:22:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f59e3f795c64b9fbe445021376125218355398e3f906d96e1097624caa8d8db3
+  source_sha256: e43471e2f43ac87dab78b757f16dc7063f7eca66e3ee2bd732cc6037d87a4779
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:20:10Z'
+  generated_at: '2026-12-23T01:22:02Z'
   notes: null
 reuse:
   status: permitted
@@ -77,15 +76,41 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:10Z'
+  checked_at: '2026-12-23T01:22:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 1/2020
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Declaração de Retificação n.º 1/2020 de 7 de janeiro de 2020
+
+Nos termos dos n.ºs 1 e 2 do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 14/2007/A, de 25 de junho, e no uso dos poderes que me foram delegados pelo Despacho n.º 2805/2016, de 6 de dezembro, publicado no n.º 233 da II Série do Jornal Oficial, declara-se que a Portaria n.º 92/2019, de 30 de dezembro, que se encontra publicada no n.º 154 da I Serie do Jornal Oficial, saiu com as seguintes inexatidões que, mediante declaração da entidade emitente, assim se retificam:
+
+Nas alíneas a) e b) n.º 2 do artigo 4.º, onde se lê:
+
+“a)Quatro exemplares das espécies referidas no número anterior, caso o peso total das espécies capturadas, mantidas a bordo, transbordadas ou descarregadas seja inferior a 500 kg, por viagem.
+
+b)15% do peso vivo do total das espécies capturadas, mantidas a bordo, transbordadas ou descarregadas, quando o total das capturas for igual ou superior a 500 kg, das espécies referidas no número anterior, por viagem.”, deve ler-se:
+
+“a)Quatro exemplares, caso o peso total das espécies capturadas, mantidas a bordo, transbordadas ou descarregadas seja inferior a 500 kg, por viagem.
+
+b)15% do peso vivo do total das espécies capturadas, mantidas a bordo, transbordadas ou descarregadas, quando o total das capturas for igual ou superior a 500 kg, por viagem.”
+
+No n.º 3 do artigo 4.º, onde se lê:
+
+“3 - As percentagens previstas no n.º 1 estão limitadas anualmente ao montante máximo de possibilidades de capturas acessórias constantes do Anexo II à presente portaria, que dela faz parte integrante.”, deve ler-se:
+
+“3 - Os limites previstos no número anterior estão limitados anualmente ao montante máximo de possibilidades de capturas acessórias constantes do Anexo II à presente portaria, que dela faz parte integrante.”
+
+No n.º 1 do artigo 9.º, onde se lê:
+
+“1 - O esgotamento das possibilidades de captura das espécies, ou conjunto de espécies identificadas no Anexo I à presente portaria, implica a proibição imediata da respetiva captura no âmbito da pesca lúdica.”, deve ler-se:
+
+“1 - O esgotamento das possibilidades de captura das espécies, ou conjunto de espécies identificadas nos Anexos I e II à presente portaria, implica a proibição imediata da respetiva captura no âmbito da pesca lúdica.”.
+
+6 de janeiro de 2020. - A Chefe do Gabinete do Secretário Regional Adjunto da Presidência para os Assuntos Parlamentares, Lina Maria Cabral de Freitas.

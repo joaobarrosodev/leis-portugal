@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1121'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/108-2004-31200523
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/108-2004-31200523
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6b9e0f582949cfdc1dea2c89e58256555a3dd6e7e0b0c4d03edf53e67aed9189
+  source_sha256: 697e1879bb74e5ee35ae505f9b64b494569e90405bef6cfd598b250e278972a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:57Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 108/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-031-S0.pdf)
+
+Tendo presentes as preocupações e a política que o Governo Regional dos Açores tem vindo a concretizar em matéria social e de assistência a estratos populacionais desfavorecidos na Região;
+
+Considerando que se releva do âmbito dessas preocupações o atendimento e o acompanhamento dos problemas relacionados com o envelhecimento da população;
+
+Considerando que, naquele domínio, o Governo Regional tem impulsionado a descentralização de infra-estruturas de apoio à população idosa na Região, num significativo esforço de investimento público, a que tem sido também particularmente sensíveis as instituições sociais com natural vocação para a concretização local daquele desiderato;
+
+Tendo presentes as particulares especificidades e características da ilha e do Município do Corvo, ainda não dotada de uma infra-estrutura que assegure, com carácter verdadeiramente estrutural, o acompanhamento e o atendimento das carências relacionadas com a população idosa;
+
+Considerando que uma residência de apoio a idosos no Corvo é um estabelecimento especial que presta serviços a pessoas idosas;
+
+Considerando que é preocupação do Governo Regional criar espaços para o bem estar desta população em especial, contribuindo para um aumento da sua qualidade de vida e da sua autonomia cultural, além de proporcionar ao idoso o fortalecimento da sua identidade social e de se fomentarem medidas preventivas do isolamento e da exclusão;
+
+Considerando que foi necessário proceder a algumas alterações ao projecto adequando-o a um melhor apoio aos utentes e ao pessoal que lhes presta apoio;
+
+Considerando que na empreitada não estava previsto o fornecimento do equipamento necessário;
+
+Tendo presentes as vontades locais que foi possível reunir em torno do desiderato público que ora se equaciona, designadamente por parte da Santa Casa da Misericórdia do Corvo e do Município do Corvo, que disponibilizaram os estudos técnicos adequados à concretização de um empreendimento cuja construção civil se estima em setecentos e cinquenta mil euros;
+
+Nos termos da alínea z) do artigo 60.º do Estatuto Político--Administrativo da Região Autónoma dos Açores, e da alínea
+
+e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 41/2002/A, de 23 de Dezembro, o Conselho do Governo resolve:
+
+Autorizar o Secretário Regional dos Assuntos Sociais a celebrar um acordo de cooperação-investimento com a Santa Casa da Misericórdia do Corvo, com o objectivo de assegurar uma comparticipação financeira, até ao montante de 750.000,00€, destinada à construção de um lar para idosos.
+
+Aprovada em Conselho do Governo Regional, Vila do Corvo, 12 de Julho de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

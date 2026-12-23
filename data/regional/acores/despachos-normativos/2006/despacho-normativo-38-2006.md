@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '1139'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-2006-31351344
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-2006-31351344
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: acdb57e737cae82257f5d2e3a659adff908a16d6446da8b8f2a4e7a72cbf9a23
+  source_sha256: 8ac5b2ea88bce27dd2349fb7290361330e82a24eda685b066589d099cb46ff00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +73,63 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:11Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 38/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S0.pdf)
+
+Considerando que o Despacho Normativo n.º 34/2004, de 17 de Junho, que aprovou o regulamento de concursos para lugares de ingresso e acesso dos quadros de pessoal da Secretaria Regional da Economia e conteúdos funcionais das respectivas carreiras, bem como o programa das provas de conhecimentos, não prevê as áreas funcionais de história e ciências sociais e de relações públicas;
+
+Considerando que a inexistência de previsão das áreas de história e ciências sociais e de relações públicas torna inviável o recrutamento de pessoal para essas áreas, as quais assumem um crescente interesse decorrente da necessidade do desenvolvimento do turismo de qualidade na Região Autónoma dos Açores;
+
+Considerando, pois, que é conveniente prever-se essas áreas no aludido Regulamento;
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 2.º do Decreto Legislativo Regional n.º 27/99/A, de 31 de Julho, determina-se o seguinte:
+
+###### Artigo único
+
+O ponto XIV do Anexo constante do Despacho Normativo n.º 34/2004, de 17 de Junho, é alterado nos seguintes termos:
+
+«XIV – Programa da prova de conhecimentos do concurso de ingresso para técnico superior – área de Gestão, Informação e Marketing Turístico/História e Ciências Sociais/Relações Públicas
+
+1 – Nos concursos de ingresso para lugares de técnico superior - área de Gestão, Informação e Marketing Turístico, História e Ciências Sociais e Relações Públicas, a prova de conhecimentos prevista no presente diploma reveste a natureza de prova escrita, tem a duração de duas horas e é classificada de zero a vinte valores.
+
+2 – A prova de conhecimentos incide, no todo ou em parte, sobre as seguintes matérias:
+
+a) Redacção anterior;
+
+b) Redacção anterior;
+
+c) Noções gerais sobre história de Portugal, continental e insular, e história da arte;
+
+d) Redacção anterior;
+
+e) Redacção anterior;
+
+f) Redacção anterior;
+
+g) Redacção anterior;
+
+h) Relações públicas e marketing turístico;
+
+i) Redacção anterior;
+
+j) Redacção anterior;
+
+K) Redacção anterior».
+
+21 de Julho de 2006. - O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

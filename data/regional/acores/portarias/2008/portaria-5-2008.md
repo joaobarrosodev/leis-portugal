@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '93'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-008-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-2008-31488982
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-2008-31488982
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0c42a95f98158b4ba4959759db668a51f8ab196ecda85ecc84c717c2dbb0ed2a
+  source_sha256: 39c7b8a9c427b00bd0ef011354e4f2d32cc832f793a3ab92e889c62af2174a9c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:21Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 5/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-008-S0.pdf)
+
+O Decreto Legislativo Regional nº 23/2007/A, de 23 de Outubro de 2007, veio aprovar o Regulamento da Actividade Marítimo-Turística dos Açores (RAMTA).
+
+No âmbito do supra referido Decreto Legislativo Regional, salvo quando utilizadas na modalidade de aluguer sem tripulação, as embarcações de recreio bem como as embarcações auxiliares, são obrigadas a lotação mínima de segurança.
+
+Assim, para além da emissão da licença de que depende o exercício da actividade marítimo-turístico, é necessário também um certificado que fixe a lotação de segurança.
+
+Esta fixação de lotação mínima de segurança é da competência da direcção regional na área dos transportes marítimos, a Direcção Regional dos Transportes, com excepção da modalidade da pesca-turismo, em que compete à Direcção Regional das Pescas.
+
+Importa assim aprovar os modelos de certificados de lotação regional que se adeqúe quer às especificidades próprias da Região Autónoma dos Açores, quer à actividade marítimo-turística.
+
+Assim:
+
+Nos termos do artigo 16º e 20º do Decreto Legislativo Regional nº 23/2007/A, de 23 de Outubro de 2007, manda o Governo Regional, pelo Secretário Regional da Economia, o seguinte:
+
+1º
+
+São aprovados os modelos de certificados de lotação de segurança das embarcações auxiliares bem como das embarcações de recreio em actividade marítimo-turística, que se encontram no anexo I e II à presente portaria.
+
+2º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Economia.
+
+Assinada em 17 de Dezembro de 2007.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '557'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-1990-30945191
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-1990-30945191
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3165c28944ece63f13e597d1e15ed55e34dbe1bcc5621b52a72cdd0dbfafc408
+  source_sha256: 737b68ee817aa339eb62c43932dd8ef252bf7ca9e0ebd8dae2007e60b5604866
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:05Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 157/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-046-S0.pdf)
+
+A procura do primeiro emprego, registada nos centros de emprego da Região, tem sido com éxito colmatada com o Programa EmpregofFormação, que tem proporcionado, a inserção de jovens, em número muito significativo, em empresas dos Açores.
+
+Porém, para obviar à situação de franjas do desemprego daquele tipo, o Governo, através da Secretaria Regional da Juventude e Recursos Humanos, tem vindo a implementar o Programa de Integração no Mercado do Trabalho - IMT - que visa envolver organismos da Administração Pública Regional, Autarquias e Instituições de Solidariedade Social, permitindo--lhes receber jovens à procura do primeiro emprego, visando a assunção de responsabildades participativas para uma definição e descoberta das suas potencialidades.
+
+Considerando que importa proporcionar aos candidatos ao primeiro emprego um contacto com a vida activa, de modo a possibilitar-lhes, futuramente, um mais fácil acesso ao mercado detrabalho, por via de uma experiência profissional já adquirida;
+
+Considerando, ainda, que importa desenvolver as suas potencialidades, que constituem a garantia da continuidade do processo de desenvolvimento económico, cultural e social da Região.
+
+Assim, ao abrigo das disposições do Decreto Regulamentar Regional n.º 70/88/A, de 17 de Novembro, e do artigo 35.º do Decreto Regulamentar Regional n.º 14/90/A, de 3 de Abril, conjugadas com o artigo 2.º do Decreto Regional n.º 23/83/A, de 1 de Setembro, o Governo resolve:
+
+1 - Criar, no ano de 1991, o Programa de integração no Mercado de Trabalho (IMT/91), destinado a candidatos ao primeiro emprego.
+
+2 - O IMTA1, da responsabilidade da Secretaria Regional da Juventude e Recursos Humanos, através da Direcção Regional do Emprego e Formação Profissional, estender-se--á a toda a Região e funcionará durante seis meses consecutivos, sendo seus destinatários os jovens candidatos ao primeiro emprego, inscritos nos Centros de Emprego, com idades compreendidas entre os dezoito e os 25 anos, inclusivé.
+
+3 - Tal acção desenvolver-se-á junto de organismos da Administração Regional Autónoma, Autarquias e Instituições de Solidariedade Social, que, para O efeito, apresentarão os respectivos projectos, permitindo-lhes promover uma melhor integração dos jovens na vida activa e proporcionar, ao mesmo tempo, um enriquecimento curricular e uma experiência profissional valorizada.
+
+4 - Autorizar a afectação, pelo Gabinete de Gestão Financeira do Emprego, de uma verba até ao montante de 52 000 0008, destinada a custear o presente Programa.
+
+5 - A atribuição da compensação económica, a determinação de condições e a regulamentação do Programa serão objecto de despacho do Secretário Regional da Juventude e Recursos Humanos.
+
+Aprovada em Conselho, em Ponta Delgada, 31 de Outubro de 1990. - O Presidente do Governo, João Bosco Mota Amaral,

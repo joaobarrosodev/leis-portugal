@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '704'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-049-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-049-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/303-1984-30987562
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/303-1984-30987562
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-049-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b67743e1734a9a6cc718099cb533dc6fb3b950d605d376f0fb19f267f59a6258
+  source_sha256: ecd1d2bdce5897ed1da68b6fbaaf8a34da7ef09a3ac75db931e678f44db08032
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:29Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 303/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-049-S1.pdf)
+
+Analisando a execução financeira do Plano de actividades para 1984 do Gabinete de Apoio e Reconstrução, constatou-se a necessidade de se proceder a alguns ajustamentos nas dotações de alguns projectos, cujos diferentes níveis de execução permitem uma redução na sua dotação inicial para reforço de outros em que as dotações se mostram insuficientes para um cabal cumprimento da actividade programada até ao final do ano.
+
+Assim, o Governo, reunido em Conselho, resolve aprovar as seguintes alterações à estrutura financeira do Plano de Actividade para 1984 do Gabinete de Apoio e Reconstrução:
+
+31 DE DEZEMBRO DE 1984 mas
+
+——————————e——e—e——.«\<o.€( nn rr
+
+PROGRANA/PROJECTOS DOTAÇÃO
+
+PI - CONJUNTOS HABITACIONAIS 254
+
+Projecto 1.1 - Conjunto Habitacional de Santa Luzia 4
+
+Projecto 1.4 - Habitação em S. Jorge 95 P2 - APOIO À RECONSTRUÇÃO 1279
+
+Projecto 2.2 - Brigadas do GAR 32
+
+Projecic 2.3 - Reconstrução do Patrimo nio Artístico e Arquitec
+
+tonico de Edifícios Públicos e de Interesse Pú
+
+blico 542
+
+Projecto 2.4 - Fornecimento de Materiais 340 Projecto 2.5 - Bonificação de Juros 360 Pk - ACÇÕES DE APOIO GERAL 176
+
+Projecto 4.2 - Máquinas e Equipamento “0 Projecto 4.4 - Transportes 7
+
+TOTAL GERAL
+
+REFORÇO
+
+INICIAL ou ANULAÇÃO DOTAÇÃO REVISTA INSCRIÇÕES
+
+134 254 134
+
+000 5 000 9 000
+
+000 5 000 90 000
+
+5 000 5 000
+
+500 CTT 1279 500
+
+000 10 000 22 000
+
+000 220 000 767 000
+
+000 40 000 300 J00
+
+000 170 000 190 000
+
+220 000 220 000
+
+366. > ————— 176 366
+
+0009 5 000 45 000
+
+000 5 000 12 000
+
+5 000 5 000
+
+230 000 230 000
+
+Aprovada, em Conselho, em S de Dezembro de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral.

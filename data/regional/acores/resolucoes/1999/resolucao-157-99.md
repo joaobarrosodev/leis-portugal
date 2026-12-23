@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1123'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-1999-31015256
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-1999-31015256
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 55ed8e83b60f1ff9cb7d594a0a5afe53ae160ba5f61a9858b7e03d8041bd659a
+  source_sha256: 6f1901165be5771d2ff8fe54ec43bc6dd5a943b365ea6c22c77fc47699af05b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:22Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 157/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf)
+
+A Resolução n.º 40/99, de 4 de Março, contém a aprovação de diversas candidaturas ao Sistema de Incentivos da Região Autónoma dos Açores (SIRAA) — Subsistema de Apoio à Actividade Local dos Açores (SIRALA).
+
+Na sua aplicação verificou-se que esta contém erros (de cálculo ou de impressão nos documentos que lhe serviram de base) que urge corrigir.
+
+Assim, nos termos do artigo 15.º do Decreto Regulamentar Regional n.º 13/95/A, de 28 de Julho, na redacção dada pelo Decreto Regulamentar Regional n.º 8/99/A, de 12 de Abril, o Governo Regional resolve o seguinte:
+
+1 - Alterar o preâmbulo da Resolução n.º 40/99, de 4 de Março nos termos seguintes:
+
+- “(...) foram considerados elegíveis e seleccionados pelo Conselho Regional de Incentivos vários projectos de investimento (...)”.
+
+2- Aprovar as alterações aos mapas |, ll e III anexos à referida Resolução, conforme mapa anexo à presente resolução, da qual faz parte integrante.
+
+3- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Madalena - Pico, 15 de Setembro de 1999, - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Alterações a introduzir nos Mapas anexos à resolução n.º 40/99, de 4 de Março
+
+No mapa | são alterados os seguintes processos:
+
+Incentivo
+
+6 916 815$
+
+|5 190 3008
+
+'3 494 7005
+
+Com. Grosso Prod. Farmacêuticos
+
+Comércio a Retalho de Vest. Para Adultos
+
+Horta — Faial
+
+Horta — Faial
+
+b) com exclusão da viatura
+
+c) condicionado ao regime no cadastro comercial
+
+No mapa | é alterado o seguinte processo:
+
+950198
+
+No mapa III são alterados os seguintes processos:
+
+920186]Helvina, Indústrias Mecânicas, Lda. bj |Horta - Faial
+
+920197 |Machado & Tavares, lda. Horta — Faial
+
+b) condicionado ao regime no cadastro comercial

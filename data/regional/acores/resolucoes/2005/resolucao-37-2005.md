@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '203'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-011-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-2005-31246300
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-2005-31246300
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e1d7c7c2f49fd51c2f742a76505b88f163864f8c3cb55a190df20eb4d0cb591
+  source_sha256: d69e3dd95ddcb7c073a65a7f0c179eee329a656a996181329f82041e8dfa839e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:04Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 37/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-011-S0.pdf)
+
+Nos termos do artigo 57.º, n.º 1, alínea f) do Decreto-Lei n.º 337/90, de 30 de Outubro, o Conselho do Governo resolve:
+
+1. Designar como representante da Região Autónoma dos Açores, junto do Conselho Consultivo do Banco de Portugal, o Dr. Roberto de Sousa Rocha Amaral.
+
+2. Revogar a Resolução n.º 13 /97, de 16 de Janeiro.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1 de Março de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

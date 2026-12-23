@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '577'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/58-1988-30938419
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/58-1988-30938419
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 40b5d44ae4868807af73c7e2148c943729f09bbf3cd5e53a1e2174b50f1e49c7
+  source_sha256: 6f581ef9a4308636b187895dbb9221b4989eaf0f1a3e30a0535eecb0b42ba41e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:21Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 58/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf)
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional dos Transportes e Turismo, no uso dos poderes conferidos pelaalínea a) do artigo
+
+229º. da Constituição, atribuir:
+
+Por verba a ser processada pela dotação inscrita no
+
+Capítulo 40, C.E. 62.00 - Activos Financeiros - Títulos de Participação - 62.99 - Diversos, do Programa 53 - Participação do Sector Público de Empreendimentos Turísticos, do orçamento desta Secretaria Regional, um subsídio no valor de
+
+50.000.000$ à SITURFLOR - Sociedade de Investimentos Turísticos das Flores, SARL, destinado a aumentar a participação da Região Autónoma dos Açores no capital social.
+
+10 de Março de 1988. O Secretário Regional dos Transportes e Turismo, Tomaz Duarte Júnior.

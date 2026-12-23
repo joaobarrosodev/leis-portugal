@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '195'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-1983-30978253
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-1983-30978253
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1f8b448f971908855205dbc1faa32ccf253ae266a4f59e3a654bfacc134d899b
+  source_sha256: 0458b7802cf62d026a34e92b07d9f3b540a9348b957fdb86a1d63f86d4b362ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:49Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 133/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-027-S0.pdf)
+
+— Considerando que a Empresa «Gráfica Açoreana, Ld .\*» tem em curso um plano de viabilização económica e financeira com o fim de sanar as dificuldades significativas de ordem financeira advenientes de elevadas dividas ao Estado e instituições de crédito, o que a coloca numa situação de rotura de tesouraria:
+
+— Considerando que tal situação reflete-se na estabilidade dos seus 38 postos de trabalho permanentes pondo-os em sério risco o que viria afectar a manutenção dos seus trabalhadores;
+
+— Tendo em conta que a citada empresa requereu à Secretaria Regional do Trabalho um empréstimo ao abrigo da legislação em vigor para manutenção de postos de trabalho;
+
+— Atendendo que a atribuição do empréstimo, integrado no plano geral de recuperação-dinamização da empresa, contribuirá para melhorar a sua situação financeira e representará uma acção positiva na manutenção dos seus postos de trabalho;
+
+O Govemo Regional resolve, ao abrigo do Artigo 6.º e nos termos do n.º 2 do Artigo 18.º do Decreto Regional n.º 16/82/A, de 9 de Agosto:
+
+Conceder um apoio financeiro reembolsável em 5 anos, por intermédio da Secreta ia Regional do Trabaa
+
+ho, através do Gabinete Regional do Fundo de Desemprego, até ao montante de 3 500 000$00 (Três mihões e quinhentos mil escudos) à empresa «Gráfica Açoreana, Ld.º».
+
+Aprovada em Conselho, em 13 de Julho de 1983. — O Presidente do Governo Regional, João Bosco Mota
+
+Amaral.
+
+DD

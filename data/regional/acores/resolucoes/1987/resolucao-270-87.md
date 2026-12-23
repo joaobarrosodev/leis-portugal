@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '451'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/270-1987-30965580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/270-1987-30965580
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6467d2ba7b6ab1d3b4e2a0532cd604b5503161febe63f3c53dbb875f261cc206
+  source_sha256: e8b958b265ced80d38605995ceadbe63d64f7237751472cd58b1b3155245129a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:42Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 270/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf)
+
+Considerando os resultados obtidos no Concurso Público nº. 3/87, aberto pela Secretaria Regional da Agricultura e Pescas
+
+O Governo resolve: '
+
+- Adjudicar o seguinte equipamento:
+
+- À firma MOTIVO - Comércio e Motivação de Mercados, Lda. - Linda-a-Velha:
+
+. 2 carregadores de rodas de pá frontal "JCB" modelo 430 pela quantia de 21 750 000$00 (vinte um milhões setecentos e cinquenta mil escudos);
+
+. 1 retroescavadora tipo conjunto industrial "JCB" modelo SUPER TURBO, pela quantia de 8 456 400$00 (oito milhões quatrocentos cinquenta seis
+
+mil e quatrocentos escudos).
+
+- À firma M.P.O.
+
+- Linda-a-Velha:
+
+2. cilindros vibradores de 2 rolos em "TANDEM"
+
+- "BITELLI", modelo CONDOR DTV 65, pela quantia de 16 811 200$00 (dezasseis milhões oitocentos onze mil e duzentos escudos).
+
+- Máquinas para Obras, Lda.
+
+- Aprovada as minutas dos contratos a celebrar com os adjudicatários.
+
+- Delegar poderes no Secretário Regional da Agricultura e Pescas, para outorgar nos respectivos contratos.
+
+Aprovado em Conselho, Ponta Delgada, 27 de Agosto de 1987 - O Presidente do Governo - João Bosco Mota Amaral.

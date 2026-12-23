@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '851'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-051-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/275-1994-30921414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/275-1994-30921414
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a506dfecfd0c3d93760d58657a9c1da4fb9ba98bf66d6f1e4a29340b2d597f05
+  source_sha256: 22de626700393e1375fe0a0a304b0277114d786570d77e07db1060d38c56f796
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:54Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 275/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-051-S0.pdf)
+
+Ao abrigo do disposto no n.º2, do artigo 11.º, do Decreto Regulamentar Regional n.º 1/94/A de 25 de Janeiro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Saúde e Segurança Social:
+
+mm o 6 0 2 60 O 0 0 030 00 0 0 04-00 O 06 00 6 0 ms a 00 0 O 0 0 0 0 O 0 0
+
+“DC DS - - - REFORÇOS “
+
+“E A ID CE NA DESTGNAÇÕES - ANULAÇÕES =
+
+“PP. U.u. - = INSCRIÇÕESCI) “
+
+a a a 2 0 0 000 0,0 00 0 6 3000 0 0 3 0 A
+
+a : - a
+
+“ 06 = SECRETARIA REGIONAL DA SAUDE E SEGURANÇA SOCIAL = “ pa = - po
+
+- 40 = DESPESAS DO PLANO - “
+
+- = = “
+
+- 10 = SAÚDE = “
+
+“ = - .
+
+ad os = APETRECHAMENTO = -
+
+- - - -
+
+“ 08.00.00 = TRANSFERENCIAS DE CAPITAL: = -
+
+” 08.02.00 = ADHINISTRAÇÕES PUBLICAS: = “
+
+- 08.02.03 = SERVIÇOS AUTONONOS = “
+
+- v = CENTRO DE SAUDE DA POVOAÇÃO = seo “
+
+- 11.00.00 - OUTRAS DESPESAS DE CAPITAL: - -
+
+- 11.02.00 = DIVERSAS z 990 «
+
+º = TOTAL DA ALTERAÇÃO NR. 115 =
+
+o 0 O O 0 O 6 4 O 0 0 0 O 1 0 O O 0 6 4 6 O 0 0 0 0 0 0 0 0 6 0 0
+
+23 de Novembro de 1994. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

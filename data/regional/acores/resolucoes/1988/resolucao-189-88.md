@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '721'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/189-1988-30939091
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/189-1988-30939091
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6a4d3e4f30c29f9a5e2e2d191b0c5e2e6622e8c28d3a8f2e7fb8c035ce4f6c2b
+  source_sha256: 477c58ed58c86f95117aec066229d3484fc8c0f64fc809844ae985184cbc57d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:16Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 189/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-039-S0.pdf)
+
+Na sequência do concurso público para a arrematação da empreitada de "Construção do Centro de Formação Agricola Matos Souto", aberto por aviso publicado no Jornal Oficial, II série, nº. 29, de 28 de Junho de 1988, ecomas alterações publicadas naquele Jornal, nº. 31, de 11 de Agosto de 1988, e fundamentando--se no relatório de apreciação das propostas, elaborado pela comissão especialmente constituída para o efeito;
+
+O Governo resolve:
+
+Adjudicar a empreitada supra citada à firma Construções Soares da Costa, S.A. pela quantia de 82 661 025$, dos quais 4 768 926$ dizem respeito à aplicação do IVA à taxa de 6%, e com um prazo de execução de 270 dias.
+
+Aprovada em Conselho, Horta, 6 de Setembro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '227'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-020-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-2013-31942810
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-2013-31942810
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cdf91b4c9dc9885cb57bbd816e76d7bcbda0de29c58112218942ae1b6e47b87b
+  source_sha256: 6efd70dd681a4acbd53ac73c7609cb3b30099382d5324c9765d7dd957cae7916
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +73,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:07Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 12/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-020-S0.pdf)
+
+A Portaria n.º 49/2010, de 20 de maio, aprovou o Regulamento de aplicação do “Apoio a investimentos não produtivos”, da Acão 2.4.2 “Valorização da Utilização Sustentável das Terras Florestais”, da Medida 2.4 “Gestão do Espaço Florestal”, do Eixo 2 “Melhoria do Ambiente e da Paisagem Rural”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013, abreviadamente designado por PRORURAL;
+
+Nos termos do n.º 6, do artigo 12.º,do referido Regulamento a apresentação dos pedidos de apoio pode ocorrer durante todo o ano, a não ser que se verifiquem restrições orçamentais, passando então a apresentação a ser efetuada em períodos a definir por despacho do Secretário Regional da Agricultura e Florestas;
+
+Por outro lado, o n.º 7 estabelece que se verificam restrições orçamentais, quando 95% da dotação do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) para a Medida estiver comprometida com as aprovações realizadas;
+
+Considerando que o montante respeitante aos pedidos de apoio aprovados já atingiu 95% da dotação da medida, torna-se necessário proceder à publicitação da alteração de procedimentos na apresentação dos pedidos de apoio, de modo a dar cumprimento ao disposto no referido preceito;
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional dos Recursos Naturais, ao abrigo da alínea l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+A partir da data da entrada em vigor do presente diploma, a apresentação dos pedidos de apoio ao “Apoio a investimentos não produtivos”, da Acão 2.4.2 “Valorização da Utilização Sustentável das Terras Florestais”, da Medida 2.4 “Gestão do Espaço Florestal”, do Eixo 2 “Melhoria do Ambiente e da Paisagem Rural”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013, cujo Regulamento de aplicação foi aprovado pela Portaria n.º 49/2010, de 20 de maio, é efetuada em períodos a definir por despacho do Secretário Regional dos Recursos Naturais, nos termos previstos no n.º 6, do artigo 12.º do referido Regulamento.
+
+###### Artigo 2.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional dos Recursos Naturais.
+
+Assinada em 22 de janeiro de 2013.
+
+O Secretário Regional dos Recursos Naturais, Luís Nuno da Ponte Neto de Viveiros.

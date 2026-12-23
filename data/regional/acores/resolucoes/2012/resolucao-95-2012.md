@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2257'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-101-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-101-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/95-2012-31912155
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/95-2012-31912155
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-101-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 382b5dd6f3baf5d401b364bdd10b8d8230add41df6e50b4f1ab146cc212576d9
+  source_sha256: db444feca66d82e71b70fa1aa2f32dfcc3b60d5aa7ed9a9b9bf2b828263aabe8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:55Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 95/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-101-S0.pdf)
+
+Considerando que o Conselho do Governo da Região Autónoma dos Açores, através da Resolução n.º 26/2012, de 23 de fevereiro, autorizou o lançamento do concurso público com vista à formação do contrato de “Empreitada de melhoramento da operacionalidade do porto de pescas do Porto Judeu”, com o preço base de 1.050.000,00€ (um milhão e cinquenta mil euros).
+
+Considerando que foram delegadas competências no Subsecretário Regional das Pescas, para aprovar as peças do procedimento e os anúncios, designar júri, proceder à audiência prévia dos concorrentes e praticar todos os demais atos que incumbem à entidade competente para a decisão de contratar, com exceção da adjudicação.
+
+Considerando que se encontram concluídos os procedimentos necessários à adjudicação daquela empreitada, e dada a concordância com o relatório final do júri que procedeu à análise das propostas, é agora necessário proceder à adjudicação.
+
+Assim, no uso das competências conferidas pelas alíneas a), d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto no artigo 35.º e seguintes do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 422/91, de 15 de novembro, na redação dada pelo Decreto-Lei n.º 6/96, de 31 de janeiro, na alínea e) do n.º 1 e o n.º 2 do artigo 20.º do Decreto Legislativo Regional n.º 3/2012/A, de 13 de janeiro, na alínea a) do n.º 1 e n.º 5 do artigo 16.º do Decreto Regulamentar Regional n.º 6/2012/A, de 17 de fevereiro, em conjugação com o preceituado na alínea b) do n.º 1 e da alínea a) do n.º 2 do artigo 16.º, no n.º 1 do artigo 70.º, alínea a) do n.º 1 do artigo 74.º, no n.º 1 do artigo 76.º, nos artigos 94.º, 96.º e 98.º, no artigo 104.º, no n.º 1 do artigo 106.º, nos n.os 1 e 3 do artigo 109.º e no n.º 4 do artigo 148.º, todos do Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, na redação conferida pela Declaração de Retificação n.º 18-A/2008, de 28 de março, pela Lei n.º 59/2008, de 11 de setembro, pelo Decreto-Lei n.º 223/2009, de 11 de setembro, pelo Decreto-Lei n.º 278/2009, de 2 de outubro, pela Lei n.º 3/2010, de 27 de abril, pelo Decreto-Lei n.º 131/2010, de 14 de dezembro, pela Lei n.º 64-B/2011, de 30 de dezembro, adaptado à Região pelo Decreto Legislativo Regional n.º 34/2008/A, de 28 de julho, com as alterações introduzidas pelo Decreto Legislativo Regional n.º 15/2009/A, de 6 de agosto, o Conselho do Governo resolve:
+
+1. Aprovar o relatório final do Concurso Público para adjudicação da “Empreitada de melhoramento da operacionalidade do porto de pescas do Porto Judeu”, dando aqui por reproduzida toda a fundamentação constante do mesmo.
+
+2. Adjudicar a empreitada identificada no número anterior à empresa TECNOVIA AÇORES – SOCIEDADE DE EMPREITADAS, S.A., pelo valor de 892.500,01 € (oitocentos e noventa e dois mil, quinhentos euros e um cêntimo), a que acresce IVA à taxa legal em vigor, pelo prazo de execução de 365 (trezentos e sessenta e cinco) dias.
+
+3. Delegar no Subsecretário Regional das Pescas, com faculdade de subdelegação, a competência para aprovar a minuta do contrato a celebrar e nele outorgar em representação da Região, bem como para praticar todos os demais atos subsequentes à adjudicação que, nos termos da lei, sejam cometidos à entidade adjudicante;
+
+4. A presente resolução entra em vigor no dia imediato ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 21 de junho de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

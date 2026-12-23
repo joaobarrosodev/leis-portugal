@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '179'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8-1991-30932970
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8-1991-30932970
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7b6bb631f3f12ea28e5971e5bbe7f984759f827bca1607e452a230ba70ac2d4c
+  source_sha256: 9b0f9e9d96a392721f245a28a2c2ca2f7a3fb8af7584520e8a19a81531a3fe5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:09Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-008-S0.pdf)
+
+Considerando que a última actualização das análises quimico-biológicas se reporta a Janeiro de 1988;
+
+Considerando ainda que o valor K, - custo técnico não é actualizado desde 1985.
+
+Assim, usando das faculdades conferidas pelo Estatuto da Região Autónoma dos Açores - Lei n.º 9/87, de 26 de Março, manda o Governo da Região Autónoma dos Açores pelos Secretários Regionais das Finanças e Planeamento e da Saúde e Segurança Social, o seguinte:
+
+1 - É actualizado o valor do K, custo técnico, para 81$.
+
+2 - Este aumento é aplicável exclusivamente às tabelas das análises quimico-biológicas constantes da Portaria n.º 88/87, de 31 de Dezembro.
+
+-3 - À presente portaria entra em vigor a partir do dia 1 de Janeiro de 1991.
+
+Secretarias Regionais das Finanças e Planeamento e da Saúde e Segurança Social.
+
+Assinada em 10 de Dezembro de 1990.
+
+O Secretário Regional das Finanças e Planeamento, Guafter José Amaral Furtado. - O Secretário Regional da Saúde e Segurança Social, António Manuel Goulart Lemos de Menezes.

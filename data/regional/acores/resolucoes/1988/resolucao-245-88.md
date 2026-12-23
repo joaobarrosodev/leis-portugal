@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1012'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/245-1988-30939168
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/245-1988-30939168
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5143de4beaf7dc5ef56f0dfc934d91cb025c4c16c1b560a3822a77b7c299b9b4
+  source_sha256: 99d32fee09b4402b6f3167663d910b72d8ab1d3ea63a44828dd652a4a91216db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:21Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 245/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf)
+
+Pelas Resoluções nºs. 1/88 e 28/88, de 7 e de 28 de Janeiro, réspectivamente, o Governo autorizou o Secretário Regional dos Assuntos Sociais a transferir, pelo regime de duodécimos, para os orçamentos dos Serviços de Saúde, a dotação atribuída, em 1988, ao Serviço Regional de Saúde.
+
+Acresce que, na sessão da Assembleia Regional dos Açores, de 16 de Dezembro de 1988, foi aprovado um reforço daquela dotação.
+
+Assim:
+
+O Governo resolve:
+
+Autorizar o Secretário Regional da Saúdee Segurança Social a transferir para os orçamentos dos serviços e estabelecimentos de saúde, o reforço aprovado na sessão da Assembleia Regional dos Açores, de 16 de Dezembro de 1988, no montante de 819 606 000$, da dotação inscrita na rubrica "Serviço Regional de Saúde”, Departamento 07, Capítulo 04, Divisão 01, Classifi o Económica 38.03, alínea 01, do orçamento para 1988, da Secretaria Regional da Saúde e Segurança Social - Direcção Regional de Saúde.
+
+Aprovada em Conselho, Ponta Delgada, 20 de Dezembro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

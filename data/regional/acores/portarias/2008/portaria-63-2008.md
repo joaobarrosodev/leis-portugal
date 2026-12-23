@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2755'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-146-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-146-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/63-2008-31544827
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/63-2008-31544827
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-146-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e95f1e5ee5dccb82784812a3f592fc4d64a029912222c577403b91664224c91
+  source_sha256: 23957a0419436ec6c3b791ee4130d458e2f9cf6c822e7188e99b59983b0eeffd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,63 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:26Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 63/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-146-S0.pdf)
+
+Considerando o disposto no Regulamento (CE) n.º 999/2001, do Parlamento Europeu e do Conselho, de 22 de Maio, que estabelece as regras para a prevenção, o controlo e a erradicação das Encefalopatias Espongiformes Transmissíveis (EET) nos animais;
+
+Considerando as acções a levar a efeito no âmbito da vigilância epidemiológica das Encefalopatias Espongiformes Transmissíveis (EET);
+
+Considerando que a realização dos testes rápidos no âmbito do plano de vigilância epidemiológica das Encefalopatias implica a recolha dos troncos cerebrais de bovinos, com mais de 24 meses de idade, ovinos e caprinos com mais de 18 meses de idade, acidentalmente mortos na exploração, por médicos veterinários;
+
+Considerando que nas ilhas Terceira, Pico, São Miguel e Faial as respectivas organizações de produtores asseguram, através dos seus serviços médico-veterinários de campo, a realização dessas tarefas o que representa um encargo financeiro significativo para as mesmas;
+
+Considerando que a execução das acções para cumprimento do plano de vigilância epidemiológica das Encefalopatias Espongiformes Transmissíveis têm uma importância fulcral para a economia regional, uma vez que contribuem para a segurança dos consumidores finais e asseguram a estabilidade do mercado de comercialização de carne bovina açoriana;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, ao abrigo da alínea z) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+1. É atribuída uma comparticipação financeira com vista a apoiar as organizações de produtores que executem, através dos seus serviços médico-veterinários de campo, a recolha dos troncos cerebrais de bovinos, com mais de 24 meses de idade e de ovinos e caprinos com mais de 18 meses de idade, acidentalmente mortos na explorações.
+
+2. A adesão das organizações de produtores ao processo de recolha dos troncos cerebrais será expressa em protocolo, a celebrar para o efeito com a Direcção Regional do Desenvolvimento Agrário.
+
+###### Artigo 2.º
+
+Por cada colheita efectuada em bovinos, ovinos e caprinos acidentalmente mortos nas explorações, nos termos do artigo anterior, é atribuído o montante de 46€ até ao limite de
+
+1.500 animais por semestre.
+
+###### Artigo 3.º
+
+As comparticipações previstas na presente Portaria, relativas ao primeiro semestre serão pagas no mês de Setembro de 2008 e as relativas ao segundo semestre no mês de Março de
+
+###### Artigo 4.º
+
+Os encargos resultantes do estipulado na presente Portaria serão suportados pelo orçamento da Direcção Regional do Desenvolvimento Agrário, através do capítulo 40, programa 07 – fomento agrícola, projecto 07.02 – sanidade animal e vegetal.
+
+###### Artigo 5.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação e produz efeitos a partir de 1 de Janeiro de 2008.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 3 de Julho de 2008.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '459'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/130-1978-31009657
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/130-1978-31009657
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 93bf2bf3f4de3c8915c921068064546a9c12a839879fbd3c1f1bec61418d679d
+  source_sha256: d6c3b74d7425d6f346f1f02c33a050bad0fcefa0a4acd7fd3124ab53be241348
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,153 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:31Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 130/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-041-S0.pdf)
+
+Ao abrigo da' Resolução n.º 104/78 do Governo Regional dos Açores, de 22 de Dezembro de 1978 e nos termos do art.º 3.º do Decreto Regulamentar Regional
+
+n.º 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas do Orçamento da Secretaria Regional do Equipamento Social em vigor:
+
+esa nc
+
+e ai [ . . INSCRIÇÕES
+
+I . SECRETARIA REGIONAL DO EQUIPAMENTO SOCIAL :
+
+Gabinete do Secretário Regional, Direcção Regional de Obras Públicas + e Eouinamento e Direccão Regional de Habitacão. Urbanismo e Ambi;
+
+amp o —-s=— «e
+
+[|
+
+an amena
+
+| | 16 | | Bens não duradouros-Lonsumos de secrerana | \*U Uvuguu ”Mo “Aauisicão de servicos — Não especificados. - | 40 000800]
+
+. vo
+
+A
+
+so
+
+a3
+
+ss
+
+as
+
+s6
+
+Equipamento Urbano e Rural
+
+Despesas correntes
+
+Transferências-Sector público
+
+Despesas de capital
+
+Transferências-Instituições particulares Estradas Regionais
+
+Despesas correntes
+
+Transferências-Sector público
+
+Outras despesas correntes
+
+Despesas de capital
+
+“Transferências — Sector público
+
+Habitação e Urbanismo
+
+Despesas correntes
+
+Transferências — Sector público
+
+Outras despesas correntes
+
+Despesas de capital
+
+Transferências — Sector público
+
+Outras despesas de capital
+
+Saneamento Básico
+
+Despesas correntes
+
+Transferências — Sector público
+
+Outras despesas correntes
+
+850 000$00
+
+850 000$00
+
+2 000 000800
+
+4 500 000800
+
+2 500 000$00
+
+400 000800
+
+2 500 000$00
+
+8 000 000$00
+
+10 900 000800
+
+500 000$00
+
+500 000$00
+
+I | I 1 Construcões Escolares e Recintos Desportivos I I I
+
+|
+
+Despesas correntes
+
+Outras despesas correntes
+
+Outras despesas de capital
+
+Material de Transporte
+
+Transferências — Sector público
+
+Outras despesas de capital
+
+Maquinaria e Equipamento
+
+Transferências — Sector público
+
+Outras despesas de capital
+
+DITO IT 20550 000500 [20 590 000800 . . ad \<.
+
+DR .
+
+Secretarias Regionais das Finanças e do Equipamento Social, 22 de Dezembro de 1978. — O Secretário Regional das Finanças, Raul Gomes dos Santos. O Secretário Regional do Equipamento Social, João Bernardo Pacheco Rodrigues. .
+
+jão Autónoma dos Aç o provimento dos lu o DP Director Clínico — em Comissão de
+
+serviço, de entre 08 IMéicos dor ra Concom gratificação de 1.500800 mer
+
+2 — Um elemento dncionada main (300300 mensais.
+
+\===

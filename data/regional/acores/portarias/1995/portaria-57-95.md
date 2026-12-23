@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '542'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-1995-30922615
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-1995-30922615
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d9a038ea24b741f6549cc998ec81342d6d4576f94764c8b200b0603f0a03f236
+  source_sha256: 5baec0aec2278475e19fd6025d8c14f4652ebf215ddba5b78fd14e6741f179b3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,57 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:50Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 57/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-032-S0.pdf)
+
+Considerando a necessidade de ajustar o regime em vigor na Região, relativo ao abate compulsivo de animais portadores de determinadas zoonoses, que consta da Portaria n.º 76/89, de 26 de Dezembro, alterada pela Portaria n.º 7/195, de 16 de Fevereiro;
+
+Assim, manda o Governo da Região Autónoma dos Açores, através do Secretário Regional da Agricultura e Pescas, ao abrigo do disposto no artigo 1.º e no n.º 2 do artigo 2.º do Decreto Legislativo Regional n.º 3/87/A, de 11 de Março, o seguinte:
+
+###### Artigo 1.º — Abate compulsivo
+
+1. É obrigatório o abate de todos os animais diagnosticados pelos Serviços da Direcção Regional do Desenvolvimento Agrário, como portadores de leucose, tuberculose, paratuberculose e carcinomas.
+
+2. Para esse efeito, os Serviços de Ilha emitirão uma guia de abate sanitário que deverá ser apresentada pelo proprietário no matadouro, juntamente com os animais a abater e dentro do prazo nela fixado.
+
+3. Os responsáveis técnicos pelos matadouros devem comunicar aos Serviços de Ilha a data dos abates, a identificação dos animais abatidos (através da indicação da chapa auricular oficial) e o peso das respectivas carcaças.
+
+###### Artigo 2.º — Montante das indemnizações
+
+1. Aos proprietários dos animais abatidos, por força do disposto no artigo anterior, é devida uma indemnização, nos termos seguintes:
+
+a) Reprodutores bovinos: 65 0008 por animal, se a carcaça não tôr rejeitada; Em caso de rejeição, também será pago o valor da carcaça;
+
+b) Outros bovinos: em caso de rejeição, será pago o valor da carcaça; Em caso contrário, não será devida indemnização.
+
+2. O valor da carcaça corresponde aos preços de mercado constantes do boletim semanal do Instituto de Alimentação e Mercados Agrícolas (IAMA).
+
+###### Artigo 3.º — Norma revogatória
+
+São revogadas as Portarias n.º 76/89, de 26 de Dezemoro, e n.º 7/95, de 16 de Fevereiro.
+
+###### Artigo 4.º — Entrada em vigor
+
+O presente diploma entra em vigor à data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 18 de Julho de 1995.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

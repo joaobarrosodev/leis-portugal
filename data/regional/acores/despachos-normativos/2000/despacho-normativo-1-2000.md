@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '7'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-001-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-2000-31021663
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-2000-31021663
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0267a4943c723d7aa1e5193c21b9b1d3ab209b1d0f61bef112aa3015ea494e6d
+  source_sha256: 2a69284d6450d9991308cacf240522b792e49ec1d892aae9c60d8e052acf7627
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,159 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:30Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 1/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-001-S0.pdf)
+
+A Educação Pré-Escolar é a primeira etapa da educação básica no processo de educação ao longo da vida, constituindo uma acção complementar da acção educativa desenvolvida pela família. Neste contexto, a avaliação das aprendizagens das crianças deste nível de ensino decorre de acordo com o princípio e objectivos pedagógicos enunciados na Lei Quadro da Educação Pré-Escolar, constante da Lei n.º 5/97, de 10 de Fevereiro.
+
+A primeira ficha de avaliação do ensino pré-escolar, na Região Autónoma dos Açores, foi aprovada pelo Despacho Normativo n.º 270/92, de 26 de Novembro, contudo e tendo em atenção a publicação das Orientações Curriculares do ensino pré-escolar definidas no Despacho n.º 5220/97, publicado no Diário da República, | série, n.º 178, de 4 de Agosto, torna-se necessário rever os itens de avaliação aí estabelecidos, de modo a valorizar e estimular o registo das aprendizagens de cada criança e de modo a que os pais/encarregados de educação tenham uma melhor percepção da evolução dos seus educandos durante o ano lectivo.
+
+Assim, ao abrigo da alinea a) do artigo 6.º do Decreto-Lei n.º 338/79, de 25 de Agosto e da alinea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Educação e Assuntos Sociais, O seguinte: o
+
+1- É aprovada a ficha de informação do ensino pré-escolar publicada, em anexo, ao presente diploma, do qual faz parte integrante.
+
+2-A ficha em questão tem aplicação obrigatória em todos os jardins de infância da Região Autónoma dos Açores.
+
+3-A ficha destina-se a ser utilizada e preenchida nos dois últimos períodos lectivos.
+
+4 -O preenchimento da ficha de informação deve ser feito, obrigatoriamente, em duplicado, devendo o original ser arquivado no processo individual da criança e o duplicado entregue aos pais/encarregados de educação.
+
+5 -Em complemento à ficha de informação publicada em anexo, poderá o(a) Educador(a) de Infância incluir outros “itens” esclarecedores e descritivos, que constarão de documento por ele(a) criado, completando as informações constantes da presente ficha.
+
+6 -Do processo individual da criança, aquando da transição da educação pré-escolar para o 1.º ciclo do ensino básico, deverão constar as diversas fichas de informação elaboradas, ao longo do seu percurso, na educação pré-escolar.
+
+7 -O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+8 -É revogado o Despacho Normativo n.º 270/92, de 26 de Novembro.
+
+10 de Dezembro de 1999. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Alamo de Meneses.
+
+Ficha de informação
+
+Jardim de infância Ano lectivo
+
+Nome:
+
+idade: Data de Nascimento: — Período
+
+Educadora:
+
+Síntese das aprendizagens da criança
+
+Conhecimento
+
+de si
+
+Autonomia
+
+Relação com
+
+: OS outros
+
+Formação pessoal e social
+
+Domínio:
+
+- Expressão
+
+motora
+
+- Expressão
+
+dramática
+
+- Expressão
+
+ão e comunicação
+
+plástica
+
+Express
+
+- Expressão
+
+musical
+
+- Linguagem
+
+oral
+
+S íntese das aprendizagens da criança
+
+o - Linguagem
+
+E] “escrita”
+
+o
+
+q
+
+ES)
+
+e
+
+[3] - Matemática
+
+o
+
+o
+
+no
+
+a
+
+a
+
+o
+
+o
+
+x
+
+tu Ao nível:
+
+- Do meio
+
+próximo
+
+e
+
+c o
+
+o D
+
+E E - De outros
+
+Es
+
+E E
+
+E 8 meios/culturas
+
+o
+
+- Das “ciências”
+
+Observações:
+
+Educação:
+
+O educador de infância:
+
+O encarregado de
+
+de

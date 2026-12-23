@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '369'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/92-1978-31008973
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/92-1978-31008973
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f6534662319f1e54ccb68335d606a893cb3f86b7a678cb36e53e4ce8982e4258
+  source_sha256: 2cdbe42fa6a350fe2cabc91eb293e97a8112c8590c9915db1f07dd278978b6b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:28Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 92/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-032-S0.pdf)
+
+Na sequência do disposto no n.º 3 do Despacho conjunto com o Secretário Regional dos Assuntos Saciais de 23 de Agosto de 1978.
+
+Determino: '
+
+1. Os alunos das Escolas de Enfermagem da Região são equiparados em matéria de Acção Social Escolar aos estudantes do ensino superior, ficando a cargo dos Serviços Sociais Universitários dos Açores a concessão das formas de apoio social de que carecem.
+
+2. Quando as circunstâncias o aconselhem poderá o apoio em transportes, alojamento e alimentação ser prestado pelos serviços existentes para os ensinos prepapatório e secundário, mediante acordo entre os SSUA e o
+
+3. Os encargos derivados da aplicação do presente despacho serão suportados no presente ano económico pela verba consignada a Bolsas de Estudo no Capítulo 1, artigo 19.º, n.º 1 do Orçamento da Secretaria Regional da Educação e Cultura.
+
+Secretaria Regional de Educação e Cultura, 6 de Outubro de 1978. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.

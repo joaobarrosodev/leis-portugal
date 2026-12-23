@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '429'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/26-1978-31009622
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/26-1978-31009622
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f05081cd691e47f4b877f58b629d4f822337279c882969f8df58909c160354ba
+  source_sha256: 09e15989c2d37ac29e26c64a53e865e056d2d68770dc7c627c333890d5f3dc08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:48Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 26/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-040-S0.pdf)
+
+Para os devidos efeitos se declara que no quadro pa do Normativo n.º 45/78, publicado no o:
+
+saíu com a seguinte inexactidão que assim se rectifica:
+
+Onde se lê: e
+
+Despesas de capital
+
+, Cap. I— Art. 25A — Activos financeiros — Empréstimos a médio e longo prazo — 2 830 000$00
+
+Deverá ler-se:
+
+Despesas de capital
+
+Cap. I— Art. JSA — Activos financeiros — Empréstimos a médio e longo prazo — 3 089 000$00
+
+Gabinete da Presidência do Governo, 21 de Dezembro de 1978. — O Chefe de Gabinete, Eduardo Gil Miranda Cabral.

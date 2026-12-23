@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '30'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/20-2005-31223957
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/20-2005-31223957
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0e2b05297fada7834903f5594757d2da4d0b6ab992857c688c678ed5bcd731dd
+  source_sha256: f8577badf1b4cd0849164e4a1dbcc992ded48ac25105a043bdcf8e793fcb9e1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:03Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 20/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf)
+
+De acordo com o disposto na n.º 1 do artigo 6.º do Decreto Regional n.º 8/77/A, de 17 de Maio, na redacção dada pelo Decreto Legislativo Regional n.º 19/86/A, de 19 de Agosto, os membros do Governo Regional têm direito a habitação fornecida pela Região, sempre que para o exercício das suas funções tenham de mudar de residência.
+
+Encontra-se na situação prevista naquele normativo o Subsecretário Regional das Pescas pelo que se procede, com a presente resolução, ao reconhecimento do direito à referida habitação.
+
+Assim, nos termos da alínea a) do n.º 3 do artigo 6.º do Decreto Regional n.º 8/77/A, de 17 de Maio, na redacção dada pelo Decreto Legislativo Regional n.º 19/86/A, de 19 de Agosto, o Conselho do Governo resolve:
+
+1. Reconhecer ao comandante Marcelo Leal Pamplona, Subsecretário Regional das Pescas, o direito a habitação.
+
+2. O reconhecimento do direito referido no número anterior produz efeitos a partir de 15 de Dezembro de
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 7 de Janeiro de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

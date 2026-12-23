@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '607'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/357-1987-30967489
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/357-1987-30967489
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ae88a760d77b78619fda6bb8bced29a2d6406bd83a3c6854ee7f4496d57873cd
+  source_sha256: db85b547771770edf9304f913637d13b8588e6e83536bca052404fc897d90d75
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:50Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 357/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-045-S0.pdf)
+
+Atendendo a que os apoios financeiros solicitados pelas Associações de Melhoramentos ultrapassaram o nível de acções inicialmente previstas, quer pelo seu número quer pelos seus objectivos de promoção do emprego;
+
+“Atendendo a que se mantêm os pressupostos do preâmbulo” da Resolução nº. 81/87, de 31 de Março e correspondente enquadramento legal:
+
+O Governo de acordo
+
+do Arte. 172. do Decreto Regional nº.
+
+resolve:
+
+com o estipulado no nº. 2
+
+23/82/A,
+
+Autorizar o Secretário Regional do Trabalho a reforçar em 30 000 000$00 (trinta milhões de escudos) o montante da verba a dispender nos apoios financei - ros a atribuir às Associações de Melhoramentos, mediante a concessão de subsídios reembolsáveis através do orçamento do Gabinete Regional de Gestão do Fundo de Desemprego, nos termos da Resolução ne. 81/87, de 31 de Março.
+
+Aprovada em, Conselho, Horta, 22 de Setembro de 1987 - O Presidente do Governo - João Bosco Mota Amaral.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '614'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/180-1997-30910880
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/180-1997-30910880
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a9aba9048e9197e4aa664017d8ed7c719787299e244909ea6fe10f0b7449f219
+  source_sha256: 50c5bc6d7ce9169d21c95790a6812800a3ec8faa8d2934846f3697095e04d92a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:09Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 180/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf)
+
+Considerando que, para dar execução aos investimentos contemplados no Plano para 1997, se toma necessário obter recursos no mercado financeiro,
+
+Considerando que, para tal efeito, o Governo Regional se encontra devidamente autorizado, de acordo com o artigo 3.º do Decreto Legislativo Regional n.º 9/97/A, de 3 de Julho;
+
+Assim, nos termos da alínea 9) do n.º 1 do artigo 229.º da Constituição e da alinea h) do artigo 56.º do Estatuto Político--Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Mandatar o Secretário Regional da Presidência para as Finanças e Planeamento para, em representação da Região Autónoma dos Açores, e uma vez reunidas todas as condições legais, recorrer ao crédito até ao montante de dezanove milhões de contos no mercado nacional ou internacional, com poderes para aprovar as minutas do contrato ou contratos de financiamento, bem como, pessoalmente ou através de quem ele designar, praticar os actos e celebrar os contratos necessários.
+
+2- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Govemo Regional, Vila do Porto, 16 de Julho de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

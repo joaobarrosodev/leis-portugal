@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '115'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/41-1979-30999336
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/41-1979-30999336
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6017c56487fec032ca816084729091dcbb13d2c67976bfd650a838c805776c4c
+  source_sha256: b743e85c0d8fecda909af64ac98425fc0f9420d8bbc2a217bbdfcc26d01976d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:49Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 41/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-014-S0.pdf)
+
+Ao abrigo da resolução n.º 29/79 do Governo Regional dos Açores, de 4 de Junho de 1979 e nos termos do art.º 3.º do Decreto Regulamentar Regional n.º 23/77/A
+
+CAP.| ART. ES AL.
+
+Secretarias Regionais das Finanças e da Administração Pública, 4 de Junho de 1979. — O Secretário Regional das Finanças, Raul Gomes dos Santos. —'O
+
+Despesas correntes
+
+Horas extraordinárias
+
+RUBRICAS
+
+SECRETARIA REGIONAL DA ADMINISTRAÇÃO PÚBLICA
+
+GABINETE DO SECRETÁRIO REGIONAL E REPARTI-ÇÃO DOS SERVIÇOS ADMINISTRATIVOS
+
+Aquisição dê serviços-Locação de bens
+
+de 4 de Agosto, são efectuadas as seguintes transferências de verbas no Orçamento da Secretaria Regional da Administração Pública em vigor.
+
+REFORÇOS OU R
+
+INSCRIÇÕES
+
+150 000$00 .
+
+150 000$00
+
+150 000800 150 000800
+
+Secretário Regional da Administração Pública, José Mendes Melo Alves. .

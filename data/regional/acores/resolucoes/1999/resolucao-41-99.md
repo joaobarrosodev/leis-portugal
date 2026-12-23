@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '270'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/41-1999-31017505
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/41-1999-31017505
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c64bdb0d539cacf2bedf89f219f67a9a89e743d4c5a0a78cdbedab0e26bfdc68
+  source_sha256: 46b62fb345c10aa4fb8dc58afa4b8c4d0dadc1e5b6af78ca1062a7e78c0b0aef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:28Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 41/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-012-S0.pdf)
+
+Considerando que as Festas do Senhor Santo Cristo dos Milagres são uma das maiores manifestações de religiosidade dos Açores, na qual participam milhares de pessoas;
+
+Considerando que as Festas do Senhor Santo Cristo dos Milagres têm grande repercussão em termos regionais, nacionais e mesmo internacionais;
+
+Considerando que se torna conveniente melhorar as condições de segurança das iluminações associadas às referidas festas,
+
+Considerando, tinalmente, que a irmandade do Senhor Santo Cristo, Instituição Particular de Solidariedade Social, é a entidade responsável pela organização das referidas festas e pediu ao Governo Regional apoio para aquela melhoria.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Politíco-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- Atribuir à Irmandade do Senhor Santo Cristo dos Milagres uma comparticipação financeira no montante de 5 938 0008, para a aquisição do equipamento eléctrico necessário à montagem, em condições de segurança, de um posto de transformação, destinado a fornecer energia eléctrica às iluminações das festas em honra do Senhor Santo Cristo dos Milagres.
+
+2- A referida comparticipação financeira será processada pelo programa 16 - consolidação e modernização do sector energético, projecto 03 - serviço público e social, do orçamento da Secretaria Regional
+
+da Economia, após licenciamento e apresentação dos documentos comprovativos das despesas efectuadas.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 2 de Março de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

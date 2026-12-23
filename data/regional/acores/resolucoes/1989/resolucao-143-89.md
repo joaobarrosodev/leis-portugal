@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '747'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/143-1989-30946977
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/143-1989-30946977
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d15f792782d2f90e847112286c8961e5310281bc0bfe1f860331987677390964
+  source_sha256: 0ade33a6e848b93f51f765bc75de57def6855e2a48a07a8f14ae466bab852109
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:12Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 143/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-049-S0.pdf)
+
+Considerando que o projecto de "Consolidação e Restauro da Igreja triz da Horta” já foi aprovado e que a acção está inscrita no Plano de Médio Prazo e tem cabimento orçamental nos anos de 1989 e 1990.
+
+Assim, no uso da faculdade conferida pelo artigo
+
+56.2, alínea A), do Estatuto Político- Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+Autorizar a abertura do concurso público, a levar a cabo pela respectiva Comissão Fabriqueira, para arrematação da "Empreitada de consolidação e restauro da Igreja Matriz da Horta”, pelo preço base de
+
+80.676.830$, e com o prazo de execução de doze meses.
+
+Aprovada em Conselho, Angra do Heroísmo, 8 de Novembro de 1989. - O Presidente do Governo, Jodo Bosco Mota Amaral.

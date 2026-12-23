@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '124'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/47-1979-30999353
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/47-1979-30999353
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: df1586f150bf2d074d9ce791f89cbf748b718e00aec66f8f3e482584de4fbed3
+  source_sha256: b221907442c41c2895b0acfd6ebdb0a16db40cc84b016db809c5cdc5cd2e2b49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,149 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:50Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 47/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-016-S0.pdf)
+
+Ao abrigo da resolução n.º 36/79 do Governo Regional dos Açores, de 21 de Junho de 1979 e nos termos do art.º 3.º do Decreto Regulamentar Regional n.º 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no Orçamento da Secretaria Regional das Finanças em vigor:
+
+REFORÇOS OU .
+
+INSCRIÇÕES ANULAÇÕES
+
+SECRETARIA REGIONAL DAS FINANÇAS
+
+GABINETE DO SECRETÁRIO REGIONAL,
+
+SECRETARIA, GABINETE TÉCNICO ,
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Gratificações certas e permanentes 150 V00$0U
+
+Pessoal contratado não pertencente aos quadros | 200 0UU$0U
+
+Alimentação e alojamento
+
+Subsídio de refeição
+
+Deslocações — Compensação de encargos
+
+Aquisição de serviços — Não especificados 371 000800 Outras despesas correntes:
+
+Fundo de maneio 1500 W0S00
+
+Despesas de capital
+
+Investimentos — Maquinaria e equipamento 410 U0U$S00
+
+DIRECÇÃO REGIONAL DO ORÇAMENTO
+
+E CONTABILIDADE
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Gratificações certas e permanentes
+
+DELEGAÇÃO DA CONTABILIDADE PÚBLICA
+
+REGIONAL EM PONTA DELGADA
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Pessoal contratado não pertencente a0s quadros 180 000$00
+
+DELEGAÇÃO DA CONTABILIDADE PÚBLICA
+
+REGIONAL EM ANGRA DO HEROÍSMO
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Pessoal contratado não pertencente aos quadros
+
+REFORÇOS OU
+
+INSCRIÇÕES
+
+DELEGAÇÃO DA CONTABILIDADE PÚBLICA
+
+REGIONAL EM HORTA
+
+Despesas correntes
+
+Remunerações certas e permanentes .
+
+Pessoal contratado não pertencente aos quadros 120 000$00
+
+. DIRECÇÃO REGIONAL DO TESOURO
+
+Despesas correntes
+
+Remunerações certas é permanentes
+
+Gratificações certas e permanentes 30 000$00 |
+
+ENCARGOS E AMORTIZAÇÕES
+
+DE EMPRÉSTIMOS
+
+Despesas correntes .
+
+Juros — Sector público
+
+Empréstimo contraído pela extinta Junta Geral
+
+do Distrito Autónomo de Ponta Delgada, na Junta
+
+de Colonização Interna (Instituto de Reorganização
+
+Agrária), no valor de 8 500 000800, ao juro de 3,5%
+
+(contrato de 23.3.73), pagável em 15 anuidades
+
+(3º. € 4º, prestações) 176 2000800
+
+Empréstimo contraído pela extinta Comissão Regional de Turismo da Ilha Terceira, no Fundo de Turismo no valor de 600 000$00 ao juro de 2,5% (contrato dé 31.12.68) pagável em 12 anuidades (7º. prestação)
+
+“Despesas de capital
+
+Passivos financeiros — Empréstimos a médio e longo prazos
+
+Empréstimo contraído pela extinta Junta Geral
+
+do Distrito Autónomo de Ponta Delgada, na Junta
+
+de Colonização Interna (Instituto de Reorganização
+
+Agrária) no valor de 8 500 000$00, ao juro de 3,5%
+
+(contrato de 23.3.73) pagável em 15 anuidades .
+
+(3º, e 4º, prestações) 344 800$00
+
+Empréstimo contraído pela extinta Comissão Regional de Turismo, da Ilha Terceira, no Fundo de Turismo, no valor de 600 000$00, ao juro de 2,5% (contrato de 31.12.68) pagável em 12 anuidades (7º. prestação)
+
+Secretaria Regional das Finanças, 21 de Junho de 1979. — O Secretário Regional das Finanças, Raul .
+
+Gomes dos Santos.

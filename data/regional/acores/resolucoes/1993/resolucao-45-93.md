@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '255'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/45-1993-30930470
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/45-1993-30930470
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 442c73141c9b5651f64be12bacb6e805a42b8182255857cc07a8c6dedcbb1dac
+  source_sha256: f03f2f5002350e552921b0103552fce73cfcd92a58451b22d03bf7a6b5c9b6b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,133 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:40Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 45/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-015-S0.pdf)
+
+Considerando que é orientação geral do Governo concretizar uma política de contenção das admissões de pessoal, através do controlo do crescimento anual dos efectivos da Administração Regional Autónoma dos Açores;
+
+Considerando que se mostra imperioso suster o crescente recurso aos contratos de trabalho a termo certo, mediante uma rigorosa avaliação, pelos departamentos governamentais, das necessidades reais na admissão de pessoal, privilegiando, inclusivamente, deste modo, maior segurança e estabilidade no emprego.
+
+Assim, ao abrigo dos artigos 12,º e 13.º do Decreto-Lei n.º41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, o Governo resolve:
+
+1- É fixada a quota global de descongelamentos na Administração Regional Autónoma dos Açores, para o ano de 1993, de acordo com o mapa anexo à presente Resolução, da qual faz parte integrante.
+
+2- A utilização pelos serviços das respectivas quotas está condicionada à prévia existência de cobertura orçamental em matéria de pessoal e do esgotamento dos mecanismos de mobilidade previstos na lei, designadamente, a transferência e a permuta.
+
+3- Considerando a evolução das despesas correntes ao longo do ano, bem como o comportamento das receitas, poderão ser cativadas as quotas de descongelamento agora atribuídas, mediante resolução do Governo.
+
+4- Apresente resolução produz efeitos a partir de 1 de Janeiro de 1995.
+
+Aprovada em Conselho, Horta, 24 de Março de 1993.- O Presidente do Governo, João Bosco Mota Amaral.
+
+Anexo
+
+Mapa a que se refere o n.º 1 da resolução
+
+Departamentos Regionais
+
+e serviços dependentes
+
+Grupos de Pessoal
+
+Presidência | SRFPAP
+
+Pessoal docente universitário
+
+Pessoal técnico superior ou
+
+equiparado
+
+Pessoal médico
+
+Pessoal de informática
+
+Pessoal de inspecção
+
+Pessoal técnico ou equiparado
+
+Pessoal de enfermagem
+
+Pessoal téc. diag. e terapôutica
+
+Pessoal técnico profissional
+
+Pessoal técnico de inspecção
+
+Pessoal de educ. e infância
+
+Pessoal administrativo 1(a)
+
+)
+
+Pessoal auxiliar técnico
+
+Pessoal de exploração marítima
+
+Pessoal operário
+
+Pessoal agrícola
+
+Pessoal de apoio gerai
+
+Pessoal auxiliar 2(a)
+
+Pessoal guarda florestal
+
+Pessoal de matadouros
+
+Total
+
+SRJECIE
+
+SREC| SASSS SRTA|SRHOPTC | Total
+
+&
+
+q
+
+g
+
+Eq
+
+[ee o re]
+
+EIN
+
+(
+
+BEN ECA
+
+et—
+
+22 (a)
+
+a
+
+mn
+
+e
+
+60 (a)
+
+8|B
+
+300(a)
+
+q
+
+(a) Descongelamentos que visam suprimir o recurso a contratos de trabalho a termo certo.

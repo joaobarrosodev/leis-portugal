@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1132'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-030-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-030-S1.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-2006-31351331
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-2006-31351331
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-030-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f49fdac536da16f042f2962d726bac1866e7d1c6d28acf20601e7d5102f7d504
+  source_sha256: a9ffd34f0c6cef9cc5f961428bc367ca39739051f360d442d1092cdd7cc2bc32
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:27Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 102/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-030-S1.pdf)
+
+O Programa do IX Governo Regional dos Açores considera a modernização dos serviços públicos um dos vectores
+
+estratégicos da acção governativa, aliada à perspectiva da fulcral aproximação do cidadão à Administração, estabelecendo, para o efeito, um conjunto de medidas de racionalização e modernização dos serviços da Administração Regional Autónoma.
+
+Fundamental, para aquele desiderato, é a existência de instrumentos que permitam aos utentes exprimir a sua opinião sobre a qualidade dos serviços e organismos da administração regional tendo em vista promover a melhoria dos serviços prestados aos cidadãos.
+
+Pretende-se, assim, ao envolver os cidadãos na avaliação do desempenho dos serviços, dirigentes, funcionários, agentes e demais trabalhadores da administração regional detectar desequilíbrios funcionais ou organizacionais que impeçam a excelência da eficiência e qualidade dos serviços públicos na satisfação da necessidade daqueles.
+
+É neste sentido que o Governo Regional reputa essencial dotar os serviços da administração regional dos meios que permitam, aos cidadãos, manifestarem-se em relação à sua administração, fomentando-se, assim, uma cultura de exigência em relação àquela.
+
+Assim:
+
+Nos termos das alíneas e) e r) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Os serviços e organismos da administração regional passam a dispor, obrigatoriamente, de formulários que permitam aos utentes exprimir a sua opinião sobre os serviços, dirigentes, funcionários, agentes e demais trabalhadores, da administração regional, cujo modelo será aprovado por despacho do membro do Governo Regional que tenha a seu cargo a Administração Pública.
+
+2. A disponibilização dos formulários faz-se em espaço próprio devidamente identificado, em todos os locais de atendimento ao público, através de suporte de papel, bem como em suporte digital, na Internet.
+
+3. Os formulários a que se referem os números anteriores serão encaminhados para o departamento do governo que tem a seu cargo a Administração Pública, a quem competirá proceder à sua análise e tratamento e providenciar as medidas consideradas adequadas tendo em conta as opiniões formuladas pelos utentes.
+
+4. Os dirigentes, funcionários, agentes e demais trabalhadores da administração regional devem, de forma eficaz, assegurar obrigatoriamente a sua identificação perante o cidadão.

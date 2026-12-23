@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2244'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-112-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-112-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/99-2011-31810711
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/99-2011-31810711
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-112-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6d22745c02fe98a69a80e94067a8f4ae7e1f8b4fffb600b07b43efc96249a471
+  source_sha256: 072c77b8b557f4521186571b6cd86ed381c1c34b224f67f731cf7943a84b916e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:42Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 99/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-112-S0.pdf)
+
+Considerando que, com a publicação da Lei de Bases da Actividade Física e do Desporto, Lei n.º 5/2007, de 16 de Janeiro, foram definidas as bases das políticas de desenvolvimento da actividade física e do desporto assentes nos princípios da universalidade e da igualdade, da ética desportiva, da coesão e da coordenação, da descentralização e da colaboração;
+
+Considerando que, no desenvolvimento das bases acima referidas, a Assembleia Legislativa Regional aprovou o Decreto Legislativo Regional n.º 21/2009/A, de 2 de Dezembro, que veio definir o quadro geral do apoio a prestar pela administração regional autónoma ao desenvolvimento da actividade desportiva não profissional, da promoção desportiva, da formação dos recursos humanos no desporto, do desporto de alto rendimento, da protecção dos desportistas e das infra -estruturas desportivas no âmbito do desporto para todos e do desporto federado;
+
+Considerando que aquele diploma seguiu, entre outros, os princípios da transparência dos apoios ao associativismo desportivo e da promoção da excelência desportiva;
+
+Considerando, nesse seguimento, que o respectivo artigo 36.º determina a atribuição de prémios de classificação nos desportos colectivos, especificando que as classificações obtidas nos três primeiros lugares de provas organizadas pelas federações internacionais conferem o direito à atribuição aos clubes de prémios de classificação no montante a definir por resolução do Conselho do Governo;
+
+Considerando que o Candelária Sport Clube obteve precisamente a classificação de 3.º lugar na Liga Europeia de Hóquei em Patins, Seniores Masculinos, 2010/2011, na fase final disputada em Andorra de 18 a 21 de Maio de 2011.
+
+Assim, nos termos do n.º 6 do artigo 36.º do Decreto Legislativo Regional n.º 21/2009/A, de 2 de Dezembro, o Conselho do Governo resolve o seguinte:
+
+1 - Atribuir ao Candelária Sport Clube um prémio pela obtenção do 3.º lugar na Liga Europeia de Hóquei em Patins, Seniores Masculinos, 2010/2011.
+
+2 - Determinar que o prémio de classificação mencionado no número anterior é de €
+
+21.600,00 (vinte e um mil e seiscentos euros), a suportar pelo orçamento do Plano Regional de
+
+3 - A presente Resolução entra em vigor no dia seguinte à sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Vila do Corvo, em 13 de Julho de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '173'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-1990-30934307
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-1990-30934307
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c0552539ded3caca0d2767d8a092c15f713c773b18e788fca37d20e31584ff7a
+  source_sha256: 2f979f7a832d0432c04894bc5d0965b7067fadbf427e2b93e89359084793d159
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:53Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 40/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf)
+
+Considerando que se encontra concluído o estatuto para a remodelação do Hospital de Angra do Heroismo e sendo de toda a conveniência iniciar com rapidez as correspondentes obras.
+
+Assim, ao abrigo dos artigos 229.8, n.º 1, alinea
+
+g) da Constituição, 104.º do Estatuto Político - Administrativo da Região, do Decreto-Lei n.º
+
+171/83, de 2 de Maio, e em execução dosartigos 10.º e 14.2 do Decreto-Lei n.º 845/76, de 11 de Dezembro, com a redacção que lhe foi dada pelos Decreto-Lei n.ºs 154/83, respectivamente de 12 de Abril de 23 de Novembro, o Governo resolve:
+
+1 - Declarar a utilidade pública, com carácter de urgência, da expropriação das parcelas de terreno cons— tantes da planta anexa localizadas na freguesia da Conceição, concelho de Angra do Heroísmo, bem como de todos os direitos celas inerentes, as quais são necessárias paraaobra de "Remodelação e Ampliação do Hospital de Angra do Heroismo - Construção dos Blocos D, e F", a realização através da Secretaria Regional da Habitação e Obras Públicas.
+
+2 -— Autorizar, nos termos do n.º 1 do artigo 17.8 do citado Decreto-Lei n.º 845/76, a dita Secretaria Regional a tomar posse administrativa das referidas parcelas, por se considerar a mesma posse indispensável ao início dos trabalhos necessários à execução e concretização da mencionada obra.
+
+Aprovada em Conselho, Angra do Heroismo, 21 de Fevereiro de 1990. - O Presidente do Governo, João Bosco Mota Amaral.
+
+a, vs e] Sm
+
+ERES
+
+Con: tRuçÃO 065 BUM E tes)
+
+p
+
+Es
+
+SÊ
+
+Es
+
+Ei
+
+“ss
+
+ã
+
+EaD
+
+E
+
+[E]

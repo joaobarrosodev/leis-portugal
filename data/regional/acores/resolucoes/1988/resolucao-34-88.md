@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '108'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/34-1988-30934345
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/34-1988-30934345
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 87d33a220b4906b455c021494839abe41b0786f1d89c6a9a372bd4382eba39e6
+  source_sha256: 3ec38908fca0d5f4d08df936ad47e831d50f0b28e2fd307da63500962a342084
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:53Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 34/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-009-S0.pdf)
+
+Considerando a necessidade de permitir à SAT A-Air
+
+“Açores o equilíbrio económico-financeiro indispensável à prossecução dos seus objectivos, conforme está previsto no Programa 60 do Plano para 1988;
+
+O Governo resolve:
+
+1 - Atribuir à SATA-Air Áçores, a indemnização compensatória mensal de 40 000 000$00 durante os meses de Março a Dezembro de 1988.
+
+2 - O monte da indemnização compensatória será processada pelo orçamento da Secretaria Regional dos Transportes e Turismo, Programa 60, Capítulo 40, Classificação Económica 39.00 - 39.99 Diversos.
+
+Aprovada em Conselho, Angra do Heroísmo, 10 de Fevereiro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

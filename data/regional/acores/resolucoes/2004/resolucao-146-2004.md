@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1366'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-2004-31223894
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-2004-31223894
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0e201d21a2f6c17ac164382a528763bb84c777748b2a6eed22422fabf0ecd1ae
+  source_sha256: 4352c6d8763646e6e0db342e6e464f720d842b406dbe3089a736bceaa0d01bec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:00Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 146/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf)
+
+Considerando que pela Resolução n.º 90/2003, de 10 de Julho, o Governo Regional autorizou a abertura de concurso público para a realização da empreitada de Construção da Escola Básica dos 2.º e 3.º Ciclos e Ensino Artístico (S. Carlos), Angra do Heroísmo;
+
+Considerando que a tramitação concursal se encontra em fase de conclusão;
+
+Considerando que, por Acórdão do Tribunal Central Administrativo, datado de 14 de Setembro de 2004, e proferido no âmbito do recurso n.º 215/2004, foi negado provimento ao recurso interposto por um dos concorrentes;
+
+Considerando, que importa imprimir celeridade e flexibilidade aos processos administrativos de forma a atingir o objectivo de eficácia orçamental;
+
+Assim, no uso das competências conferidas pela alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto na alínea e) do n.º 1 e do n.º 2 do artigo 9.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro, na alínea a) do n.º 1 do artigo
+
+17.º do Decreto Regulamentar Regional n.º 9/2004/A, de 26 de Março, em conjugação com o disposto nos artigos 4.º e 27.º do Decreto-Lei n.º 197/99, de 8 de Junho, e nos artigos
+
+110.º e 116.º do Decreto-Lei n.º 59/99, de 2 de Março, o Conselho do Governo Regional resolve o seguinte:
+
+1. Delegar competências no Secretário Regional da Educação e Cultura para adjudicar a empreitada de “Construção da Escola Básica dos 2.º e 3.º Ciclos e Ensino Artístico (S. Carlos), Angra do Heroísmo”, autorizar a correspondente despesa, bem como para aprovar a minuta do contrato a celebrar e nele outorgar em representação da Região Autónoma dos Açores e, ainda, para praticar todos os demais actos que, nos termos da lei, sejam cometidos à entidade adjudicante.
+
+2. A presente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 30 de Setembro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

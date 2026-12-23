@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '709'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-1992-30942996
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-1992-30942996
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 660f66f818e7b31ca783f9ee23a3f3ed7ce566f6da25c3b4ada67ce03a2fd47e
+  source_sha256: 143266cc75ecaf41f35f78f51de691cbf16e2883f30da41bf593c146b7190b69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,59 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:37Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 47/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S0.pdf)
+
+Considerando que é essencial assegurar o funcionamento do Posto de Turismo de Santa Maria, em conformidade com o movimento diário de passageiros no aeroporto desta ilha;
+
+Considerando que o horário normal de trabalho em vigor não é adequado para aquele efeito, impondo-se, portanto, a aprovação de um horário específico, aplicável à funcionária em serviço no referido Posto;
+
+Manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Administração Interna, das Finanças e Planeamento e do Turismo e Ambiente e ao abrigo do disposto nos n.ºs 2 e 3 do artigo 11.º do Decreto-Lei nº 187/88, de 27 de Maio, o seguinte:
+
+###### Artigo 1.º
+
+1. É aprovado um horário de trabalho específico, para os funcionários e agentes em serviço no Posto de Turismo de Santa Maria, da direcção regional de Turismo, assim estruturado:
+
+28 feira... stream 07h00 - 10h30
+
+16h30 - 20h00
+
+32 e 43 feiras... 09h00 - 11h30
+
+13h00 - 17h30
+
+5.º feira... 07h00 - 1toh3o
+
+16hoo - 19h30
+
+62 feira... seremos 09h00 - 12h30
+
+16h00 - 19h30
+
+2. O horário aprovado nos termos do número anterior é válido para o período que decorre de 29 de Março a 24 de Outubro.
+
+###### Artigo 2.º
+
+Este diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretarias Regionais da Administração Interna, das Finanças e Planeamento e do Turismo e Ambiente.
+
+Assinada em 6 de Maio de 1992.
+
+O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional do Turismo e Ambiente, Eugénio Manuel Pereira Leal.

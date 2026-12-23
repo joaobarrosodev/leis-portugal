@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '610'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/85-1999-31018902
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/85-1999-31018902
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 255c97b9f3ba571b5c3cf8a65c5322721069d6d8566bb65492ffce342c1ccef2
+  source_sha256: 8efd6094fb4fbe54f8f73e8ae3d4eb10f85ba1f2ce62d1f3576643ac8ecc441c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:34Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 85/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-018-S0.pdf)
+
+Considerando a solicitação, pelo Centro Paroquial de Bem Estar de São José, de cedência de uma parcela de terreno para construção de uma creche e jardim de infância, na zona do Lajedo, na freguesia de São José, Ponta Delgada;
+
+Considerando que a Região Autónoma dos Açores é titular de um prédio urbano sito ao Lajedo, na freguesia de São José, com a área de 10.981,21 m2, descrito na Conservatória do Registo Predial de Ponta Delgada com o número 806/São José e omisso na respectiva matriz predial;
+
+Considerando o interesse em dotar aquela zona de expansão de Ponta Delgada de infraestruturas capazes de responder às necessidades dos residentes na área em questão;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuio--Político Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Fundação Centro Paroquial de Bem Estar Social de São José, de uma gleba de terreno com a área de
+
+3.750 m2, sito à Rua Professor Luciano Mota Vieira, Lajedo, freguesia de São José, em Ponta Delgada, a desanexar do prédio urbano propriedade da Região Autónoma dos Açores, descrito na Conservatória do Registo Predial de Ponta Delgada com o número 806/São José e omisso na respectiva matriz predial por se destinar à construção urbana, nas seguintes condições:
+
+a) A cessionária terá de inicial e concluir a construção nos prazos máximos de um e três anos, respectivamente, sob pena de a área cedida reverter para a Região Autónoma dos Açores;
+
+b) No terreno a ceder não poderá ser dado fim diterente do que motivou a presente cessão, sob pena de reversão;
+
+c) A reversão a que se refere as alíneas anteriores será efectuada por despacho conjunto dos Secretários Regionais da Presidência para as Finanças e Planeamento e da Habitação e Equipamentos.
+
+2. Detegar, na Chefe de Gabinete do Secretário Regional da Habitação e Equipamentos, ou em quem ela designar, poderes para outorgar no auto de cessão, em nome e representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho do Governo, Horta, 20 de Abril de 1999. - O Presidente do Governo, Em Exercício, Roberto de Sousa Rocha Amaral.

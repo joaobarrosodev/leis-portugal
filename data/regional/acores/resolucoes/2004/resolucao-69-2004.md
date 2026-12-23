@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '902'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-025-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/69-2004-31189455
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/69-2004-31189455
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 768ca21d779972503a797dfbe08345592fa68d26973acacf47926105550e1620
+  source_sha256: bae8a472d9a0a3136b9539bfb6ca7c40558fe01e31bfcf509721b053b61135fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:53Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 69/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-025-S0.pdf)
+
+Nos termos do n.º 1 do artigo 7.º, em conjugação com o disposto nos artigos 17.º e seguintes do Decreto Regulamentar Regional n.º 29/2000/A, de 13 de Setembro, e mediante o parecer favorável da Comissão Regional do Mercado Social de Emprego, o Conselho do Governo resolve:
+
+1. Atribuir à GARÇATAÍNHA – Associação de Desenvolvimento e Solidariedade de Ponta Garça e Ribeira das Taínhas, pessoa colectiva n.º 512 073 112, com sede na Rua Professor Eduíno Terra Vargas, s/n, freguesia de Ponta Garça, concelho de Vila Franca do Campo, à qual foi reconhecido o estatuto de empresa de inserção, no âmbito do Mercado Social de Emprego, um apoio financeiro no montante total de 84 435,21 € (oitenta e quatro mil, quatrocentos e trinta e cinco euros e vinte e um cêntimos), referente ao processo de inserção de sete desempregados em situação de desfavorecimento face ao mercado de trabalho, descriminado da seguinte forma:
+
+• Apoio financeiro ao investimento
+
+. Montante não reembolsável - € 5 804,40 . Montante reembolsável - € 2 902,20, sob a forma de empréstimo, sem juros, por sete anos, incluindo dois de carência.
+
+• Apoio financeiro ao funcionamento
+
+. Comparticipação da remuneração decorrente do contrato de trabalho a termo certo
+
+- € 75 728,61, sendo ajustado em cada
+
+ano civil ao valor do salário mínimo, com o acréscimo previsto para a Região.
+
+2. Atribuir ao Centro Paroquial de Assistência de Santo Antão, pessoa colectiva n.º 512 015 481, com sede no Largo de Santa Rosa, freguesia de Santo Antão, concelho de Calheta, à qual foi reconhecido o estatuto de empresa de inserção, no âmbito do Mercado Social de Emprego, um apoio financeiro no montante total de 56 074,08 € (cinquenta e seis mil, setenta e quatro euros e oito cêntimos), referente ao processo de inserção de 3 desempregados em situação de desfavorecimento face ao mercado de trabalho, descriminado da seguinte forma:
+
+• Apoio financeiro ao investimento
+
+. Montante não reembolsável - € 9 132,26
+
+• Apoio financeiro ao funcionamento
+
+. Comparticipação da remuneração decorrente do contrato de trabalho a termo certo - € 31 994,45, sendo ajustado em cada ano civil ao valor do salário mínimo, com o acréscimo previsto para a Região.
+
+• Prémio de integração - € 14 947,37
+
+3. Os apoios referidos nos números anteriores constituem encargo do orçamento privativo do Fundo Regional do Emprego.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 2 de Junho de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

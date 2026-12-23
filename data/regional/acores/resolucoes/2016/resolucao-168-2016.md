@@ -25,12 +25,13 @@ publication:
   series: I
   supplement: null
   pages: 4181-4182
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-149-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2016-149-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/168-2016-105636080
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/168-2016-105636080
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-149-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3811dc0e3dbfbf43a5e22c6260768b1b871361f3813c0094315e9250713330b1
+  source_sha256: 5875a40e135485e2e51008883c9b94e2c45bfb5ed21c66dce849845e980ea769
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +76,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:56Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 168/2016
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2016-149-S0.pdf)
+
+Pela Resolução do Conselho do Governo n.º 146/2016, de 29 de setembro, foi autorizada a abertura de um concurso público destinado à formalização de contrato de empreitada de obras públicas referente à «Empreitada de execução da Casa dos Vulcões, na ilha do Pico», com o preço base de € 1.700.000,00 (um milhão e setecentos mil euros) e o prazo de execução de 450 dias;
+
+A referida Resolução delegava no membro do Governo Regional competente em matéria de ambiente um conjunto de poderes cometidos à entidade adjudicante no âmbito do procedimento;
+
+Com a entrada em funções do XII Governo Regional e considerando a estrutura orgânica estabelecida pelo Decreto Regulamentar Regional n.º 9/2016/A, de 21 de novembro, importa delegar tais poderes na Secretária Regional da Energia, Ambiente e Turismo;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas a), d) e e) do n.º 1 do artigo
+
+90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas do artigo 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 4/2015, de 7 de janeiro, da alínea e) do n.º 1 e do n.º 2 do artigo
+
+20.º do Decreto Legislativo Regional n.º 1/2016/A, de 8 de janeiro, e da alínea a) do n.º 1 do
+
+artigo 15.º do Decreto Regulamentar Regional n.º 2/2016/A, de 11 de fevereiro, e ainda dos n.ºs 1 e 3 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, e do n.º 1 do artigo 8.º do Regime Jurídico dos Contratos Públicos na Região Autónoma dos Açores, aprovado pelo Decreto Legislativo Regional n.º 27/2015/A, de 29 de dezembro, o Conselho do Governo resolve:
+
+1- Delegar na Secretária Regional da Energia, Ambiente e Turismo, com a faculdade de subdelegar, com exclusão, quanto a esta, da adjudicação, as competências para aprovar as peças do procedimento e a realização da correspondente despesa, nomear o júri e mandar publicar o anúncio de abertura do concurso público, proceder à audiência prévia dos concorrentes e à adjudicação, aprovar a minuta do contrato a celebrar e nele outorgar em representação da Região, bem como praticar todos os restantes atos atinentes ao procedimento de Concurso Público n.º 31/DRA/2016 relativo à «Empreitada de execução da Casa dos Vulcões, na ilha do Pico», autorizado pela Resolução do Conselho do Governo n.º 146/2016, de 29 de setembro, e que, nos termos da lei, sejam cometidos à entidade adjudicante.
+
+2- Ratificar todos os actos que tenham sido praticados pela Secretária Regional da Energia, Ambiente e Turismo, no âmbito do referido procedimento.
+
+3- A presente resolução produz efeitos à data da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 16 de dezembro de 2016. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

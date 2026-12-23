@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3342'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-167-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-167-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/143-2011-31823617
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/143-2011-31823617
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-167-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f0cdf7612607ab7ee864fb11afa9a07dcdae9fea9b45fdc31ab4e4e6c9c16238
+  source_sha256: f388a7bad47fd41e9e073252a94fc2be2a3b977088ff0e4b72f4ea79a06b47f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:45Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 143/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-167-S0.pdf)
+
+Considerando que, presentemente, por força do disposto na Resolução do Conselho do Governo Regional n.º 228/95, de 28 de Dezembro, e na Portaria n.º 12/96, de 7 de Março, alterada pela Portaria n.º 42/97, de 26 de Junho, as receitas provenientes das coimas por contraordenações ao Código da Estrada, seus regulamentos e legislação complementar, resultantes de infrações ocorridas em território regional, revertem em 40% para a Região Autónoma dos Açores, em 36 % para a Polícia de Segurança Pública (PSP) e Guarda Nacional Republicana (GNR) e em 24% para o Fundo Regional dos Transportes;
+
+Considerando que a afetação do produto das coimas à PSP e GNR, nos termos anteriormente referidos, tinha como objectivos primordial reforçar a sua capacidade financeira tendo em vista a realização dos investimentos necessários ou indispensáveis ao cumprimento das respectivas missões de fiscalização, ordenamento e disciplina do trânsito na Região Autónoma dos Açores;
+
+Considerando que o regime instituído não tem cumprido os seus propósitos, na medida em que o produto das coimas que é afeto àquelas forças de segurança não tem sido materializado, de forma proporcional e eficaz, na aquisição dos meios e equipamentos necessários ao cumprimento das suas missões, conforme, aliás, foi recentemente reconhecido pela Assembleia Legislativa da Região Autónoma dos Açores na sua Resolução n.º 9/2011/A, de 11 de Maio;
+
+Considerando que, nos termos do Estatuto Político-Administrativo da Região Autónoma dos Açores e da Lei de Finanças das Regiões Autónomas, as multas e as coimas resultantes de infrações ocorridas no território da Região constituem receita desta, pelo que a sua afetação, ainda que parcial, a outras entidades, como sejam a PSP e a GNR, deverá acautelar a concretização efectiva dos fins de interesse público que lhe estão subjacentes.
+
+Considerando que a Assembleia Legislativa da Região Autónoma dos Açores, na resolução anteriormente referida, recomenda ao Governo Regional dos Açores a criação de um novo modelo de afetação de receitas provenientes das coimas por contraordenações ao Código da Estrada, seus regulamentos e legislação complementar, às unidades da PSP e da GNR sedeadas na Região, que assegure o financiamento efectivo das despesas de investimento, em bens móveis e imóveis, que aquelas tenham necessidade de efectuar para melhorar a sua capacidade operacional no território regional;
+
+Considerando que de acordo com aquela resolução o novo modelo deve considerar como receita do Fundo Regional dos Transportes a que atualmente reverte a favor das forças de segurança, passando este organismo a assegurar, em condições a definir contratualmente
+
+com as unidades da PSP e GNR sedeadas na Região, o financiamento das despesas de investimento anteriormente referidas.
+
+Assim, nos termos da alínea b) do n.º 2 do artigo 19.º e das alíneas a) e f) do n.º 1 do artigo
+
+90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 – As receitas provenientes das coimas por contraordenações ao Código da Estrada, seus regulamentos e legislação complementar, resultantes de infrações ocorridas no território da Região Autónoma dos Açores, são cobradas pelo Fundo Regional dos Transportes e revertem:
+
+a) Em 40% para a Região Autónoma dos Açores;
+
+b) Em 60% para o Fundo Regional dos Transportes.
+
+2 – O Fundo Regional dos Transportes afetará 50% do montante das receitas referidas na alínea b) do número anterior ao financiamento de despesas de investimento, em bens móveis e imóveis, que as unidades da Polícia de Segurança Pública e da Guarda Nacional Republicana sedeadas na Região Autónoma dos Açores tenham necessidade de efectuar para melhorar a sua capacidade operacional no território regional.
+
+3 – O montante resultante da aplicação da percentagem referida no número anterior é repartido pela Polícia de Segurança Pública e pela Guarda Nacional Republicana na proporção da sua contribuição para a receita arrecadada em cada ano pelo Fundo Regional dos Transportes.
+
+4 – Os demais termos e condições a que deve obedecer o financiamento referido no n.º 2 constarão de protocolo a celebrar pelo Fundo Regional dos Transportes com a Polícia de Segurança Pública e com a Guarda Nacional Republicana.
+
+5 – As minutas dos protocolos carecem da aprovação prévia dos membros do Governo Regional responsáveis pelas finanças e transportes terrestres.
+
+6 – É revogada a Resolução do Conselho do Governo Regional n.º 228/95, de 28 de Dezembro, assim como a Portaria n.º 12/96, de 7 de Março, alterada pela Portaria n.º 42/97, de 26 de Junho.
+
+7 – A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto, em 28 de Outubro de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

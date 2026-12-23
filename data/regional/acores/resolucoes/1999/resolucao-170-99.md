@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1235'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/170-1999-31013802
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/170-1999-31013802
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5a1de8abc00d79e0d443dd918c10dad5ed511bd1a04db304bcc03ce6f528edc8
+  source_sha256: 7cf05a3cb92524851aa455eafc4c4b2e2fa332655c3350b2c290747885d0c5b4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:13Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 170/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-046-S0.pdf)
+
+Considerando que, a convite de Sua Excelência o Primeiro Ministro do Governo da República de Cabo Verde, uma comitiva do Governo Regional dos Açores, acompanhada de um grupo de empresários açorianos, deslocou-se àquele país, entre 3 e 10 de Março de 1999.
+
+Considerando que dos contactos então estabelecidos e no interesse manifestado de intensificar as relações entre aquele país e a Região Autónoma dos Açores, do ponto de vista político, económico e cultural, ficou prevista a deslocação de membros do Governo da República de Cabo Verde e empresários cabo-verdianos aos Açores, em inícios do mês de Outubro de 1999.
+
+Tendo em conta a envolvência da Secretaria Regional da Economia na organização desta iniciativa e a sua forte componente empresarial.
+
+Assim, no uso dos poderes que lhe são conferidos pela alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- As despesas decorrentes da visita da missão empresarial de Cabo Verde aos Açores serão suportadas pela Secretaria Regional da Economia, através do programa 9 — desenvolvimento industrial, projecto 02 — serviços de apoio às empresas.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Santa Cruz da Graciosa, 4 de Novembro de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

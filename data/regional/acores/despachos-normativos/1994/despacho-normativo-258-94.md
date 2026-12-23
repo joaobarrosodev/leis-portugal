@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '754'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-048-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/258-1994-30920865
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/258-1994-30920865
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 10b0726b7a740a94e56d2241378d81accbf5b5c375667e45c4477dbb5edb81af
+  source_sha256: d758b910beecee55aba8965f3033f8a41c65c77da6fedebee3cf9a4bc4d4318a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:50Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 258/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-048-S0.pdf)
+
+Ao abrigo do disposto no n.º2 do artigo 1.º do Decreto-Lei n.º 420/80, de 29 de Setembro, conjugado com o artigo 43.º do Decreto-Lei n.º 48912, de 18 de Março de 1969, e com o nº 2 do artigo 160.º do Decreto-Lei n.º 422/89, de 2 de Dezembro, e mediante proposta da Secretaria Regional das Finanças, Planeamento e Administração Pública, determino o seguinte:
+
+1- EautorizadooClube Asas do Atlântico, com sede no Aeroporto de Santa Maria, Ilha Santa Maria, a explorar, na sua sede, uma modalidade de jogo denominada de Tômbola, pelo prazo de um ano, eventualmente renovável por iguais períodos, caso se mantenham os pressupostos de emissão da mesma licença.
+
+O jogo agora autorizado, que constitui uma modalidade afim de jogo de fortuna ou azar, não envolve a emissão de bilhetes, nem poderá ter prémios representados em dinheiro, obedecendo, ainda às seguintes regras:
+
+mn
+
+'
+
+a) Os prémios a atribuir serão constituídos, exclusivamente, por electrodomésticos ou produtos similares;
+
+b) Paraconcorrer, é necessário compraruma senha, onde estão inscritos determinados números;
+
+c) O sorteiro dos prémios é feito através de um conjunto de bolas numeradas, de modo a que estas perfaçam um número, ao qual corresponderá um prémio determinado.
+
+3- A Tômbola pode funcionar de 2.º a 6.º feira, entre 20e as 24 horas, e aos Sábados e Domingos, entre ast5eas24 horas.
+
+4- Duranteo funcionamento da tômbola, estará sempre presente, pelo menos, um elemento da direcção do Clube Asas do Atlântico, ou um responsável por esta indicado, ao qual caberá zelar pelo correcto desenrolar do jogo.
+
+5- Qualquer situação não prevista fica sujeita a decisão da direcção do Clube Asas do Atlântico, precedida sempre de parecer favorável do Govemo Regional.
+
+6- Para efeitos de fiscalização do jogo, deve o Clube Asas do Atlântico manter um registo actualizado, donde conste, por cada dia, o número de senhas vendidas e o valor correspondente, os números sorteados, os prémios atribuídos e o nome das pessoas premiadas.
+
+7- O jogo fica sujeito à fiscalização da Inspecção Administrativa Regional, ao abrigo do n.º 2 do artigo 1.º do Decreto Regulamentar Regional n.º 11/91/1A, de 11 de Abril.
+
+23de Novembro de 1994. - O Presidente do Governo, João Bosco Mota Amaral.

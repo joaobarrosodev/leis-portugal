@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '882'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-2013-31958986
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-2013-31958986
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dc0bc5925143017aa323fbb337cf8136f370b000a78290f0524b98564691153e
+  source_sha256: c148d5dad07e50e3660137eed6f5cc7b28bd985e6deaa8227db07e5c59c89308
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:07Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 67/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf)
+
+A Resolução do Conselho do Governo n.º 46/2008, de 8 de abril, fixou os valores das taxas a cobrar pela emissão das licenças de operador marítimo-turístico e pelos averbamentos a efetuar após a sua emissão.
+
+Desde então, as referidas taxas não foram atualizadas, pelo que importa proceder à sua atualização.
+
+Nesta conformidade, os valores das taxas constantes do n.º 1 da citada resolução são atualizados com base no índice médio da inflação regional. Contudo, atendendo ao atual momento de crise económica, o Governo Regional considera ser de estabelecer um período transitório, fixando uma taxa no montante de 50% do valor atualizado, de modo a reduzir os encargos das empresas e a incrementar a atividade marítimo-turística.
+
+Assim, nos termos da alínea b) do n.º 1 do artigo 89.º e da alínea l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugados com o disposto no artigo 7.º do Decreto Legislativo Regional n.º 23/2007/A de 23 de outubro, o Conselho do Governo resolve:
+
+1- Após a entrada em vigor da presente resolução e até 31 de dezembro de 2014, os valores das taxas a cobrar pela emissão das licenças de operador marítimo-turístico e pelos averbamentos a efetuar após a sua emissão, são os seguintes:
+
+Emissão de licença - € 122,14
+
+Averbamento - € 35,70
+
+2- A partir de 1 de janeiro de 2015, os valores das taxas a cobrar pela emissão das licenças de operador marítimo-turístico e pelos averbamentos a efetuar após a sua emissão, são os seguintes:
+
+Emissão de licença - € 244,28
+
+Averbamento - € 71,40
+
+3- É revogada a Resolução n.º 46/2008, de 8 de abril.
+
+4- A presente resolução entra em vigor no dia seguinte à sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 12 junho de 2013.
+
+- O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

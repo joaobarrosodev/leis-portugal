@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1238'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/177-1999-31013793
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/177-1999-31013793
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 42a1cd4734fa5d9fd5f9323c40b7e7630cbd39ae722db352dcd4d29c6133f977
+  source_sha256: 7cf05a3cb92524851aa455eafc4c4b2e2fa332655c3350b2c290747885d0c5b4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:12Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 177/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-046-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de uma parcela de terreno, com a área de
+
+18.300 m2, sita ao Aeroporto de Santa Maria, em Vila do Porto, ilha de Santa Maria.
+
+Considerando que, nos termos do procedimento por negociação sem publicação prévia de anúncio, subsequente ao concurso público para a selecção da entidade idónea para a implantação de um empreendimento turistico no Aeroporto de Santa Maria, se prevê, como medida de apoio a esse investimento, a cedência pela Região Autónoma dos Açores, a título definitivo e gratuito, da referida parcela de terreno à entidade seleccionada;
+
+Considerando, por último, que foi seleccionada como entidade idónea para a implantação do referido empreendimento turístico a Sociedade Praia de Lobos — Empreendimentos Turísticos, SA;
+
+Assim, no uso da faculdade que lhe é conferida pela alinea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Ceder a título definitivo e gratuito, ao abrigo do regime instituído pelo Decreto-Lei n.º 97/70, de 13 de Março, à So-ciedade Praia de Lobos — Empreendimentos Turísticos, SA uma parceta de terreno, com a área de
+
+18.300 m2, sita ao Aeroporto de Santa Maria, em Vila do Porto, ilha de Santa Maria, descrita na respectiva Conservatória do Registo Predial sob o n.º 01410 a favor da Região Autónoma dos Açores pela Inscrição G-1, - Ap-01, de 18.01.99, com vista à implantação de um empreendimento turístico.
+
+2. A cessionária obriga-se a construir e a explorar o em--preendimento turístico de acordo com as condições fixadas no caderno de encargos do procedimento concursal referido, que aqui se dão por reproduzidas.
+
+3. A parcela de terreno em causa reverterá para a Re gião Autónoma dos Açores, livre de ónus ou encargos, se a entidade cessionária não construir o empreendimento turístico a que se encontra obrigada, de acordo com as condições acima referidas, ou se deixar de cumprir, culposamente, as condições ou encargos a que se obrigou no âmbito do procedimento concursal a que se fez referência anteriormente, ficando ainda sujeita às penas contratuais previstas no mencionado caderno de encargos, até à data em que se efectue a reversão.
+
+4. Construído o empreendimento turístico em causa, o prédio urbano reverterá para a Região Autónoma dos Açores, igualmente livre de ónus ou encargos, se a entidade cessionária não proceder à respectiva exploração ou se deixar de cumprir, culposamente, as condições ou encargos a que se obrigou de acordo com o procedimento concursal em causa, ficando, de
+
+igual modo, sujeita às penas contratuais previstas no respectivo caderno de encargos, até à data em que se efectue a reversão.
+
+5. No caso de reversão, a Região Autónoma dos Açores Indemnizará a entidade cessionária, nos termos do disposto no n.º 2 do artigo 2.º do citado Decreto-Lei n.º 97/70, de 13 de Março, não podendo a indemnização exceder 70% do custo da construção já suportado, a pagar em quinze prestações anuais, de igual montante, sem juros.
+
+6. O auto da presente cessão será elaborado pela Direcção de Serviços do Património, constituindo titulo bastante para a realização dos necessários registos.
+
+Aprovada em Conselho do Governo, Santa Cruz da Graciosa, 4 de Novembro de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

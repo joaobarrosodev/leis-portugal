@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '271'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-1991-30933672
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-1991-30933672
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7a806a705c3df0c51cdd77451c663e4a6e3a75dfe403736323c18ca07f475bc6
+  source_sha256: a749b6e91159933d4f962e9a6b0b9d7c7cbf0ca96fc57d8f4c2f5ed1ebb6397e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:50Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 55/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-012-S0.pdf)
+
+Considerando que importa, face ao agravamento dos custos de produção da indústria de panificação, rever os preços do pão;
+
+Considerando que os produtos alimentares derivados do trigo continuam a ter um elevado peso na estrutura da despesa das familias e que não é conveniente agravar o custo de vida das populações;
+
+Considerando, ainda, que a prática de manter preços uniformes em todas as ilhas, incluindo as que não dispõem de moagens, deverá prosseguir;
+
+Considerando, finalmente, que o regime de preços declarados para o pão de 47 gramas deverá manter-se.
+
+Assim, ao abrigo da alínea 9) do n.º 1 do artigo 229.º da Constituição, o Governo resolve:
+
+1- O pão de farinha espoada do tipo 75 será fabricado em unidades de pão de 47 gramas, 217 gramas, 450 gramas e 800 gramas, respectivamente.
+
+2- O Fundo Regional de Abastecimento pagará às moagens um diferencial de 9$23 por quilograma de farinha do tipo 75, vendida em sacos de 50 quilos e exclusivamente para fabrico de pão, às indústrias de panificação devidamente licenciadas.
+
+3 - O Fundo Regional de Abastecimento suportará, ainda, as despesas de colocação da farinha nas ilhas sem moagem, contra documentos comprovativos.
+
+4 - Os preços máximos de venda ao público de pão, nas padarias e outros postos de venda a retalho, são os seguintes:
+
+Peso Preço Unitário PreçoKg
+
+217 gramas 27850 127$00
+
+450 gramas 55$00 122$00
+
+800 gramas 98$00 122$00
+
+5 - A venda pela indústria de panificação de pão em unidades de 47 gramas fica sujeita ao regime de preços declarados, previsto na Portaria n.º 17/86, de 25 de Março.
+
+6 - São livres os preços de venda do pão de tipo regional e de outros tipos não especificados na presente resolução.
+
+7 - Na venda ao domícilo, poderão acrescer aos preços agora aprovados as seguintes importâncias por unidade:
+
+47 gramas... t$00
+
+217 gramas 1$50
+
+450 gramas 2$00
+
+800 gramas .. 2800
+
+SECRETARIA
+
+8 - Constitui crime de especulação, punivel nos termos da legislação em vigor, a venda do pão por preço unitário ou por quilograma superior ao estipulado ou aprovado nos termos da presente Resolução, bem como a venda de pão em unidades de peso diferentes das previstas e da qual resulte preço por quilograma superior aos preços em vigor.
+
+9 - São revogados os n.ºs 3 a 10 da Resolução n.º 3/90, de 2 de Janeiro.
+
+10 - Esta resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 20 de Fevereiro de 1991. - O Presidente do Governo, João Bosco Mota Amaral.

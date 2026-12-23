@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '320'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/57-1991-30934276
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/57-1991-30934276
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 055c1750526afa1a4c8073704572a1cb3af6ada89c527463b50c243d20271bf4
+  source_sha256: 37c382ed9211739f01b8c9b3f35c50650a5101e4993853c4b4da164de501eb77
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:51Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 57/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-013-S0.pdf)
+
+Ao abrigo dos artigos 3º e 4.º do Decreto Legislativo Regional n.º 20/90/A, de 17 de Dezembro, conjugados com o disposto no n.º 2 do Artigo 101.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Proceder à emissão ao par de um milhão de obrigações, no valor nominal de 1 000$ cada uma.
+
+2 - Em cada período semestral, a taxa de juro aplicável será a taxa base anual reportada ao antepenúlimo dia útil do semestre anterior, arredondada para 1/16 do ponto percentual superior e acrescida de 15/8 dos pontos percentuais.
+
+3 - A taxa base é a taxa anual nominal, convertível semestralmente, equivalente à taxa anual média efectiva das doze últimas colocações de Bilhetes do Tesouro, de qualquer prazo, ponderada pelos respectivos montantes.
+
+4 - Os juros serão pagos semestral e partecipadamente.
+
+5 - A duração máxima do empréstimo é de sete anos.
+
+6 - A amortização será efectuada por redução ao valor nominal, em 4 prestações semestrais e iguais de 250 000 000$, com início no 11.º semestre a contar da data de admissão.
+
+7 - O Secretário Regional das Finanças e Planeamento fica mandatado para praticar todos os actos e celebrar todos os contratos necessários à efectivação do empréstimo.
+
+[o
+
+Aprovada em Conselho, Horta, 12 de Março de 1991. - O
+
+Presidente do Govemo, João Bosco Mota Amaral.

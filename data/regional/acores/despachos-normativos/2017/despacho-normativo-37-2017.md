@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: 2699-2699
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-125-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-125-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/37-2017-114381080
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/37-2017-114381080
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-125-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 24862e3cd91fb9df576f18f47867d3ad9495aed576d0f5f4c61a9e3c112ba1f9
+  source_sha256: 142d8dffb953fe58e250ef027897e4f2b5e2bbd16928656722fc283af83e84a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:22Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 37/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-125-S0.pdf)
+
+Considerando as recentes variações no mercado internacional das cotações de referência dos produtos petrolíferos e energéticos, justifica-se proceder a um ajustamento no Preço Máximo de Venda ao Público (PMVP) do gasóleo rodoviário e do fuelóleo.
+
+Assim, nos termos conjugados do artigo 3.º e 8.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de março, do artigo 1.º da Portaria n.º 45/2016, de 13 de maio, e do artigo 2.º do anexo à Resolução n.º 15 /2010, de 27 de janeiro, manda o Governo Regional, pelo Vice-Presidente do Governo Regional e pelos Secretários Regionais dos Transportes e Obras Públicas e da Energia, Ambiente e Turismo, o seguinte:
+
+1 – Fixar os seguintes preços máximos de venda ao público dos combustíveis líquidos:
+
+) Gasolina sem chumbo I.O. 95 octanas, classificada pelos códigos da Nomenclatura Combinada a
+
+(NC) 2710 12 45 – € 1,45 por litro, fornecida nos postos de abastecimento;
+
+) Gasóleo, classificado pelo código NC 2710 19 41 a 2710 19 49 - € 1,23 por litro, fornecido a granel b
+
+ou em taras, nos postos de abastecimento;
+
+) Fuelóleo com teor de enxofre inferior ou igual a 1% classificado pelos códigos NC 2710 19 51 a c
+
+2710 19 62, quando destinado a outros consumos - € 0,54 por quilograma, fornecido a granel nas instalações das companhias distribuidoras em cada ilha.
+
+2 – Fixar os seguintes preços máximos de venda ao público dos gases de petróleo liquefeitos:
+
+) Butano em garrafas de 26 litros ou mais - € 1,44 por quilograma, ao público, no estabelecimento do a
+
+revendedor;
+
+) Butano em garrafas de 26 litros ou mais - € 1,53 por quilograma, ao público, no local de consumo; b
+
+) Butano em garrafas de 24 litros, construídas em materiais leves (até 8 kg de vasilhame) - € 1,56 por c
+
+quilograma, ao público, no estabelecimento do revendedor;
+
+) Butano em garrafas de 24 litros, construídas em materiais leves (até 8 kg de vasilhame) - € 1,65 por d
+
+quilograma, ao público, no local de consumo;
+
+) Butano canalizado - € 1,44 por quilograma, no local de consumo;
+
+e
+
+) Butano a granel - € 1,38 por quilograma, ao público, nas instalações dos industriais. f
+
+3 – Os preços referidos nos números anteriores já incluem o Imposto sobre o Valor Acrescentado (IVA) e entram em vigor na Região Autónoma dos Açores a partir das zero horas do dia 1 de janeiro de
+
+4 – É revogado o Despacho Normativo n.º 32/2017, de 16 de novembro.
+
+26 de dezembro de 2017. - O Vice-Presidente do Governo Regional, .
+
+Sérgio Humberto Rocha de Ávila
+
+- A Secretária Regional dos Transportes e Obras Públicas, . - A
+
+Ana Rêgo-Costa Amorim da Cunha
+
+Secretária Regional da Energia, Ambiente e Turismo, .
+
+Marta Isabel Vieira Guerreiro

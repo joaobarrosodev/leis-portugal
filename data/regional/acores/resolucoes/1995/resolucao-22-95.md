@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '119'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/22-1995-30926401
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/22-1995-30926401
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: aad1330ea37786be9c3ee0ee7fc5969db22ea3595d3877755c13a4dfd8e97cfb
+  source_sha256: 250312a284389d4ef3169672dbe801bf5d2610256ee90eca5d6cd6d1a1021516
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:50Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 22/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-007-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio urbano, sito à Rua do Morrão, n.ºs 28 a 32, em Angra do Heroísmo, onde funcionou a antiga Fábrica de Tabacos Flor D'Angra;
+
+Considerando, ainda, que os Serviços de Acção Social da Universidade dos Açores demonstraram interesse no aproveitamento do referido edifício, para instalação de uma Residência de Estudantes do Pólo Universitário daTerra Chã.
+
+Assim, no uso da faculdade que lhe é conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Govemo resolve:
+
+1- Ceder, a título precário e gratuito, aos Serviços de Acção Social da Universidade dos Açores um prédio urbano, sito à freguesia da Conceição, concelho de Angra do Heroísmo, inscrito na respectiva matriz predial urbana sob o artigo 635.º, descrito na respectiva Conservatória do Registo Predial sob o n.º 00507 e inscrito a favor da Região Autónoma os Açores pela inscrição G4, AP-03 de 30 de Junho de 1992, para nele ser instalado uma Residência de Estudantes do Pólo Universitário da Terra Chã.
+
+2- O prédio mencionado no número anterior reverterá para a posse da Região Autónoma dos Açores, se não lhe for dado o fim a que se destina a presente cedência, quando deixar de ser necessário a esse mesmo fim ou, ainda, quando a Região dele necessitar.
+
+3- Como contrapartida da cedência agora autorizada, ficam a cargo da cessionária as obras de recuperação, adaptação e conservação do imóvel.
+
+4- O auto de cessão será elaborado pelos serviços competentes da Secretaria Regional das Finanças, Planeamento e Administração Pública.
+
+Aprovada em Conselho, Angra do Heroísmo, 8 de Fevereiro de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

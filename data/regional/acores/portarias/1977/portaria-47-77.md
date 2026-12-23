@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '270'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-1977-31008190
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-1977-31008190
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f2e5086771ef77ab63a8a3e2d2d4323ff626578d416559e01c8b0fbffbffa435
+  source_sha256: f5259fc793b4d48c03b31e9727f5e90398b6ca22e3a12c979781927d54d91192
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:57Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 47/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf)
+
+À falta de planeamento adequado e o crescimento da actividade industrial, a cobertura da electrificação rural e o aumento do parque automóvel, do consumo doméstico de energia e o crescimento da actividade de combustíveis, mormente na quadra invernosa e em relação às ilhas sem infraestruturas mínimas, indispensáveis ao regular abastecimento deste bem essencial.
+
+A deterioração das taras ou do vasilhame e a falta de instalações para receberem a granel as quantidades necessárias ao normal abastecimento de determinadas parcelas do Território Autónomo, criam situações de ruptura a que urge pôr cobro, em colaboração estreita entre o Governo Regional e as Companhias perrolíferas que operam nos Açores.
+
+Assim, só o aumento da capacidade dos reservatórios fixos existentes e a criação de outros, designadamente no Pico e em São Jorge, normalizará a situação.
+
+Nestes termos e usando da faculdade conferida pela alínea c) do artigo 33.º do Estatuto Provisório da Região Autónoma dos Açores, manda o Governo Regional, através do Secretário Regional do Comércio e Indústria o seguinte: .
+
+| — Todas as companhias petrolíferas que operam na Região deverão ter uma capacidade de abastecimento que satisfaça os seus compromissos na Região.
+
+2 — As companhias entregarão no prazo de 90 dias um plano de ampliação de instalações fixas existentes e a criação de outras em São Jorge e no Pico.
+
+3 — Enquanto não forem criadas as estruturas que resultarão do estabelecido no ponto 2. deste diploma, as companhias petrolíferas deverão ter uma capacidade de abastecimento de :
+
+30 dias — nas Ilhas de Terceira e Faial;
+
+60 dias — nas Ilhas de Pico, São Jorge e Santa Maria;
+
+90 dias — nas Ilhas de Graciosa e Flores;
+
+120 dias — na Ilha do Corvo.
+
+4-— A avaliação da responsabilidade de garantia da reserva de abastecimento de cada companhia operante na Região, far-se-á pela média de venda dos últimos três anos.
+
+5 — A inobservância destas determinações será feita pelas Brigadas de Fiscalização Económica que procederão às necessárias inspecções aos Stocks.
+
+6 — Este diploma entra em vigor 30 dias após a sua publicação em Jornal Oficial.
+
+Secretaria Regional do Comércio e Indústria, 14 de Dezembro de 1977. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

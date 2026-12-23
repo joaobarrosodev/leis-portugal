@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1282'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/111-2014-32001284
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/111-2014-32001284
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7f3d2fab028923a42fde770fb5e2f81ce37497ad8a7e3b69a9476c0525e840ab
+  source_sha256: 120fc659997011c9b66022bc7e6de373ee02448e7be7116ab545d4ced0abcaa3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:22Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 111/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional n.º 19/2007/A, de 23 de julho, que criou o Sistema de Incentivos para o Desenvolvimento Regional dos Açores (SIDER), e demais legislação com este relacionada, apresenta uma estrutura assente em quatro vetores de intervenção que se consubstanciam no Subsistema de Apoio ao Desenvolvimento Local, Subsistema de Apoio ao Desenvolvimento do Turismo, Subsistema de Apoio ao Desenvolvimento Estratégico e Subsistema de Apoio ao Desenvolvimento da Qualidade e Inovação;
+
+Considerando que o Subsistema de Apoio ao Desenvolvimento Estratégico pretende incentivar o desenvolvimento por parte da iniciativa privada de diversas atividades que tradicionalmente são do domínio público, como é o caso da educação;
+
+Considerando que a Comissão de Seleção do Subsistema de Apoio ao Desenvolvimento Estratégico, em reunião datada de 17 de junho de 2014, propôs que fosse considerado elegível e selecionado para apoio, nos termos do disposto no n.º 1 do artigo 8.º do Decreto Regulamentar Regional n.º 23/2007/A, de 29 de outubro, e demais legislação com este relacionada, o projeto de investimento constante do mapa anexo;
+
+Considerando que a referida proposta foi aprovada por decisão de 20 de junho de 2014, do membro do Governo com competência em matéria da competitividade empresarial;
+
+Nos termos do artigo 10.º do Decreto Legislativo Regional n.º 19/2007/A, de 23 de julho, e demais legislação com este relacionada, conjugado com a alínea e) do n.º 1 do artigo 21.º do Decreto Legislativo Regional n.º 2/2014/A, de 29 de janeiro, o Conselho do Governo resolve:
+
+1 - Conceder um incentivo financeiro para a execução do projeto de investimento aprovado no âmbito Subsistema de Apoio ao Desenvolvimento Estratégico do Sistema de Incentivos para o Desenvolvimento Regional dos Açores (SIDER), cujas condições e montantes constam do mapa anexo à presente Resolução, da qual fazem parte integrante;
+
+2 - Os encargos resultantes dos referidos projetos serão suportados pelo Programa 1 – Competitividade, Emprego e Gestão Pública.
+
+3 - A presente resolução produz efeitos a data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, nas Velas, em 24 de junho de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexo

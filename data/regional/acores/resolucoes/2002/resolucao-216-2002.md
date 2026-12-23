@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1369-1369
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-052-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/216-2002-31114741
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/216-2002-31114741
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 360fd5d552172401448fbcfcbe3181712c91ac1c89e5b24f32efe1f450e05c40
+  source_sha256: 253937af91518bf5753ff97a4aac8bcd2f06031bd98f4227d409fd9b396115f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:34Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 216/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-052-S0.pdf)
+
+Através da Resolução n.º 59/99, de 22 de Abril, o Governo Regional aprovou um plano de aumentos do capital social da Empresa de Electricidade dos Açores, S.A. (EDA S.A.), com o intuito de dotá-la dos meios financeiros relativos às responsabilidades assumidas com os complementos das pensões devidas aos seus trabalhadores;
+
+Considerando que a 5.ª e última fase de reprivatização do B.C.A., S.A., prevista para o corrente ano, só deverá concretizar-se no ano de 2003, cujo “encaixe” financeiro se destina, exclusivamente, nos termos do disposto na Lei Quadro das Privatizações, a aplicar na amortização da dívida pública regional e em novas aplicações de capital no sector produtivo regional, torna-se necessário rever o plano de pagamentos constante do n.º 2 da Resolução nº. 59/99, de 22 de Abril, alterada pela Resolução nº. 13/2002, de 10 de Janeiro;
+
+Assim, na qualidade de accionista maioritário da EDA, S.A., e nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 - O nº. 2 da Resolução nº. 59/99, de 22 de Abril, alterado pela Resolução nº. 13/2002, de 10 de Janeiro, passa a ter a seguinte redacção:
+
+2 - Os aumentos de capital, consoante instruções dadas ao representante da Região Autónoma
+
+dos Açores na EDA, S.A., efectuar-se-ão mediante as seguintes entradas em dinheiro:
+
+2 992 787,38 (600 000 000$00) no ano de
+
+2000, 3 990 383,18 (800 000 000$00) no ano
+
+de 2001 e 2 992 787,38 (600 000 000$00) no
+
+ano em que se concretizar a 5.ª e última fase de reprivatização do B.C.A., S.A..”
+
+Aprovada em Conselho do Governo Regional, Angra do Heroísmo, 12 de Dezembro de 2002. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

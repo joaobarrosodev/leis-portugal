@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '370'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-1978-31009575
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-1978-31009575
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a0b83a5f794068b9416d0ea36e18a0405f4e64b171fe69b8dc67dfbc56525394
+  source_sha256: 2cdbe42fa6a350fe2cabc91eb293e97a8112c8590c9915db1f07dd278978b6b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:00Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 68/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-032-S0.pdf)
+
+A resolução da situação habitacional na Região, passa r várias intervenções dos serviços desta Secretaria Regional, destacando-se a promoção directa, programas de colaboração técnica e financeira às Autarquias Locais, e ainda a intervenção na recuperação de habitações degradadas. .
+
+ostos em marcha os dois primeiros, elaborou-seo estudo de distribuição de verbas pelas Autarquias Locais que, em regime descentralizado, coordenarão este programa, em contacto directo com os interessados. já as Câmaras Municipais o levantamento dos casos a contemplar, trabalho efectuado pelos Serviços competentes da Secretaria Regional dos Assuntos Sociais. :
+
+Para o corrente ano foi destinada a verba de 20 000 contos, a distribuir pelas várias Câmaras Municipais, segundo o critério de equitatividade onde contribuiram de forma importante o número de freguesias por concelho e número de unidades de alojamento, para além das áreas da respectivas circunscrições e número de habitantes.
+
+Esta verba será distribuída a fundo perdido com um valor máximo de 60 contos por fogo a recuperar, e contemplará unidades familiares cujo rendimento mensal iliquido do agregado familiar seja inferior ao vencimento mínimo em vigor de 5 700$00, ou o rendimento per capita menor que 1 000$00.
+
+As Autarquias serão autónomas e responsáveis pela distribuição das verbas, exigindo-se um acompanhamento nas dos trabalhos, apresentando na conclusão dos mesmos a respectiva conta final, para controle.
+
+Nestes termos, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional do Equipamento Social, conceder as intes verbas às Câmaras Municipais dos concelhos de:
+
+Lagoa ...... «= 700 000800
+
+Nordeste .. eu
+
+ponta Delgada
+
+Ribeira Grande ..
+
+Vila Franca do Campo .
+
+Vila do Porto .....
+
+do Heroísmo .. eoseorao 750 000$00
+
+Praia da Vitória .... « 1500 000800 Lajes das Flores ...... « 500 000$00 Horta ............ “2000 000$00 ' Santa Cruz das Flores 500 000$00 Madalena =. 700 000800 Corvo ........os seres Vais 00 BOOEO) Secretaria al do Eq to Social, 20 de S.Roque .. 00 juipament
+
+Santa Cruz da Graciosa 900 000$00 Setembro de 1978. — O Secretário Regional do Equipa Velas ......
+
+« 750 000$00 mento Social, João Bernardo Pacheco Rodrigues.
+
+372 a I SÉRIE — NÚMERO 32
+
+e e a e E rr

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 1342-1343
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-059-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-059-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-2017-107494487
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-2017-107494487
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-059-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 43e2a4dd50f9bfae4a8388c47849435eb914c0063396e11e00636399b5289aa2
+  source_sha256: 0d7ca60a9ce0585b68a45084c495f5648f36568a9942c842a1289e72b1a2475a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:01Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 55/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-059-S0.pdf)
+
+Considerando que a Portos dos Açores, S.A., criada pelo Decreto Legislativo Regional n.º 24/2011/A, de 22 de agosto, tem por objeto a administração dos portos de Ponta Delgada, na ilha de São Miguel, de Vila do Porto, na ilha de Santa Maria, da Praia da Vitória e Pipas, na ilha Terceira, da Praia, na ilha Graciosa, da Horta, na ilha do Faial, de São Roque, da Madalena e das Lajes, na ilha do Pico, de Velas e da Calheta, na ilha de São Jorge, das Lajes e Santa Cruz, na ilha das Flores, e da Casa, na ilha do Corvo, e de outros que lhe venham a ser atribuídos, visando a sua exploração, conservação e desenvolvimento e abrangendo o exercício das competências e prerrogativas de autoridade portuária que lhe estejam ou venham a estar cometidas.
+
+Considerando que a referida empresa irá celebrar um contrato de financiamento junto do Banco BIC Português, S.A..
+
+Considerando que o financiamento em questão não configura um aumento do passivo da referida empresa, nem do seu endividamento liquido, para o corrente ano.
+
+Considerando que a concessão do aval é condição necessária para a realização da operação.
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1- Autorizar a concessão de um aval à Portos dos Açores, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2- A presente resolução entra em vigor no dia da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 13 de junho de 2017. - O Presidente do Governo Regional, .
+
+Vasco Ilídio Alves Cordeiro
+
+FICHA TÉCNICA
+
+Mutuária: Portos dos Açores, S.A.
+
+Mutuante: Banco BIC Português, S.A.
+
+Montante: €7.000.000,00 (sete milhões de euros)
+
+Utilização: De acordo com pedidos do cliente, tranches mínimas de €1.000.000,00 (um milhão de euros)
+
+Prazo utilização/Carência: 6 meses (até 31-12-2017)
+
+N.º máximo de tranches: 6
+
+Prazo da operação: 120 meses
+
+Taxa: Euribor 6M-F+Spread 2,375 p.p.
+
+Valor residual: 33%, €2.310.000,00 (dois milhões e trezentos e dez mil euros) Periodicidade de Capital e Juros: mensais
+
+Comissão de abertura e montagem: 1%
+
+Comissão de acompanhamento e gestão: Isenta
+
+Garantias: Livrança subscrita pela Mutuária e aval da Região Autónoma dos Açores.

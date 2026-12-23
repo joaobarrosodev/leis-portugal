@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '497'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/73-1988-30932296
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/73-1988-30932296
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d8fa14257fc4933cc7e0489dab62c5dbe59a0cda7125837c550d6256143f81b7
+  source_sha256: c3cfd2ae5fe75d56641ef1b0deb80395ff6d38bbc3fdd15bdde25441985b7fe7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,83 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:23Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 73/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-026-S0.pdf)
+
+O Aeroporto Internacional da Terceira encontra-se em funcionamento durante as 24 horas do dia, tornando-se necessário recorrer a trabalho por turnos.
+
+O Decreto Legislativo Regional nº. 30/86/A, de 5 de Dezembro, estabeleceu um conjunto de princípios enformadores do regime de trabalho por turnos, tornando-se conveniente regulamentar a matéria em questão em conformidade com os princípios fixados.
+
+Ao abrigo do artigo 2º. do Decreto Legislativo Regional nº. 30/86/A, de 5 de Dezembro, éaprovado o Regulamento do trabalho por turnos na Áerogare Civil das Lajes da Secretaria Regional dos Transportes e Turismo, anexo ao presente despacho.
+
+1 de Junho de 1988. O Secretário Regional da Administração Pública, António Manuel Goulart Lemos de Meneses. O Secretário Regional dos Transportes e Turismo, Tomaz Garcia Duarte Júnior.
+
+REGULAMENTO DO TRABALHO POR TURNOS
+
+NA AEROGARE CIVIL DAS LAJES
+
+###### Artigo 1.º — Âmbito
+
+1. O presente regulamento tem por objecto o regime de trabalho por turnos do pessoal auxiliare do pessoal assistente de operações aeroportuarias da Acrogare Civil das Lajes da Secretaria Regional dos Transportes e Turismo.
+
+2. Em casos excepcionais, como tal reconhecidos pelo Director da Aerogare Civil das Lajes, pode ser escalado para o serviço de turnos pessoal não referido no número anterior.
+
+###### Artigo 2.º — Regime dos Turnos
+
+1. O regime de turnos é permanente e contínuo durante as 24 horas do dia.
+
+2. Os turnos são rotativos e têm a duração de 8 horas, com início às 08.00, 16.00 e 24.00 horas.
+
+3. Entre a terceira e a quinta hora de cada turno, haverá uma interrupção destinada ao repouso e refeição.
+
+4. A interrupção referida no número anterior terá uma duração de' 30 minutos e considera-se incluída no período de trabalho.
+
+###### Artigo 3.º — Organização dos Turnos
+
+1. O pessoal auxiliar e o pessoal assistente de operações aeroportuárias da Aerogare Civil das Lajes está adstrito ao serviço de turnos.
+
+2. Ao dirigente do serviço compete fixar o início e termo dos turnos aprovados, bem como estabelecer as respectivas escalas.
+
+3. As horas que não forem utilizadas no serviço de turnos serão ocupadas na manutenção.
+
+4. A mudança de turno ocorrerá após o dia de descanso semanal, salvo em casos excepcionais como tal reco-: nhecidos pelo Director da Aerogare Cívil das Lajes.
+
+###### Artigo 4.º — Folgas
+
+1. Não podem ser prestados mais de seis dias de trabalho consecutivo.
+
+2. O dia de descanso semanal deverá coincidir com o domingo pelo menos uma vez em cada período de 4 semanas.
+
+3. A prestação de trabalho normal em dia feriado não dá direito a qualquer folga como compensação.
+
+###### Artigo 5.º — Subsídio de turno
+
+1. O subsídio de turno é fixado em 25% sobre o vencimento base de cada categoria.
+
+2. O subsídio referido no número anterior, inclui a remuneração devida por trabalho nocturno.
+
+3. A perce;ção do subsídio de turno não afasta o acréscimo ce remuneração devida pelo trabalho prestado nos termos do nº. 3 do artigo 4º.
+
+###### Artigo 6.º — Dúvidas
+
+As dúvidas suscitadas na execução do presente regulamento serão resolvidas por despacho conjunto
+
+\* .
+
+dos Secretários Regionais da Administração Pública e dos Transportes e Turismo.

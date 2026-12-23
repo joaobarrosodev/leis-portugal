@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '104'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-1983-30976378
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-1983-30976378
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0d548a159b4cba7a3e1c49e44ad7c578843ee0cfbd1986b9881d7b97fc0d06f5
+  source_sha256: 02decaaf2842e0f549696750af2128821106b65fd745dcf69ed453089feaf637
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:33Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 38/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-016-S0.pdf)
+
+Nos termos e para os efeitos do estipulado no número 2 do artigo 7.º do Decreto Regulamentar Regional n.º 21/80/A, de 14 de Maio, determina-se:
+
+1.0 curso de formação de ecónomos de apoio social escolar é constituído pelos seguintes módulos: -
+
+| — Alimentação Racional
+
+H— Preparação de Ementas e Capitações . :
+
+IH — Utilizáção do equipamento e qualidade de produtos
+
+NV — Direitos e Deveres dos Funcionários
+
+V — Contabilidade da Cantina
+
+2. Se as disponibilidades de serviço o permitirem, poderão ser acrescidos dois módulos sobre Psicologia da Criança e do Adulto e Relações Humanas, cuja
+
+frequência será obrigatória para os funcionários convocados, dependendo o aproveitamento dos mesmos no correspondente aproveitamento do curso.
+
+3. O aproveitamento no curso implica o aproveitamento em todos os módulos que o compõem. Em caso de falta de aproveitamento, pode o funcionário ser chamado a repetir algum módulo até ao limite máximo de duas vezes.
+
+4. Alistate funcionários que frequentarem com aproveitamento o curso a que se refere o presente despacho será publicada no Jornal Oficial.
+
+5. O curso terá a validade de dois anos, a contar da data da publicação da lista nos termos do número arr.erior, podendo os serviços, durante esse período, convocar os funcionários para a frequência de cursos de reciclagem.
+
+Secretarias Regionais da Administração Pública e da Educação e Cultura, 13 de Janeiro de 1983. — O Secretário Regional da Administração Pública, Carlos Henrique Botelho Neves. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.

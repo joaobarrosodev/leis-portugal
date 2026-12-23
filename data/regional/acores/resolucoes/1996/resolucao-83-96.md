@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '338'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-1996-30929508
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-1996-30929508
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c763b3d6990dfec6e0c7c4b33159396ed0e60ea3db82cdfb2cc57be1b08e9e74
+  source_sha256: a1b2ed931e1c32474af1a44afb6914623d0235d45cf35fa8941381911c8f7b88
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:27Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 83/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-019-S0.pdf)
+
+Considerando que, para dar execução aos investimentos contemplados no plano para 1996, se torna necessário obter recursos no mercado financeiro;
+
+Considerando que, para tal efeito, o Governo Regional se encontra devidamente autorizado, de acordo com o artigo 3.º do Decreto Legislativo Regional n.º 5/96/A, de 6 de Abril.
+
+Assim nos termos da alínea 9), do n.º 1, do artigo 229.º da Constituição, conjugada com a alinea 4), do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Contrair um empréstimo, até ao montante de dez milhões de contos, no mercado financeiro, nacional ou internacional.
+
+2- Mandatar a Secretária Regional das Finanças, Planeamento e Administração Pública para, uma vez reunidas todas as condições legais para o efeito, aprovar as minutas do contrato de financiamento, bem como, pessoalmente ou através de quem ela designar, praticar os actos e celebrar os contratos necessários à efectivação do empréstimo.
+
+3- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Vila Nova, Corvo, 19 de Abril de 1996.- O Presidente do Governo, Alberto Romão Madruga da Costa.

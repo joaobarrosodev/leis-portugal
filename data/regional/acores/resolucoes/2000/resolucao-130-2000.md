@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '783'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-2000-31086643
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-2000-31086643
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 219f85b662d1d2446f875afb9a5c7b43cbe8b4d22454c8d8205ddacf544a3238
+  source_sha256: 2f66b23a1222a54bd59d592a46c65ef62d806001a3aaeed9d7b377f49a7c842c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:18Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 130/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf)
+
+O imóvel denominado “Casa dos Mistérios” e o edifício onde se localiza o lagar, sito à Boa-Hora, em Santo Amaro, no concelho de Velas, é um edifício com grande interesse histórico, arquitectónico e urbanístico, na medida em que testemunha um tipo de arquitectura directamente ligada à época da laranja, construido no Séc. XVII, tornando-se urgente tomar medidas que impeçam a sua descaracterização, enquanto património representativo de uma cultura, reflectida no presente e que se deverá manter para o futuro.
+
+Assim:
+
+Nos termos do artigo 2.º e do n.º 1 do artigo 4.º do Decreto Regional n.º 13/79/A, de 8 de Junho, o Governo Regional resolve o seguinte:
+
+Classificar como de valor concelhio, o imóvel denominado “Casa dos Mistérios” e o edifício onde se localiza o lagar, sito à Boa-Hora, Santo Amaro, concelho das Velas.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 25 de Jutho de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

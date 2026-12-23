@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '438'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/118-1980-31003086
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/118-1980-31003086
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2d2a0c50af2bcbb48a6ef2ba70b361ff5e9c0617c36ec99b9b2232ffd82c61ca
+  source_sha256: 11ca1e4374a52b2bde79f1d291acb53c4fb4e0474c731b278c9e22457e3b3a58
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,109 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:06Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 118/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-038-S0.pdf)
+
+Ao abrigo da resolução n.º 116/80 do Governo Regional dos Açores, de 12 de Novembro de 1980 e nos termos do art.” 3.º do Decreto Regulamentar Regional n.º 23/77/A, de 4 de Agosto, são efectuadas as seguintes transterências de verbas no orçamento da Secretaria Regional da Educação e Cultura em vigor:
+
+REFORÇOS OU -
+
+SE O INSCRIÇÕES ANULAÇÕES
+
+GABINETE DO SECRETÁRIO REGIONAL, REPARTIÇÃO
+
+DOS SERVIÇOS ADMINISTRATIVOS
+
+Bens não duradoures-Consumos de secretaria Aquisição de serviços- Transportes e comunicações
+
+300 UNVSOL
+
+300 000$00
+
+DIRECÇÃO REGIONAL DE ADMINIS TRAÇÃO ESCOLAR Bens não duradoures-Consumos de secretaria Fransterências-Sector público
+
+Fundos Autónomos
+
+Fundo Regional de acção social escolar Iransterências-Instituições particulares
+
+100 000800
+
+. REFORÇOS OU “
+
+EO mo EEE
+
+DIRECÇÃO REGIONAL DE ORIENTAÇÃO PEDAGÓGICA Bens não duradouros-Outros
+
+Aquisição de serviços-Não especificados
+
+DIRECÇÃO REGIONAL DE EDUCAÇÃO FÍSICA E DESPORTOS
+
+Transterências-Sector público
+
+Fundos Autónomos
+
+Fundo Regional do Fomento do Desporto
+
+200 000$00
+
+200 000$00
+
+300 000800
+
+DIRECÇÃO REGIONAL DOS ASSUNTOS CULTURAIS Aquisição de serviços-Transportes e comunicações Aquisição de serviços-Não especificados
+
+DIRECÇÃO ESCOLAR DE PONTA DELGADA Remunerações certas e permanentes Gratificações certas e permanentes
+
+DIRECÇÃO ESCOLAR DE ANGRA DO HEROÍSMO Remunerações certas e permanentes:
+
+Gratificações certas e permanentes
+
+10 000800
+
+20 000800
+
+DIRECÇÃO ESCOLAR DA HORTA
+
+Remunerações certas e permanentes:
+
+Gratificações certas e permanentes
+
+30 000$00
+
+MUSEU DE ANGRA DO HEROÍSMO
+
+Bens duradouros
+
+Bens não duradoures-Combustíveis e lubrificantes Aquisição de serviços-Encargos das instalações
+
+44.00 Outras despesas correntes:
+
+44.04 Seguros de material 248 000800
+
+TOTAL 4 868 00080 4 868 000800
+
+Secretarias Regionais das Finanças e da Educação e Cultura, 12 de Novembro de 1980. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.
+
+258 000S00
+
+50 000$00
+
+23.00
+
+28.00
+
+60 000800

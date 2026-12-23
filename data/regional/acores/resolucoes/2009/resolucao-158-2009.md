@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2916'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-152-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-152-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/158-2009-31678083
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/158-2009-31678083
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-152-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6fa30b4ab662ceb02b65a22ea13d8c2942c9e205e84a1ab2e7bcec9a3c28102a
+  source_sha256: f3d06d78be37fdbc32266e7415545ccfc3c9303a3ccb54ef7eccfc35e266ed8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,79 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:15Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 158/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-152-S0.pdf)
+
+Os Hospitais E.P.E. da Região Autónoma dos Açores são pessoas colectivas de direito público de natureza empresarial, dotadas de autonomia administrativa, financeira e patrimonial, que têm como objecto principal a prestação de cuidados de saúde à população, designadamente aos beneficiários do Serviço Regional de Saúde e aos beneficiários dos subsistemas de saúde, ou de entidades externas que com ele contratualizem a prestação de cuidados de saúde, e a todos os cidadãos em geral.
+
+Considerando que se torna necessário que cada um dos Hospitais E.P.E celebre uma adenda ao contrato de gestão de pagamento a fornecedores celebrado a 11 de Julho de 2006, no sentido de obter um reforço do plafond autorizado;
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de Dezembro, o Conselho do Governo resolve:
+
+1. Autorizar a concessão de um aval a cada um dos Hospitais E.P.E da Região Autónoma dos Açores, nas condições constantes das fichas técnicas anexas à presente resolução, da qual fazem parte integrante.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto – Santa Maria, em 3 de Setembro de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Ficha Técnica 1
+
+Mutuário: Hospital do Divino Espírito Santo de Ponta Delgada, E.P.E.;
+
+Montante: 5.628.000,00 EUR;
+
+Finalidade: Aumento do plafond no Contrato de Gestão de Pagamento a Fornecedores Estratégicos do Serviço Regional de Saúde;
+
+Prazo da operação: 12 meses, automaticamente renovável até ao limite máximo de três anos;
+
+Taxa de juro: Euribor (base 360 dias) a 1 mês, média aritmética simples das cotações do indexante no mês anterior ao período de contagem de juros, acrescida de um spread de 1,75%;
+
+Pagamento de Juros: Mensal (juros contados dia a dia);
+
+Garantias: Aval da Região Autónoma dos Açores.
+
+Ficha Técnica 2
+
+Mutuário: Hospital de Santo Espírito de Angra do Heroísmo, E.P.E;
+
+Montante: 3.486.000,00 EUR;
+
+Finalidade: Aumento do plafond no Contrato de Gestão de Pagamento a Fornecedores Estratégicos do Serviço Regional de Saúde
+
+Prazo da operação: 12 meses, automaticamente renovável até ao limite máximo de três anos;
+
+Taxa de juro: Euribor (base 360 dias) a 1 mês, média aritmética simples das cotações do indexante no mês anterior ao período de contagem de juros, acrescida de um spread de 1,75%;
+
+Pagamento de Juros: Mensal (juros contados dia a dia);
+
+Garantias: Aval da Região Autónoma dos Açores.
+
+Ficha Técnica 3
+
+Mutuário: Hospital da Horta E.P.E;
+
+Montante: 1.386.000,00 EUR;
+
+Finalidade: Aumento do plafond no Contrato de Gestão de Pagamento a Fornecedores;
+
+Prazo da operação: 12 meses, automaticamente renovável até ao limite máximo de três anos;
+
+Taxa de juro: Euribor (base 360 dias) a 1 mês, média aritmética simples das cotações do indexante no mês anterior ao período de contagem de juros, acrescida de um spread de 1,75%;
+
+Pagamento de Juros: Mensal (juros contados dia a dia);
+
+Garantias: Aval da Região Autónoma dos Açores

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '247'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/108-1997-30901596
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/108-1997-30901596
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0353a61b12a9a2c5fb0f2eba7cd132c87692f489730b7c345ecfcd3b4872c4ee
+  source_sha256: d3fa2dc618a08b92c167a9397a7f038ca56fb7be9e284c89177300c272589bbe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:10Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 108/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, e por proposta do Secretário Regional da tuteta, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações:
+
+e O q O a A O q 0 0
+
+“D CDS = REFORÇOS ”
+
+»E A ID C.E. N/A = DESIGNAÇÕES ANULAÇÕES »
+
+“PP. UU. = = INSCRIÇÕESCI) “
+
+mA 0 0 A 6 a dm
+
+"09 = SEC.REG. HABITAÇÃO, OBRAS PÚBLICAS, TRANSP. COMUN. = -
+
+” o = GABINETE DO SECRETARIO "
+
+” ot = CENTRO COMUM DO GABINETE DO SECRETARIO -
+
+” = “
+
+- 01.00.00 = DESPESAS COM O PESSOAL: =
+
+” 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: .
+
+- 01.01.01 = PESSOAL DOS QUADROS 1 500 »
+
+” 01.03.00 = SEGURANÇA SOCIAL: -
+
+- 01.03.01 = ENCARGOS COM A SAUDE 1 500 .
+
+“ - TOTAL DA ALTERAÇÃO NR. 013 = 1 soo 1 500 \*
+
+CNN AANNON NH ANNAN A Nan CENA nn nan na anna nan Nn Rn MEAN an REMUNERADA UMA NH URIA Rm MS ci Mm a mm mm dm
+
+- = TOTAL DAS ALTERAÇÕES = ss 064 95 064 =
+
+meme mta IM DO dA VA OVA VA VA 0 VP O MA SM AD ED DM E A O na A ma md mai m mama maine mm
+
+7 de Março de 1997. - O Secretário Regional da Presidência para as Finanças e Planeamento. Roberto de Sousa Rocha Amaral.

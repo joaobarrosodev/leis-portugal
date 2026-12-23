@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '137'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-1992-30937488
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-1992-30937488
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e10f001c96331f08a688d7e443a088cd8a1e72ef52396d3aa68a43f7a1ae9032
+  source_sha256: faec72965b92c338d28c5a7291286a5a93f91a9ad17eaba34e5fbf3be9e0e92f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,143 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:44Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 43/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-006-S0.pdf)
+
+Nos termos do disposto no n.º 1 do artigo 6.º do Decreto Regulamentar Regional n.º 1/91/A, de 12 de Janeiro, e por proposta dos Secretários Regionais das Finanças e Planeamento e da tutela, determino o seguinte:
+
+1 - A aprovação dos orçamentos privativos, para 1991, dos seguintes serviços autónomos:
+
+Seed
+
+Receita Despesa
+
+Organismo Orçamento
+
+Contas Contas
+
+Correntes Capital de ordem Correntes Capital de ordem
+
+Instituto de Gestão
+
+de Regimes de Segurança Social Ordinário 6265 000 758 406 - 7 023 406 - -
+
+Fundo Regional de
+
+Acção Social Escolar 2º supl. 19 897 - - 19 897 - -
+
+Centro de Gestão
+
+Finanipeira da Segu-
+
+- Fança Social 2º supl. - 3353 752 17 000 - -3353 752 17 000 -
+
+Escola Súpérior do
+
+Enfermagem de
+
+Ponta Delgada 2º supl. 14 635 - o 10 350 4 285 -
+
+2. A aprovação dos orçamentos privativos, para 1991, dos seguintes estabelecimentos e serviços de saúde:
+
+DO ano a)
+
+Receita Despesa
+
+Estabelecimento Orçamento
+
+Fundos Próprios Fundos Alheios Total
+
+Hospital de
+
+Ponta Delgada 1.º supl. - 181 669 224 203 42 534 Hospital de
+
+Angra do Heroismo 1.º supl, 416 299 140 720 557 019 Hospital de
+
+Angra do Heroismo 2º supl, 31 850 63 530 95 380 Hospital da
+
+Horta 12 supl. 62 221 15 740 77 961
+
+Centro de Saúde de t
+
+São Roque do Pico 1.º supl, 35 206 -3 705 31 501 Centro de Saúde da
+
+Madalena 2º supl. - 9 506 9 506
+
+Cento de Saúde de
+
+Calheta - São Jorge 1º supl. 8 521 64 8585 Cento de Saúde de
+
+Santa Cruz da Graciosa 2º supl. - 5 000 5 000 Centro de Saúde da
+
+Praia da Vitória 22 supl. 6577 - 6 577
+
+Centro de Saúde da
+
+Horta 1.º supl. -33 149 - - 33 149
+
+Centro de Saúde de
+
+Velas 2º supl. 500 3 100 3 600
+
+SÉRIE - N.º 6 - 6-2-1992
+
+——— nn]
+
+Receita Despesa
+
+Estabelecimento Orçamento
+
+Fundos Próprios Fundos Alheios Total
+
+Cento de Saúde de
+
+Lajes do Pico 2º supl. 70 685 15 632 86 317 Centro de Saúde de
+
+Vila do Porto 1.º supl. 25 428 85 25 513 Centro de Saúde de
+
+Ponta Delgada 1.º supl. 320 156 38 041 358 197 Cento de Saúde de
+
+Ponta Delgada 2º supl. 58 709 - 58 709
+
+Centro de Sáude de
+
+Nordeste 2º supl. 5 082 - 5 082
+
+Centro de Saúde de
+
+Vila Franca do Campo 2º supl, 100 987 7 500 108 487 Centro de Saúde de
+
+Ribeira Grande 2º supl. 60 880 - 900 59 980 Centro de Saúde de
+
+Santa Cruz da Graciosa 1.º supl. 129 208 6 542 135 750 Cebtro de Saúde de
+
+Povoação 2º supl. 20 837 30 20 867
+
+Centro de Saúde de
+
+Santa Cruz das Flores 2º supl, 5 176 - 5 176
+
+3.A aprovação de transferências de verbas nos seguintes orçamentos:
+
+Centro de Saúde da Horta (2.º suplementar) - 13.766 contos
+
+Centro de Oncologia dos Açores (2.º suplementar) - 3.200 contos
+
+Centro de Saúde de Angra do Heroísmo (2.º suplementar) - 5.840 contos Centro de Saúde de Angra do Heroísmo (3.º suplementar) - 880 contos
+
+30 de Dezembro de 1991. - O Presidente do Governo, João Bosco Mota Amaral.

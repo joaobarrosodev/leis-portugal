@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '536'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/82-2000-31073506
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/82-2000-31073506
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4258b8c6ed39ea708523c9f8b4f9985b979a87da2c25586150f27bbeaab3d2e0
+  source_sha256: 1027890097f1becc66e5048194ecf0dfa770156ec6dc4ed1ff8d0b3607d149e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:41Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 82/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-020-S0.pdf)
+
+Nos termos do disposto na alínea 9) do artigo 227.º da Constituição e na atinea b) do n.º 1 do artigo 2.º do Decreto--Lei n.º 87/99, de 19 de Março, conjugados com o n.º 1 do artigo 4.º do Decreto Legislativo Regional n.º 29-A/96/A, de 3 de Dezembro, determino o seguinte:
+
+1- Autorizar a “Fundação Portuguesa de Cardiologia”, Instituição de Utilidade Pública, com sede na Rua Joaquim António de Aguiar, 64, 2.º Dt.º., Lisboa, a angariar receitas na Região Autónoma dos Açores, no âmbito do peditório anual da mesma Fundação, que decorrerá de 27 a 31 de Maio de 2000.
+
+2- A entidade agora autorizada fica obrigada à prestação de contas nos termos do n.º 1 do artigo 3.º do Decreto-Lei n.º 87/99, de 19 de Março.
+
+9 de Maio de 2000. - O Presidente do Governo, Carlos Manuel! Martins do Vale César.

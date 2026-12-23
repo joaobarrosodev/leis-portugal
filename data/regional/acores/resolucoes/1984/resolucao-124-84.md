@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '318'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-023-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/124-1984-30974461
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/124-1984-30974461
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fb46f80988b0b151596e9532106d96851e8e3d371e86f1827988412f27bcc2b2
+  source_sha256: d4c1584d9cd3bc6ee32ae30dc42d1d6953cd7bb6edac0216523f6caec4fa462e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:30Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 124/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-023-S0.pdf)
+
+Considerando que o Plang de Actividades e Financeiro da EDA para o ano de 1984 mereceu a aprovação do Governo Regional:
+
+Considerando que no referido Plano estão compreendidos os seguintes projectos na Ilha de S.Miguel:
+
+a) Aproveitamento hidroeléctricos do Canário (remodelação) e Foz da Ribeira Quente, e
+
+b) Central Termoeléctrica do Caldeirão;
+
+Considerando que o relevante papel desempenhado pelo Sector Energético no desenvolvimento económico da Região exige um elevado nível de investimento de que decorrem necessidades de financiamento a médio e longo prazo, que tornam inadiável o recurso a empréstimos junto de instituições de crédito especialmente vocacionadas para o efeito;
+
+Considerando os resultados obtidos com as negociações empreendidas junto do Banco Europeu de Investimentos pela respectiva comissão negociadora, criada por despacho conjunto dos Secretários Regionais Adjunto para a Integração Europeia e Coopsragão Externa, das Finanças e do Comércio e Indústria de 3 de Fevereiro do corrente ano, e que tiveram o concurso da Secretaria de Estado do Tesouro e do Gabinete para a Cooperação Económica do Ministério das Finanças e do Plano;
+
+Considerando que, de acordo com a prática corrente na referida Instituição de crédito, o empréstimo, no montante de 15 milhões de ECU'S, correspondendo a 50% do investimento, embora reno a EDA, exige não so a intervenção do Governo Regional, como co-devedor, mas ainda a do próprio Estado, representado pelo Governo da República, como garante da operação;
+
+Considerando, finalmente, o disposto na alínea h) do art.º 26.º do Estatuto Político Administrativo da Região Autónoma dos Açores,
+
+O Governo Regional resolve:
+
+Propor à Assembleia Regional que autorize o mesmo Governo Regional a intervir como co-devedor no contrato de empréstimo a celebrar com o Banco Europeu de Investimentos, com sede no Luxemburgo, no montante de 15 milhões de ÉCU'S, amortizável em trinta e duas semestralidades, com um período de carência de quatro anos e meio, à taxa de juro que o Banco praticar à data da assinatura do contrato e com bonificação não inferior a 3%, que o mesmo habitualmente concede, incidindo aproximadamente sobre 2/3 da totalidade do financiamento, empréstimo este que será igualmente garantido pelo Estado Português.
+
+Aprovada em Concelho, aos 13 de Junho de 1984. —
+
+O Presidente do Governo Regional, João Bosco Mota Amaral.

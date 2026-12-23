@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '766'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/54-2006-31322750
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/54-2006-31322750
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 42af317de9e4c4f1973fd0cd4e6e823b992695562205312a2430fd70c438f263
+  source_sha256: cce0791f1d40a1209f9d9c23af434efc90e63e7748fc8070c06e605cd3989a57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:23Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 54/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf)
+
+Considerando que, através da Resolução n.º 109/2005, de 7 de Junho, o Conselho do Governo Regional autorizou a abertura de um concurso público para adjudicação da empreitada de “Requalificação do Farol dos Capelinhos -
+
+- Centro de Interpretação – ilha do Faial”;
+
+Considerando que foram cumpridos todos os trâmites legais para que possa proceder-se à adjudicação da referida empreitada;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a Secretária Regional do Ambiente e do Mar a adjudicar a empreitada de “Requalificação do Farol dos Capelinhos – Centro de Interpretação – ilha do Faial” e delegar poderes para praticar todos os restantes actos atinentes a este procedimento que, nos termos da lei, sejam cometidos à entidade adjudicante.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto – Santa Maria, em 4 de Maio de 2006. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

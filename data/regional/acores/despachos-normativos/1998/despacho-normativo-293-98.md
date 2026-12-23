@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1206'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/293-1998-31019945
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/293-1998-31019945
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7413e3c79e2fc07b2ae7d05576c7a867a13a603a79537d6139f26aa2861fa023
+  source_sha256: 3b432d95e9a09e80de88bfa8dc76ddde399a3f54905d73a605308342ded8a4e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,93 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:22Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 293/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º do Decreto Regulamentar Regional n.º 1-B/98/A, de 12 de Fevereiro e por
+
+proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Habitação e Equipamentos:
+
+EMuaane nana ama nana MANO nMa ana NM MNA MARA RAM NM AM nm a mam nm a e AMU nn anna cana nana uma o nam \*D CDS - - REFORÇOS ”
+
+-E & 1 D C.E. n/a = DESIGNAÇÕES = ANULAÇÕES + TP. PU u. = = INSCRIÇÕES(I) ”
+
+a ço a q 000 O e
+
+“ = = “
+
+nar = SECRETARIA REGIONAL DA HABITAÇÃO E EQUIPAMENTOS = - o = GABINETE DO SECRETÁRIO = “
+
+" = = “
+
+« o! = CENTRO COMUM DO GABINETE DO SECRETÁRIO = - “ 02.00.00 = aquisição DE BENS E SERVIÇOS CORRENTES: = - “ 02.02.00 = BENS NÃO DURADOUROS: = ”
+
+“ 02.02.05 = CONSUMOS DE SECRETARIA = 2 000 - ” = AQUISIÇÃO DE SERVIÇOS: = ”
+
+” = ENCARGOS DAS INSTALAÇÕES = 5 300 »
+
+” = REPRESENTAÇÃO DOS SERVIÇOS = 300 -
+
+“ = OUTROS SERVIÇOS = 3 000 “
+
+- = = “
+
+” os = DELEGAÇÃO DA ILHA DE S. JORGE = “
+
+« 01.00.00 = DESPESAS COM O PESSOAL: - = ”
+
+- 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = “ ” O1.01.01 = PESSOAL DOS QUADROS = 1130 «
+
+” 01.01.11 = SUBSÍDIOS DE FERIAS E DE NATAL = 1130 - “ oz = DIRECÇÃO REGIONAL DE HABITAÇÃO = -
+
+pn = = “
+
+” o1 = CENTRO COMUM DA DIRECÇÃO REGIONAL DA HABITAÇÃO = ” “ 01.00.00 = DESPESAS COM O PESSOAL: = ”
+
+” 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = -
+
+- 01.01.04 = PESSOAL EM REGIME DE TAREFA OU DE AVENÇA = “65 u ” 01.01.05 =; PESSOAL AGUARDANDO APOSENTAÇÃO = 200 « “ 01.01.11 =" SUBSIDIOS DE FERIAS E DE NATAL = o6s “ “ - = ”
+
+- 04 = LABORATÓRIO REGIONAL DE ENGENHARIA CIVIL - “ “ = = “
+
+“ o1 = CENTRO COMUM DO LABORATÓRIO REGIONAL DE ENGENHARIA CIVIL - ” “ = DESPESAS COM O PESSOAL: = ”
+
+- = REMUNERAÇÕES CERTAS E PERMANENTES: = ”
+
+” = PESSOAL ALEM DOS QUADROS = 25 »
+
+ud = SUPSIDIOS DE FERIAS E DE NATAL = zs ”
+
+pn = = ”
+
+” = - ”
+
+“ = = “
+
+« = = ”
+
+” = emana o
+
+" - TOTAL DA ALTERAÇÃO NR. 126 = 7 120 7 120 u a 0 00000 A O
+
+16 de Outubro de 1998. - O Director Regional do Orçamento e Tesouro, José António Gomes.
+
+SECRETARIA REGIONAL Considerando a necessidade de dilatação do prazo relativo ao
+
+DA AGRICULTURA, PESCAS E AMBIENTE pedido de pagamento da referida ajuda, tendo em vista o cumprimento pelos operadores das obrigações de natureza administrativa;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura, Pescas e Ambiente, nos termos da alínea Z) do artigo 60.º do Estatuto Político-

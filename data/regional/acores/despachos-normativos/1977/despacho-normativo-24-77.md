@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '76'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/24-1977-31004550
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/24-1977-31004550
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4979e95cc44c8057fe5581d00441647f5cb96338d4fbc445b859665c8b943daa
+  source_sha256: 30942103aebff374797a18dc921b56aa396b89a79e98a20eb219034703fe32c4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:16Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 24/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-006-S0.pdf)
+
+Carreira Urbana da Horta
+
+Actualização Taritária
+
+Considerando que se torna necessário actualizar a tarifa praticada na carreira urbana da cidade da Horta;
+
+Considerando que a actualização pretendida pelo respectivo concessionário é aceitável em comparação com os valores praticados noutras localidades do Continente, na cidade do Funchal e mesmo na Região — caso da cidade de Ponta Delgada;
+
+Considerando que a carreira urbana em causa está abrangida pelo disposto no 8 2.º do art.º 147.º do Regulamento de Transportes em Automóveis (R.T.A.), em virtude de ter percurso comum com carreiras interurbanas, estas com tarifário já corrigido;
+
+Considerando que há que prever um esquema de bilhetes de assinatura ou passes sociais que, não podendo diferir essencialmente daquele já fixado no Despacho n.º 6/77, de 7 de Março, tem que tomar em conta, na hipótese do número ilimitado de viagens, a muito maior utilização diária deste tipo de transporte por parte de alguns utentes,
+
+Ouvida nos termos regulamentares a Câmara Municipal da Horta, ao abrigo do disposto no art.º 146.º domesmo R.T.A. determino o seguinte:
+
+1 — É fixado em Esc. 3800 o preço do bilhete de carreira urbana em exploração dentro da cidade da Horta;
+
+mn
+
+2 — Os bilhetes de assinatura ou passes sociais, que poderão ser adquiridos por qualquer categoria de utente, obedecerão ao esquema seguinte:
+
+2.1 — Os semanais serão válidos para 10, 12, 20 ou 22 viagens e terão uma redução de 30%;
+
+2.2 — Os mensais serão válidos para 44, 52, 88 ou 96 viagens e terão também uma redução de 30%;
+
+2.3 — Aqueles para um número ilimitado de viagens terão o preço de Esc. 330$00;
+
+a o A a o af e
+
+2.4 — Qualquer utente poderá sempre adquirir, sem redução de preço, cadernetas de dez bilhetes.
+
+3-— A aplicação prática do presente despacho será simultânea com a entrada em vigor na Ilha do Faial do tarifário aprovado pelo já referido Despacho 6/77, de 7 de Março.
+
+Secretaria Regional dos Transportes e Turismo, 4 de Maio de 1977. — O Secretário Regional dos Transportes e Turismo, José Pacheco de Almeida.
+
+o Limas
+
+TT
+
+poda q correspondência, quer oficial, |" o ASSINATURAS «O preço dos anúncios é de 108 a linha, q va a anúncios ea assinaturas do As duas séries Ano 10005 Semestre .. 5508 ] acrescido do respectivo Imposto de Selo, - Jornal Oficial deve ser dirigida à Secretaria | A 1º série “4005 : A dependend icação ad eri , A ZA série “6008 . ... 2508 pendendo a sua publi do paga da Presidência do Governo Regional dos i i
+
+n a y Suplementos — preço por página. 1850 mento antecipado 4 efectuar na Secretaria por Palácio da Conceição, Ponta Delga- Preço avulso — por página. 1550 da Presidência da Governo Regional dos a, S. Miguel, Açores.» A estes valores acrescem os portes de correio Açores.» es
+
+Composto 8 impresso: GRAFINOVA, Fotocomposição e Montagem, SARL - LISBOA

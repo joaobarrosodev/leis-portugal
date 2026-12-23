@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '258'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-1984-30973378
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-1984-30973378
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 01895ff6494c9323fb1ef79b88bfe9ba458334b822d592eaaf170ef26fd097c7
+  source_sha256: 743cdf31b55bf9d75c711888b40e14eac81e0eac9d64374b717c9eddd2218aa4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,25 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:21Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 77/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-016-S0.pdf)
+
+Considerando que o processo relativo ao empréstimo na Caixa Geral de Depósitos de 10 000 contos para aobra de «Reforço de Abastecimento de água à Vila de Nordeste, Fazenda e Lomba da Cruz» — São Miguel, a realizar pela Câmara Municipal do Nordeste, integra o condicionalismo previsto no Decreto Legislativo Regional n.º 4/83/A, de 9 de Março e se enquadra no disposto no Decreto Regulamentar Regional n.º 44/83/A, de 16 de Setembro, o Governo Regional resolve:
+
+Nos termos do art.º 8º do Decreto Regulamentar Regional n.º 44/83/A, de 16 de Setembro, participar financeiramente na obra de «Reforço de Abastecimento de água à Vila de Nordeste. Fazenda e Lomba da Cruz», da responsabilidade da Câmara Municipal de Nordeste, concedendo uma bonificação de 19% à taxa de juro do empréstimo a contrair pelo Município em causa junto da Caixa Geral de Depósitos.
+
+Aprovado em Conselho de Governo, em 2 de Maio de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral.

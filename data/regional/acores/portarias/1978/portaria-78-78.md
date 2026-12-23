@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '312'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-025-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-025-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/78-1978-31008899
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/78-1978-31008899
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-025-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 96bf84fb56db9b1ac051e09a56f487dfc18264dc5472b9b1956b8ed805ead597
+  source_sha256: afb95b35b81bdc019b58d26743e5e01d353f5a24f5520df37f2101158477f446
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:00Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 78/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-025-S1.pdf)
+
+No cumprimento da deliberação do Plenário do Governo Regional de 10 de Agosto de 1978, hoúve que proceder ão afretamento de navios destinados ao transporte de carga geral e de gado bovino, com vista a ultrapassar a grave situação criada à Região Autónoma dos Açores pela greve da Marinha Mercante.
+
+Se em relação ao transporte de carga geral a utilização de navios de tipo convencional recomenda a aplicação das tarifas normais de frete, o mesmo não acontece no que se refere ao transporte de gado bovino, pois que o afretamento de navios estábulo trouxe acentuada melhoria às condições de transporte, agravando embora substancialmente os encargos de afretamento, o que torna impossível a prática das tarifas normais de frete aplicadas a este tipo de transporte. +
+
+Tendo em conta que os navios-estábulo, ora afretados, só podem operar nos portos acostáveis de Ponta Delgada, Angra do Heroísmo, Velas e Horta, a sua, utilização para o transporte de gado da ilha do Pico,
+
+através deste último porto, determina um encargo adicional considerável, o que deve ser suportado pela .
+
+Secretaria Regional dos Transportes e Turismo.
+
+Assim, manda o Governo Regional dos Açores, pela Secretaria Regional dos Transportes e Turismo, o se-
+
+1,º — As tarifas a aplicar no transporte de carga geral mantêm-se: sem alterações.
+
+2.º — As tarifas a aplicar no transporte de gado bovino são acrescidas, relativamente às tarifas normais, de um adiciorial de 2$50 por quilo de gado vivo.
+
+3.º —. Sao suportados pela. Secretaria Regional dos transportes e Turismo os encargos adicionais resultantes da exportação de gado 'da ilha do Pico, pelo porto da Horta, que são:
+
+a) O transporte para a Madalena;
+
+b) A diferença entre a barcagem da Madalena para a Horta e a barcagem nos portos do Pico. :
+
+4.º — O disposto na presente Portaria aplica-se durante o período de duração da greve da
+
+Marinha Mercante.
+
+Secretaria Regional dos Transportes e Turismo, 4 de Setembro de 1978. — O Secretário Regional dos
+
+Transportes e Turismo, José Pacheco de Almeida. .

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '449'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/124-1998-31012214
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/124-1998-31012214
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8a36b6420f1b5740067d71a2ad3d25be00645477fc2ff9bec645ed6e7fc47e5a
+  source_sha256: f2082a8ae52c5d699e680eceeaba38b67db7bf990c099bf51ce9ba1fa70e18dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:42Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 124/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-019-S0.pdf)
+
+Considerando o profundo significado para a população da ilha de São Miguel e, particularmente, para a do concelho de Ponta Delgada das festividades em honra do Senhor Santo Cristo dos Milagres, nos termos da primeira parte da alínea
+
+d) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das competências conferidas pelo n.º 4 do artigo 4.º do Decreto Legislativo Regional n.º 29-A/96/A, de 3 de Dezembro, determina-se o seguinte:
+
+1 - Conceder tolerância de ponto aos funcionários e agentes da Administração Pública Regional da ilha de São Miguel, nos dias 18 e 21 do mês de Maio do corrente ano.
+
+2- Este despacho entra imediatamente em vigor.
+
+27 de Abril de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '39'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/14-1997-30909135
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/14-1997-30909135
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e23e18dc970f5d04d5f1c1e55539a4881d6e73a953e39d73088fc2abdd24a9eb
+  source_sha256: 26aeb58eb610ec1f0a6f7171034ae0300522f2bc321d60b25983984d81f2d19b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:05Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 14/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf)
+
+Considerando que pela Resolução do Conselho de Ministros n.º 2/97, de 27 de Dezembro, publicada no Diário da Repúblican.º 8/97, série |-B, de 10 de Janeiro, foi declarada situação de calamidade pública na Região Autónoma dos Açores, por um período de dois anos, face aos efeitos dos temporais que se verificaram entre 9 de Novembro e 26 de Dezembro de 1996, acolhendo assim proposta de igual teor, feita pelo Governo Regional, na sequência da forte imtempérie que assolou este Arquipélago;
+
+Considerando que, por força desses elementos naturais, algumas vias de comunicação sofreram deteriorações que tornaram a sua operacionalidade consideravelmente reduzida.
+
+Considerando que a Estrada Regional nº 2 - 2.2 Ribeira Quente, enquadra uma das situações a que se refere genericamente o parágrafo anterior, processando-se a circulação de viaturas de forma não abonatória para a segurança de pessoas e bens.
+
+O Governo Regional dos Açores, ao abrigo das disposições conjugadas da alinea c) do n.º 2 do artigo 52.º do Decreto-“Lei n.º 405/93, de 10 de Dezembro, da alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, e das alíneas f) e 0), ambas do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, resolve autorizar a realização de ajusto directo como procedimento destinado a encontrar o co-contratante empreiteiro que execute as obras de reparação da referida via, devendo proceder-se à consulta de, pelo menos cinco entidades.
+
+A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, em Ponta Delgada, 17 de Janeiro de 1997.- O Presidente do Governo, Carlos Manuel Martins do Vale César.

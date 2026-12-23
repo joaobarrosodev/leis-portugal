@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '723'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/197-1992-30943067
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/197-1992-30943067
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d5929d47c5ca76b5de65586e4350d6d8d7e0dba3eaed0b4387b3316d8ee1e783
+  source_sha256: 10e7404f5222e9d47114ac047516319cebf03a731d9f25ad324133309c1a6d8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:52Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 197/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf)
+
+Considerando que, pela Resolução n.º 79/91, de 23 de Abril, O Governo, tendo em consideração a sua política habitacional de possibilitar aos agregados familiares a propriedade de habitação própria e permanente, resolveu alienar alguns fogos atribuídos aos funcionários e agentes da Administração Regional dos Açores;
+
+Considerando que, para além das habitações que constam da mencionada Resolução, outras existem igualmente ocupadas por técnicos, que demonstraram já interesse na sua aquisição;
+
+Considerando, finalmente, o estado de conservação e a utilização dos prédios em questão, bem como a avaliação a eles efectuada.
+
+Assim, no uso da faculdade de administrar e dispor do património regional, que lhe é conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores o Governo resolve:
+
+1- Autorizar a alienação, nos termos da Resolução nº 79/91, de 23 de Abril, do prédio urbano sito à Rua Ribeiro dos Moinhos, n.º 38, na freguesia da Conceição, concelho de Angra do Heroismo,
+
+inscrito na respectiva matriz predial sob O artigo nº 1 595 e descrito na Conservatória do Registo Predial de Angra do Heroismo sob o n.º 80 229, a fl. 162 do livro B-132, pela importância de 6 900 contos.
+
+Determinar que, ao valor do imóvel, seja aplicada a dedução a que se refere o n.º 8 da Resolução nº 79/91, de 23 de Abril.
+
+Aprovada em Conselho, Ponta Delgada, 8 de Setembro de 1992. - O Presidente do Governo, João Bosco Mota Amaral,

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 2621-2630
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-2017-114324275
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-2017-114324275
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cd78c0de126605ce125685081b48b5b2d4eaa823161c5f94d0fcfaeb3b7ea1cd
+  source_sha256: 81e6fbf1f01e9164a8fd4bc43bd81239f7ee79c438123e1d50d7790984ed7514
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:08Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 140/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf)
+
+Considerando que a promoção da qualidade do emprego e o aumento da empregabilidade dos ativos passa pela promoção e fomento de medidas que reforcem a estabilidade de emprego;
+
+Considerando que o incentivo à empregabilidade através de apoios financeiros aos empregadores que celebrem contratos de trabalho sem termo é um forte estímulo à criação de novos postos de trabalho e contribui de forma efetiva para a elevação sustentável do nível emprego;
+
+Considerando a necessidade de aprofundar a ligação entre estes apoios e o emprego efetivamente gerado, bem como de estimular, de modo mais eficaz, a qualidade do emprego criado ao abrigo dos apoios.
+
+Assim, no uso das competências que lhe são conferidas nos termos das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, da alínea a) do artigo 2. º, das alíneas b), c) e h) do artigo 3.º, e do artigo 16.º, todos do Decreto Legislativo Regional n.º 24/2010 /A, de 22 de julho, o Conselho do Governo resolve:
+
+1 - Criar o Programa Estabilidade Laboral Permanente – ELP, tem por objetivo a promoção da criação de postos de trabalho permanentes através da atribuição de um apoio financeiro às entidades empregadoras que celebrem contratos de trabalho sem termo.
+
+2 - São destinatários do Programa ELP os trabalhadores contratados ao abrigo dos Programas INTEGRA, PIIE ou FILS, os desempregados inscritos nas Agências de Emprego da Região Autónoma dos Açores e os jovens que tenham concluído o Programa ESTAGIAR L ou T.
+
+3 - O apoio financeiro reveste a forma de subsídio a conceder por cada novo posto de trabalho criado, pago durante trinta e seis meses.
+
+4 - Os encargos decorrentes da atribuição do apoio financeiro são suportados pelo orçamento do Fundo Regional do Emprego, podendo ser cofinanciados por verbas comunitárias.
+
+5 - É aprovado o regulamento do Programa ELP, o qual consta em anexo ao presente diploma.
+
+6 - O presente diploma entra em vigor no dia 1 de janeiro de 2018.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 20 de novembro de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

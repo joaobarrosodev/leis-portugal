@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '49'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2001-31055611
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2001-31055611
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 191c4289a4a76e72abef5bcab4390e69353b45879779ee4b0fde38cb3818aa71
+  source_sha256: fdbf8ad64fbc0ccdf1de28a6baede1bf5224b21b49a249192ba7712680ef3d2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:32Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 8/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf)
+
+Tendo em conta que o mercado comunitário da carne de bovino está actualmente a atravessar uma crise profunda, devido à falta de coniiança dos consumidores, dado o aparecimento de novos casos de encefalopatia espongiforme bovina (BSE) em diversos paises da União Europeia, a Comissão deliberou adoptar medidas excepcionais de apoio ao mercado da carne de bovino, através do Regulamento (CE) n.º 2777/2000, da Comissão, de 18 de Dezembro de
+
+Para assegurar o cumprimento do disposto no referido regulamento, obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros, torna-
+
+-se necessário, e urgente garantir que a carne de bovinos com mais de 30 meses de idade não seja objecto de consumo humano, sem que sejam cumpridos todos os procedimentos indispensáveis nele estabelecidos;
+
+Assim, em cumprimento do disposto no artigo 7.º do Regulamento (CE) n.º 2777/2000, da Comissão, de 18 de Dezembro de 2000, determina-se o seguinte:
+
+A partir de 1 de Janeiro de 2001, e até se encontrar garantido o funcionamento do regime previsto no Regulamento (CE) n.º 2777/2000, da Comissão, de 18 de Dezembro de 2000, a carne proveniente de abate de bovinos com mais de 30 meses de idade não pode ser destinada ao consumo humano, devendo ser destruída pelos processos técnicos adequados e actualmente em vigor.
+
+28 de Dezembro de 2000. - O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.
+
+Depesto tegal INF SG

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '402'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-1992-30940437
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-1992-30940437
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8041105daefccc513a8dfa760aee3da1cec8fdb41b7328c55a57145667963090
+  source_sha256: 6d97e7979e26ce5ba2419f3695674a6f1131f3a9728fd289d5bf93d26f7d1d04
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,61 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:28Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 23/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-020-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional n.º 6/89//A, de 18 de Julho, que criou na ilha de São Jorge a área ecológica especial da lagoa da caldeira de Santo Cristo, com os objectivos de gestão da população de améijoas ali existente e de manutenção do equilíbrio ecológico da área, remete para portaria conjunta dos Secretários Regionais da Agricultura e Pescas e do Turismo e Ambiente a regulamentação das medidas necessárias à sua conservação e gestão,
+
+Considerando que a Portaria n.º 63/89, de 29 de Agosto, que velo estabelecer as referidas medidas, fixou, quanto à apanha das amêijoas, um período de defeso de 15 de Julho a 30 de Setembro inclusive;
+
+Considerando a vontade manifestada pelos pescadores licenciados, em fazer coincidir o período de defeso estabelecido na referida portaria com a época em que, por tradição, não é exercida a pesca daquele bivalve;
+
+Considerando não existirem inconvenientes de ordem biológica, segundo parecer do Departamento de Ocea-nografia e Pescas, da Universidade dos Açores;
+
+Considerando que a Comissão da Área Ecológica Especial se pronunciou favoravelmente à presente alteração,
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretários Regionais da Agricultura e Pescas e do Turismo e Ambiente, ao abrigo do disposto no artigo 3.º do Decreto Legislativo Regional n.º 6/89/A, de 18 de Julho, o seguinte:
+
+Artigo 1.º - O n.º 4 do artigo 11.º da Portaria n.º 63/89, de 29 de Agosto, passa a ter a seguinte redacção:
+
+###### Artigo 1.º — Restrições à apanha de amêijoas
+
+Sin +
+
+Cuiradc
+
+4. É criado um período de defeso, entre 15 de Maio e 15 de Agosto, inclusive; a apanha de amêijoas, neste período, só pode ser efectuada para fins científicos e com a autorização prévia da Comissão.
+
+Artigo 2.º - O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretarias Regionais da Agricultura e Pescas e do Turismo e Ambiente.
+
+Assinada em 5 de Maio de 1992.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo
+
+Ribeiro Lima..- O Secretário Regional do Turismo e Ambiente, Eugénio Manuel Pereira Leal.
+
+Suplementos
+
+Foi publicado um suplemento ao Jornal Oficial, | série, n.º 12, de 19 de Março de 1992, inserindo o seguinte:
+
+Presidência do Governo - Resolução n.º 45-A/92 - Concede tolerância de ponto no dia 24 de Março aos funcionários e agentes dos Serviços das Administrações Regional e Autárquica sediadas na ilha “Terceira.
+
+Foi publicado um suplemento ao Jornal Oficial, | série, nº 16, de 16 de Abril, inserindo o seguinte:

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '70'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10-1979-30996882
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10-1979-30996882
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 220af40031b55c370d56621d268eea68bf77bc9123ddb053a4ba0ab290da83a3
+  source_sha256: 272b8ccd5afc2a38775fef08f05322e927ad60e66d5a216c45e892b459a7c72a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:40Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-009-S0.pdf)
+
+A Portaria n.º 53/78, fixou os preços de venda ao público para as carnes verdes de suíno e para os respectivos enchidos.
+
+Aqueles preços foram devidamente calculados, com base nos custos de produção das respectivas carcaças, entendendo, porém, o Governo que não se mostrava oportuno fixar o preço ao produtor.
+
+Neste momento, contudo e por via dos altos preços que são oferecidos à produção por elementos estranhos aos Açores, há que estabelecer um certo equilíbrio entre a produção e a indústria, de modo a que seja garantido o abastecimento local.
+
+O Governo poderia tomar outras medidas, que iriam abranger toda a produção, mas enveredou, nesta primeira fase, apenas pela fixação das condições em que assentaria a comercialização das carcaças para a Região Autónoma dos Açores, deixando livres os preços para o exterior, depois de satisfeitas as necessidades internas, estabelecendo-se, se necessário, quotas de abastecimento.
+
+Porque as estruturas adequadas se encontram já em fase de conclusão, entende o Governo que se não justifica a saída de gado suíno em vivo, impondo-se a obrigatoriedade de o mesmo ser abatido nos Áçores.
+
+Por outro lado, há a considerar a necessidade de imprimir progressivamente o rótulo de qualidade aos produtos dos Açores, pelo que a exportação de carcaças deverá, a breve prazo, obedecer a rigorosa classificação e fiscalização, levadas a efeito pelas entidades oficiais.
+
+Nestes termos, manda o Governo Regional dos Açores pelos Secretários Regionais da Agricultura e Pescas e do Comércio e Indústria, ao abrigo da alínea d) do n.º 1 do art.º 229.º da Constituição, o seguinte:
+
+1.º — As carcaças de suínos para comercialização na Região passam a estar sujeitas aos preços seguintes:
+
+Extra 75$00/Kg
+
+1.º Categoria 71$00/Kg
+
+2.º Categoria 65$00/kg
+
+Sem classificação 50$00/Kg
+
+2.º — Os produtores fomecerão as carcaças aos industriais regionais pelos preços indicados no número anterior salvo, porém, áqueles que possuirem produção própria e se dediquem à transformação para exportação.
+
+3.º — As carcaças destinadas a exportação serão as classificadas como «extra» ou de primeira categoria.
+
+4º — A came a seleccionar para o abastecimento local será a que for necessária, sendo desviadas em primeiro lugar as carcaças sem classificação, as classificadas como de segunda categoria, e assim sucessivamente.
+
+5.º —As carcaças classificadas como «extra» ou de primeira categoria que forem consideradas impróprias para exportação destinar-se-ão ao abastecimento local imediato, e serão comercializadas ao preço de 68$00 por Kilograma.
+
+6.º — Quando se mostrar necessário, serão fixadas quotas para garantia do consumo da Região.
+
+7º — O abate das carcaças para exportação será feito através dos matadouros oficiais ou dos particulares para o efeito autorizados.
+
+8.º — Esta Portaria entra em vigor na data da sua publicação em «Jornal Oficial».
+
+Secretarias Regionais da Agricultura e Pescas e do Comércio. e Indústria, 11 de Abril de 1979. — O Secretário Regional.da Agricultura e Pescas, Ezequiel de Melo Moreira da Silva. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

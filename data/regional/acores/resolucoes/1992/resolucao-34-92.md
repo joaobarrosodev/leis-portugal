@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '212'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/34-1992-30938418
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/34-1992-30938418
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2ca98a04f6d6acd7a8ff09c85309e2b4b69217b3906c45d8cd5c81e98efbf1ad
+  source_sha256: 8958ad5da0814cb721a891ba94404823e2f4141a9cdbc1290b4b4dcaf190e134
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:12Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 34/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-010-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores necessita da parcela de terreno onde se encontra instalada a “Casa Tinoco”, para dar continuidade às obras de remodelação do edifício onde funciona a Secretaria Regional da Juventude e Recursos Humanos, sito na Rua João Moreira, em Ponta Delgada;
+
+Considerando qué a "Casa Tinoco” constitui um dos mais . típicos e tradicionais estabelecimentos comerciais da cidade - de Ponta Delgada, com mais de quarenta anos de existência e com um peso ainda bastante significativo no comércio local; :
+
+Considerando, por outro lado, que a referida Casa concordou com a desocupação do imóvel que ocupa, desde que assegurado novo local para a continuação da sua actividade;
+
+Considerando, finalmente, que a Região Autónoma dos Açores, sendo proprietária do edifício onde se encontra instalada a Secretaria Regional da Juventude e Recursos Humanos, não necessita de um lote de terreno com 300 m2, localizado no extremo norte do quintal do referido edifício e que o mesmo reúne as condições desejadas pela “Casa Tinoco", para construção do seu novo estabelecimento.
+
+Assim, e no uso da faculdade de administrar e dispor do património regional que lhe é conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo, o Governo resolve:
+
+1 - Ceder, a título definitivo e gratuito, à "Casa Tinoco” o referido lote de terreno, com a área de 300 m2, na condição de o mesmo voltar para a propriedade e posse da Região, caso lhe seja dada aplicação diversa daquela para que lhe foi cedido.
+
+2- O auto de cessão, a elaborar pelos serviços competentes da Secretaria Regional das Finanças e Planeamento, constitui titulo bastante para a realização dos necessários registos.
+
+Aprovada em Conselho, Ponta Delgada, 26 de Fevereiro de 1992. - O Presidente do Governo, João Bosco Mota Amaral.

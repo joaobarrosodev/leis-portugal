@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '555'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/81-2005-31271192
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/81-2005-31271192
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 34c64b064b3dea4b4c0862137602002cc878d1cafbaaf52a116e38ebfb4fe7b2
+  source_sha256: d181163af9ef7dcb5a7b6c907ff07655ae280f3c6b3d7defc2b03007b5189c1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:08Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 81/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-023-S0.pdf)
+
+O incremento da mobilidade e turismo juvenil enquadra--se no desenvolvimento integrado da política da juventude;
+
+Considerando que a adaptação do Convento de São Pedro de Alcântara com vista a uma Pousada de Juventude, constitui uma mais valia no âmbito do intercambio, mobilidade e turismo juvenil;
+
+Considerando que a Região tem de promover a implementação de serviços de apoio à Juventude no âmbito da politica nesta área;
+
+Considerando que a adaptação em causa, contribuirá para a preservação do património da Região, conferindo-lhe funcionalidade.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar o Secretário Regional da Educação e Ciência a celebrar um protocolo com a Santa Casa da Misericórdia de São Roque do Pico, para a cedência do uso do imóvel propriedade da Região, Convento de São Pedro de Alcântara, sito na Rua João Bento Lima, concelho de São Roque do Pico, autorizando aquela entidade a proceder a obras de adaptação do referido imóvel com vista à instalação de uma Pousada da Juventude.
+
+2. Autorizar o Secretário Regional da Educação e Ciência a transferir para a Santa Casa da
+
+Misericórdia o montante de €250 000,00 (duzentos e cinquenta mil euros), a suportar pela Acção 3.1.7 do Programa Juventude, Emprego e Formação
+
+Profissional do Plano Regional Anual de 2005, com vista ao lança-mento do processo de adaptação do imóvel.
+
+Aprovada em Conselho do Governo Regional, na Madalena – Pico, em 24 de Maio de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

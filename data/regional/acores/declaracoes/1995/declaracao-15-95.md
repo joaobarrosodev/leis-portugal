@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '393'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-023-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/15-1995-30064563
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/15-1995-30064563
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 00e27438da91f9fe9b5d7cf0a47c2faa64fef7282f1eecbd44c0db6771f6a0b7
+  source_sha256: c43ed58ce85b108d1f503c8d2dfe0da1c96e436d6400334c48b97424a89af5ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:41Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 15/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-023-S0.pdf)
+
+A Portaria n.º 23/95, de 27 de Abril, que regulamenta o regime de ajudas comunitárias e regionais, destinadas ao ajustamento e reorientação do esforço de pesca, previstas no Decreto Legislativo Regional n.º 24/94/A, de 30 de Novembro, publicada no Jornal Oficial, | série, n.º 17, de 27 de Abril de 1995, p. 303, contém nos quadros que constam do seu Anexo | as seguintes inexactidões que se rectificam, através da publicação na íntegra dos quadros que compõem o referido Anexo |:
+
+“Cessação temporária da actividade
+
+Montante Máximo do Prémio
+
+por navio (em ecus/dia)
+
+Classe por TAB
+
+O\<TAB\<25 4,52/TAB+20
+
+25\<TAB\<50 4,30/TAB+25
+
+50\<TAB\<70 3,50/TAB+65
+
+7O\<TAB\<100 3,12/TAB+88
+
+100\<TAB\<200 2,74/TAB+120
+
+200\<TAB\<300 2,36/TAB+177
+
+300\<TAB\<500 2,05/TAB+254
+
+500\<TAB\<1000 1,76/TAB+372
+
+1000\<TAB\<1500 1,50/TAB+565
+
+1500\<TAB\<2000 1,34/TAB+764
+
+2000\<TAB\<2500 1,23/TAB+956
+
+TAB>2500 VIS/TAB+1 137
+
+"Associação temporária de empresas (ATEs)
+
+Montante Máximo do Prémio
+
+por navio (em ecusídia)
+
+Classe por TAB
+
+25\<TAB\<50 4,30/TAB+25
+
+S0\<TAB\<70 3,50/TAB+65
+
+7O\<TAB\<100 3,12/TAB+88
+
+100\<TAB\<200 2,74/TAB+120
+
+200\<TAB\<300 2,36/TAB+177
+
+300\<TAB\<500 2,05/TAB+254
+
+500\<TAB\< 1000 1,76/TAB+372
+
+1000\<TAB\<1500 1,50/TAB+565
+
+1500\<TAB\<2000 1,34/TAB+764
+
+- 2000\<TAB\<2500 1,23/TAB+956
+
+TAB>2500 1,15/TAB+1 137
+
+24 de Maio de 1995. - A Directora Regional das Pescas, Conceição Lourenço.

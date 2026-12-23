@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '64'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-1997-30908143
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-1997-30908143
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 566682fb2f5a3c5708e2a94205634f080f114f527b15fe0686b69d7dfd4a56e9
+  source_sha256: 26aeb58eb610ec1f0a6f7171034ae0300522f2bc321d60b25983984d81f2d19b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,61 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:37Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf)
+
+Considerando que, nas ilhas de São Miguel, Terceira Pico e Faial, foram efectuadas largadas de perdizes vermelhas, Alectoris ruta, importadas do continente, devidamente atestadas com boletim sanitário próprio, com vista à realização de provas de caça de Stº Huberto com cão de parar e, ao mesmo tempo, enriquecer 0 património cinegético das referidas ilhas;
+
+Considerando a necessidade de se fazerem estudos de adaptação da referida espécie de modo a salvaguardar a sua sobrevivência, no ecossistema. natural.
+
+Assim, ao abrigo da alínea b) do n.º 2 do artigo 15.º, do Decreto Legislativo Regional n.º 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura, Pescas e Ambiente, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 5.º da Portaria n.º 40/96, de 4 de Julho, passa a ter a seguinte redacção:
+
+“Artigo 5.º
+
+Na época venatória de 1996/97, é proibida a caça à galinhola e à perdiz.”
+
+###### Artigo 2.º
+
+O artigo 4.º da Portaria n.º 41/96, de 4 de Julho, passa a ter a seguinte redacção:
+
+“Artigo 4.º
+
+Na época venatória de 1996/97, é proibida a caça à narceja e à perdiz.”
+
+###### Artigo 3.º
+
+É aditado à Portaria n.º 44/96, de 4 de Julho, o seguinte artigo:
+
+“Artigo 3-A.º”
+
+Na época venatória de 1996/97, é proibida a caça à perdiz.”
+
+###### Artigo 4.º
+
+O presente diploma entra imediatamente em vigor.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 8 de Janeiro de 1997.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

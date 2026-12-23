@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '270'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-1977-31008189
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-1977-31008189
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 76c2dcf88f95e320517898b052c0b0242f78497dbb409cab686730bf66a1d65e
+  source_sha256: f5259fc793b4d48c03b31e9727f5e90398b6ca22e3a12c979781927d54d91192
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:57Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 46/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf)
+
+A política de abastecimento tem merecido por parte do Governo, através da S.R.C.l., a atenção que o público merece, num território com as características como o nosso. '
+
+A população açoriana vem sendo deficientemente abastecida de gás doméstico o que contribue para a degradação da qualidade de vida, fenómeno que tende a agravar-se sempre que se aproxima a quadra invernosa.
+
+A gestão da sua distribuição domiciliária, e por ilhas, pelas empresas responsáveis do sector, é tão precária que a simples alteração do plano de transportes faz perigar o abastecimento deste indispensável produto.
+
+Feito o diagnóstico às causas de tal situação, que se vem tornando insustentável, conclui-se que o facto se deve, fundamentalmente, à falta de taras nos agentes ou distribuidores.
+
+Há que acrescentar, porém, o comportamento dos consumidores, que normalmente retêm por períodos longos, o vasilhame no domícílio, devendo-se este fenómeno às incorrectas relações comerciais entre quem distribui o gás e quem compra e que se traduz pelo não cumprimento do estipulado' no contrato estabelecido entre as partes, quando este existe.
+
+A necessidade de pôr termo a esta grave situação, impõe medidas imediadas e rigorosas.
+
+Assim, usando da faculdade conferida pela alínea c) do artigo 33.º do Estatuto Provisório da Região Autónoma dos Açores manda o Governo Regional através do Secretário Regional do Comércio e Indústria o seguinte:
+
+1 — É exigido aos agentes de gás domésticos um nível mínimo de taras de cada ilha, que se traduzirá em 3 unidades de vasilhame por contrato.
+
+2 — Todos os contratos com os consumidores deverão ser reduzidos a escrito dentro de um prazo de quarenta e cinco dias a partir da data da publicação deste diploma em Jornal Oficial.
+
+3 — Os agentes ou distribuidores só poderão entregar uma garrafa cheia em troca de uma vazia e à coberto do contrato estabelecido.
+
+4— O não cumprimento do estipulado no n.º 1 deste diploma será punido pela lei geral aplicável.
+
+5 — Este diploma entra imediatamente em vigor.
+
+Secretaria Regional do Comércio e Indústria, 12 de Dezembro de 1977. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

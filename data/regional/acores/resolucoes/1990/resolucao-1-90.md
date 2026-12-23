@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '2'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-001-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-001-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1990-30932901
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1990-30932901
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-001-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 700b9651d6bc4728cc9f14b38f878989046958908678fe9ed73489bea6ebdef0
+  source_sha256: 1c8fd0aaaa427c8ff076d21693f711a8c2a012b26518de9bc3a8d87c508d156e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:41Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 1/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-001-S1.pdf)
+
+Considerando: que os custos de produção da indústria de açúcar, na Região Autónoma dos Açores, sofreram alterações significativas;
+
+Considerando que os preços ao consumidor deverão aproximar-se, gradualmente, das condições de mercado;
+
+Considerando, por último, que, nos termos do Tratado de Adesão de Portugal às Comunidades Europeias, a Região Autónoma dos Açores pode atribuir um subsidio ao consumo de açúcar.
+
+Assim, ao abrigo da alínea 8) do n.º1 do artige
+
+229.2 da Constituição, o Governo resolve:
+
+1 - O preço do açúcar à porta da fábrica, em embalagens de um quilograma de peso líquido, é de 123$, em aquisições iguais ou superiores a 400 kg.
+
+- O preço de venda do açúcar a granel à porta da fábrica, acondicionado em sacos de SO kg é, por quilograma de peso líquido, de 121$60, em aquisições iguais ou superiores a 400 kg.
+
+3 - O preço máximo de vendaao público, incluindo o IVA, é de 141$00.
+
+4 - Sempre que adquira o produto directamente na fábrica, o retalhista poderá acumular a margem do armazenista.
+
+S - As margens máximas de comercialização a aplicar na venda do açúcar são de 4$50 para o armazenista e dé 5$50 para o retalhista.
+
+6 - Os preços de venda indicados nos pontos 1 e 2 aplicam-se nas vendas para consumo na Região e referem-se ao produto colocado à disposição do comprador, em todas as ilhas.
+
+7 - Porcada quilograma de açúcar vendido na Região, a Fundo Regional de Abastecimento pagará à fábrica uma importância a fixar por despacho do Secretário Regional da Economia.
+
+8 - Ficam revogadas todas as disposições que contrariam O disposto na presente Resolução.
+
+9 - Esta Resolução entraem vigor no dia 8 de Janeiro de 1990.
+
+Aprovadaem Conselho, Ponta Delgada, 19 de Dezembro de 1989. - O Presidente do Governo, João Bosco Mota Amaral.

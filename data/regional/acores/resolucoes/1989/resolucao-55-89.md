@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '248'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-1989-30942384
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-1989-30942384
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 95f09e11ce05bb9f0b1e3223a0003c09bf70ee79b5b970fcc100b63487af5011
+  source_sha256: 41c957393bcce693d96ce7eba35e3fc820a490ec59145ed4ea79bb638d4be7f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:42Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 55/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf)
+
+Com o propósito de definir uma política de âmbito nacional no domínio da segurança e saúde dos trabalhadores, foi criado o Conselho Nacional de Higiene e Segurança do Trabalho, cabendo-lhe, entre outras atribuições, “contribuir para a formulação e aplicação da política nacional de segurança, saúde dos trabalhadores e ambiente de trabalho”.
+
+Considerando que a sua composição integra um representante do Governo Regional dos Açores;
+
+Considerando que importa delimitar as especificidades da realidade regional no domínio do trabalho, com vista à sua adequada equacionação no âmbito da legislação nacional e comunitária;
+
+onsiderando, finalmente, que a satisfação de tais objectivos passa, numa primeira fase, por umaatitude interveniente dos departamentos governamentais da Região, que, directa ou indirectamente, detenham responsabilidades em matéria de higiene e segurança dos trabalhadores.
+
+Assim, no uso das faculdades conferidas pelo artigo
+
+56.2, alínea 0), do Estatuto Político- Administrativo da Região, o Governo resolve:
+
+1 - É criada, na Região Autónoma dos Açores, uma Comissão Interdepartamental de Higiene e Segurança do Trabalho, composta por representantes da Secretaria Regional da Juventude e Recursos Humanos, da Secretaria Regional da Educação e Cultura,
+
+da Secretaria Regional da Saúde e Segurança Social, da Secretaria Regional da Economia, da Secretaria Regional da Agriculturae Pescas e da Secretaria Regional da Habitação e Obras Públicas.
+
+2 - São atribuições da Comissão:
+
+a) Elaborar os pareceres que devam ser apresentados no Conselho Nacional de Higiene e Segurança do Trabalho, sobre projectos de diplomas legislativos nacionais e projectos de directivas comunitárias respeitantes a todos os sectores das actividades económicas do trabalho;
+
+b) Pronunciar-se sobre o plano nacional desegurança, saúde dos trabalhadores e ambiente de trabalho.
+
+3 - A Comissão será presidida pelo representante.
+
+do Governo Regional dos Açores no Conselho Nacional, competindo-lhe convocar as reuniões da Comissão, bem como, dirigir e coordenar a sua actividade.
+
+4 - A Comissão reúne, ordinariamente, uma vez por trimestre, e extraordinariamente, sempre que o presidente a convocar para o efeito.
+
+5 - A nomeação dos elementos da Comissão será feita por despacho do Secretário Regional competente.
+
+Aprovada em Conselho, Ponta Delgada, 19 de Abril de 1989. - O Presidente do Governo, João Bosco Mota Amaral.

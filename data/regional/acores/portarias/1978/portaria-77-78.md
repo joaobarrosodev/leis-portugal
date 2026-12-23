@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '424'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/77-1978-31009620
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/77-1978-31009620
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 055090019912030626b954f4766f972edd7002d487481452d2d7aed12aef53f6
+  source_sha256: d984d71ffaedbb539bfbfa9597b2cfa25dc3cc51d6e89b57cb16cbdb56536d32
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:01Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 77/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-039-S0.pdf)
+
+A Portaria n.º 47/78 estabeleceu as normas reguladoras de preços e margens de comercialização dos bens e - serviços do mercado Açoreano.
+
+No seu número 13.º contemplou a comercialização dos produtos provenientes do Continente e com preço máximo fixado para todo o espaço português, dispondo que serão válidos os preços de aquisição estabelecidos, acrescidos das despesas inerentes ao transporte até ao cais de desembarque. .
+
+redacção do referido número não traduziu, porém, o espírito que lhe estava subjacente, o que tem levado a interpretações menos correctas, e pot vezes desajustadas às condições resultantes da insularidade e de que se não pode abstrair. .
+
+Nestes termos, manda o Governo Regional dos Açores pelo Secretário Regional do Comércio: e Indústria, e no uso dos poderes conferidos pela alínea d) do art.º
+
+229.º da Constituição, o seguinte:
+
+1.º — O número 13.º da Portaria número 47/78, publicada no «Jornal Oficial» de 29 de Junhb de 1978, passa a ter a seguinte redacção:
+
+13.º — 1, Na comercialização de produtos provenientes do Continente com preços ou mar: -
+
+gens de comercialização estabelecidos, serão válidos aqueles preços e margens, na
+
+falta de legislação específica da Região.
+
+2. Nesses casos aos preços estabelecidos serão sempre acrescidas as despesas inerentes ao transporte até ao cais de desembarque,
+
+desde que devidamente justificadas.
+
+2.º — Esta Portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional do Comércio e Indústria, 7 de Dezembro de 1978. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

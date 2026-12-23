@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '305'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-034-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/143-1979-31003846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/143-1979-31003846
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 565d948291542e2847c94695c62f3ec650cb8ec7f69a968783156146af28c5ab
+  source_sha256: 75e70889988c06f427d1abf35bba6b420dd2915f95bafa0b4e1e228540446bd8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:12Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 143/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-034-S0.pdf)
+
+ASSUNTO: ANO PROPEDÊUTICO — ACÇÃO
+
+SOCIAL ESCOLAR
+
+Considerando que pelo Decreto-Lei n.º 338/79 passou o Governo Regional a superintender no funcionamento do Ano Propedêutico;
+
+Considerando que no presente ano lectivo se constituirem nos estabelecimentos de ensino secundário Centros de Apoio ao Ano Propedêutico, que são frequentados pelos respectivos alunos, com os inerentes encargos.
+
+Considerando a conveniência de canalizar através dos serviços de ASE daqueles estabelecidos de ensino o apoio aqueles alunos.
+
+Determino:
+
+1; Os alunos do Ano Propedêutico requererão e receberão os benefícios de acção social escolar através dos estabelecimentos de ensino secundário em que se situam os respectivos Centros de Apoio.
+
+2. Os estabelecimentos de ensino prestarão o apoio requerido em transportes e alimentação e encaminharão os pedidos de auxílios económicos e alojamento para a Secretaria Regional da Educação e Cultura, depois de devidamente verificados e informados os respectivos boletins.
+
+Secretaria Regional da Educação e Cultura, 30 de Novembro de 1979. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.
+
+Ot
+
+EPE=e££g9gDBDAA..le

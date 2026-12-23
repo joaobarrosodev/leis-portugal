@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '202'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/88-1997-30912039
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/88-1997-30912039
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dac51e595fe44b8ed2e07722b3e17b19a79258205e0f0ad3964fe9094627ec55
+  source_sha256: 6a0e95ca4bf0e06f163343bbb2a79128e50daae89d1943cad9e32752bec52a72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:22Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 88/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores dispõe de um prédio rústico, sito à Rua Frei Gonçalo Velho, freguesia e concelho de Vila do Porto, com a área de 2.163 m2;
+
+Considerando que a Região não necessita por ora do mesmo;
+
+Considerando os pedidos do Departamento Maritimo dos Açores e da Junta de Freguesia de Vila do Porto.
+
+Assim, o Governo Regional resolve, ao abrigo da alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores o seguinte:
+
+1- Ceder, a título precário e gratuito, ao Departamento Marítimo dos Açores uma parcela de 90 m2 do prédio rústico, sito à Rua Frei Gonçalo Velho, freguesia e concelho de Vila do Porto, inscrito na respectiva matriz predial sob o artigo 4.630.º, destinada à edificação de uma garagem provisória para recolha das viaturas atribuídas ao Sistema de Autoridade Marítima da ilha.
+
+2- A área referida ao número anterior é a constante da planta de localização, que será anexa ao respectivo auto de cessão.
+
+3- Ceder, a título precário e gratuito, à Junta de Freguesia de Vila do Porto, a restante área do referido prédio, correspondente a 2.073 m2, que se destina à implantação de um parque desportivo.
+
+4- O prédio objecto das presentes Gedências reverterá para a posse da Região se não lhe forem dadas as finalidades previstas nos números anteriores, ou quando a Região dele necessitar.
+
+5 - Em caso de reversão, o prédio regressará à posse da Região livre de quaisquer edificações ou equipamentos nele implantados.
+
+6- O auto de cessão será elaborado pelos Serviços competentes dependentes do Secretário Regional da Presidência para as Finanças e Planeamento.
+
+Aprovada em Conselho, Ponta Delgada, 25 de Março de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

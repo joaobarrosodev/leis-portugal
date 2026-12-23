@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1012'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/250-1988-30939173
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/250-1988-30939173
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 263213f6d54e2880ffb9e0c456a4e803872fa7e48abbe7eb0506c1d472469be7
+  source_sha256: 99d32fee09b4402b6f3167663d910b72d8ab1d3ea63a44828dd652a4a91216db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:22Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 250/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf)
+
+Considerando a insuficiente dotação dos orçamentos ordinários das Instituições Regionais da Segurança Social, e tendo em conta a correcção acordada para as verbas afectas à Segurança Social na Região Autónoma dos Açores.
+
+Assim, no uso das faculdades conferidas pelo artigo 6º. do Decreto Legislativo Regional ne. 3/88/A, de 13 de Fevereiro, e sob proposta do Secretário Regional das Finanças e Planeamento e da tutela, o Governo resolve:
+
+Aprovar os orçamentos suplementares privativos, para o ano de 988, das seguintes instituições:
+
+DESPESA
+
+7 003 000
+
+7621378
+
+INSTITUIÇÕES ORÇAMENTO RECEITA
+
+Centro de Gestão Financeira da Segurança Social
+
+Ordinário
+
+Suplementar
+
+7 003 000
+
+7621378
+
+Centro de Prestações Pecuniárias da Segurança Social de Ponta Delgada
+
+Ordinário
+
+Suplementar
+
+2644 774
+
+2879 799
+
+2644 774
+
+2879 799
+
+I SÉRIE - Nº. 51 - 20-12-1988 1012(15)
+
+Centro de Prestações Pecuniárias da Segurança Social de Angra do Heroísmo Ordinário 1551885 1551 885
+
+Suplementar 1 696 547 1696 547
+
+Centro de Prestações Pecuniárias da
+
+Segurança Social da Horta 1 126 341
+
+1152 032
+
+Aprovada em Conselho, Ponta Delgada, 20 de Dezembro de 1988. O Presidente do Governo, Jodo Bosco Mota Amaral.
+
+WWW DwD—————————————————

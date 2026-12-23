@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '153'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-005-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8-2007-31379882
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8-2007-31379882
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 05fb9c921bfc4c083246422a86e18fa1551f90ca8d80017fce552cf7a2595f47
+  source_sha256: 3aa72cde97564136032dd8ad69eb0fc6cce2bc067781aff121327add61d592a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:15Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 8/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-005-S0.pdf)
+
+As taxas a cobrar pelos serviços prestados em matéria de viação e transportes terrestres, pela Direcção Regional de Obras Públicas e Transportes Terrestres, da Secretaria Regional da Habitação e Equipamentos, mantiveram-se inalteradas nos últimos três anos.
+
+No entanto, desde então, verificou-se um conjunto importante de alterações legislativas, que originou uma desadequação entre os valores cobrados pelos serviços prestados aos utentes e os custos reais inerentes a essa prestação.
+
+Deste modo, torna-se necessário proceder à actualização das taxas cobradas pelos serviços prestados pela Direcção Regional de Obras Públicas e Transportes Terrestres e, ao mesmo tempo, consagrar um conjunto de alterações que permitirão compatibilizar a descrição desses serviços com a terminologia jurídica recentemente introduzida neste domínio.
+
+Assim, ao abrigo das alíneas a) e e) do artigo 8.º e da alínea c) do artigo 11.º do Decreto Regulamentar Regional n.º 38-A/2004/A, de 11 de Dezembro, alterado pelo Decreto Regulamentar Regional n.º 19/2006/A, de 5 de Junho, conjugado com a alínea g) do artigo 54.º da orgânica da Secretaria Regional da Habitação e Equipamentos, aprovada pelo Decreto Regulamentar Regional n.º 12/98/A, de 6 de Maio, manda o Governo da Região Autónoma da Açores, pelo Vice-Presidente do Governo Regional e pelo Secretário Regional da Habitação e Equipamentos, o seguinte:
+
+1.º As taxas a cobrar pelos serviços prestados pela Direcção Regional de Obras Públicas e Transportes Terrestres, em matéria de viação e transportes terrestres, são as constantes da tabela anexa à presente portaria, que dela faz parte integrante.
+
+2.º As taxas devem ser pagas no momento da apresentação do requerimento, não sendo reembolsáveis se, por razões imputáveis ao requerente, o serviço não for prestado na data e hora marcadas.
+
+3.º As taxas cobradas ao abrigo da presente portaria constituem receita do Fundo Regional dos Transportes, nos termos da Resolução n.º 102/95, de 29 de Junho.
+
+4.º A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidente do Governo Regional e Secretaria Regional da Habitação e Equipamentos.
+
+Assinada em 5 de Janeiro de 2007.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila. - O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.
+
+ANEXO
+
+Tabela de taxas a cobrar pela Direcção Regional de Obras Públicas e Transportes Terrestres

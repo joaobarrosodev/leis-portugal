@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '607'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/27-1997-30897564
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/27-1997-30897564
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 790b1e9d3ff5d72ccfe9618399df18141d444715f730aa7dd5b11fa86d1875e6
+  source_sha256: 3c3825f3ba12d6ceb2f14bb47cf8f4a31c3ba7028e3f731ea16d16d0c9c94f60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,93 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:58Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 27/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-039-S0.pdf)
+
+A Portaria n.º 67/97, de 14 de Agosto, que aprova a tabela e regulamenta as comparticipações familiares nas creches e jardins de infância das Instituições Particulares de Solidariedade Social, publicada no Jomal Oficial, | série, n.º 33, de 14 de Agosto de 1997, contém no seu normativo algumas incor-recções que se rectificam.
+
+Deste modo, no preâmbuto, onde se lê:
+
+“Assim, ao abrigo da alinea 1) do artigo 54.º do Estatuto Politico-Administrativo da Região...”,
+
+deverá ler-se:
+
+“Assim, ao abrigo da alínea o) do artigo 56.º do Estatuto Político-Administrativo da Região...”.
+
+Na tabela anexa, na coluna “Capitação”, o sinal “\<" é substituído pelo sinal “\<” e é acrescentada, nas colunas “Capitação” e “Comparticipação”, a palavra “(Escudos)”, ficando a tabela como se segue:
+
+“Capitação Comparticipação
+
+(escudos)
+
+(Escudos)
+
+\<10 500
+
+\>10 500\<12 100
+
+\>12 100\<14 500 1815
+
+Comparticipação
+
+“Capitação
+
+(escudos)
+
+(Escudos)
+
+\>14 500\<17 000
+
+\>17 000\<19 400 4 400
+
+\>19 400\<21 800 5 500
+
+\>21 800\<24 300 11000
+
+\>24 300\<26 700 12 000
+
+\>26 700\<29 100 13 000
+
+\>29 100\<31 600 14 000
+
+. >31 600\<42 000 15 500
+
+\>42 000\<52 000 16 400
+
+\>52 000\<68 500 17 000
+
+\>68 500\<85 000 19 500
+
+\>85 000\<100 000 23 000
+
+\>100 000
+
+Na norma III, onde se lê “rf = rendimento mensal líquido do agregado familiar”,
+
+deverá ler-se:
+
+“rf = rendimento mensal ilíquido do agregado familiar”.
+
+Na alinea b) da norma VI, onde se lê:
+
+\*.. até ao montante de 360 000/ano (30 000/mês), deverá ler-se:
+
+“.. até ao montante de 900 000/ano (75 000/mês).”.
+
+19 de Setembro de 1997. - O Secretário-Geral, António de Oliveira Rodrigues.
+
+608 [DD SEE tm

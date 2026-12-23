@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '42'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-1984-30968190
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-1984-30968190
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 53f41ba57e0eb42d9554e2e49ec952445dbe9c58a3a82429359aabe71ee33533
+  source_sha256: f6307b59f03f508c88e8d755c3e0020cce793f682818b3a844d2d50f8425e0c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:56Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 16/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-004-S0.pdf)
+
+O Decreto Regional nº 26/79/A, de 15 de Dezembro, foi o primeiro diploma a estabelecer medidas para a incentivação de certas actividades industriais nesta Região Autónoma.
+
+A experiência colhida durante os quase dois anos da sua vigência levou à reformulação, através do Decreto Regional nº 24/72/A, de 24 de Agosto, quer dos benefícios que vinham sendo concedidos, quer da forma de apreciação dos projectos, tendo em vista a repercussão que se espera poderem vir a assumir no desenvolvimento global da Região.
+
+Ao Governo foi cometida, de harmonia com o disposto nos números 3 e 4 do artigo 3º deste último diploma, a definição anual das condições previstas para a concessão dos incentivos financeiros criados ao investimento produtivo nos sectores das indústrias extractivas e transformadoras.
+
+Assim, e no uso dos poderes que lhe foram conteridos, o Governo, reunido em Conselho, resolve:
+
+1. Fixaro factor de conversão da pontuação final, em percentagem de compensação, em 1.00;
+
+2. Fixar os limites máximo e mínimo da pontuação de acesso à compensação dos juros em 12 e 5 pontos, respectivamente;
+
+3. Afixação do factor e dos limites estabelecidos na presente Resolução será aplicável durante o ano de 1984.
+
+Aprovada em Conselho, aos 30 de Janeiro de 1984.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral.

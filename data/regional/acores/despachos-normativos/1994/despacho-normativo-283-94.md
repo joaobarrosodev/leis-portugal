@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '870'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/283-1994-30921437
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/283-1994-30921437
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c7602d16c0372077322600c1141d9f1591d5c38bce1a511ce2f92ac4ff0f29bf
+  source_sha256: 8691219b7adc1c6fe578eb583d9fd74f46015d57695c6b57a50731ad4629b928
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:56Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 283/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-052-S0.pdf)
+
+A Portaria n.º 56/92, de 1 de Outubro, criou um novo sistema de incentivos destinado à promoção dos produtos açorianos nos mercados prioritários nela definidos.
+
+A concretização desses apoios está dependente das disponibilidades orçamentais, tomando-se necessário fixar os limites das ajudas a conceder até final de 1995.
+
+Assim, de acordo como disposto non.º5 da Portaria n.º 56/192, de 1 de Outubro, na autorização n.º 92/C-261/07 da Comissão das Comunidades que, no âmbito das disposições
+
+dos artigos 92.ºe 93.º do Tratado de Roma, aprovou o referido sistema de incentivos, determino:
+
+1 - As comparticipações financeiras a atribuir nos termos da Portaria n.º 56/92, de 1 de Outubro, serão as seguintes:
+
+a) Até 25% do montante das despesas relativas aos apoios estabelecidos nas alínea a) e b) do n.º 1.º,
+
+b) Até 35% do montante das despesas relativas aos apoios estabelecidos nas alíneas c) e ) do n.º 1.º,
+
+c) Até 40% do montante das despesas relativas aos apoios estabelecidos nas alíneas d) e e) don.º 1.º.
+
+2 - O presente despacho normativo aplica-se às comparticipações financeiras a atribuir no ano de 1995.
+
+13 de Dezembro de 1994. - O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Silva.
+
+Suplementos
+
+Foi publicado um suplemento ao Jornal Oficial, | série, n.º 41, de 13 de Outubro de 1994, inserindo o seguinte:
+
+Presidência do Govemo - Resolução n.º 133/94 - Nomeia os representantes do sector privado no Conselho Regional de Incentivos (CRI).

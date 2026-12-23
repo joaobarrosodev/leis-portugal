@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1320'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/75-2004-31200573
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/75-2004-31200573
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 07a45533809677e8ce56cdf581909600f65f4f9d1713c0447872335282e1e484
+  source_sha256: 20399e161a1a233a5a075c68736707abfedc99c61a09c6850bcef8c1363d5395
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,67 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:57Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 75/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf)
+
+Considerando que a Portaria n.º 80/2003, de 2 de Outubro, regulamentou na Região, os apoios reembolsáveis, com vista à melhoria das condições de segurança e de habitabilidade, da frota de pesca artesanal.
+
+Considerando que, numa perspectiva de igualdade de oportunidades, importa proporcionar aos armadores da pesca artesanal da Região a possibilidade de regularizarem as suas dividas em moldes idênticos aos apoios previstos no IFOP e aos da pesca costeira.
+
+O Governo Regional, pelos Secretários Regionais da Presidência Finanças e Planeamento e pelo Secretário Regional da Agricultura e Pescas, nos termos do disposto na alínea z) do artigo 60.º do Estatuto Político-Administrativo e no uso da faculdade conferida pela alínea g) do n.º 1 do artigo 27.º da Constituição da República Portuguesa, determinam o seguinte:
+
+###### Artigo 1.º — Alteração
+
+O números 4 e 5 da Portaria n.º 80/2003, de 2 de Outubro, passam a ter a seguinte redacção:
+
+“4 - Os armadores beneficiários dos subsídios referidos no n.º 2 obrigam-se a :
+
+4.1 Repor a quantia que lhe foi concedida pela Região, no caso de apresentarem um projecto para cessação definitiva de actividade da embarcação, por demolição, constituição de sociedade mista ou transferência para outros fins, enquanto não decorrer o período de 5 anos, com a embarcação operacional, a contar da data do acordo de regularização, com a ressalva do disposto no número 4.4;
+
+4.2 Repor a quantia que lhe foi concedida pela Região, caso apresentem um pedido para transferência de propriedade da embarcação, enquanto não
+
+decorrer o período de 5 anos, com a embarcação operacional, a contar da data do acordo de regularização, com a ressalva do disposto no número 4.4;
+
+4.3 Repor a quantia que lhe foi concedida, pela seguradora, em caso de sinistro, quando este valor não for utilizado para manter a embarcação operacional, com a ressalva do disposto no número seguinte;
+
+4.4 Nos casos referidos nos números 4.1, 4.2 e 4.3:
+
+a) A quantia a repor poderá ser diminuída do valor pago pelo armador, para além dos 40 %, e na proporção do tempo decorrido, com a embarcação operacional, relativamente à data do acordo de regularização;
+
+b) O tempo de manutenção da embarcação operacional poderá ser também diminuído na
+
+proporção do valor pago pelo armador, para além dos 40 %, e no tempo decorrido, com a embarcação operacional, relativamente à data do acordo de regularização;
+
+c) A obrigação da reposição da quantia, bem como, a obrigação do período de operacio-nalidade, poderão ser dispensadas pelo Secretário
+
+Regional da Agricultura e Pescas, quando estiver em causa a mudança de registo da embarcação para utilização em projectos de interesse público, a inviabilidade técnica da recuperação da embarcação, a inviabilidade económica da reparação da embarcação ou a impossibilidade do armador continuar na actividade da pesca.
+
+4.5 Efectuar a liquidação dos valores vencidos até 120 dias a contar da data do pedido de regularização da dívida.
+
+5 - Os armadores beneficiários dos apoios financeiros descritos no n.º 1, cujos empréstimos e juros se encontrem em pagamento e por vencer, e não efectuem a regularização da dívida, passarão a partir da data de publicação da presente portaria a ter isenção de juros no período do empréstimo. “.
+
+###### Artigo 2.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte à data da sua publicação.
+
+Secretário Regional da Presidência para as Finanças e Planeamento e Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 6 de Setembro de 2004.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Agricultura e Pescas, Vasco Alves Cordeiro.

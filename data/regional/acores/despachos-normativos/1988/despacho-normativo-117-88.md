@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '748'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/117-1988-30931032
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/117-1988-30931032
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: deb7c6a2295c8457b97c8eb114b0c8fdc088b1feb4f7366c5b8d5ad05e4e9b87
+  source_sha256: 13d07f6ad546bc9880ce134ff5da94d7ca59100fddb9ac41dab8536511d607fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,185 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:09Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 117/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-042-S0.pdf)
+
+Ao abrigo do disposto nº. de Fevereiro e por proposta
+
+2, do artigo 12º. do Decreto Legislativo Regional nº. 3/88/A, de 13 do Secretário Regional da tutela, autorizo a seguinte transferência de verbas
+
+no orçamento da Presidência do Governo Regional em vigor:
+
+DRNNRRAANNAKEEAANNAR EEE NNEE RANK N AE RNNAKA AS KUNA RA ANNA ANANNNRA KANAAN SARNNNAA COEN SA MANIA
+
+. . “ \*
+
+WDEP.CAP.eDIV.SDU.x CE. N/A \* “ “
+
+. “
+
+FRESIDENCIA DO GOVERNO
+
+o
+
+GAKINETE DO PRESIDENTE
+
+DESLOCAÇÕES -
+
+AJUDAS DE CUSTO NO PAIS AJUDAS DE CUSTO NO ESTRANGEIKO BENS NAO DUKADOUKOS - OUTROS OUTROS MENS NAC DUKADUUROS
+
+“
+
+“
+
+”
+
+“
+
+.
+
+”
+
+“
+
+\* 14.00
+
+\* 14.01
+
+\* 14.02
+
+\* 27.00
+
+\* 27.99
+
+“
+
+“31.01
+
+\* 31.03
+
+“
+
+N
+
+.
+
+\*
+
+\*
+
+\*
+
+“
+
+“
+
+TAREFETROS
+
+ALIMENTAÇÃO E ESTADAS
+
+14.00
+
+14.03
+
+29.00
+
+2p.0t
+
+DESLOCAÇÕES
+
+MEXA REAR o RR esa x
+
+CUCA EAR erra sa es es A na
+
+RENDAS DE EDIFICIOS
+
+\* “ “ \*
+
+DESIGNAÇÃO “
+
+CENTKG COMUM DO GAKINETE DO PRESIDENTE
+
+COMPENSAÇÃO DE ENCARGOS
+
+\+,
+
+\+
+
+«
+
+«
+
+“
+
+“
+
+“
+
+,
+
+.
+
+“
+
+“
+
+“
+
+31.00 » AQUISIÇÃO DE SERVIÇOS - NAD ESPECIFICADOS “
+
+«
+
+\* INSTITUTO REGIONAL DE APOIO AD SECTOR COUFERATIVO ”
+
+\*: CENTRO COMUM DO INSTITUTO REGIONAL DE AFOIO AQ SECIOK COUFERAT IVO “
+
+\* DESLUCAÇÕES - COMPENSAÇÃO DE ENCARGOS .
+
+“
+
+”
+
+AQUISIÇÃO DE SEKVIÇOS - LOLAÇÃO DE KENS
+
+\* REFORÇOS / » “
+
+INSCRIÇÕES «
+
+\* (CONTOS) «
+
+ANULAÇÕES +
+
+(CONTOS) +
+
+.
+
+MNNERCENHENLERNNAAEEKKENREE KERO CNNNNAA ANNAN RENUNCIAR SENNA NNA CARNES NUR SU
+
+são
+
+s0o
+
+CRvUnDa ns Sos Re Tan a a O OMR Can sn e ur e rn a ad a 4 EEE EEE
+
+MURRRRRR OMR
+
+TOTAL DA TRANSFERENCIA NK: 49 \* 2 758 « 2 758 \*
+
+VRRRARRRER MAE NARRA AEE RNA ANNAN AUARANNNAAA KANAAN LACAN EEE AUA RARA ARNANERLRNA EEE AAA N ANA ARENA SANA NAM RAM RANA ORAR
+
+5 de Julho de 1988. O Secretário Regional das Finanças, Raul Gomes dos Santos.

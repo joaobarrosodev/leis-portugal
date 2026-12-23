@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 780-780
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2023-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2023-024-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2023-207939897
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2023-207939897
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2023-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:09:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5002cdd4ba33f680e5baa83d996a240342e105c0079e35be1fe48a6d4728ac89
+  source_sha256: 65634f3330d40ab8c569dcae8f16c41c843dee5c99cf5b74c38ba3679bc7c35f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:09:49Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 3/2023
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2023-024-S0.pdf)
+
+Os preços dos combustíveis têm incidência no custo de vida das populações, razão pela qual o Governo Regional procura que sejam os mais baixos possíveis.
+
+Atendendo às variações do preço do petróleo no mercado internacional, bem como à cotação do euro face ao dólar, justifica-se proceder a uma correção no preço máximo de venda ao público do fuelóleo para a produção de eletricidade.
+
+Assim:
+
+Nos termos conjugados do artigo 3.º e 8.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de março, do artigo 1.º da Portaria n.º 25/2018, de 23 de março, e do artigo 2.º do anexo à Resolução n.º 15/2010, de 27 de janeiro, o Governo Regional, atentas a competências fixadas no Decreto Regulamentar Regional n.º 6/2022/A, de 29 de abril, que aprova a Orgânica do XIII Governo Regional dos Açores, pelo Presidente do Governo Regional dos Açores e pelo Secretário Regional das Finanças, Planeamento e Administração Pública determina o seguinte:
+
+1 - Fixar os seguintes preços máximos de venda ao público do fuelóleo para a produção de eletricidade, fornecido a granel nas instalações das companhias distribuidoras em cada ilha:
+
+a) São Miguel – 623,59 €/TM;
+
+b) Terceira – 652,53 €/TM;
+
+c) Pico – 763,98 €/TM;
+
+d) Faial – 749,89 €/TM.
+
+2 - Os preços agora fixados incluem Imposto sobre o Valor Acrescentado (IVA).
+
+3 - É revogado o Despacho Normativo n.º 1/2023, de 30 de janeiro de 2023.
+
+4 - O presente despacho normativo produz efeitos a partir do dia 1 de março de 2023.
+
+23 de fevereiro de 2023. - O Presidente do Governo, . - O Secretário Regional José Manuel Bolieiro
+
+das Finanças, Planeamento e Administração Pública, Duarte Nuno D’Ávila Martins de Freitas.

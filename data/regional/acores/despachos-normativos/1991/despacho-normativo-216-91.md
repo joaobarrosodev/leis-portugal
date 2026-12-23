@@ -25,12 +25,14 @@ publication:
   series: I
   supplement: null
   pages: '827'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +51,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/216-1991-30952327
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/216-1991-30952327
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c9fbcab27cfb41bd27a5affa3e56c85cf4a91aa1bc3428942a45707db8d887f6
+  source_sha256: efb2f2357cb4621b5d71dbd7801e429354689930de1f06c68964183710793bd5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +77,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:39Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 216/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-045-S0.pdf)
+
+Ao abrigo do artigo 5.º do Decreto Regulamentar Regional nº 991/A, de 3 de Junho, determina-se que seja transferida para o Instituto de Investimento e Privatização dos Açores (IPA), a verba de 95 000 0008. destinada ao pagamento das comparticipações financeiras directas concedidas ao abrigo do Sistema de Incentivos à modernização do Comércio (SIMC). -
+
+À verba será processada através do programa 38 - apoio à actividade comercial, projecto 38.1 -. apoios financeiros, através do código orçamental 08.01.01.
+
+25 de Outubro de 1991. - O Presidente do Governo, João Bosco Mota Amaral, - O Secretário Regional das Finanças e
+
+CORRECÇÃO E PAVIMENTAÇÃO
+
+DA CANADA DO PEIXE ASSADO
+
+Pa qu pr no
+
+Planeamento, Gualter José Andrade Furtado. - O Secretário Regional da Economia, Humberto Trindade Borges de Melo.

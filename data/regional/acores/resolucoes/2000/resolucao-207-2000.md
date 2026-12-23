@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '1154'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/207-2000-31104582
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/207-2000-31104582
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3ff30527b5956a5664d8a48bf920d4a91ec35cba3e8edc2f47919915f4ff7681
+  source_sha256: f1f54a75aee63780a39f51079ab07896606edc4cd640398d979f33d60bbf1abd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:28Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 207/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf)
+
+Considerando o Acordo de Colaboração celebrado entre o Instituto Nacional da Habitação, a Região Autónoma dos Açores e a Câmara Municipal de Angra do Heroismo, em 22 de Janeiro de 1999, posteriormente alterado por aditamento, datado de 28 de Dezembro de 1999;
+
+Considerando que o referido Acordo se enquadra num Plano de Intervenção a Médio Prazo, o qual tem por objectivo programar e financiar a construção e/ou a aquisição de 452 fogos de habitação social num conjunto de projectos a executar no concelho de Arígra do Heroismo, destinados ao realojamento de famílias que actualmente ocupam barracas e fogos de construção precária, ou em regime de sobre ocupação, além dos fogos demolidos para obras de urbanização;
+
+Considerando que no âmbito do referido Acordo de Colaboração compete ao municipio garantir a propriedade plena dos terrenos necessários à implantação dos fogos em causa;
+
+Considerando que uma parcela desses terrenos, sita no Conjunto Habitacional da Terra Chã, integra o património da Região Autónoma dos Açores, importando, por isso, transmitir o respectivo direito de propriedade para o município.
+
+Assim, nos termos das alíneas b) e Z) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência à Câmara Municipal de Angra do Heroismo, a título definitivo e gratuito, de uma parcela de terreno, sita no Conjunto Habitacional da Terra Chã, freguesia da Terra Chã, em Angra do Heroísmo, com a área de 6.987 m2, onde se encontram implantadas 44 casas metálicas descritas na Conservatória do Registo Predial de Angra do Heroísmo com o nº 477 - Terra Chã (parte) Folhas 1,2,3,23, 24, 29,30, 31, 38 € 37, e inscritas nas Matrizes Prediais Urbanas nºs 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 896, 897, 898, 899, 900, 901, 902, 903, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991 e 992, destinada exclusivamente à construção de fogos para habitação social, com vista aos realojamentos supra referidos.
+
+Livramento
+
+artigo 9 da
+
+Secção
+
+Livramento
+
+2. Delegar poderes no Director Regional da Habitação, ou em quem ele designar, para outorgar em nome e representação da Região Autónoma dos Açores no respectivo auto de cessão.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 14 de Dezembro de 2000 O Presidente do Governo, Carlos Manuel Martins do Vale César.

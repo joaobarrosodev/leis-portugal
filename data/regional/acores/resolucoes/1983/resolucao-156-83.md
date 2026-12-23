@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '281'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/156-1983-30979510
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/156-1983-30979510
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2e44ae69df6ab4ef6d5425946cf1d59449fdf0b71ab628de370b58a80e6165d4
+  source_sha256: d5397350a0a28117e7ac5562df74d5ce7020b35cb6243e4b038d251fb47ef78e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:51Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 156/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-035-S0.pdf)
+
+\*
+
+Considerando os objectivos do Sistema de Incentivos Financeiros criado pelo Decreto Regional n.º 24/82/A, de 24 de Agosto, e assente em critérios de produtividade económica e nas prioridades sectoriais e regionais, permitindo apoiar investimentos de moderização e expansão, quer no campo técnico, quer no financeiro, e aqui através da compensação de juros;
+
+Considerando que o projecto de modernização que a empresa está a realizar se enquadra nas linhas programáticas do Plano 1983 para o sector da indústria, donde resultarão efeitos benéficos, quer para o aumento de postos de trabalho quer para o crescimento do vaior acrescentado bruto regional,
+
+OGovero, reunido em Conselho, no dia 1 de Setembro de 1983, resolve:
+
+— Atribuir à COFACO — Comercial e Fabril de .
+
+Conservas, Ld.º, com sede em S.Roque do Pico, o benefício da compensação de juros previsto no Decreto Regional n.º 24/82/A, de 24 de Agosto, num total de 16 900 contos, distribuído por cinco anos e pela forma seguinte:
+
+em Conselho, em 1 de Setembro de 1983.
+
+Governo
+
+- — O Presidente do Regional, João Bosco
+
+Mota Amaral.
+
+DA

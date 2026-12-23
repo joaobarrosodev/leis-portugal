@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '620'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-2006-31322720
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-2006-31322720
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 61d0d0dad2d604f171aea5255e8d192b3bef57cb3ba5e8a51de3f413fe937dc3
+  source_sha256: 5f6ee3bb3978057e87f97601e0ef247ebe8f3f992815b80aa5692a2c2d18f4b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:09Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 30/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf)
+
+As Festas dos Impérios do Divino Espírito Santo constituem uma tradição do povo açoriano com séculos de existência, que visam fins de solidariedade;
+
+Considerando o aumento considerável de abates verificado todos os anos por altura daquelas festas;
+
+Considerando a necessidade de manter viva a expressão cultural do povo açoriano;
+
+Assim, no uso dos poderes conferidos pela alínea z) do artigo 60.º e ao abrigo do disposto no artigo 103.º ambos do Estatuto Político-Administrativo da Região Autónoma dos
+
+Açores, tendo em conta o preceituado no Decreto-Lei n.º 242/78, de 19 de Agosto, e o disposto no artigo 31.º do Decreto Regulamentar Regional n.º 47/92/A, de 27 de Novembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+1. Aos bovinos, suínos e aves apresentados para abate pelos mordomos das Festas dos Impérios do Divino Espírito Santo, ou seus representantes, nos matadouros públicos da Região Autónoma dos Açores, não serão cobrados os custos fixados pela Portaria n.º 12/93, de 1 de Abril.
+
+2. Para os efeitos do número anterior, os utentes que apresentam os animais para abate, deverão comprovar que integram a direcção do Império, e que os animais se destinam às respectivas festas, através de uma declaração da Junta de Freguesia do local da realização das festividades.
+
+3. As peles dos bovinos resultantes dos abates acima mencionados são propriedade dos mordomos.
+
+4. Revogar a Portaria n.º 24/2005, de 7 de Abril.
+
+5. A presente portaria produz efeitos a partir de 23 de Março do ano em curso e até revogação expressa.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 30 de Março de 2006.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

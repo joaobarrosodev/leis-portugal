@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1126'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-063-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-063-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2014-31999648
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2014-31999648
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-063-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fc38664050013d1f7797fd556013d6b3bfd1ed9acb375cbca0a1c48651193b60
+  source_sha256: 8fb8d8d4ed040af22b3a5e174b5925350a8fda266e5eca40e00eb671c8d75ea7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:21Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 100/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-063-S0.pdf)
+
+Considerando que a execução da empreitada de conceção/construção da ampliação e alargamento da pista do aeródromo da ilha de São Jorge contemplou o alargamento da faixa de aterragem para 45 metros, bem como o aumento do comprimento da pista em 110 metros para sudoeste, com o consequente aumento de “strip”;
+
+Considerando que no âmbito da referida empreitada foi adquirido um equipamento de rádio ajuda tipo VOR/DME, em ordem a conferir maior precisão aos procedimentos de aterragem e descolagem de aeronaves no aeroporto da ilha do Faial e nos aeródromos das ilhas de São Jorge, Graciosa e Pico;
+
+Considerando que para a instalação do equipamento anteriormente mencionado foi necessário utilizar uma parcela de terreno, sita no Pico das Brenhas, localizado num dos pontos mais altos da ilha de São Jorge, com linha de vista para as ilhas da Graciosa, Faial e Pico, melhor identificada na planta e mapa anexos à presente resolução;
+
+Considerando que os proprietários e demais interessados do prédio, de que faz parte a parcela a expropriar, se encontram identificados no mapa anexo à presente resolução;
+
+Considerando que o interesse público e a urgência subjacentes à expropriação justificam que seja atribuído caráter urgente à expropriação da mencionada parcela de terreno e dos direitos a ela inerentes;
+
+Considerando, por último, que o processo de expropriação e respetivos encargos, que se preveem ser de €15.213,88, conforme avaliação oportunamente efetuada, correm por conta da
+
+Assim, nos termos da alínea i) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e dos artigos 15.º e 90.º, n.º 1, ambos do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de setembro, o Conselho do Governo resolve:
+
+1- Declarar a utilidade pública, com caráter de urgência, da expropriação da parcela de terreno e dos direitos a ela inerentes, identificada na planta e no mapa anexos à presente
+
+resolução, da qual fazem parte integrante, por se encontrar afeta a um fim de utilidade pública, na medida em que nesta se encontra implantado um equipamento de ajuda tipo VOR/DME, o qual visa conferir maior precisão aos procedimentos de aterragem e descolagem de aeronaves no aeroporto da ilha do Faial e nos aeródromos das ilhas de São Jorge, Graciosa e Pico.
+
+2- Autorizar a Região Autónoma dos Açores, através da Secretaria Regional do Turismo e Transportes, a tomar a posse administrativa da mencionada parcela, já que tal ato se considera indispensável à salvaguarda do fim de utilidade pública a que está afeta.
+
+3- Conferir ao diretor regional dos Transportes, com autorização para subdelegar, os poderes suficientes para intervir, em representação da Região Autónoma dos Açores, no processo de expropriação.
+
+4- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto, em 13 de maio de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexo

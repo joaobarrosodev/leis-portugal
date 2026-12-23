@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '311'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-010-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2002-31081184
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2002-31081184
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 52fea8e69638628677048b6d8234e1b53ed3870f2d232893b1df5324565f22b5
+  source_sha256: ce31e409b7fb7a1feadde1a87e6752c2748ace581c55b3357b98aff1e859528a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:45Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 11/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-010-S0.pdf)
+
+Por deliberação da Mesa da Assembleia Legislativa Regional, na sua reunião de 20 de Fevereiro de 2002, foi autorizada a transferência de verbas no Orçamento para o ano de 2002, que consta do mapa anexo.
+
+20 de Fevereiro de 2002. - O Presidente da Assembleia Legislativa Regional dos Açores, Fernando Manuel Machado Menezes.
+
+Reforços
+
+Dep.cap. Código Designação inscrições Anulações
+
+(Euros) (Euros)
+
+01 07.00.00 AQUISIÇÃO DE BENS DE CAPITAL
+
+07.01.00 Investimentos
+
+07.01.01 Terrenos 124 699,47
+
+07.01.03 Edifícios 124 699,47
+
+Total 124 699,47 124 699,47

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3005'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-161-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-161-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/12-2009-31678093
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/12-2009-31678093
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-161-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4b1576bbe86af93a33f4c75fd1a9f64e3e0abc0bbff4649711e9815693f8310f
+  source_sha256: 5dd7ce08838cbb84c57f1c9c8e3470f2acafdd0ecc7d4ed7da52c2f6fa88d21d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:58Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 12/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-161-S0.pdf)
+
+A Portaria n.º 51/2009, de 2 de Julho, que aprova o calendário venatório da ilha Terceira, publicada no Jornal Oficial, I série, n.º 103, de 2 de Julho de 2009, contém uma inexactidão no seu Anexo.
+
+Assim, rectifica-se o referido Anexo, onde se lê:
+
+“ANEXO
+
+Calendário Venatório da Ilha Terceira
+
+Codorniz - ……………………………………………..
+
+Coelho - …………………………………………………
+
+Galinhola – De 4 de Outubro a 15 de Novembro de 2009.
+
+Pato- ……………………………………………………….
+
+Pombo-da- rocha - …………………………………………,”, deverá ler-se:
+
+“ANEXO
+
+Calendário Venatório da Ilha Terceira
+
+Codorniz - ……………………………………………..
+
+Coelho - …………………………………………………
+
+Galinhola – De 4 de Outubro a 29 de Novembro de 2009.
+
+Pato- ……………………………………………………….
+
+Pombo-da- rocha - …………………………………………”.
+
+8 de Outubro de 2009. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

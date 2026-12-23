@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '213'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/43-1979-31000774
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/43-1979-31000774
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 07b206ff8f329fb428f1d126a2ad25bfff9f5aa60a78fa9c898d0061c328546c
+  source_sha256: e1198725793ac3f403c6c7eb66a55845059427bac92496ab020af44c96e2eb07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:46Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 43/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-025-S0.pdf)
+
+Considerando a importância que as águas minerais actualmente desempenham nos hábitos do consumidor e consequentemente na economia açoreana, impõe-se disciplinar o circuito de comercialização neste sector.
+
+Assim, usando da faculdade que lhe confere a alínea
+
+d) do n.º 1 do Art.º 229.º da Constituição, o Governo Regional dos Açores, pelo Secretário Regional do Comércio e Indústria, determina o seguinte:
+
+1.º — Os preços máximos de venda de água de mesa e minero-medicinais pelo fabricante-distribuidor ao retalhista são os abaixo indicados, para o produto colocado à porta do- retalhista em todas as ilhas da Região.
+
+1/4 litro (a) | 0,85 ou l litro (a)
+
+120800 (b)
+
+GRADE DE 12 GARRAFAS | —
+
+GRADE DE 24 GARRAFAS | 115820 (b)
+
+a; Preço com retorno
+
+b; Incluindo Hi
+
+2.º — Os preços máximos de venda ao público para consumo fora e no interior dos estabelecimentos são os seguintes:
+
+0,85 ou 1 litro
+
+Venda a Retalho para consumo
+
+tora dos estabelecimentos
+
+No interior dos estabelecimentos
+
+similares dos hoteleiros
+
+2.º Categoria
+
+3.º Categoria
+
+Não Classificados
+
+3.º — Nas ilhas sem instalação de enchimento é. permitida a venda de águas em embalagem sem retorno devendo neste caso acrescer aos preços fixados nos número 1.º e 2.º o valor da embalagem.
+
+4.º — As margens globais máximas de comercialização a incidir sobre o preço de venda do importador/distribuidor das águas de mesa minero-medicinais provenientes do exterior da Região são os seguintes para qualquer estabelecimento.
+
+1/4 htro 2800
+
+1/2 litro 2850
+
+1 litro 3$00
+
+5.º — As infracções ao disposto na presente portaria serão punidas nos termos da legislação em vigor.
+
+6.º — Este diploma entra imediatamente em vigor
+
+Secretaria Regional do Comércio e Indústria, 17 de Julho de 1979. — O Secretário Regional do Comércio e
+
+\* Indústria, Américo Natalino de Viveiros

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '355'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/29-2014-31987985
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/29-2014-31987985
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dbb9b38f445696d7bd72b67d9f4ddfb52fd018865e7e16268406468e8a558528
+  source_sha256: 030858a93c43c0c8b90a11cd309639a5f2645b59134e24a349d626f3b4b30a55
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:15Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 29/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-023-S0.pdf)
+
+Compete à Secretaria Regional dos Recursos Naturais, a definição, coordenação e execução das políticas em matérias de resíduos, promovendo a elaboração de objetivos e estratégias
+
+para a sua adequada gestão, nos termos do disposto na alínea k) do artigo 2.º da respetiva orgânica, aprovada pelo Decreto Regulamentar Regional n.º 11/2013/A, de 2 de agosto.
+
+Por sua vez, o Plano Estratégico de Gestão de Resíduos dos Açores (PEGRA), enquanto instrumento de gestão territorial, considera a gestão de resíduos como um dos eixos fundamentais em que se deve basear uma estratégia de desenvolvimento sustentável para a Região, contribuindo para a valorização dos recursos naturais, a proteção da qualidade dos ecossistemas e a salvaguarda da saúde pública.
+
+Com o enquadramento definido no PEGRA o Governo dos Açores construiu e concessionou a exploração dos Centros de Processamento de Resíduos e Centros de Valorização Orgânica por Compostagem das Ilhas das Flores e Graciosa, os quais já se encontram em pleno funcionamento.
+
+Por outro lado, torna-se imprescindível proceder à selagem das lixeiras existentes nas diversas ilhas, eliminando esses locais não apropriados para destino final de resíduos e favorecendo a qualidade ambiental e a saúde pública, em cumprimento do Programa A2.P2 – eliminação do passivo ambiental, Medida A2.P2.M1 – selagem e recuperação de locais não apropriados para destino final de resíduos, do PEGRA.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas a), d) e e) do n.º 1 do artigo
+
+90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas do artigo 35.º e seguintes do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de novembro, na redação dada pelo Decreto-Lei n.º 6/96, de 31 de janeiro, da alínea e) do n.º 1 e o n.º 2 do artigo 21.º do Decreto Legislativo Regional n.º 2/2014/A, de 29 de janeiro, e da alínea a) do n.º 1 do artigo 16.º do Decreto Regulamentar Regional n.º 4/2013/A, de 22 de maio, e ainda dos n.ºs 1 e 3 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, o Conselho do Governo resolve o seguinte:
+
+1- Autorizar a abertura dos procedimentos de formação dos contratos de empreitadas de obras públicas, nos termos do Código dos Contratos Públicos, com vista à execução das seguintes empreitadas:
+
+a) “Execução de Selagem de duas Lixeiras na Ilha das Flores”, com o preço base estimado de € 1.100.000,00 (um milhão e cem mil euros) e o prazo de execução previsto de 120 dias;
+
+b) “Execução de Selagem de duas Lixeiras na Ilha da Graciosa”, com o preço base estimado de € 800.000,00 (oitocentos mil euros) e o prazo de execução previsto de 120 dias.
+
+2- Delegar no Secretário Regional dos Recursos Naturais as competências para aprovar a decisão de contratar, bem como as peças do procedimento, aprovar a realização da correspondente despesa independentemente do seu valor, nomear o júri e mandar publicar o anúncio de abertura do procedimento, proceder à audiência prévia dos concorrentes e à adjudicação, aprovar a minuta do contrato a celebrar e nele outorgar em representação da
+
+Região, bem como praticar todos os restantes atos atinentes aos procedimentos que, nos termos da lei, sejam cometidos à entidade adjudicante.
+
+3- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Horta, em 10 de fevereiro de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

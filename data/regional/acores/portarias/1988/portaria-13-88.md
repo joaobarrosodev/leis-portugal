@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '104'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13-1988-30934341
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13-1988-30934341
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 379f79869c712bfc4382a2ca693ca905e28e25a6fa4137ac8a6291683824977a
+  source_sha256: 38739fd2122c5b2f1205353427203c5ae93d064fe4e09e2927f95c616be5e70c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:12Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-008-S0.pdf)
+
+Considerando que, a Assembleia Municipal de Ponta Delgada aprovou umaalteração à orgânica dos serviços municipais de acordo com a qual écriada uma Divisão Administrativa e Financeira, ao abrigo do disposto no Decreto-Lei nº. 116/84, de 6 de Abril;
+
+Considerando que, o Município, através dos seus órgãos, entende que urge prover desde já o lugar de Chefe de Divisão Administrativa e Financeira e que, pelo perfil do respectivo cargo, se deve relevar a experiência adquirida ao serviço do Município, nomeadamente no exercício de funções de chefia na respectiva área, bem como o conhecimento dos serviços;
+
+Considerando que o nº. 7 doartigo 7º. do Decreto-Lei nº. 116/84, de 6 de Abril aplicado à Região pelo Decreto Legislativo Regional nº. 32/84/A, de 2 de Novembro, e com a redacção introduzida pela Lei ne. 44/85, de 13 de Setembro, prevê queexcepcionalmente possa ser dispensada, mediante diploma adequado, sob proposta da câmara aprovada pela assembleia municipal, a posse das hab: litações literárias normalmente exigidas;
+
+Considerando que a Assembleia Municipal de Ponta Delgada deliberou, por unanimidade, aprovar a proposta da Câmara no sentido de o cargo de Chefe da Divisão Administrativa e Financeira poder ser provido por funcionário dos respectivos serviços municipais possuidor dos requisitos já referidos;
+
+Considerando o disposto no artigo 6º do Decreto Legislativo Regional nº. 32/84/A, de 2 de Novembro:
+
+Manda o Governo Regional, pelo Secretário Regional da Administração Pública, o seguinte:
+
+19. - É alargada a área de recrutamento para provimento do cargo de Chefe da Divisão Administrativa e Financeira da Câmara Municipal de Ponta Delgada a funcionários com reconhecida competência e experiência comprovada no exercício de funções dechefia na respectiva área, dispensando-se, para O efeito, a habilitação com curso superior.
+
+2º. - A deliberação de nomeação deverá ser acompanhada, para publicação, do currículo do nomeado.
+
+S de Janeiro de 1988. O Secretário Regional da Administração Pública, António Mantel Goulart Lemos de Menezes.

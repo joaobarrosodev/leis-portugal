@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '63'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/3-1998-31010320
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/3-1998-31010320
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 02248ef824379217b772c365f9b64c25e9ef61075a7d8d858414fe5ed4134ff2
+  source_sha256: cf78bf61c711e57f95b52d86ac9745243098ba7d0fd247fd61c6d4e254f8caee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:49Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 3/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-004-S0.pdf)
+
+A Resolução n.º 9/98, de 8 de Janeiro, que delega os poderes necessários à resolução convencional do contrato de empreitada de construção do matadouro da ilha de São Jorge, publicada no Jornal Oficial, | série, n.º 2, de 8 de Janeiro de 1998, contém no seu sumário uma inexactidão que se rectifica.
+
+Assim onde se lê:
+
+“Delega os poderes necessários à revolução convencional do contrato de empreitada de construção....”,
+
+deverá ler-se:
+
+“Delega os poderes necessários à resolução convencional do contrato de empreitada de construção....”.
+
+16 de Janeiro de 1998. - O Secretário-Geral, António de Oliveira Rodrigues.

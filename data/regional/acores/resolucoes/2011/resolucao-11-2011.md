@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '287'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-017-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/11-2011-31791805
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/11-2011-31791805
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3025036c175727bab86412e92632ffcdae5b2f89f149a2d04a2966c7dc8a2042
+  source_sha256: 5e6d2b22e38125e61c357fc6dfdcb5caec93d83ec2ff4934591d281b7e8b4f96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:34Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 11/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-017-S0.pdf)
+
+Considerando que o Campeonato das Profissões, promovido a nível internacional pela Internacional Vocational Training Organisation (WorldSkills), com principal objectivo de fomentar a formação profissional de qualidade, é organizado a nível mundial há mais de cinco décadas;
+
+Considerando que o Programa do X Governo Regional dos Açores define, neste âmbito, como objectivo a promoção e dignificação das profissões, constituindo a organização de campeonatos regionais das profissões, quer a participação nos campeonatos nacionais, europeus e internacionais um meio para alcançar tal desidrato;
+
+Considerando que a participação neste tipo de campeonatos proporciona aos jovens a oportunidade de competirem entre si, demonstrando, avaliando e comparando as suas competências profissionais, fomentando a sua valorização e desenvolvimento pessoal, incrementando a formação profissional de qualidade;
+
+Considerando que o intercâmbio de experiências, métodos e técnicas de trabalho, entre os diferentes concorrentes, jurados, formadores, chefes da oficina e observadores é um espaço
+
+de intercomunicação de múltiplas realidades sócio-culturais, que desafiam a capacidade de adaptação e o espírito de equipa dos diferentes participantes;
+
+Considerando que compete à Secretaria Regional do Trabalho e Solidariedade Social por intermédio da Direcção Regional do Trabalho, Qualificação Profissional e Defesa do Consumidor, a promoção, implementação e financiamento dos Campeonatos das Profissões;
+
+Considerando que aquele departamento governamental ficou encarregue da organização do Campeonato Nacional das Profissões, para o ano de 2011, evento esse a realizar na Região Autónoma dos Açores.
+
+Assim, no uso das competências que lhe são conferidas pelas alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do artigo 2.º do Decreto Legislativo Regional n.º 21/2003/A, de 21 de Maio, o Conselho do Governo resolve:
+
+1- Encarregar a Direcção Regional do Trabalho, Qualificação Profissional e Defesa do Consumidor de promover a organização, participação e realização do Campeonato Nacional das Profissões, que terá lugar na Região Autónoma dos Açores, durante o ano de 2011.
+
+2- Autorizar o Fundo Regional do Emprego a proceder ao pagamento de todas as despesas necessárias ao financiamento e funcionamento da organização, participação e realização do Campeonato Nacional das Profissões, no ano de 2011.
+
+3- A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 12 de Janeiro de 2011.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

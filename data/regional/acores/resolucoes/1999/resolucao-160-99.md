@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1125'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/160-1999-31015253
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/160-1999-31015253
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bdc48b785f94f7e2120c28cba253bc6a1e386700aeee8da22e309e861f0d84ce
+  source_sha256: 6f1901165be5771d2ff8fe54ec43bc6dd5a943b365ea6c22c77fc47699af05b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:21Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 160/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf)
+
+Considerando que o Governo Regional, através da Resotução n.º 10/98, de 15 de Janeiro, autorizou a Junta Autónoma do Porto da Horta a lançar o concurso público com vista à adjudicação da empreitada de ampliação da Marina da Horta;
+
+Considerando que no relatório de análise das propostas se considera como a mais vantajosa a proposta da Tecnovia, Sociedade de Empreitadas, SA;
+
+Considerando que foram cumpridos todos os trâmites legais para que se possa proceder à adjudicação da referida empreitada;
+
+Considerando que o Governo Regional providenciará atempadamente às necessárias transferências do Orçamento da Região Autónoma dos Açores para 0 orçamento privativo da Junta Autónoma do Porto da Horta, tendo em vista o financiamento da obra em apreço.
+
+Assim, no uso das competências que lhe são conferidas pela alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e nos termos das disposições conjugadas da alínea e) do n.º 1 do artigo 8.º, do artigo 10.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, do n.º 1 do artigo 13.º, do artigo 15.º e do artigo 103.º do Decreto-Lei n.º 55/95, de 29 de Março, do n.º 1 do artigo 97.º, do n.º 1 do artigo 102.º e dos artigos
+
+108.º e 112.º do Decreto-Lei n.º 405/93, de 10 de Dezembro, o Governo Regional resolve o seguinte:
+
+233.708.748,00
+
+99.931.000,00 | 55.342.500,00 22.725.014,00 | 7.575.055,00
+
+33.877.748,00|] 33.877.748,00 13.244.082,00 | 4.414.694,00
+
+99.900.000,00 | 89.900.000,00 43.741.215,00 | 14.580405,00
+
+189.120.248,00 E E 79:710:311,00 | 28570.104,00
+
+1- Autorizar a adjudicação da empreitada de ampliação da Marina da Horta à Tecnovia, Sociedade de Empreitadas, SA, pelo valor de 579 501 819$, acrescido do IVA à taxa legal em vigor, pelo prazo de execução de doze meses, e a respectiva despesa.
+
+2- Aprovar a minuta do contrato e autorizar a sua celebração.
+
+3- Delegar no Secretário Regional da Economia poderes para outorgar o respectivo contrato em nome e representação da Região Autónoma dos Açores.
+
+4 - A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Madalena - Pico, 15 de Setembro de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

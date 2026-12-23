@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '964'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/155-2005-31282446
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/155-2005-31282446
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a9d121f32b56ee7c5db864faaa6a9e1f91deb526c05f32248d2f3c3fa4866c03
+  source_sha256: a62b649332e0f4e27f220380584bd5005abc716cb83f4c53a8210c7cca26a597
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:14Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 155/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-045-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio misto, sito à Rua da Cidade, na freguesia das Setes Cidades, concelho de Ponta Delgada, com a área total de 6.220 m2, que inclui uma casa com 209 m2 e uma dependência de 30 m2, conhecido como Albergaria da Lenda, inscrito na matriz predial rústica sob o artigo 22 – Secção T, Ginetes, e sob o artigo urbano 197, Ginetes, estando descrito na competente Conservatória do Registo Predial sob o nº 8 – Sete Cidades;
+
+Considerando que o referido prédio foi incluído no Plano de Alienação de Património da Região, aprovado em Conselho do Governo Regional de 17.03.2003, ao abrigo do n.º 4 do artigo 5.º do Decreto Legislativo Regional n.º 41//2002/A, de 23 de Dezembro;
+
+Considerando que a referida alienação não chegou a efectivar-se por o prédio em questão servir de apoio a associações juvenis;
+
+Considerando o pedido efectuado pela Cresaçor, Cooperativa Regional de Economia Solidária, CRL, que é a entidade gestora nos Açores do projecto Cores – Cooperação Regional para a Promoção da Economia Solidária e as Empresas de Inserção – Açores, Canárias e Madeira;
+
+Considerando que o investimento da Cresaçor é de muito interesse para o desenvolvimento do turismo social e para a valorização turística das Sete Cidades;
+
+Considerando, finalmente, que só a cedência a título definitivo permite à Cresaçor ter acesso aos sistemas de incentivos quer de base regional, quer de base nacional;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e oneroso, nos termos conjugados do artigo 1.º do Decreto-Lei n.º 97/70, de 13 de Março, e do n.º 3 do artigo 5.º do Decreto Legislativo Regional n.º 8/2005/A, de 20 de Maio, à Cresaçor – Cooperativa Regional de Economia Solidária, CRL, do prédio acima identificado;
+
+2. Pela cedência ora autorizada, atento o disposto no n.º 3 do artigo 3.º da Lei n.º 55-B/2004, de 30 de Dezembro, e dadas a natureza e a vocação da Cresaçor e, ainda, a relevância social, turística e social do investimento que visa promover, a cessionária pagará a importância de 7 500 euros, a efectuar no acto da assinatura do auto de cessão;
+
+3. A presente cedência tem por finalidade a construção de uma Estalagem vocacionada para o turismo social nas vertentes juvenil, de terceira idade e familiar, complementado nomeadamente pelo
+
+turismo ecológico, social e cultural;
+
+4. O prédio ora cedido reverte para o património da Região Autónoma dos Açores se lhe for dado fim diferente do assinalado e, em geral, em caso de incumprimento das A formalização da cedência será efectuada por auto de cessão a elaborar pela Direcção de Serviços do Património.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto – Santa Maria, em 26 de Outubro de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

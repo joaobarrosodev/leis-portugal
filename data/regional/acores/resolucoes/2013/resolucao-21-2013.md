@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '221'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-018-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/21-2013-31942792
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/21-2013-31942792
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 371e4852771261872309628b73c328c00044565bbd53aed2b181ed37fb10c6fb
+  source_sha256: 2752bed95f0cae6881e12e5a87602ad833844ae5aa6226cda10a493e86cd7ad5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:03Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 21/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-018-S0.pdf)
+
+A Região Autónoma dos Açores é proprietária de um imóvel sito à Rua Conselheiro Terra Pinheiro, Vila da Madalena, Ilha do Pico, inscrito na matriz predial urbana no artigo 1532-A, descrito na Conservatória do Registo Predial da Madalena sob o n.º 477 e inscrito a favor da Região pela inscrição G1, que ficou parcialmente desocupado;
+
+Considerando que o imóvel é composto por cave, com uma sala, rés do chão, com duas salas, e primeiro andar com três salas, tendo todos os pisos entradas independentes;
+
+Considerando que o edifício em questão tem estado sob a gestão da Secretaria Regional dos Recursos Naturais, que ocupa a cave para armazenamento de material diverso, tendo sido o
+
+resto da casa atribuído nos termos da Resolução n.º 108/2012, de 31 de julho, a qual, por isso, carece de retificação;
+
+Considerando, finalmente, o estipulado no Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, designadamente no seu artigo 5.º, quanto à cedência de utilização.
+
+Assim, no uso da competência que lhe é atribuída pela alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com o artigo 5.º Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, o Conselho do Governo resolve:
+
+1 – Autorizar a cedência de utilização do edifício acima identificado nos moldes seguintes:
+
+a) Cave – À Secretaria Regional dos Recursos Naturais;
+
+b) R/C (parte) com 57 m2 e pátio com 300 m2 - Aos MONTANHEIROS;
+
+c) R/C (parte) com 41 m2 – À ADELIAÇOR;
+
+d) 1.º Andar com 140 m2 – À Comissão Vitivinícola Regional dos Açores.
+
+2 – Os encargos com a manutenção do edifício cabem aos beneficiários dos espaços cedidos;
+
+3 – As cedências ora autorizadas cessam pela não utilização dos espaços cedidos, ou em caso do Governo Regional deles necessitar.
+
+4 – Revogar a Resolução n.º 108/2012, de 31 de julho.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 15 de fevereiro de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

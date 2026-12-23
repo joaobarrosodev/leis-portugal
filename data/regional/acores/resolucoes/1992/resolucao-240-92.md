@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1056'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-053-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-053-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/240-1992-30944622
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/240-1992-30944622
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-053-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ce4872e73c1012cf2c2e1fd3ba619a38f4eac8bf4b19a9773db9f87cfdaa5ddd
+  source_sha256: ca4ab33112a956e4f0f697aeff8234678a3caa1f51e3bad1be297d74ea7e90e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:01Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 240/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-053-S0.pdf)
+
+As negociações para a adesão de Portugal à CEE foram acompanhadas, na Região Autónoma dos Açores, pela Comissão Regional de Integração Europeia (CRIE), criada pela Resolução n.º 26/79, de 5 de Junho.
+
+Posteriormente, aquele organismo foi substituído pela Comissão Regional para os Assuntos Comunitários, criada pela Resolução n.º 2/89, de 24 de Janeiro. .
+
+O Decreto-Lei n.º 527/85, de 31 de Dezembro, alterado pelo Decreto-Lei n.º 345/91, de 17 de Setembro, criou, ao nível do Governo da República, a Comissão Interministerial para as Comunidades Europeias,
+
+A Europaatravessaum momento de grandes mudanças, com reflexos directos ou indirectos para os Açores, resultantes de uma cada vez maior interdependência política, económica e social.
+
+Torna-se, por isso, necessário que a Administração Regional possa dispor de um instrumento de trabalho operacional, de ligação aos organismos nacionais e europeus, que permita fazer um acompanhamento das matérias relacionadas com a Comunidade Europeia e com os organismos vocacionados para a cooperação inter-regional.
+
+Por outro lado, a necessidade de uma cada vez melhor difusão da informação comunitária, quer dentro da Administração Regional, quer para a opinião pública, importa o funcionamento, em novos moldes, da citada estwutura interdepartamental.
+
+Assim, ao abrigo do disposto no artigo 8.º do Decreto Regional n.º 30/82/A, de 28 de Outubro, o Governo resolve:
+
+1- Écriada, na Presidência do Governo, na directa dependência do Subsecretário Regional da Cooperação Externa, a Comissão Regional para os Assuntos Europeus, adiante designada, abreviadamente, por Comissão.
+
+2- São membros da Comissão representantes do Subsecretário Regional da Cooperação Externa, que coordenará, e dos Secretários Regionais das Finanças e Planeamento, da Juventude e Recursos Humanos, da Educação e Cultura, da Saúde e Segurança Social, da Agricultura e Pescas, do Turismo e Ambiente, e da Habitação e Obras Públicas, a designar por cada umdos respectivos titulares. Cada representante terá um substituto.
+
+3- Consoante a natureza dos assuntos em análise, poderá ser solicitada a colaboração de representantes de outras entidades, quer públicas, quer privadas.
+
+4- À Comissão incumbe o acompanhamento dos trabalhos da Comissão Interministerial para as Comunidades Europeias e dos programas e projectos a realizar ou emcurso na Região, ao abrigo da cooperação europeia, bem como dar pareceres ao Governo Regional sobre assuntos europeus que, directa ou indirectamente, lhe digam respeito.
+
+5- A Comissão acompanhará, também, a participação da Região em organismos vocacionados para a cooperação Inter-regional.
+
+6- A Comissão reunirá sempre que necessário, podendo funcionar em plenário ou em subcomissão, convocando-se, apenas, neste último caso, os membros mais directamente envolvidos em cada assunto.
+
+7- Poderão ser destacados para constituir umsecretariado de apoio à Comissão os funcionários considerados indispensáveis ao seu bom tuncionamento,
+
+8- Érevogadaa Resolução n.º 2/89, de 24 de Janeiro.
+
+Aprovada em Conselho, Horta, 9 de Dezembro de 1992. - -O Presidente do Governo, João Bosco Mota Amaral.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2822'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-121-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-121-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/108-2012-31916343
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/108-2012-31916343
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-121-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b8a4029220f0ed1823975dd39b62972ed95a896a31b4cc99939449e01a119d1f
+  source_sha256: 36a0a2499fb2f526fe5a71cef4522663a7c83510be78d5273ee0135872ba2a4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:56Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 108/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-121-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária do imóvel sito à Rua Conselheiro Terra Pinheiro, Vila da Madalena, Ilha do Pico, inscrito na matriz predial urbana no artigo 1532-A, descrito na Conservatória do Registo Predial da Madalena sob o n.º 477 e inscrito a favor da Região pela inscrição G1;
+
+Considerando que o imóvel é composto por cave, com uma sala, rés-do-chão, com duas salas e primeiro andar, com três salas, tendo todos os pisos entradas independentes;
+
+Considerando que o edifício em questão está afeto à Secretaria Regional do Ambiente e do Mar, que só ocupa a cave para armazenamento de material diverso, estando o resto da casa desocupada;
+
+Considerando, ainda, que o Núcleo da Ilha do Pico de “Os Montanheiros” solicitou a cedência das duas salas existentes no rés-do-chão do imóvel e a Comissão Vitivinícola Regional dos Açores e a ADELIAÇOR solicitaram as três salas existentes no primeiro andar, considerando a parceria prática que se tem vindo a desenvolver entre estas duas entidades;
+
+Considerando, finalmente, o estipulado no Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, designadamente no n.º 1 do artigo 5.º quanto à cedência de utilização. Assim, no uso da competência que lhe é atribuída pela alínea e) do n.º 1 do artigo 90.º do Estatuto Político - Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 – Autorizar, nos termos dos n.ºs 2 e 3 do artigo 5.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, a cedência de utilização, ao Núcleo da Ilha do Pico de “Os Montanheiros”, de duas salas existentes no rés-do-chão do imóvel e, à Comissão Vitivinícola Regional dos Açores e a ADELIAÇOR, as três salas existentes no primeiro andar do imóvel sito à Rua Conselheiro Terra Pinheiro, Vila da Madalena, Ilha do Pico, atrás identificado;
+
+2 – Ficam a cargo dos cessionários a conservação do imóvel cedido, bem como as despesas relativas à instalação e funcionamento;
+
+3 – O imóvel agora cedido reverterá para a posse do Governo Regional se não forem utilizadas pelas cessionárias, ou se a Região dele necessitar.
+
+Aprovada em Conselho em Conselho do Governo Regional, em Ponta Delgada, em 20 de julho de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

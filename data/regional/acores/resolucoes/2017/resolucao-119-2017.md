@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 2341-2341
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-109-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-109-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/119-2017-114158680
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/119-2017-114158680
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-109-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0e4220f757415f6c9f48ee8df2d86088f4cfdd6dd1d608c784c7586bd7f90bb6
+  source_sha256: 582b50bb7126f2f302b7670bf0e9348a4eb876a18d793024566f54caf6bb35aa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:07Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 119/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-109-S0.pdf)
+
+Considerando que o Judo Clube de Ponta Delgada solicitou a cedência, a título gratuito e definitivo, de uma área de 451 m2 contígua à sua atual sede, para aumento das suas instalações;
+
+Considerando que com o aumento das instalações pretende-se que, na zona de treino, as áreas destinadas à realização de provas tenham as medidas regulamentares, e a criar uma zona condigna para a assistência;
+
+Considerando que o Judo Clube de Ponta Delgada é uma instituição de utilidade pública, reconhecida pela Resolução n.º 76/85, de 25 de junho, que possui cerca de 250 atletas, que treinam nos vários escalões etários, e até à presente data tem tido todos os anos vários campeões nacionais e tem representado Portugal em diversas provas internacionais;
+
+Considerando ser de interesse público o aumento e o funcionamento das instalações por forma a incrementar aquela atividade desportiva;
+
+Considerando que a Direção Regional do Desporto é de parecer favorável à pretensão do clube.
+
+Assim, nos termos do disposto na alínea ) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo e
+
+da Região Autónoma dos Açores conjugado com o disposto nos artigos 69.º, 77.º, alínea ) do n.º 2 e n.º l
+
+3 do artigo 81.º do Decreto-Lei n.º 280/2007, de 7 de agosto, aplicável por força do disposto no artigo 1.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, o Conselho do Governo resolve:
+
+1- Autorizar a constituição do direito de superfície, a favor do Judo Clube de Ponta Delgada, com sede na Rua da Juventude, em Ponta Delgada, pessoa coletiva com o número 512023123, pelo período de 20 anos, renováveis por períodos de 10 anos, a título gratuito, sobre a parcela de terreno com a área de 451 m2 do prédio urbano sito na Rua da Juventude, freguesia de São José, concelho de Ponta Delgada, inscrito na matriz predial urbana no artigo 5002, descrito na Conservatória do Registo Predial sob o número 3507/20130612, e registado a favor da Região Autónoma dos Açores pela AP. 1938 de 2013/06
+
+2 - A constituição do direito de superfície sobre a referida parcela de terreno destina-se ao aumento da atual sede do Judo Clube de Ponta Delgada, tendo em vista o desenvolvimento da atividade desportiva.
+
+3 - Fixar o prazo de dois anos para o início das obras e o prazo de três anos para a sua conclusão.
+
+4 - Delegar no Vice-Presidente do Governo, Emprego e Competitividade Empresarial, com a faculdade de subdelegar, a competência para outorgar na escritura de constituição do direito de superfície e aprovar a respetiva minuta.
+
+5 - A presente resolução produz efeitos no dia da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto, em 31 de julho de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

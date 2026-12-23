@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '830'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2003-31148306
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2003-31148306
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 76132c6893562b73f65d8320cb7ce0620b9d1e9fc8687d213cd1818ccb72c428
+  source_sha256: eece06353be5a77910102af1b72694e9f56d946590eaf4efcbac1c1a782735ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:54Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 20/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf)
+
+Com a entrada em vigor do Decreto Legislativo Regional n.º 11/2003/A, de 27 de Março, foram substancialmente alargadas as atribuições dos fundos escolares, passando estes a assumir por inteiro a gestão e financiamento do regime de acção social escolar e a gestão plena das aquisições de equipamentos e da manutenção das infra--estruturas escolares. Nesse contexto deixa de se justificar a manutenção em aplicação do Despacho Normativo n.º 58//99, de 4 de Março, já que o mesmo se revela restritivo face às novas atribuições dos fundos.
+
+Por outro lado, a descentralização da gestão orçamental que o novo regime introduz, a par da crescente autonomia das escolas, implica um aumento dos requisitos de controlo orçamental e de circulação da informação financeira entre os serviços dependentes e a Direcção Regional da Educação, particularmente na área da acção social escolar e da execução do orçamento corrente, o que aconselha uma revisão do sistema ora em funcionamento.
+
+Assim, ao abrigo do disposto na alínea c) do n.º 1 do artigo
+
+3.º do anexo ao Decreto Regulamentar Regional n.º 11/98//A, de 5 de Maio, determino:
+
+1. No respeito pelo estabelecido no Decreto Legislativo Regional n.º 11/2003/A, de 27 de Março, e das normas legais e regulamentares aplicáveis à aquisição de bens e serviços pela administração regional autónoma, cabe aos fundos escolares promover a aquisição dos bens e serviços que se mostrem necessários ao bom funcionamento da escola.
+
+2. Tendo em conta a necessidade de assegurar uma gestão unificada e coerente do orçamento afecto à Direcção Regional da Educação, os conselhos administrativos das escolas enviam aos serviços competentes daquela direcção regional informação regular sobre a execução do orçamento atribuído à escola e ao seu fundo escolar.
+
+3. A periodicidade e as normas a seguir no envio da informação a que se refere o número anterior são fixados pelo Director Regional da Educação em função das necessidades e dos meios disponíveis.
+
+4. São revogados os seguintes regulamentos:
+
+a) Despacho Normativo n.º 2/82, de 26 de Janeiro;
+
+b) Despacho Normativo n.º 65/85, de 11 de Junho;
+
+c) Despacho Normativo n.º 58/99, de 4 de Março.
+
+28 de Maio de 2003. - O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses.
+
+Anexo III
+
+Rubricas e limites máximos de financiamento (a que se refere o n.º 3 do artigo 10.º do Regulamento da Semana da Juventude)

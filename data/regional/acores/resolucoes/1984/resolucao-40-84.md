@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '158'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-1984-30968989
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-1984-30968989
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 22498fa53f6e695251ca84b53fd66d1c47c4823e4b73f796fdbe324eb74c4acd
+  source_sha256: 8791c43416d3c72e050427d766e9d5cb782b5568049bab7955bc8d2eec69fdfd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:59Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 40/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-009-S0.pdf)
+
+Considerando que a situação da suinicultura nos Açores é deveras grave, e as unidades de produção correm o risco de desmantelar os seus efectivos se não houver uma medida de carácter oficial que possibilite a intervenção no mercado da came de suino, de modo a evitar a acumulação de prejuízos.
+
+Considerando que foi determinado pelo Governo que a Secretaria Regional do Comércio e Indústria interviesse no sector, de modo a compatibilizar os esforços da produção da indústria e do comércio na ultrapasagem da crise;
+
+Considerando que serão atribuidos subsídios de intervenção, a serem pagos quinzenalmente pelo Fundo Regional de Abastecimentos;
+
+O Governo resolve:
+
+Dotar o Fundo Regional de Abastecimentos com a verba de 17.000 contos para aquele fim, a sair do Capº.
+
+01,C.E. 38.02 do Orçamento da Secretaria Regional do Comércio e Indústria.
+
+Aprovada em Conselho, em 27 de Fevereiro de 1984.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral.

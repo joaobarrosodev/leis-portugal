@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '56'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-008-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-008-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-c-1989-30939805
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-c-1989-30939805
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-008-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e767dfe7e4e23d205d0f5eadb66002fbf7c1aca3d8952ea3058fd50e08e163c4
+  source_sha256: 98c787a81150d8ad5b434017e9ab16c55ba75d94c76948b83ab556f6a117ebee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:25Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6-C/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-008-S1.pdf)
+
+Considerando que o cargo de Chefe de Divisão de Planeamento, Organização e Documentação, do quadro do Gabinete de Planeamento da Secretaria Regional da Agricultura e Pescas, anexo ao Decreto Regulamen— tar Regional nº. 5/89/A, de 21 de Fevereiro, não se encontra ainda preenchido;
+
+Considerando a relevância do referido cargo para o adequado funcionamento do Gabinete de Planeamento;
+
+Considerando, por último, que não existem no quadro do Gabinete de Planeamento assessores e técnicos superiores principais que ocupem aquele cargo, não sendo, portanto, possível dar cumprimento ao dis-Rosto na alínea b) do nº. 2 doartigo 2º. do Decreto
+
+egional nº. 9/80/A, de 5 de Abril.
+
+Assim:
+
+Manda o Governo da Região Autónoma dos Açores, pelo seu Presidente, nos termos do nº. 4 do artigo
+
+2º. do Decreto Regional nº. 9/80/A, de 5 de Abril, conjugado com o nº. 3 do artigo 42. do Decreto Legislativo Regional nº. 36/88/A, de 28 de Novembro, por proposta do Secretário Regional da Agricultura e Pescas e ouvido o Secretário Regional da Administração Interna, o seguinte:
+
+19. É alargada a área de recrutamento para O cargo de Chefe de Divisão de Planeamento, Organização e Documentação, do quadro do Gabinete de Planeamento, a técnicos superiores de 2\*. classe, com licenciatura adequada.
+
+28. A presente Portaria entra em vigor no dia seguinte ao da sua publicação.
+
+21 de Fevereiro de 1989. O Presidente do Governo, João Bosco Mota Amaral.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '530'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-030-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-2008-31489011
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-2008-31489011
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 266c76c43c406485d508c1bb2cdcf54218d99aeb65babaf6d2cf207c2308b4dc
+  source_sha256: daad0b4e4bc8ff0f9fe132ef871bfe9574dccc2ed7be4cd2af1d1b7e4a0dfcbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:23Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 16/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-030-S0.pdf)
+
+O Decreto Legislativo Regional nº 23/2007/A, de 23 de Outubro de 2007, veio aprovar o Regulamento da Actividade Marítimo-Turística dos Açores (RAMTA).
+
+Nos termos do artigo 5º do supra citado diploma legal, o exercício da actividade marítimo-turística depende de licença a conceder pela direcção regional com competência na área do transportes marítimos, com excepção da modalidade de pesca-turismo cuja competência para emissão das licenças é da direcção regional com competência na área das pescas.
+
+Os modelos da licença acima referidas, de acordo com o artigo 6º do Decreto Legislativo Regional nº 23/2007/A, de 23 de Outubro de 2007, são aprovados por portarias dos respectivos membros do Governo.
+
+Assim, a presente portaria procede à aprovação dos modelos da licença de operador marítimo-turístico da Região Autónoma dos Açores, a qual será emitida pela Direcção Regional dos Transportes Aéreos e Marítimos, por ser a direcção regional com competência na área dos transportes marítimos e pela Direcção Regional das Pescas,quando se tratar da modalidade da pesca-turismo, por ser o organismo competente do Governo Regional dos Açores na área das pescas.
+
+Assim:
+
+Nos termos do nº 3 do artigo 6º do Decreto Legislativo Regional nº 23/2007/A, de 23 de Outubro de 2007, manda o Governo Regional, pelos Secretários Regionais da Economia e do Ambiente e do Mar, o seguinte:
+
+1º
+
+É aprovado o modelo de licença de operador marítimo-turístico, que se encontra no anexo I à presente portaria.
+
+2º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretarias Regionais da Economia e do Ambiente e do Mar.
+
+Assinada em 15 de Janeiro de 2008
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte. - A Secretária Regional do Ambiente e do Mar, Ana Paula Pereira Marques.

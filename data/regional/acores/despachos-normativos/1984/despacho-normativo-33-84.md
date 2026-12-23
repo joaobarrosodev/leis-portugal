@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '130'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/33-1984-30968251
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/33-1984-30968251
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fa6694b9b00e27bdc055749c075d193bdb4387a102b50a3bb52df9261caa6187
+  source_sha256: bff5381365744253474eed85bd5b1c2c19cc1e1dbf8b2d5f27d4efd9232b0e96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,23 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:07Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 33/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-008-S0.pdf)
+
+Nos termos da alínea c) do número 2 do artigo 2º do Decreto Legislativo Regional nº 3/84/A, de 13 de Janeiro são descongeladas as admissões para os lugares de quadro e além quadro dos estabelecimentos de ensino, com excepção do ensino superior, com efeitos a partir de 28 de Janeiro de 1984.
+
+Presidência do Governo, Secretarias Regionais das Finanças, da Administração Pública e da Educação e Cultura, 15 de Fevereiro de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral. — O Secretário Regional das Finanças, Álvaro Cordeiro Dãmaso. — O Secretário Regional da Administração Pública, Carlos Henrique Botelho Neves. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.

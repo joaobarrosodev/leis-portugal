@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '855'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/256-1993-30920247
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/256-1993-30920247
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a1ed6f0d15ae38174913fdc5c145f1fad2cd752eb9a964a3111f9c1a566cf61
+  source_sha256: 4eab4e270e064f376c922a8f1bb84b62ef4c8a0cbf4f600eb511f52a554e117e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:40Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 256/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-052-S0.pdf)
+
+9o 42 do Decreto Legislativo Regional nº 36/88/A, de 28 de Novembro, mantido em vigor pelo Decreto Legislativo Regional
+
+nº 1993/A, de 5 de Janeiro, por Proposta dos Secretários Regionais das Finanças, Planeamento e Administração Pública e da tutela, determino a aprovação dos orçamentos, para 1993, dos seguintes serviços autónomos:
+
+Receita Despesa
+
+Organismo Orçamento
+
+Contas Contas
+
+Correntes Capital de ordem Correntes Capital de ordem Fundo Açoreano do
+
+Seguro de Colheitas 12 supl 10900 - - 10 900 - -
+
+Fundo Regional de
+
+Fomento do Desporto 1º supl 38852 - - 38 852 - -
+
+Serviço Regional de
+
+Protecção Civil dos
+
+Açores 1º supl 64514 102 150 - 64 514 102 150 -
+
+Universidade dos
+
+Açores 22 supl. 250 000 8 000 - 250 000 8 000 -
+
+Centro de Gestão
+
+Financeira da Segurança Social 12 supl -358 000 -358 000
+
+17 de Dezembro de 1993, - O Presidente do Govemo, João Bosco Mota Amaral.

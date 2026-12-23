@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '292'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-011-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-011-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-1998-31011625
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-1998-31011625
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-011-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e0c693804a89c2991fa66a9fbf148c4d1664166def7f66d4fdfa8a66781f908d
+  source_sha256: 25a3691783f1788912e90650695d247582468757c93825b2513ba09fa556439b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:06Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 55/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-011-S1.pdf)
+
+Através da Resolução n.º 248/97, de 20 de Novembro, o Governo Regional autorizou o Fundo Regional de Abastecimento a abrir um concurso público para adjudicação do fretamento de um navio-tanque para o transporte marítimo de combustíveis liquidos inter-ilhas, bem como os serviços de agência relativos à operação do navio.
+
+Apresentaram-se ao concurso público três concorrentes, não tendo qualquer das propostas sido admitidas, nos termos do disposto na alínea a) do artigo 61.º do Decreto-Lei n.º 55/195, de 29 de Março.
+
+No entanto, torna-se necessário contratar um fretador e um agente que prestem aquele serviço essencial para assegurar o abastecimento do mercado regional em combustíveis líquidos.
+
+Assim, ao abrigo do disposto nos artigos 7.º, nº 1€ 37.º, n.º 1 conjugado com a alínea a) do n.º 1 do artigo 36.º do Decreto-Lei n.º 55/95, de 29 de Março, alterado pelo Decreto-“Lei n.º 80/96, de 21 de Junho, e artigo 8.º do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro, o Governo Regional resolve o seguinte:
+
+1- Autorizar o Fundo Regional de Abastecimento a contratar, por ajuste directo, o fretamento e agência de um navio-tanque pára transporte marítimo de combustíveis inter-ilhas.
+
+2 - Para a escolha do co-contratante, o Fundo Regional de Abastecimento deverá consultar, pelo menos. cinco fretadores.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 10 de Março de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

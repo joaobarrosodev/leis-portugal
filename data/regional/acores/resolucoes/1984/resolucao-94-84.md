@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '904'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-019-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-019-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/94-1984-30974380
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/94-1984-30974380
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-019-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4189344d78a092c6af8f5c60cb56c889bf2d419828cff5479c193333173337c3
+  source_sha256: 25c36e8cbbedc5ae5a36342b76085d4d0a81f90e7556eb27dbdb35f04771e168
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:26Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 94/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-019-S1.pdf)
+
+Considerando a necessidade de garantir o regular abastecimento de açúcar à Região até ao mês de Agoso altura em que se procede à laboração de beterraba local:
+
+Considerando que para tal se torna necessária adquirir O produto no mercado exterior conforme Re solução aprovada pelo Conselho do Governo de 18 de
+
+U Governo, com vase nos resultados das consultas realizadas pelo Serviço Regional do Açúcar e do Álcool em 14 de Maio de 1984, a diversas empresas nacionais e estrangeiras que se dedicam ao comércio do açúcar, resolve:
+
+Adjudicar à firma E.D. and F. Man (Sugar), Ltdº, através do seu Agente Geral nos Açores, a firma J.H.Ornelas & Cº Sucrs. Ldº, pelo valor de 33 500$00/tonelada métrica, o fornecimento de 1 600 q de açúcar de beterraba, + - 10% à opção do vendeor.
+
+Aprovada em Conselho, em 16 de Maio de 1984. O
+
+Presidente do Governo Regional, João Bosco Mota Amaral.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '229'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/66-1981-31000036
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/66-1981-31000036
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a4234db803d242c133a52c4be6f4fdead4016842f8ce62b93cf4f604ccfa5427
+  source_sha256: 59156d48981028451e193599bc801e95b42b18fd54d10eb80fb6758fa2daa2c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:53Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 66/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-031-S0.pdf)
+
+Considerando encontrar-se neste momento reunidas as condições para pôr em execução o artº 4º do Decreto Regulamentar Regional nº 18/80/A, de 17 de Abril, de molde a proporcionar às escolas, que não dispõem de lugares de quadro, pessoal que assegure as funções zonstantes da Portaria nº 60/80, de 30 de Setembro;
+
+Considerando que se encontram já definidos os critérios objectivos para a contratação de pessoal auxiliar;
+
+Nos termos do nº 1 do artº 4º do Decreto Regulamencar Regional nº 18/80/A, de 17 de Abril.
+
+Manda o Governo Regional dos Açores, pelas Secretarias Regionais das Finanças, Administração Pública e da Educação e cultura, aprovar o seguinte:
+
+CONTRATOS EM TEMPO PARCIAL
+
+1. Para as escolas do ensino primário que não preencham os requisitos enunciados no artº 3º do Decreto Regulamentar Regional nº 18/80/A, poderá ser contratado pessoal auxiliar exercendo funções em tempo parcial, cuja duração de serviços será aferida,
+
+de acordo com os seguintes critérios, quanto ao número de salas e professores:
+
+a) 1 sala, 1 professor ...........
+
+b1ou2 salas, 2 professores
+
+c) 2 salas, 3 professores ....
+
+[e]
+
+- À remuneração hora, durante o período de experiência, será calculado com base na letra U da tabela do funcionalismo público.
+
+- Para o efeito de inscrição, no orçamento da SREC, dos encargos resultantes da aplicação do presente despacho, as Direcções Escolares apresentarão conjuntamente com as propostas de orçamento, os montantes a inscrever nas rubricas Salários de Pessoal Eventual e Contribuições para Instituições de Previdência Social.
+
+\+
+
+- À inscrição deste pessoal nas caixas de previdência, cessará após o período de experiência, altura a que haverá lugar ao respectivo provimento nos termos do nº 1 do artº 9º do Decreto Regulamentar Regional nº 18/80/A.
+
+Secretarias Regionais das Finanças, da Administração Pública e da Educação e Cultura, 13 de Maio de 1981.
+
+— O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional da Administração Pública, José Mendes Melo Alves. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.

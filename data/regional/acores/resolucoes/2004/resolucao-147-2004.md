@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1367'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/147-2004-31223895
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/147-2004-31223895
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d99b1f0ecc869d44617663b321e14b52605c9434b8030a32f2acdabab4aa6909
+  source_sha256: 4352c6d8763646e6e0db342e6e464f720d842b406dbe3089a736bceaa0d01bec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:00Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 147/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf)
+
+Considerando que o Governo Regional, através da Resolução n.º 29/2004, de 8 de Abril, autorizou o Fundo Regional de Apoio às Actividades Económicas a abrir concurso público para adjudicação do serviço de transporte de combustíveis líquidos entre as ilhas da Região Autónoma dos Açores;
+
+Considerando o relatório de análise das propostas, no qual se conclui que a proposta economicamente mais vantajosa, tendo em conta os critérios de adjudicação, foi a apresentada pelo concorrente TRANSINSULAR – Transportes Marítimos Insulares, SA;
+
+Considerando que foram cumpridos todos os trâmites legais para que se possa proceder à adjudicação;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo 9.º e do artigo 10.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro, dos artigos 35.º e 36.º do Código de Procedimento Administrativo, dos artigos 27.º, 54.º,55.º, n.º 1 alínea a), 62.º, 64.º e 109.º, todos do Decreto-Lei n.º 197/99, de 8 de Junho, o Governo Regional resolve o seguinte:
+
+1. Aprovar o relatório de apreciação das propostas, dando aqui por reproduzida toda a fundamentação constante do mesmo.
+
+2. Adjudicar ao concorrente TRANSINSULAR – Transportes Marítimos Insulares, SA, pelo valor de € 7.993.200,00 (sete milhões, novecentos e noventa e três mil e duzentos euros), o serviço de transporte marítimo de combustíveis líquidos entre as ilhas da Região Autónoma dos Açores, nas condições constantes da proposta apresentada a concurso;
+
+3. Delegar no Secretário Regional da Economia, com possibilidade de subdelegar, a competência para aprovar a minuta do respectivo contrato e autorizar a sua celebração entre o Fundo Regional de Apoio às Actividades Económicas e a TRANSINSULAR –
+
+– Transportes Marítimos Insulares, SA.
+
+4. Delegar no Secretário Regional da Economia, com possibilidade de subdelegar, a competência para outorgar no contrato, em nome e em representação da Região Autónoma dos Açores, assim como para praticar todos os actos subsequentes que, nos termos da lei, sejam cometidos à entidade adjudicante.
+
+5. Autorizar a realização da respectiva despesa, a qual será suportada por verbas inscritas no código orçamental – 05.01.03 – 100 – Subsídios/Combustíveis – do orçamento privativo do Fundo Regional de Apoio às Actividades Económicas.
+
+6. Autorizar a seguinte repartição de encargos por anos económicos:
+
+• 2004 – € 227.584,17 (duzentos e vinte e sete mil, quinhentos e oitenta e quatro euros e oitenta cêntimos);
+
+• 2005 – € 1.998.300,00 (um milhão, novecentos e noventa e oito mil e trezentos euros);
+
+• 2006 – € 1.998.300,00 (um milhão, novecentos e noventa e oito mil e trezentos euros);
+
+• 2007 – € 1.998.300,00 (um milhão, novecentos e noventa e oito mil e trezentos euros);
+
+• 2008 – € 1.770.715,83 (um milhão, setecentos e setenta mil, setecentos e quinze euros e oitenta e três cêntimos)
+
+7. A presente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 30 de Setembro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

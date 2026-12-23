@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '832'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-039-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-2001-31066228
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-2001-31066228
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 220d6ebc2bf897be8c3d11644f1806fdbc45d214a5b70478a7c2fc37bf638a08
+  source_sha256: 276679dadac40f68f08e325a397136f0f5d759659da4a5fba5b4af8a4ff2dece
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:00Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 133/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-039-S0.pdf)
+
+Considerando que os Açores são uma Região arquipelágica onde os fenómenos de insularidade se sentem com grande acuidade, nomeadamente a penosidade e os custos envolvidos nas deslocações inter-ilhas, gerando-se a necessidade de respostas especiais do Serviço Regional de Saúde (SRS) para corresponder aos seus objectivos em cada uma das ilhas;
+
+Considerando que os hospitais e centros de saúde devem assegurar a cobertura dos cuidados médicos à população de uma forma personalizada e continuada, de acordo com as suas características;
+
+Considerando que nos últimos quatro anos se operou uma evolução importante nas telecomunicações nos Açores, nomeadamente com a entrada em serviço do anel de fibra óptica inter-ilhas, o arranque do cabo de fibra óptica Açores//Continente e da Estação Terrena de Satélite dos Açores, nas Flores permitindo o aparecimento de uma diversidade de serviços;
+
+Considerando que no Programa Operacional da Sociedade de Informação, e no âmbito do projecto em preparação “Açores – Região Digital”, têm cabimento diversas acções, entre as quais a telemedicina;
+
+Considerando o interesse da telemedicina para o desenvolvimento da prestação de cuidados de saúde;
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Criar um grupo de trabalho para o acompanhamento da introdução da telemedicina nos Açores, no âmbito do projecto em preparação “Açores – Região Digital”, que desenvolverá a sua actividade em articulação com a DRCT – Direcção Regional da Ciência e Tecnologia.
+
+2. O grupo será constituído por um vogal do conselho de administração do Instituto de Gestão Financeira da Saúde e por representantes do Hospital de Santo Espírito de Angra do Heroísmo, do Hospital da Horta e do Hospital do Divino Espírito Santo de Ponta Delgada, preferencialmente de entre técnicos dos seus serviços de instalações e equipamentos.
+
+3. O representante do Hospital do Divino Espírito Santo de Ponta Delgada exerce as funções de coordenador do grupo de trabalho.
+
+4. As despesas relacionadas com o funcionamento do grupo de trabalho, nomeadamente com deslocações e alojamento, são suportadas pelos serviços a que pertencem os seus membros.
+
+5. A presente resolução entra em vigor no dia seguinte à da sua publicação.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 11 de Julho de 2001. - O Presente do Governo, Carlos Manuel Martins do Vale César.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '208'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-011-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-2005-31246310
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-2005-31246310
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1a01127a63a8004ab3a158571beabc3c4c383f0671872dce5df5c8034d3c81e2
+  source_sha256: d69e3dd95ddcb7c073a65a7f0c179eee329a656a996181329f82041e8dfa839e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,97 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:00Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 17/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-011-S0.pdf)
+
+Considerando que importa definir o conceito da pesca artesanal em moldes idênticos aos definidos pela legislação comunitária para a pequena pesca costeira que não utiliza redes de arrasto;
+
+Considerando que é necessário adaptar a Portaria Regional n.º 67/96, de 10 de Outubro, às recentes alterações introduzidas na regulamentação comunitária, no âmbito dos critérios e condições das acções estruturais no sector das pescas e da gestão das frotas de pesca registadas nas regiões ultraperiféricas;
+
+Assim, manda o Governo Regional, pelo Subsecretário Regional das Pescas ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e na alínea e) do n.º 1 do artigo 15.º do Decreto Regulamentar Regional n.º 38-A/2004/A, de 11 de Dezembro, no âmbito da competência delegada através do Despacho n.º 177/2005, de 25 de Janeiro, o seguinte:
+
+###### Artigo 1.º — Alteração
+
+Os artigos 1.º, 4.º, 5.º, 7.º e 9.º da Portaria n.º 67/96, de 10 de Outubro, passam a ter a seguinte redacção:
+
+“Artigo 1.º
+
+Âmbito e objectivos
+
+3. No âmbito da presente portaria, considera-se como pesca artesanal a pesca exercida por embarcações, locais ou costeiras, com comprimento fora a fora inferior a 12 metros.
+
+4. Excepcionalmente, podem também ser incluídas no conceito da pesca artesanal as embarcações de convés aberto, locais ou costeiras, com comprimento fora a fora até aos 13 metros.
+
+Artigo 4.º
+
+Despesas não elegíveis
+
+Não são elegíveis para efeitos da concessão de apoios as seguintes despesas:
+
+a) …………........................................................………
+
+b) ………........................................................…………
+
+c) ……………........................................................……
+
+d) ……………........................................................……
+
+e) ………………........................................................…
+
+f) ………………........................................................…
+
+g) Novas embarcações adquiridas antes da data da apresentação do projecto.
+
+Artigo 5.º
+
+Montantes dos apoios
+
+1. Os montantes máximos de investimento elegível para efeitos de atribuição das ajudas previstas nesta portaria são:
+
+a) 50.000 € para a construção e aquisição de novas embarcações;
+
+b ) 30.000 € para a modernização de embarcações.
+
+2. As ajudas a conceder consistirão na atribuição de um subsídio a fundo perdido que não poderáser superior a 50% dos custos elegíveis de investimento. No caso de embarcações de convés aberto, com comprimento fora a fora entre os 12 metros e os 13 metros, a taxa de comparticipação a fundo perdido não poderá ser superior a 40% dos custos elegíveis.
+
+3. Em nenhum caso o valor do subsídio poderá ultrapassar o limite máximo imposto na regulamentação comunitária em vigor.
+
+4. Podem ser concedidas ajudas públicas para a construção ou aquisição de novas embarcações de pesca, desde que o pedido seja efectuado até 31 de Dezembro de 2005.
+
+Artigo 7.º
+
+Apresentação das candidaturas
+
+1. Os interessados na obtenção dos apoios previstos nos artigos anteriores deverão apresentar um requerimento nesse sentido à Direcção Regional das Pescas, do qual deverá constar a descrição detalhadas do projecto de investimento que pretendem realizar.
+
+3. Uma vez recebidos todos os documentos e informações a Direcção Regional das Pescas dispõe de 45 dias úteis para formalizar parecer conclusivo e submeter a candidatura ao membro do governo responsável pelo sector das pescas.
+
+Artigo 9.º
+
+Prazos de concretização dos projectos
+
+5. Poderá ser autorizada a substituição da garantia bancária ou seguro-caução por cheque bancário. “.
+
+###### Artigo 2.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional do Ambiente e do Mar.
+
+Assinada em 7 de Março de 2005. - O Subsecretário Regional das Pescas, Marcelo Leal Pamplona.

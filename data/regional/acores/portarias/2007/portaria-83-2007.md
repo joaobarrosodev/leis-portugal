@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '4833'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-123-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-123-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/83-2007-31452659
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/83-2007-31452659
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-123-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0b8b36a96b9622cfbf548286bae093ba9af9da2169c4664ca4e4272314b8d438
+  source_sha256: 6e3a162a7a020e4152b48cf0b8302aec03437c73d0f6d9b13a8d36d6ab0ff8ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:21Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 83/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-123-S0.pdf)
+
+O artigo 67º do Decreto-Lei nº 566/99, de 22 de Dezembro, na redacção dada pelo artigo 31º da Lei nº 32-B/2002, de 30 de Dezembro, veio criar uma estampilha especial para as bebidas alcoólicas a aplicar às bebidas espirituosas a que se refere a alínea m) do artigo 48º do Código dos Impostos Especiais de Consumo, em todo o território nacional.
+
+Com a publicação da Portaria nº 701/2003, de 1 de Agosto, do Ministério das Finanças, que aprovou os modelos e as especificações técnicas da referida estampilha especial, com as alterações introduzidas pela Portaria nº. 311/2005, de 17 de Março, ficaram sem efeito certas disposições da Portaria nº 16/2002, de 21 de Fevereiro, da Secretaria Regional da Economia, que havia definido os moldes em que se efectuava a selagem das bebidas espirituosas de origem vínica e não vínica e aprovado os modelos dos selos para a Região Autónoma dos Açores, estabelecendo ainda os procedimentos inerentes à sua atribuição.
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Economia, ao abrigo da alínea a) do artigo 227º da Constituição e da alínea z) do artigo 60º do Estatuto Político Administrativa da Região Autónoma dos Açores, o seguinte:
+
+1 – A Portaria n.º 701/2003, de 1 de Agosto, é aplicável na Região Autónoma dos Açores, com as especificidades constantes na presente portaria.
+
+2 – Os valores de venda da estampilha especial referida no nº 1 do artigo 67º do Código dos Impostos Especiais de Consumo e cujo modelo foi aprovado pela Portaria nº 701/2003, de 1 de Agosto, do Ministério das Finanças, são, para a Região Autónoma dos Açores, os seguintes:
+
+a) Bebidas espirituosas produzidas na Região Autónoma dos Açores – 0.07 €;
+
+b) Bebidas espirituosas provenientes do exterior para consumo na Região Autónoma dos Açores – 0.10 €.
+
+3 – É revogada a Portaria nº 16/2002, de 21 de Fevereiro.
+
+4 – A presente portaria entra em vigor no dia 2 de Janeiro de 2008.
+
+Secretaria Regional da Economia.
+
+Assinada em 9 de Dezembro de 2007.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte

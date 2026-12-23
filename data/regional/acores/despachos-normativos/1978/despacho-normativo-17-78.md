@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '196'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-1978-31006372
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-1978-31006372
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fbc22da1ee85b9b9b4f6e3d981f60ccde606e8a304a27cdd2e8de2ac632bc9ea
+  source_sha256: d22fc2764be8d9106e19e0448af51f16a2dc6d2fe8229db65cd0c07e95b71a6b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:21Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 17/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S0.pdf)
+
+A rotura do abastecimento do leite às populações que . de há tempos a esta parte se vem verificando em diversas
+
+DSL ra O amas O
+
+zonas do Arquipélago, com consequências graves na sua dieta alimentar, impõem uma solução de emergência, por parte do Governo Regional.
+
+Assim, e até à publicação dos novos preços para o leite de consumo em natureza, são afixados provisóriamente, preços de venda ao público, que irão resolver de imediato as situações anomalas até agora verificadas.
+
+Neste termos, determino o seguinte:
+
+1º — A venda ao público de leite integral, em natureza, sem pré-tratamento, não embalado, fica sujeita ao regime de preços máximos.
+
+2º — A venda de leite referido no número anterior só rá ser efectuada nas localidades onde não aja distribuição organizada e até que a mesma venha a acontecer.
+
+3º — O preço de venda de leite integral denominado «cru» será o seguinte por litro:
+
+Em estabelecimentos comerciais 7850
+
+Em postos da fábrica ou nesta -.. . 7800
+
+4º — Na venda ao domicílio será permitida a margem de comercialização de 1$00 por litro acrescida ao preço de venda nos postos de recolha da fábrica.
+
+5º — Este diploma entra imediatamente em vigor.
+
+Secretaria Regional do Comércio e Indústria, 14 de Abril de 1978. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.
+
+O

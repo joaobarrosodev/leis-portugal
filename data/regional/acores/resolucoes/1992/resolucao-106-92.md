@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '468'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-1992-30940449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-1992-30940449
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ac077b357c5369fce99a16f7dac8b5809fb465d64aacfbcb7e6d383b6ef75203
+  source_sha256: a23cf558cc52ae94f9d1bac4ec0e5fc90dc1a2a94159f4e2970ee4dfcdc96242
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:28Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 106/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-024-S1.pdf)
+
+A actividade da Empresa de Electricidade dos Açores, EDA-EP - foi afectada pela situação económica internacional, que se reflectiu em instabilidade nos mercados abastecedores de matérias primas, levando ao agravamento dos encargos financeiros suportados pela Empresa.
+
+Por outro lado, os custos de exploração foram ainda agravados, pelo não pagamento do consumo público de energia, por parte das autarquias locais.
+
+Urge, pois, regularizar tal situação, pela importância e dimensão na actividade da própria Empresa.
+
+Assim, ao abrigo das alíneas f), h) e 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugadas com o n.º 2 do artigo 29.º do Estatuto da EDA, EP, aprovado. pelo Decreto Regulamentar Regional nº 19/86/A, de 17 de Junho, o Governo resolve:
+
+1 - Autorizar a Empresa de Electricidade dos Açores - EDA, EP, a abrir uma conta de terceiros, em nome da Secretaria Regional da Economia, no montante de 344 180 388$18, a qual será regularizada oportunamente, através do orçamento daquela Secretaria Regional.
+
+2- A presente Resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroísmo, 27 de Maio de 1992, - O Presidente do Governo, João Bosco Mota Amaral.

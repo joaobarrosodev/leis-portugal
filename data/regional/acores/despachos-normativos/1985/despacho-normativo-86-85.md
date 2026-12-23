@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '330'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/86-1985-30977591
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/86-1985-30977591
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6549e2b5c34a34e2054ecaa2dbae610aa953fa1584d5b442dd22c47de6a49a70
+  source_sha256: 7a2d3cfd1949c8d5f006b8ab1006aa804854c7e7ffb4bc5c4b322b77be9d90cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:36Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 86/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf)
+
+Considerando o disposto na alínea b) do nº 1 do artigo 18º do Decreto Legislativo Regional nº 16/83/A, de 27 de Abril e o nº 1 do artigo 37º do Despacho Normativo nº 142/84, de 14 de Agosto, é aprovado o programa de provas de conhecimentos para as categorias abaixo indicadas:
+
+RECEPCIONISTAS DE TURISMO
+
+1 — Tradução e retroversão de um texto em duas línguas estrangeiras. Duração máxima de uma hora.
+
+2 — Prova oral — conversação em duas línguas estrangeiras. Duração máxima de meia hora.
+
+TÉCNICOS DE TURISMO
+
+A prova de conhecimentos, terá a duração máxima de duas horas, será escrita e incidirá sobre os seguintes temas:
+
+1 — Caracterização do produto turístico
+
+2— Animação turística
+
+3-— Informação turística.
+
+Secretarias Regionais da Administração Pública e dos Transportes e Turismo, 4 de Julho de 1985. — O Secretário Regional da Administração Pública, António Manuel Lemos de Menezes. — O Secretário Regional dos Transportes e Turismo, Tomaz Garcia Duarte Júnior.

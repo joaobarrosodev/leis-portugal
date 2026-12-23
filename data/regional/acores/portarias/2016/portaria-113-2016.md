@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 4108-4110
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-144-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2016-144-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/113-2016-75666723
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/113-2016-75666723
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-144-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 22112e6bf5f767de24d1fb450aa0ca7880e552c8650cd85eea65064042d8f454
+  source_sha256: 4d7c0cc20732ca28c91eebaf6d5f223421bcbc807da92faab03ca270ef4e0abd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,75 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:48Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 113/2016
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2016-144-S0.pdf)
+
+O Decreto Legislativo Regional n.º 29/2010/A, de 9 de novembro, alterado e republicado no
+
+Anexo II do Decreto Legislativo Regional n.º 31/2012/A, de 6 de julho, que que tem por objeto a regulamentação do exercício da pesca e da atividade marítima da pesca, através de medidas adequadas às especificidades do território marítimo dos Açores prevê, no n.º 1 do seu artigo
+
+9.º, que compete ao membro do Governo Regional responsável pelas pescas estabelecer, por portaria, condicionamentos ao exercício da pesca no Mar dos Açores e prever os critérios e condições para a sua aplicação, com vista a adequar a pesca ao estado de exploração ou à condição dos recursos disponíveis e sua relativa abundância, assegurando, de modo responsável, a conservação dos recursos marinhos e a gestão do setor.
+
+A alínea d) do n.º 2 do mesmo artigo dispõe que a regulamentação referida no número anterior pode estabelecer a interdição ou restrição do exercício da pesca em certas áreas, ou por certos períodos, ou de certas espécies, ou para embarcações regionais com certas características, ou com certas artes e instrumentos.
+
+A Portaria n.º 157/2015, de 4 de dezembro, fixou uma repartição da quota destinada aos Açores, para 2016, por cada ilha, respeitando o histórico de cada uma delas e das respetivas
+
+embarcações, por forma a garantir uma repartição justa e equitativa da quota destinada à Região.
+
+Nesta sequência, por acordo entre a Administração Regional e as associações representativas do setor da pesca, por forma a adotar medidas rigorosas de gestão, foi publicado o Despacho n.º 2755/2015, de 28 de dezembro, entretanto alterado pelo Despacho n.º 429/2016, de 3 de março, pelo Despacho n.º 645/2016, de 5 de abril, pelo Despacho n.º 1347/2016, de 7 de julho, pelo Despacho n.º 231/2016, de 7 de outubro, pelo Despacho n.º 2624/2016, de 22 de novembro, e pelo Despacho n.º 2753/2016, de 5 de dezembro, que repartiu, pelas embarcações de cada ilha, a quota fixada para cada uma das ilhas do arquipélago através da Portaria n.º 157/2015, de 4 de dezembro.
+
+Agora, atendendo a que as embarcações da ilha Graciosa, constantes do Anexo V do despacho supra identificado, atingiram cerca de 98% do volume de capturas permitidas para a espécie Goraz (Pagellus bogaraveo), cumpre interditar a pesca dirigida ao Goraz (Pagellus bogaraveo) permitindo, no entanto, a respetiva captura, como acessória à pesca de espécies de profundidade, até ao máximo de 5% do total da pescaria efetuada.
+
+Foi ouvida a associação representativa do setor da ilha Graciosa, bem como a Federação das Pescas dos Açores.
+
+A presente portaria procede, assim, à interdição da pesca de Goraz (Pagellus bogaraveo), para as embarcações da ilha Graciosa, identificadas no Anexo V do Despacho n.º 2755/2015, de 28 de dezembro, com as alterações introduzidas pelo Despacho n.º 429/2016, de 3 de março, pelo Despacho n.º 645/2016, de 5 de abril, pelo Despacho n.º 1347/2016, de 7 de julho, pelo Despacho n.º 231/2016, de 7 de outubro, pelo Despacho n.º 2624/2016, de 22 de novembro, e pelo Despacho n.º 2753/2016, de 5 de dezembro, permitindo, no entanto, a respetiva captura, como acessória à pesca de espécies de profundidade, até ao máximo de 5% do total da pescaria efetuada.
+
+Assim, manda o Governo Regional, pelo Secretário Regional do Mar, Ciência e Tecnologia, nos termos da alínea a) do artigo 11.º do Decreto Regulamentar Regional n.º 9/2016/A, que aprova a Orgânica do XII Governo Regional dos Açores, conjugado com o n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 29/2010/A, de 9 de novembro, alterado e republicado pelo
+
+Anexo II do Decreto Legislativo Regional n.º 31/2012/A, de 6 de julho, o seguinte:
+
+###### Artigo 1.º — Objeto e âmbito
+
+A presente portaria estabelece a interdição da pesca de Goraz (Pagellus bogaraveo), para as embarcações da ilha Graciosa, identificadas no Anexo V do Despacho n.º 2755/2015, de 28 de dezembro, com as alterações introduzidas pelo Despacho n.º 429/2016, de 3 de março, pelo Despacho n.º 645/2016, de 5 de abril, pelo Despacho n.º 1347/2016, de 7 de julho, pelo
+
+Despacho n.º 231/2016, de 7 de outubro, pelo Despacho n.º 2624/2016, de 22 de novembro, e pelo Despacho n.º 2753/2016, de 5 de dezembro.
+
+###### Artigo 2.º — Período de interdição
+
+O período de interdição da pesca da espécie Goraz (Pagellus bogaraveo) a que se refere o artigo 1.º termina no dia 31 de dezembro de 2016.
+
+###### Artigo 3.º — Capturas acessórias
+
+Sem prejuízo do disposto no artigo 1.º, às embarcações referidas no artigo 1.º são permitidas capturas acessórias da espécie Goraz, até ao máximo de 5% do total de pescado a bordo de cada embarcação, a qualquer momento.
+
+###### Artigo 4.º — Infrações
+
+As infrações ao disposto neste diploma são punidas de acordo com o estabelecido no
+
+Capítulo XII do Decreto Legislativo Regional n.º 29/2010/A, de 9 de novembro, alterado e republicado pelo Decreto Legislativo Regional n.º 31/2012/A, de 6 de junho, as infrações cometidas.
+
+###### Artigo 5.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional do Mar, Ciência e Tecnologia.
+
+Assinada em 13 de dezembro de 2016.
+
+O Secretário Regional do Mar, Ciência e Tecnologia, Gui Manuel Machado Menezes.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '489'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/40-1993-30923994
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/40-1993-30923994
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 76fbb7386f14b2628f54fcc889560fa18d97307104c697cefa102d3c1aca49a2
+  source_sha256: e585bd4c5234a87eafd937194fd1ea2c19de01bf399488ddf5a896289c3c29ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,63 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:59Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 40/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-030-S0.pdf)
+
+To de 29 de Julho
+
+se |
+
+ses |
+
+| Considerando o Decreto-Lei nº 348/88, de 30 de Setem-10% bro, o quai, define as medidas de protecção fitossanitária
+
+destinadas a evitar a introdução, no país, de organismos
+
+0% | prejudiciais aos vegetais ou produtos vegetais provenientes
+
+| de outros Estados - Membros das Comunidades Europeias ou de países terceiros, a impedir a dispersão dos já introduzidos no teritório nacional e a garantir os compromissos intemacionais assumidos por Portugal em matéria de protecção fitossanitária;
+
+Considerando que, em cumprimento do disposto no artigo
+
+7.2 deste diploma, foi já elaborada, pelo Ministério da Agricultura, a Portaria nº 581/93, de 7 de Junho, que define as medidas de protecção fitossanitárias indispensáveis ao combate dos vários organismos prejudiciais existentes no temtório nacional;
+
+Considerando que, pelo nº 3 deste artigo, esta competência, nas Regiões Autónomas, é atribuida aos respectivos govemos regionais;
+
+Considerando que, o regime a aplicar nesta Região Autónoma é substancialmente idêntico ao desta portaria e que apenas se toma necessária a introdução de especificidades relativas às competências que por esta são atribuídas às direcções regionais de agricultura e delegações florestais, optou-se assim por proceder à aplicação global, na Região, da referida portaria.
+
+Assim, manda o Govemo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+Artigo 1.2
+
+O regime previsto no n.º 3 do artigo 7.º do Decreto-Lei nº 349/88, de 30 de Setembro, relativo às medidas de protecção fitossanitárias indispensáveis ao combate dos vários organismos prejudiciais existentes é, nesta Região Autónoma, o constante da Portaria n.º 581/93, do Ministério da Agricul tura, de 7 de Junho.
+
+Artigo 2.2
+
+As competências atribuídas pelo ponto 2 da portaria referida no artigo anterior às direcções regionais de agricultura e delegações florestais, consideram-se reportadas, nesta Região Autónoma, aos serviços das direcções regionais de Desenvolvimento Agrário e dos Recursos Florestais, respectvamente.
+
+###### Artigo 32.º
+
+O presente diploma produz efeitos à data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 8 de Julho de 1993.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

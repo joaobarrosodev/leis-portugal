@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '203'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/33-1998-31011577
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/33-1998-31011577
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 61dfd1e3420ea0b0aa04d8dfba06ed88455bfeff21ce53672155cce135fac19c
+  source_sha256: b0fb02ca13224886b0c54d3c11a8cbf72fa26973d89745cf2408b89550f5c4b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:04Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 33/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf)
+
+Considerando a necessidade de regularizar o escoamento de águas da Bacia Hidrográfica da Povoação;
+
+Considerando ser indispensável disciplinar a utitização da água face aos seus múltiplos fins, nomeadamente produção de energia eléctrica, abastecimento de água às actividades agro-pecuárias e à população em geral;
+
+Considerando, ainda a urgência de proteger a vila da Povoação contra as cheias;
+
+Assim, no uso da competência que lhe é conferida pelo disposto da alínea 9) do n.º 1 do artigo 227.º da Constituição e da alínea o) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Criar um grupo de trabalho com vista à definição da metodologia a adoptar para a elaboração do Plano de Gestão da Bacia Hidrográfica da Povoação.
+
+2- Designar como membros do grupo de trabalho, referido no número anterior, os directores regionais do Ambiente, Recursos Florestais, Desenvolvimento Agrário, Laboratório Regional de Engenharia Civil e Obras Públicas, o presidente da Câmara Municipal da Povoação, o presidente da Junta de Freguesia da Povoação, o director do Centro de Vulcanologia do Departamento de Geociências da Universidade dos Açores e do presidente do concelho de administração da EDA, SA.
+
+3- Designar a Directora Regional do Ambiente para a qualidade de presidente do grupo de trabalho, referido no n.º 1.
+
+4- Fixaro prazo de um mês para a conclusão e apresentação do relatório respeitante à metodologia a adoptar para a elaboração do Plano de Gestão da Bacia Hidrográfica da Povoação.
+
+5 - Apresentado o relatório referido no número 4, o grupo de trabalho dará lugar a um concelho de Gestão, que será presidido pela Directora Regional do Ambiente ou por quem ela delegar, que definirá uma orgânica para seu funcionamento, a aprovar por despacho conjunto dos Secretários Regionais da Agricultura, Pesca e Ambiente e Habitação e Equipamentos.
+
+6- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo,
+
+16 de Janeiro de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

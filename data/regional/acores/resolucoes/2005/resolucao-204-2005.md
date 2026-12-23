@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1146'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-051-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-051-S2.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/204-2005-31304213
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/204-2005-31304213
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-051-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0b16fe318f9d242e451a9d22426440424edbd4d5702a908e50a87a1e02cee40a
+  source_sha256: b925a00177033fe9ace3cf47165b83fa2074991a998f09251bce0960ea3b1e77
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:18Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 204/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-051-S2.pdf)
+
+Por contrato-programa celebrado entre a Região Autónoma dos Açores e a Diocese de Angra, através da Resolução n.º 133/2002, de 8 de Agosto, foi definida uma comparticipação a atribuir pela Região à Diocese de Angra, correspondente aos encargos a assumir com um empréstimo bancário, no montante de €19.951.916,00 (dezanove milhões, novecentos e cinquenta e um mil, novecentos e dezasseis euros), mediante a apresentação dos comprovativos bancários da instituição mutuante;
+
+Considerando que as várias Paróquias contratualizaram empréstimos, baseados no valor das propostas apresentadas pelos empreiteiros, empréstimos estes que não permitem cobrir o custo dos trabalhos a mais que se verifiquem, nem contemplam a revisão de preços legalmente devida ao empreiteiro;
+
+Considerando, por outro lado, que existem paróquias que já dispõem da verba da sua responsabilidade (25% do custo das obras), não necessitando de fazer qualquer empréstimo bancário, desde que lhe seja transferida a parte correspondente à comparticipação da Região;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 - Autorizar a celebração de um aditamento ao contrato--programa de apoio financeiro para comparticipação das obras de reabilitação das Igrejas e estruturas pastorais da ilha do Faial e da ilha do Pico afectadas pelo sismo de 9 de Julho de 1998, que permita o pagamento da comparticipação de 75% do custo das obras, projectos, revisão de preços das empreitadas e trabalhos a mais, mediante a apresentação do respectivo documento de despesa e autorização do dono da obra e da Direcção Regional da Cultura.
+
+2 - O disposto no número anterior não pode implicar um aumento do montante do empréstimo contraído, nem das comparticipações anuais inscritas, em acção própria, no Plano e Orçamento da Região, de acordo com a Resolução nº 133/2002, de 8 de Agosto.
+
+3 - Delegar competências no Director Regional da Cultura para aprovar o articulado do referido aditamento, bem como para proceder à sua outorga em representação da Região Autónoma dos Açores.
+
+4 - A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 15 de Dezembro de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

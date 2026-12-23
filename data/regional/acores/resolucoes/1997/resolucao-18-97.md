@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '72'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S1.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/18-1997-30910879
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/18-1997-30910879
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1346a2639de8bacebd6ebfdb3189fd6e9c9f909bada329b150188e85bbc6f497
+  source_sha256: 1db0f72734a8c6cce1cc5f06003aab0a843e536f30d1c879682ea752da254563
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:09Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 18/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S1.pdf)
+
+Apesar do contínuo aumento do custo do gasóleo nos mercados internacionais, o Governo entende que esses aumentos não se devem repercutir no preço máximo de venda ao público, atendendo ao peso deste factor na actividade económica, em especial no sector primário e nos transportes.
+
+Deste modo, torna-se necessário baixar a taxa do imposto sobre o produtos petrolíferos (ISP) que incide sobre este produto.
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 2.º do Decreto-Lei n.º 124/94, de 18 de Maio, com a redacção dada pelo n.º 2 do artigo 41. 2 da Lei n.º 10-B/96, de 23 de Março, e tendo em conta o disposto no n.º 4 da Resolução n. 2 225//96, de 26 de Setembro, o Governo resolve:
+
+1 - A alínea d) do n.2 1 da Resolução n.º 226/96, de 16 de Setembro, passa a ter a seguinte redacção:
+
+a)
+
+b)
+
+e)
+
+d) 18 000$00, por 1000 1., aplicável ao gasóleo, classificado pelo código NC 27 10 00 69."
+
+2 - A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 17 de Janeiro de 1997. • O Presidente do Governo, Carlos Manuel Martins do Vale César.

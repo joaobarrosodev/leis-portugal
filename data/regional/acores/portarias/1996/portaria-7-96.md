@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '64'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7-1996-30922644
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7-1996-30922644
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 18695c55b34775ad009e079795026de15f1de03588bdb8fd3427ca786061b3b2
+  source_sha256: 5e608012dcb889c372b08116da39e434ff3759b83d64922597aac4eecea2a717
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,93 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:53Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf)
+
+Considerando a Portaria n.º 1/96, de 4 de Janeiro, que proíbe a caça em toda a Região Autónoma dos Açores no dia 14 de Janeiro, data das eleições para a Presidência da República;
+
+Considerando as Portarias n.ºs 36/95, 37/95 e 38/95, todas de 29 de Junho, que aprovam os calendários venatórios para as ilhas da Terceira, Graciosa e São Jorge.
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 15.º do Decreto Legislativo Regional n.º 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+O anexo da Portaria n.º 36/95, de 29 de Junho, passa a ter a seguinte redacção:
+
+«Anexo
+
+Calendário venatório
+
+Ilha Terceira
+
+Coelho - De 6 de Agosto a 29 de Fevereiro em toda a ilha.
+
+E de 1 de Março até ao final da época venatória, nas zonas delimitadas pelo n.º 2 do artigo 2.º.
+
+Codoriz - De 1 a 7 de Janeiro e de 21 do mesmo mês a 4 de Fevereiro.
+
+Galinhola - De 1 a 31 de Outubro.
+
+Pato - De 1 de Setembro a 29 de Fevereiro.
+
+Pombo da rocha - de 1 de Julho a 31 de Outubro e de 1 de Fevereiro a 30 de Junho».
+
+###### Artigo 2.º
+
+O anexo da Portaria n.º 37/95, de 29 de Junho, passa a ter a seguinte redacção:
+
+«Anexo
+
+Calendário venatório
+
+Ilha Graciosa
+
+Coelho - Durante toda a época venatória, na zona delimitada pelo n.º 2 do artigo 2.º e de 30 de Julho a 31 de Dezembro na restante parte da ilha.
+
+Codorniz - De 1 de Novembro a 7 de Janeiro e de 20 do mesmo mês a 4 de Fevereiro.
+
+Pombo da rocha - de 1 de Julho a 31 de Janeiro».
+
+###### Artigo 3.º
+
+O anexo da Portaria n.º 38/95, de 29 de Junho, passa a ter a seguinte redacção:
+
+«Anexo Artigo 4.º
+
+Calendário venatório
+
+O presente diploma entra imediatamente em vigor.
+
+Ilha de São Jorge
+
+Codorniz - De 1 a 7 de Janeiro e de 21 do mesmo mês a Secretaria Regional da Agricultura e Pescas.
+
+4 de Fevereiro.
+
+Coelho - De 1 de Julho a 31 de Dezembro. Na Reserva
+
+Parcial do Norte Pequeno de 1 de Setembro a 31 de Assinada em 11 de Janeiro de 1996.
+
+Outubro.
+
+Galinhola - De 1 de Setembro a 31 de Outubro.
+
+Pato e pombo da rocha - De 1 de Setembro a 7 de Janeiro e de 21 de Janeiro a 4 de Fevereiro.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

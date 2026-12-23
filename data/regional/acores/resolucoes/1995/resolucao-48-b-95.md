@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '264'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/48-b-1995-30928702
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/48-b-1995-30928702
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7081701fccf53b20d99207e292f941930d13d22af41742258841bee23bcea8f5
+  source_sha256: 22602af47d5c5114af07d509a80c7d72fa9171074380e1e3c5bbf683e6b13a54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:15Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 48-B/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S1.pdf)
+
+Considerando que, através da Resolução n.º 252/87, de 25 de Agosto, o Governo resolveu proceder à alienação das habitações que integram os bairros referidos nas alíneas a),
+
+b)e dj do n.º 1 da Resolução n.º 8/87, de 3 de Fevereiro;
+
+Considerando que nem todas as mencionadas habitações foram ainda vendidas;
+
+Cónsiderando, por outro lado, a necessidade de proceder à actualização dos preços de alineação daquelas habitações, os quais foram fixados em 1989;
+
+Considerando, finalmente, que as rendas praticadas nos bairros em causa nunca foram actualizadas.
+
+Assim, ao abrigo da alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Autorizar os Secretários Regionais das Finanças, Planeamento e Administração Pública, e da Habitação, Obras Públicas, Transportes e Comunicações a procederem à actualização dos preços e demais condições de venda das habitações que integram os bairros referidos nas alíneas a), bje d) do n.º 1 da Resolução n.º 8/87, de 3 de Fevereiro, que não foram vendidas nos termos da Resolução n.º 252/187, de 25 de Agosto.
+
+2- Os processos da alineação serão analisados por uma Comissão, composta por um representante da Direcção Regional do Orçamento e Tesouro, por um representante da Direcção Regional da Habitação e coodernada pelo Director Regional da Habitação, ou por quem este designar.
+
+3- AComissãoaque alude o número anterior procederá, ainda, de acordo coma legislação aplicável, à análise da actualização das rendas, que submeterá à consideração dos Secretários Regionais das Finanças, Planeamento e Administração Pública, e da Habitação, Obras Públicas, Transportes e Comunicações.
+
+Aprovada em Concelho, Velas, São Jorge, 6 de Abril de 1995.- O Presidente do Governo, João Bosco Mota Amaral.

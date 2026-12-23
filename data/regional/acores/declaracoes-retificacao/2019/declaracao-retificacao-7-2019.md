@@ -17,17 +17,16 @@ official_date: '2019-05-07'
 publication_date: '2019-05-08'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 54/2019, de 2019-05-08, Pág. 1554 - 1560
-  number: 54/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 54, de 2019-05-08, Pág. 1554 - 1560
+  number: '54'
   series: I
   supplement: null
   pages: 1554-1560
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/05/08/122253233.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-2019-122253233
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:20:09Z'
+  retrieved_at: '2026-12-23T01:21:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 15a426ec62cec8189aaa432e60c5f37c93c36dd5771a502ad4d1d018cd5cafd2
+  source_sha256: 29f04bf0a98247a82ceced3e14f9d5c7eb9f746ba2a60b8c46fa767cc41631fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:20:09Z'
+  generated_at: '2026-12-23T01:21:10Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,26 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:09Z'
+  checked_at: '2026-12-23T01:21:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 7/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Declaração de Retificação n.º 7/2019 de 8 de maio de 2019
+
+Considerando que a Resolução do Conselho do Governo n.º 62/2019, de 6 de maio, publicada no n.º 52, da I série do Jornal Oficial, carece de correção por erro material, proveniente de divergência entre o texto original e o texto editado;
+
+Assim, nos termos dos n.ºs 1 e 2, do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 14/2007/A, de 25 de junho, e no uso dos poderes que me foram delegados pelo Despacho n.º 2805/2016, de 06 de dezembro, publicado no n.º 233 da II Série do Jornal Oficial, procede-se à sua retificação através de republicação integral, em anexo, à presente declaração de retificação:
+
+7 de maio de 2019. - A Chefe do Gabinete do Secretário Regional Adjunto da Presidência para os Assuntos Parlamentares, Lina Maria Cabral de Freitas.
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

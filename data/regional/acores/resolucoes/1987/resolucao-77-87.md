@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '135'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-1987-30961942
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-1987-30961942
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7ffff5b2490cd2a94da29aa589601edd2b7a6ee948ff7e669876f234647015a6
+  source_sha256: da87acc2e2826c8ad7a23d335eaccc448eb2d194186562e929528f78024bce1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:26Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 77/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf)
+
+Nos termos do artigo 4º., nº. 1, do Decreto Regulamentar Regional nº. 41/86/A, de 31 de Dezembro, e por proposta dos Secretários Regionais das Finanças e da tutela respectiva, o Governo resolve:
+
+Aprovar os orçamentos privativos para 1987 dos seguintes organismos dotados de autonomia administrativa e financeira:
+
+(contos)
+
+RECEITA DESPESA
+
+CORRENTE CAPITAL CORRENTE PITAL
+
+292 115 45 150 308 765 28 500
+
+127 170 9 830 114 986 22 014
+
+7h 954 3 005 68 259 9 200
+
+2 149 419 n2 2113819 35 712
+
+513 674 10 374 513 624 10 374
+
+88 680 3140 88 680 3 140
+
+64 750 1050 64 750 1 050
+
+640 930" 145 524 493 074 293 380
+
+11 750. 72 250 1 750 72 250
+
+- O Presidente do Geverno - João Bosco Mota Amaral.

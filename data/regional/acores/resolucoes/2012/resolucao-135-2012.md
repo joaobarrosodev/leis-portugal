@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3438'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/135-2012-31920135
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/135-2012-31920135
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a37103dca4da5e3e74520f1bfa446b6dc23d8362f5bc85409c7c48aa8344843f
+  source_sha256: e623882effd20d748deb5d7ca712fcae9f309c39fa59e8e8127ba8fe84ad6c60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:58Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 135/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf)
+
+Considerando que, pela Resolução n.º 131/2009, de 26 de julho, foi autorizada a cedência, a título definitivo e oneroso, à TETRAPI, Centro de Atividades Educacionais, Ldª, de dois prédios urbanos destinados à construção do Colégio do Castanheiro, sitos à Rua de S. Gonçalo, concelho de Ponta Delgada, inscritos na respetiva matriz predial sob os artigos 3.656.º e
+
+3.657.º, respetivamente, a que correspondem as descrições na Conservatória do Registo Predial com os números 1.920/20020218/S. Pedro e 2.318/2008/S. Pedro, com as áreas de
+
+12.120 m2 e 2.520 m2, respetivamente;
+
+Considerando que a TETRAPI, no âmbito da atual conjuntura, procede, junto de uma instituição financeira, à reestruturação do empréstimo que permita a viabilidade daquela sociedade comercial;
+
+Considerando que a TETRAPI solicitou autorização para constituir garantia real sobre os referidos prédios;
+
+Assim, no uso das competências que lhe são atribuídas pela alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 – Autorizar a TETRAPI, Centro de Atividades Educacionais, Ldª, nos termos da alínea b) do artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, a constituir garantia real sobre os prédios acima identificados, cedidos pela Resolução n.º 131/2012, de 26 de julho, por a mesma ser considerada, pela instituição bancária financiadora, essencial para o financiamento dos investimentos da empresa.
+
+2 - A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 26 de setembro de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

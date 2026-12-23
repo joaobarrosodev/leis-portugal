@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '4121'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-071-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-071-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/64-2007-31452597
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/64-2007-31452597
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-071-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 80541d1bce3b35610fae786f4ea8605905cce07b2fea39422bcbc23ff97a34bd
+  source_sha256: c1f592f9bd6e9288398635d79640419819ab86569c39d72e2a710f681ea7c652
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,37 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:20Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 64/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-071-S0.pdf)
+
+O regime jurídico do licenciamento das explorações bovinas da Região Autónoma dos Açores, estabelecido pelo Decreto Legislativo Regional n.º 16/2007/A, de 9 de Julho, prevê que o licenciamento dependa do cumprimento de requisitos relativos à sanidade, bem-estar animal, higiene pública veterinária, valorização agrícola de efluentes, ambiente e ordenamento do território.
+
+De acordo com o citado diploma, o requerimento para concessão de licença de exploração bovina bem como a respectiva licença e a declaração de actividade, são emitidos em modelo próprio, a aprovar por Portaria do membro do Governo Regional com competência na área da Agricultura.
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas o seguinte:
+
+###### Artigo único
+
+São aprovados os modelos de requerimento de licença de exploração bovina, de licença de exploração e de declaração de actividade, previstos respectivamente nos artigos 9º, 13.º e 20º do Decreto Legislativo Regional nº 16/2007/A, de 9 de Julho, que constituem os anexos I, II e III à presente Portaria e da qual fazem parte integrante.
+
+Secretaria Regional da Agricultura e Florestas
+
+Assinada em 25 de Setembro de 2007.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '731'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/128-2005-31282375
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/128-2005-31282375
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b8957645125b086a9c026b55b4b309c395b5ca329ba60caea5b0ff1a95848efb
+  source_sha256: 1ff2d1c14fde923686d977d1dbe18094e8a44d3155266b2ad2cfc9115d44ca1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:12Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 128/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf)
+
+Não obstante se dever manter uma política de contenção de admissões de pessoal, importa ter presente a carência de recursos humanos ao nível do Serviço Regional de Saúde, em especial dos tecnicamente qualificados que desempenham funções ao nível da prestação de cuidados de Saúde;
+
+Considerando que os encargos resultantes da admissão de novos elementos na carreira de enfermagem são, parcialmente, compensados com a redução quer do número de regimes de horários acrescidos, quer do número de horas extraordinárias prestadas nas unidades de saúde, quer do número de contratos existentes.
+
+Considerando que importa rentabilizar os recursos humanos desta área, a finalizar a sua formação no presente ano lectivo nas Escolas Superiores de Enfermagem de Ponta Delgada e de Angra do Heroísmo.
+
+Considerando, por último, que subsiste ainda um significativo número de alunos que anteriormente concluíram o curso superior de enfermagem ministrado nas Escolas Superiores de Enfermagem de Ponta Delgada e Angra do Heroísmo, que não logrou a admissão a lugares do quadro dos serviços de saúde do Serviço Regional de Saúde.
+
+Assim, nos termos das alíneas a), r) e z) do Estatuto Político--Administrativo, o Conselho do Governo resolve:
+
+1. Fixar, para o ano de 2005, em 157 unidades, a quota de descongelamento, para a admissão de pessoal de enfermagem nos serviços de saúde do Serviço Regional de Saúde, ao abrigo dos artigos 12.º e
+
+13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio.
+
+2. Determinar que a sua utilização está condicionada à prévia existência de cobertura orçamental em matéria de pessoal, e à sua prévia afectação pelos diversos serviços, efectuada pela Secretaria Regional dos Assuntos Sociais.
+
+3. Determinar que a presente resolução produza efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 11 de Julho de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

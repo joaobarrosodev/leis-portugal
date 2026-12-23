@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '196'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-1978-31006976
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-1978-31006976
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5db39331d084ab533f42074708cf025fdbf4afd58a6a00c864a7df204a8719b2
+  source_sha256: 21a2d75401b0645b84e416f1cb8707e7f7e0f09688b97dc8dd445e397bcc27f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:55Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 23/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-012-S2.pdf)
+
+Nos termos do n.º | do art.º 19 do Decreto Regional n.º 3/78/A, de 18 de Janeiro de 1978 e ao abrigo da resolução da Comissão para os Assuntos Económicos e Financeiros da Assembleia Regional dos Açores de 12 de Maio de 1978:
+
+. 1 — É aberto na Secretaria Regional das Finanças o seguinte crédito especial destinado a permitir a realização de despesas urgentes não previstas no Orçamento da
+
+Região Autónoma dos Açores em vigor:
+
+Secretaria Regional dos Transportes e Turismos
+
+Capítulo I
+
+Gabinete do Secretário Regional, Direcção Regional dos Transportes Terrestres, Direcção Regional dos Transportes Marítimos e Aéreos e Direcção Regional do Turismo.
+
+Despesas de capital
+
+Art.º 21A — Activos financeiros — Empréstimos a médio e longo prazo
+
+N.º | — Subsídio reembolsável à Sociedade Açoreana de Transportes Aéreos ....... 25 000 000$00
+
+2 — Para compensação do crédito referido no número anterior é inscrita a seguinte receita no actual - Orçamento da Região Autónoma dos Açores:
+
+22 DE MAIO DE 197% º = a 196(17)
+
+Capitulo VII Secretarias Regionais das Finanças e dos Transportes e
+
+OUTRAS RECEITAS CORRENTES
+
+Art.º 69A — Impostos cobrados no Continente no ano económico de 1977 e atrybuídos à Região Turismo, 2 | de Maio de 1978. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional dos Transportes e Turismo, José Pacheco de
+
+Autónoma dos Açores .... 25 000 000800 Almeida.
+
+Tear centra TE a aa o Lita aa ma] enfim a

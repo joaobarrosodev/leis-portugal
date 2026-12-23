@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '4001'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-220-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-220-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/153-2008-31562535
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/153-2008-31562535
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-220-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9ea3977f1d37d6e95172ad6407c086ee81fd188f3b0c3e932a924ccbae188fef
+  source_sha256: 2b7265536fd0eb717bbb27cbab2abcd02d8c8cc66557705e7a8b529ae6362120
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:01Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 153/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-220-S0.pdf)
+
+Através da Resolução do Conselho de Governo n.º 127/2008 de 25 de Setembro de 2008, foi autorizada a celebração de um contrato-programa, entre a Região Autónoma dos Açores e a APIA – Agência para a Promoção do Investimento dos Açores, EPE, e foi aprovada a minuta do referido contrato, destinado a regular os termos em que esta fica habilitada a praticar os
+
+actos jurídicos e operações materiais correspondentes ao exercício das suas atribuições, bem como as contrapartidas públicas que lhe são atribuídas.
+
+Constatou-se que o n.º 3 da Resolução supra referida, contém uma incorrecção relativamente à Classificação Económica, bem como à Cláusula 10.ª do contrato-programa, torna-se necessário proceder à sua alteração.
+
+Assim, nos termos do artigo 148.º do Código do Procedimento Administrativo, o Conselho do Governo resolve:
+
+1. O número 3 da Resolução n.º 127/2008 de 25 de Setembro, passa a ter a seguinte redacção:
+
+“ 3. Os encargos resultantes do referido contrato-programa serão integralmente suportados pelas dotações do Capítulo 40, Programa 28, Subdivisão 01, Classificação Económica 08.01.01.“
+
+2. Na cláusula 10.ª do contrato-programa celebrado entre a Região Autónoma dos Açores e a APIA – Agência para a Promoção do Investimento dos Açores, EPE, onde se lê:
+
+“ (…) pelas dotações do Capítulo 40, Programa 28, Subdivisão 01, Classificação Económica 09.09.02 d).”, deverá ler-se: “ (…) pelas dotações do Capítulo 40, Programa 28, Subdivisão 01, Classificação Económica 08.01.01.”
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 14 de Novembro de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

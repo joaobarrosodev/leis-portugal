@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '311'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/89-1980-31002226
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/89-1980-31002226
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2a92baa53e19845ce91a81cbf3546c175778f552e21d3a51f7c9dc46498a9d04
+  source_sha256: 39f9db71bd6fe78f2131aaf4f1e113e188d3462f6716a89f5641cfa630cbaa93
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:33Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 89/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-029-S0.pdf)
+
+Ao abrigo do disposto no art.º 229.º alínea d) da Constituição da República, e no Decreto-Lei n.º 193/79, de 28 de Junho, e nos termos dos art.ºs. 10.º n.º 1 e 14.º n.º 1 do Decreto-Lei n.º 845/76 de 11 de Dezembro, o Governo Regional resolveu declarar a utilidade pública e atribuir carácter de urgência à expropriação dos imóveis identificados na planta anexa por necessários à implantação do Conjunto Habitacional de São João de Deus — Angra do Heroísmo, cujos projectos de arruamentos e terraplanagens e de água e esgotos, foram aprovados em Plenários do Governo Regional respectivamente de 12 de Fevereiro de 1980 e de 29 de Abril de
+
+Mais resolveu, no uso da sua competência, autorizar a Região Autónoma dos Açores, através do Gabinete de Apoio e Reconstrução, a tomar posse administrativa dos imóveis em causa, nos termos dos art.ºs. 16.º, 18.ºe 19.º do Decreto-Lei n.º 845/76, por tal formalidade ser indispensável para o início imediato dos trabalhos.
+
+Presidência do Governo Regional, 12 de Agosto de 1980. — O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+an18'(1)
+
+1100 mz
+
+» (1) Parcelas — 10860 '\*
+
+os: (1 calos 0 ÃO O CRETA A pa seo

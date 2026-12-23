@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3617'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-190-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-190-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/135-2008-31562490
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/135-2008-31562490
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-190-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 45869f54e830c69cc1d3a95a7f1b7a2f0bee0dcc9f53fc878565464549208f51
+  source_sha256: e30caa06e408911337bccfde758b2090ef463369e54d20e2954a204b03e6dacb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:59Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 135/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-190-S0.pdf)
+
+Considerando a existência de situações de crianças e jovens com problemas associados ao consumo de substâncias psicoactivas, que são sinalizados junto dos serviços de Acção Social pelas Escolas, Comissão de Protecção de Crianças e Jovens, Tribunal de Família e Menores;
+
+Considerando a existência de situações de indivíduos menores de 18 anos com problemas relacionados com a toxicodependência, que se encontram em situação de sem abrigo e recorrem à Casa de Acolhimento Temporário da Associação Novo Dia;
+
+Considerando a necessidade de criação na região de uma estrutura de desintoxicação e reabilitação vocacionada para indivíduos de idade inferior a 18 anos, que aceite não só ao nível da prevenção secundária, mas também primária e terciária, na medida em que a grande maioria dos jovens dependentes são jovens com um reportório de aptidões psicológicas deficitário (baixa auto-estima, baixa auto-eficácia, auto imagem negativa, baixos índices de volição e motivação, etc.), que raramente mantiveram hábitos saudáveis de lazer, individuais ou em estrutura associativa ou desportiva, são também jovens com um índice elevado de absentismo e insucesso escolar, com falta de hábitos ocupacionais e/ou capacidade de desempenharem actividades saudáveis de uma forma sistemática.
+
+Considerando que esta estrutura denominada de Unidade de Tratamento e Reabilitação Juvenil necessita de instalações adequadas e que o Solar da Glória, sito na Freguesia do Livramento, em Ponta Delgada reúne as condições ideais para a implantação da referida Unidade devido à sua localização bem como às suas características de moradia e espaço exterior.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar a aquisição do denominado Solar da Glória sito na freguesia do Livramento, em Ponta Delgada no valor de 1.000.000€ (um milhão de euros) pela Região.
+
+2. Delegar no Secretário Regional dos Assuntos Sociais os poderes para, em nome da Região Autónoma dos Açores, praticar os actos jurídicos necessários à concretização da aquisição daquele imóvel.
+
+3. Incumbir a Direcção Regional de Orçamento e Tesouro, Direcção dos Serviços do Património, a instruir o respectivo processo, tendo em vista promover todas as diligências necessárias à aquisição do referido Solar da Glória.
+
+4. Afectar aquele imóvel à instalação de uma Unidade de Tratamento e Reabilitação Juvenil, com vista à prevenção de comportamentos de risco na comunidade em geral e à promoção,
+
+reabilitação e integração individual, familiar, social e cultural em problemáticas de exclusão social em crianças/adolescentes, jovens e adultos através de uma intervenção bio psicossocial articulada e adequada às necessidades do público alvo.
+
+5. Determinar que a presente resolução entre em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 12 de Setembro de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

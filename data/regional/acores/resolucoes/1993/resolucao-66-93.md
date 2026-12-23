@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '447'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/66-1993-30930439
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/66-1993-30930439
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4ea80bf3a479109e07404f26238ad6b618f413a874ebde573c6e3cd68334f7d5
+  source_sha256: 048ff0d30ea4523cecc811854a0eca607e828f34d5161bead475af72d36ec8be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:38Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 66/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf)
+
+Considerando a importância do sector do atum, como fonte criadora de riqueza, na Região Autónoma dos Açores:
+
+Considerando, por outro lado, a sazonalidade do referido sector, desde a produção até á comercialização, e a necessidade de minorar os seus efeitos na actividade das empresas conserveiras, representadas pela sua associação.
+
+Assim, no uso da faculdade conferida pelo artigo 56.2 alinea h) do Estatuto Politico-Administrativo da Região Autónoma dos Açores, conjugado com o artigo 18.2, nº 1, alínea 9), do Decreto Regulamentar Regional n.º 12/92/A, de 18 de Março, o Govemo resolve:
+
+1- Atribuir um subsídio, a fundo perdido, à Associação dos Industriais de Conservas de Peixe dos Açores, destinados suportar os encargos financeiros, excepto juros de mora, decorrentes da 'warrantagem" das conservas e matérias - -primas, perante a instituição ou instituições credoras, até ao montante máximo de
+
+160 000 0008.
+
+2- A cessação deste subsídio fica condicionada à aprovação, pelo Secretário Regional da Agricultura e Pescas, dos termos do contrato de mútuo mercantil, garantido por penhor, a celebrar entre as empresas que constituem a associação e a instituição ou instituições credoras.
+
+3- O subsídio deverá ser pago, directamente, à instituição ou instituições credoras.
+
+Aprovada em Conselho, Ponta Delgada, 7 de Julho de 1993. - O Presidente do Governo, João Bosco Mota Amaral.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '251'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/62-1989-30942395
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/62-1989-30942395
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 414b86f277bb427789eab63434b522632f06906105a0077238fbd37206fcaae0
+  source_sha256: 41c957393bcce693d96ce7eba35e3fc820a490ec59145ed4ea79bb638d4be7f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:43Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 62/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf)
+
+Tendo em consideração o estabelecido na Portaria n.º 88/83, de 15 de Novembro, o Governo resolve:
+
+1 - Aprovar o orçamento para 1989 das despesas a efectuar pelo Serviço Açoriano de Lotas, EP - LO-TAÇOR, no âmbito do protocolo de colaboração celebrado entre aquela empresa pública e a Direcção Regional das Pescas, no montante de 82 500 000$.
+
+2 - O pagamento daquela importância será efectuado mediante a entrega de doze prestações mensais, de igual montante, através de verbas inscritas no programa
+
+25 - desenvolvimento das pescas - classificação econó - mica 49.02 —- Transferências - Empresas Públicas - LOTAÇOR.
+
+Autorizar o Secretário Regional da Agricultura e Pescas, dentro dos limites previstos pela lei, a reforçar a importância referida no ponto 1, caso a mesma se torne insuficiente.
+
+4 - Autorizar o pagamento ao Serviço Açoriano de Lotas, EP - LOTAÇOR, da importância de 35 928 591$, respeitante às despesas efectuadas em 1988 ao abrigo do mencionado protocolo de cooperação e que não foram processadas naquele ano, através de verbas inscritas no programa 25 - desenvolvimento das pescas - classificação económica 39.02 — transferências - empresas públicas - LOTAÇOR, no ano em curso.
+
+Aprovada em Conselho, Horta, 9 de Maio de 1989. - O Presidente do Governo, João Bosco Mota Amaral.

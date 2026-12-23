@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '550'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/153-1990-30945180
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/153-1990-30945180
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5332dc592b80914e921d5f5b8bb472c48bf27410bba0a8b9290950760fb6c438
+  source_sha256: 7f9105f14269b88bc1c52d6f23789e320184dff29dbb2804dd9a12e7874068da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:05Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 153/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-045-S0.pdf)
+
+Considerando que, no cumprimento da Resolução n.º 179 /83, de 2 de Novembro, que declarou a utilidade pública urgente das parcelas necessárias à construção do “Conjunto habitacional na freguesia de Relva, concelho de Ponta Delgada”, foi ocupada uma gleba de terreno que fazia parte do artigo 82º da secção S da freguesia da Relva, a qual se encontrava arrendada a Escolástica de Medeiros, constituindo parte do logradouro e quintal da sua moradia;
+
+Considerando, por outro lado, que a arrendatária da referida gleba declarou pretender, a título de indemnização pela caducidade do arrendamento, a cedência de uma parcela confinante com a sua moradia.
+
+Assim, ao abrigo do n.º 7 da Resolução n.º 54/81, de 9 de Junho, e no uso da faculdade conferida pelo artigo 56.º, alínea
+
+h), do Estatuto Político-Administrativo da Região, o Govemo resolve:
+
+1 - Ceder, gratuitamente, em regime de propriedade plena, a Escolástica de Medeiros uma gleba de terreno com a área
+
+IMT]lTT.lh—— mm mm em
+
+de 111,0 metros quadrados, dos quais 50 se destinarão a ampliação da sua moradia e os restantes a jardim, a desanexar do prédio omisso na respectiva Matriz Predial, por se destinar a construção urbana, e descrito na Conservatória do Registo Predial de Ponta Delgada, sob o número 806/Relva.
+
+2 - Autorizar a Secretaria Regional da Habitação e Obras Públicas a representar a Região Autónoma dos Açores na outorga da respectiva cedência.
+
+Aprovada em Conselho, Horta, 17 de Outubro de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

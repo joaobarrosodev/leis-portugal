@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1012'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/242-1988-30939165
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/242-1988-30939165
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a58df8e7b191b47c418bb2a6910688066c465ec091f255280e4fe6ee9b8d103a
+  source_sha256: 99d32fee09b4402b6f3167663d910b72d8ab1d3ea63a44828dd652a4a91216db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:21Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 242/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf)
+
+Considerando a necessidade de prover 1 lugar de Inspector- Adjunto Auxiliar da Delegação da Inspecção Regional do Trabalho na Horta;
+
+Considerando que o provimento daquele lugar depende de estágio de considerável duração;
+
+onsiderando que é imperioso para o bom funcionamento do serviço, mantê-lo dotado de 2 Inspectores-Adiuntos.
+
+Assim:
+
+O Governo, no uso das faculdades conferidas pelo artigo 12º., nº. 7, do Decreto-Lei nº. 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional nº. 5/87/A, de 26 de Maio, resolve:
+
+É descongelada e autorizada, a título excepcional, a admissão, em regime de estágio, para um 1 lugar de Inspector- Adjunto Auxiliar da Secretaria Regio-
+
+ANEXO I
+
+nal da Juventude e Recursos Humanos - quadro de pessoal da Inspecção Regional do Trabalho.
+
+Aprovada em Conselho, Horta, 12 de Dezembro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

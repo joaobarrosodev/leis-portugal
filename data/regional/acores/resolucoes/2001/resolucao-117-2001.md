@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '582'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/117-2001-31062351
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/117-2001-31062351
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ed6adb5d7dbc61f153ea9265094252857759549e02957fa9e4685dbfb8b78295
+  source_sha256: 125123adf542263410eb9d710dacc99d66f142c3e3f061c413fff60a4ad27f39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:57Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 117/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-031-S0.pdf)
+
+Considerando que o transporte marítimo de passageiros é uma actividade fundamenial para o desenvolvimento sócio--económico da Região Autónoma dos Açores;
+
+Considerando que deverão ser criadas condições para que o transporte marítimo de passageiros satisfaça as necessidades de mobilidade das populações, podendo constituir uma alternativa ou complemento ao transporte aéreo;
+
+Considerando as potencialidades do transporte marítimo de passageiros para o sector turístico regional,
+
+Considerando que o desenvolvimento do sector turístico entre as ilhas do triângulo São Jorge, Pico e Faial implica níveis de regularidade no transporte marítimo que ultrapassam a oferta actualmente existente, podendo a iniciativa privada assumir um papel preponderante neste processo;
+
+Considerando que a “SiturJorgense — Sociedade de Investimentos Turísticos de São Jorge, SA” adquiriu recentemente uma embarcação destinada, fundamentalmente, ao tráfego local de passageiros entre as ilhas do triângulo, denominada “Expresso do Triângulo”, tendo, para O efeito, contraído um empréstimo bancário no montante de 225 000 000$00 (1.122.295,27 euros);
+
+Considerando o interesse público do transporte marítimo de passageiros e o facto da referida empresa se propor a realizar um conjunto de frequências semanais entre as ilhas do triângulo São Jorge, Pico e Faial;
+
+Assim, ao abrigo das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, da alínea e) do n.º 1 e do n.º 2 do artigo 10.º do Decreto Legislativo Regional n.º 8/2001/A, de 21 de Maio, da alinea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional 8/2001/A, de 4 de Julho, da alinea d) do n.º 1 do artigo 2.º do Decreto Legislativo Regional n.º 5/90/A, de 16 de Maio e do artigo 7.º do Decreto Regulamentar Regional n.º 31/90/A, de 29 de Setembro, o Governo Regional resolve o seguinte:
+
+1- Conceder à empresa “SiturJorgense — Sociedade de Investimentos Turísticos de São Jorge, SA”, um apoio financeiro na modalidade de compensação dos juros relativos ao empréstimo bancário contraído por aquela empresa para aquisição do catamaran “Expresso do Triângulo”.
+
+2- Autorizar o Fundo Regional de Transportes a suportar o apoio financeiro acima referido, através do seu orçamento privativo.
+
+3- Autorizar a celebração de um contrato com a “Siturjorgense - Sociedade de Investimentos Turísticos de São Jorge, SA” para a definição das regras de enquadramento do apoio financeiro ora concedido.
+
+4 - Delegar no Secretário Regional da Economia competências para autorizar a decorrente despesa, aprovar a minuta do contrato a celebrar e nele outorgar, em nome e em representação da Região Autónoma dos Açores.
+
+5- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Velas — São Jorge, 10 de Julho de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

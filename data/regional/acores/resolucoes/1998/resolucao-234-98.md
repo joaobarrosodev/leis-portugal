@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1317'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/234-1998-31020502
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/234-1998-31020502
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5d47c8aa060a7c03f8a9212204f32682b1922e1141095bfcf67543ee9451bac4
+  source_sha256: d5754d83b0f2e6498dcca452cc9d80c4e087073a5ff059f609bfc583e7a5d712
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:39Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 234/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf)
+
+Considerando que no Plano Regional aprovado para 1998 o Governo Regional prevê a transferência de verbas para a Sociedade Verde Golf, SA, com vista a apoiar a conclusão das obras em curso no Campo de Golfe da Batalha, na ilha de São Miguel;
+
+Considerando que as referidas obras se encontram em fase de conclusão e que o Governo Regional! pretende dar cumprimento ao estabelecido no Plano Regional;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, .o Governo Regional resolve o seguinte:
+
+1. Transferir o montante de 50 000 0008 para a Sociedade Verde Golf, SA, a incorporar no respectivo capital social, destinado a apoiar a conclusão das obras do campo de golfe da Batalha.
+
+2. A referida verba será processada pela dotação inscrita no capítulo 40 — despesas do Plano, programa 7 — desenvolvimento do turismo, projecto 7.3 - -investimentos estratégicos, do orçamento da Secretaria Regional da Economia para 1998.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 16 de Novembro de 1998. — O Presidente do Governo, Carlos Manuel Martins do Vale César.

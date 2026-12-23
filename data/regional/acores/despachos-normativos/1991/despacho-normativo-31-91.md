@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '110'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-1991-30945936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-1991-30945936
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0f9738ef97c92a69184b86f3be74f1f9ee58762e10c7d4e8b19f3e2655ae326d
+  source_sha256: f17591feff31e5fb17263fc88fb2f25069268fa8412389d70a29e0c68b70f155
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,133 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:01Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 31/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-007-S0.pdf)
+
+Nos termos do disposto no n.º 1 do artigo 6.º, do Decreto Regulamentar Regional n.º 3/90/A, de 30 de Janeiro, e por proposta dos Secretários Regionais das Finanças e Planeamento e da tutela respectiva, determino:
+
+1. À aprovação dos orçamentos privativos, para 1990, dos seguintes estabelecimentos e serviços de saúde:
+
+Orçamento Fundos Próprios Fundos Alheios
+
+(contos)
+
+Despesa
+
+Estabelecimentos
+
+Centro de Saúde
+
+de Ponta Delgada 562 048 Centro de Saúde
+
+de Angra do Heroismo 209 488 Centro de Saúde
+
+da Horta 44 405
+
+Centro de Saúde
+
+de Nordeste 57 483
+
+Estabelecimentos Orçamento Fundos Próprios Fundos Alheios
+
+Centro de Saúde
+
+de Povoação -8 322
+
+Centro de Saúde de Santa Cruz da Graciosa 58 962 Centro de Saúde de
+
+Vila Franca do Campo 112 104 Centro de Saúde de
+
+Santa Cruz das Flores 29 205 Centro de Saúde da
+
+Madalena 25 698
+
+Centro de Saúde de
+
+Lajes do Pico 11 487 Centro de Saúde de
+
+Velas 55 855
+
+Centro de Saúde da
+
+Ribeira Grande 83 647 Centro de Saúde de
+
+Vila do Porto 47 435 Centro de Saúde da
+
+Praia da Vitória -34 232 Centro de Saúde
+
+da Calheta - São Jorge -20 699 Centro de Saúde
+
+de São Roque do Pico -35 715 Hospital de
+
+Ponta Delgada 104 213 Hospital de
+
+Angra do Heroísmo
+
+Hospital da Horta
+
+453 153
+
+146 105
+
+Centro de Oncologia
+
+6 019
+
+dos Açores
+
+Centro de Oncologia
+
+dos Açores 113
+
+2 - Aprovação dos orçamentos privativos, para 1990, dos seguintes serviços autónomos:
+
+Organismos
+
+Orçamento
+
+Corrente
+
+Escola Superior de
+
+Enfermagem
+
+de Ponta Delgada
+
+Escola Superior de
+
+Enfermagem
+
+de Angra do Heroismo
+
+o ea
+
+Capital qocnias Corrente Capital de ordem
+
+1527 61 506 1228
+
+-38 649 46 699
+
+(contos)
+
+Despesa
+
+3 - À aprovação de transferências de verbas no montante de 5 500 contos no orçamento do Fundo Regional de Abastecimento
+
+(4º suplementar).
+
+11 de Janeiro de 1991. - O Presidente do Govemo, João Bosco Mota Amaral.

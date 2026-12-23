@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2940'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-152-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-152-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/70-2008-31544839
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/70-2008-31544839
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-152-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4102c047b1ebbb15dcbff01166681926445d8bcac85a95af52334612de207521
+  source_sha256: 4f409b7f0a4bc8e8c59e46bbafeb2adeaef4b634979769630bd251ff7dd0ffe6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,95 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:24Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 70/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-152-S0.pdf)
+
+Por deliberação da Mesa da Assembleia Legislativa da Região Autónoma dos Açores, na sua reunião de 1 de Julho, foi autorizada a transferência de verbas no Orçamento para o ano de 2008, que consta do mapa anexo.
+
+1 de Julho de 2008. - O Presidente da Assembleia Legislativa da Região Autónoma dos Açores, Fernando Manuel Machado Menezes.
+
+REFORÇOS
+
+DEP.CAP. CÓDIGO DESIGNAÇÃO INSCRIÇÕES ANULAÇÕES (Euros) (Euros)
+
+01.00.00 Despesas com o pessoal:
+
+01.01.00 Remunerações certas e permanentes:
+
+01.01.01a) Deputados 25 000,00
+
+01.01.01b) Subsídio de reintegração 5 000,00
+
+01.01.03 Pessoal dos quadros - Regime de função pública 100 000,00
+
+01.01.09 Pessoal em qualquer outra situação 15 000,00
+
+01.01.11 Representação 25 000,00
+
+01.01.15 Remunerações por doença e maternidade/paternidade 20 000,00
+
+01.02.00 Abonos variáveis ou eventuais:
+
+01.02.02 Horas extraordinárias 2 000,00
+
+01.02.03 Alimentação e alojamento 505,00
+
+01.02.04 Ajudas de custo 60 000,00
+
+02.00.00 Aquisição de bens e serviços:
+
+02.01.00 Aquisição de bens:
+
+02.01.15 Prémios, condecorações e ofertas 5 000,00
+
+02.01.18 Livros e documentação técnica 1 000,00
+
+02.01.19 Artigos honoríficos e de decoração 2 000,00
+
+02.01.21 Outros bens 10 000,00
+
+02.02.00 Aquisição de serviços:
+
+02.02.02 Limpeza e higiéne 3 000,00
+
+02.02.03 Conservação de bens 10 000,00
+
+02.02.11 Representação dos serviços 25 000,00
+
+02.02.13 Deslocações e estadas 27 505,00
+
+02.02.17 Publicidade 8 000,00
+
+02.02.25 Outros serviços 20 000,00
+
+06.00.00 Outras despesas correntes:
+
+06.02.03 Outras:
+
+06.02.03c) Provedor da criança acolhida 500,00
+
+06.02.03d) Grupos parlamentares de amizade e cooperação 500,00
+
+07.00.00 Aquisição de bens de capital:
+
+07.01.00 Investimentos:
+
+07.01.08 Software informático 2 000,00
+
+07.01.10 Equipamento básico 23 000,00
+
+07.01.12 Artigos e objectos de valor 25 000,00 Total 207 505,00 207 505,00

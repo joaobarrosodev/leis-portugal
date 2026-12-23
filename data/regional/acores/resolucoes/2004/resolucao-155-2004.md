@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1457'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-048-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/155-2004-31223919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/155-2004-31223919
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8d77238b9e2c0720879316452990fd4d0e05147960005ce6c011d878bd4d5aaa
+  source_sha256: 8fdc715a120d408a1239c1adbf07cf6ae64c6688593f8aa6b99edb04a4107fd2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:01Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 155/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-048-S0.pdf)
+
+A Resolução n.º 230-A/98, de 19 de Novembro, veio regulamentar as medidas excepcionais de apoio aos sinistrados do sismo ocorrido em 9 de Julho de 1998, instituídas pelo Decreto Legislativo Regional nº 15-A/98/A, de 25 de Setembro, prevendo-se, nomeadamente, no seu n.º 10 que as candidaturas deveriam ser apresentadas até ao dia 31 de Julho de 1999.
+
+De igual modo os pedidos de concessão de crédito deveriam dar entrada nas instituições de crédito até àquela mesma data, conforme o disposto no n.º 24 do Regulamento aprovado pela Resolução n.º 230-B/98, de 19 de Novembro.
+
+Considerando, porém, o atraso verificado na apresentação dos processos de candidatura pelos sinistrados, foi prorrogado, pelas Resoluções n.ºs 131/99, 202/99 e 208-A/2000, 14/2002, 213/2002 e 4/2004, de 5 de Agosto, 30 de Dezembro, 28 de Dezembro, de 10 de Janeiro, 26 de Dezembro e 15 de Janeiro, respectivamente, o prazo para a entrada dos pedidos de concessão de crédito bonificado, previstos no nº 24 do Regulamento aprovado pela Resolução n.º 230-B/98, de 19 de Novembro, nas instituições de crédito aderentes, até 31 de Dezembro de 1999, 30 de Dezembro de 2000, 31 de Dezembro de 2001, 31 de Dezembro de 2002, 31 de Dezembro de 2003 e 31 de Dezembro de 2004, pela ordem acima indicada.
+
+Sucede, porém, que, presentemente, ainda se encontram por iniciar algumas obras sujeitas a autofinanciamento dos sinistrados, o que resulta da prorrogação do próprio processo da reconstrução, tornando-se, por este motivo, necessário prorrogar até 31 de Dezembro de 2005, o prazo fixado no n.º 1 da Resolução n.º 4/2004, de 15 de Janeiro.
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do artigo 22.º do Decreto Legislativo Regional n.º 15-A/98/A, de 25 de Setembro, o Conselho do Governo resolve:
+
+1. Alterar para 31 de Dezembro de 2005 o termo do prazo fixado no n.º 1 da Resolução n.º 4/2004, de 15 de Janeiro.
+
+2. A presente resolução produz efeitos a partir de 1 de Janeiro de 2005.
+
+Aprovada em Conselho do Governo Regional, Horta, 3 de Novembro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

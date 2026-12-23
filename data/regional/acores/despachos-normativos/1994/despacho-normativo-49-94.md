@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '108'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/49-1994-30924589
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/49-1994-30924589
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a8bc0da5a382c227a9390c2d7ae4e741a37e71129a1658fe94b5f4ea99bddee2
+  source_sha256: 78a89b5fdc87b648139e7a47cf33983342d285c62480f3cb155d0c175f4a39e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:03Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 49/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf)
+
+Considerando as competências atribuídas à escola no enquadramento legal definido pela Lei de Bases do Sistema Educativo, aprovada pela Lei nº 46/86, de 14 de Outubro;
+
+Reconhecendo a importância da organização da escola no desenvolvimento global dos alunos;
+
+Considerando a exigência de qualidade, eficácia e eficiência no funcionamento da escola e a correspondente necessidade de qualificação e formação dos recursos humanos, nos domínios organizacional e das tecnologias de informação e comunicação.
+
+Assim:
+
+Ao abrigo da alínea c) do artigo 6.º e da alínea a) do n21 do artigo 7.º do Decreto-Lei n.º 338/79, de 25 de Agosto e artigo 32 do Decreto Legislativo Regional nº 17/90/A, de 6 de Novembro.
+
+Determino:
+
+1- A direcção regional da Educação realizará um conjunto de acções de formação para docentes e não docentes, que permita a aquisição de conhecimentos e competências teóricas e práticas, para:
+
+1.1. - O desempenho de cargos de direcção da educação pré-escolar e do ensino básico e secundário e dos centros de formação
+
+contínua de professores;
+
+1.2.- A introdução de processos de racionalização e informatização, através da utiização de novas tecnologias de informação e comunicação;
+
+1.3. - A participação e animação da vida organizativa no quadro do novo relacionamento
+
+entre os diferentes participantes do sistema educativo.
+
+2- As áreas de formação consideradas prioritárias no ano de 1994 para prossecução dos objectivos acima enunciados, são as seguintes:
+
+2.1.- Para pessoal docente:
+
+Gestão administrativa e financeira;
+
+Gestão da formação
+
+2.2.- Para pessoal não docente:
+
+Formação pessoal e sócio-educativa;
+
+Estrutura administrativa do sistema
+
+educativo;
+
+Gestão administrativa e financeira;
+
+Programa informático AE;
+
+Introdução à informática, tecnologias
+
+da informação e gestão da informação.
+
+20 de Janeiro de 1994. - O Secretário Regional da Educação e Cultura, Aurélio Henrique Silva Franco da Fonseca.

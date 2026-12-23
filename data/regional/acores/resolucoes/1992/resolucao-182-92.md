@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '718'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/182-1992-30943033
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/182-1992-30943033
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 876e317afa649989d8d0066fef917a8dd14a2f82c42da04105b210f1a053997e
+  source_sha256: 111650e30ae3fd0fb4d0fbe1fb204e601edc7b1793923160d1e751aa689b83ec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:49Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 182/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S1.pdf)
+
+Considerando que a Empresa de Electricidade dos Açores
+
+- EDA, EP, necessita dos meios necessários para desenvolver O seu programa energético e que o presente financiamento destina-se a completar o financiamento dos projectos integrados no Programa EDA Vl! - Apoio na Produção e Distribuição de Energia dos Açores - bem como ao projecto de investimento relativo à Remodelação da Linha de Nordeste de 10 para 30 KW;
+
+Considerando, por outro laldo, que este empréstimo corresponde ao montante não absorvido pelo Programa Agro--“Pecuário da Ilha do Pico.
+
+Assim, ao abrigo do n.º 1 do artigo 8.º do Decreto Legistatvo Regional nº 23/87/A, de 3 de Dezembro, o Governo resolve:
+
+1 - Conceder um aval à Empresa de Electricidade dos Açores - EDA, EP, nas condições constantes da ficha anexa, que faz parte integrante desta Resolução.
+
+2- A presente resolução entra imediatamene em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 8 de Setembro de 1992. - O Presidente do Governo, João Bosco Mota Amaral,
+
+Ficha técnica
+
+Anexo
+
+Montante: 8.000.000 DEM
+
+Mutuário: Empresa de Electricidade dos Açores, EP Mutuante: Kreditanstat Fur Wiederaufbau
+
+Finalidade: Completar o financiamento dos projectos integrados do Programa EDA Mil
+
+Prazo: 20 anos
+
+Prazo de Amortização: 15 anos
+
+Taxa de Juro: 4,5%

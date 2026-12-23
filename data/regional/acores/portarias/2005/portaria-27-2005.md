@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '273'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-015-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-2005-31246340
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-2005-31246340
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a768b1a3e388b259cd817e65117e71d367d4c54522473676ec506881c3295a75
+  source_sha256: fbc030eba181de65ea1b8b53c79441c01edb7bf06602d995f07a16de30dc8be0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,79 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:01Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 27/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-015-S0.pdf)
+
+Considerando a situação do mercado da carne de bovino em Portugal, a qual se tem caracterizado por um excedente de oferta e por uma baixa dos preços em todas as fases do circuito;
+
+Considerando os efeitos desfavoráveis desta situação na produção Açoriana;
+
+Considerando que, do ponto de vista agrícola, a Região Autónoma dos Açores depende, essencialmente, dos sectores do leite e lacticínios e da carne de bovino;
+
+Considerando os investimentos públicos e privados nas unidades de produção e abate de carne;
+
+Considerando a necessidade de manter elevados níveis de qualidade no consumo de produtos Açorianos, bem como, de preservar a imagem tradicional da produção regional de carne de bovino;
+
+Atendendo que a ilha de São Miguel, é a única que tem uma tradição na produção de carne em viteleiro;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, ao abrigo da alínea g) do n.º 1 do artigo 227.º da Constituição da República Portuguesa e da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+É atribuída uma comparticipação de 75 € por cabeça, aos animais da espécie bovina, apresentados para abate, até ao
+
+20º dia de vida, pelos viteleiros situados na Ilha de São Miguel.
+
+Os vitelos elegíveis ao abrigo da presente portaria só poderão dar entrada nos viteleiros com pelo menos oito dias de vida.
+
+###### Artigo 2.º
+
+1- Para a apresentação dos animais para abate, o operador deverá comunicar ao matadouro, por fax, até cinco dias úteis antes da data pretendida para o abate:
+
+a) número de animais que pretende apresentar para o abate;
+
+b ) data pretendida para o abate.
+
+2- O Matadouro de São Miguel, relativamente aos animais previstos no número anterior:
+
+a) disponibilizará, semanalmente, três dias, para o abate;
+
+b) Não cobrará as taxas dos serviços de abate do matadouro.
+
+###### Artigo 3.º
+
+1 - A ajuda será paga nos primeiros 8 dias do mês de Julho de 2005, relativamente aos animais apresentados para abate até 31 de Maio de 2005;
+
+2 - Para o efeito do número anterior, o Matadouro de São Miguel deverá elaborar uma informação detalhada sobre os animais abatidos ao abrigo da presente portaria.
+
+###### Artigo 4.º
+
+O subsídio será suportado pelo orçamento privativo do Instituto de Alimentação e Mercados Agrícolas – IAMA, no âmbito do capítulo 40, programa 02 – Apoio à transformação e comercialização de produtos agro-alimentares, projecto
+
+01 – Transformação e Comercialização, acção 06 – Regularização de Mercados.
+
+###### Artigo 5.º
+
+A presente portaria entra em vigor a partir de 10 de Janeiro de 2005.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 7 de Janeiro de 2005.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

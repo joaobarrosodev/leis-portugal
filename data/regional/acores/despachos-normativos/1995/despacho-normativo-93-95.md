@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '241'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/93-1995-30921428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/93-1995-30921428
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c460c8e79427ff3e873332c22ad7a509736fcbb08437d75c47f5b9afaeb76f38
+  source_sha256: 1c82ab3d434accf87268ae2f00a625fed3d66b5e7693520974e514498e931098
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,95 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:55Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 93/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 2/95/A de 6 de Fevereiro e por
+
+proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Agricultura e Pescas:
+
+amu c ana on ama nM nano aan nona nho nen an nana nn a nda nn ana Anon m aa am nana uma aa = REFORÇOS “
+
+ANULAÇÕES =
+
+INSCRIÇÕESCI) ”
+
+np Cc DS
+
+"E A 1 D C.E. Na = DESIGNAÇÕES
+
+“FP UU. =
+
+“07 = SECRETARIA REGIONAL DA AGRICULTURA E PESÇAS = -
+
+- “0 = DESPESAS DO PLANO = -
+
+” aq AGRICULTURA - -
+
+- o ORDENAMENTO AGRÁRIO - -
+
+” 08.00.00 = TRANSFERENCIAS DE CAPITAL: = ” ” . 08.06.00 =. FAMILIAS: = -
+
+.. 08.06.02 = PARTICULARES =1 2 200 ” ” 11.00.00 = OUTRAS DESPESAS DE CAPITAL: = -
+
+- 11.02.00 = DIVERSAS = 2 200 -
+
+- oz = EXPERIMENTAÇÃO, VULGARIZAÇÃO, FORMAÇÃO AGRÁRIA = -
+
+- 06.00.00 = OUTRAS DESPESAS CORRENTES: - - ” 06.03.00 = DIVERSAS = 2 870 »
+
+. 11.00.00 = OUTRAS DESPESAS DE CAPITAL: = “
+
+- 11.02.00 = DIVERSAS = 2 e70 ”
+
+- 06 = APOIO AO ASSOCIATIVISHO AGRÍCOLA = ”
+
+- 04.00.00 = TRANSFERENCIAS CORRENTES: = - “ 04.02.00 = ADMINISTRAÇÕES PRIVADAS: =- .
+
+- 04.02.01 INSTITUIÇÕES PARTICULARES - 2053 « ” 06.00.00 OUTRAS DESPESAS CORRENTES: = -
+
+- 06.03.00 = DIVERSAS =1 2053 -
+
+- oz = PESCAS - .
+
+- oi = FORMAÇÃO. DIVULGAÇÃO, INVESTIGAÇÃO E EXPERIMENTAÇÃO NAS PESCAS = ”
+
+- 04.00.00 = TRANSFERENCIAS CORRENTES: = .
+
+E) 04.01.00 = ADHINISTRAÇÕES PUBLICAS: = ” « 04.01.03 = SERVIÇOS AUTONONOS = -
+
+- A = UNIVERSIDADE DOS AÇORES - B 700 »
+
+- 11.00.00 = OUTRAS DESPESAS DE CAPITAL: = - « 11.02.00 = DIVERSAS =1 8 700 “
+
+- oz = FROTA PESQUEIRA E ESTRUTURAS PORTUÁRIAS = -
+
+- 08.00.00 = TRANSFERENCIAS DE CAPITAL: = -
+
+- 08.06.00 = FANILIAS: = “
+
+« 08.06.02 = PARTICULARES = 25 000 - “ 11.00.00 = OUTRAS DESPESAS DE CAPITAL: - -
+
+- 11.02.00 = DIVERSAS = Z5 000 »
+
+“ = = ”
+
+“ = TOTAL DA ALTERAÇÃO NR. O1O = “0 823 “0 Bz3 «
+
+mt mm o q a a DMD
+
+26 de Janeiro de 1995. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

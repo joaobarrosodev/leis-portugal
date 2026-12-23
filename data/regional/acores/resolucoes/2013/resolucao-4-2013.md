@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '29'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/4-2013-31938320
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/4-2013-31938320
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a3bb2f15d978c8aadab6ad901a7dc7106815095623cc65df0e7032cd2db8d294
+  source_sha256: db232c36586e4c8fabd067563375f9256a8568ddb38501b1bbcc1f30fcc72c5c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:02Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 4/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf)
+
+A ponte que dá passagem ao traçado da estrada regional (ER) n.º 3 – 2.ª, sobre a Ribeira das Tainhas, concelho de Vila Franca do Campo, na ilha de São Miguel, carece de uma nova estrutura, pois a atual apresenta patologias significativas no arco e muros;
+
+Considerando que, para além da construção de uma nova ponte em betão armado sobre a Ribeira das Tainhas, importa proceder ao alargamento da referida estrada regional na zona da ponte e dotá-la de passeios em ordem a melhorar as condições de segurança e transitabilidade;
+
+Considerando que tais intervenções serão executadas por empreitada de obra pública, cujo concurso foi tornado público através do anúncio n.º 3892/2012, publicado no Diário da República, II Série, n.º 195, de 9 de outubro de 2012;
+
+Considerando que se prevê iniciar em breve os trabalhos que compõem a referida empreitada, na sequência do procedimento concursal anteriormente mencionado;
+
+Considerando que nos termos do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, incumbe ao dono da obra promover as expropriações que se revelem necessárias à execução da obra, bem assim disponibilizar ao empreiteiro os terrenos necessários à execução dos trabalhos de modo a não prejudicar o normal desenvolvimento dos mesmos;
+
+Considerando que o interesse público e a urgência subjacentes à execução da obra, impõem que seja atribuído carácter urgente à expropriação da parcela de terreno, identificada com a letra “A” na planta e mapa anexos à presente resolução, e dos direitos a ela inerentes;
+
+Considerando, por último, que o processo de expropriação e respetivos encargos, correm por conta da Região Autónoma dos Açores.
+
+Assim, nos termos da alínea i) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e dos artigos 15.º e 90.º, n.º 1, ambos do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de setembro, o Conselho do Governo resolve:
+
+1. Declarar a utilidade pública, com carácter de urgência, da expropriação da parcela de terreno identificada com a letra “A” nos anexos I e II à presente resolução, da qual fazem parte integrante, por necessária à execução da empreitada de construção da ponte sobre a Ribeira das Tainhas, sita à ER n.º 3 – 2.ª, em Vila Franca do Campo, na ilha de São Miguel.
+
+2. Autorizar a Região Autónoma dos Açores, através da Secretaria Regional do Turismo e Transportes, a tomar a posse administrativa da mencionada parcela, já que tal ato se considera indispensável à execução da referida obra pública.
+
+3. Conferir ao diretor regional das Obras Públicas, Tecnologia e Comunicações, com autorização para subdelegar, os poderes suficientes para intervir, em representação da Região Autónoma dos Açores, no processo de expropriação.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 22 de janeiro de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexo I
+
+Anexo II

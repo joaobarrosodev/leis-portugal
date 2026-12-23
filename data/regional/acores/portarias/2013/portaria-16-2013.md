@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '321'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-026-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-2013-31944927
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-2013-31944927
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d18d9aad0591eb1a93b3039108d87ac27fc76de52cb2240702e5f0b5a8313565
+  source_sha256: c962e9992ee0ce5c6fd1b3499d97981a8a2c3c703add86b3f912791161757a4d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:07Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 16/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-026-S0.pdf)
+
+Considerando que, através do Decreto Legislativo Regional n.º 23/2009/A, de 16 de dezembro, foi aprovado o programa de acesso à habitação pela via do arrendamento, designado por Programa Famílias com Futuro;
+
+Considerando que este Programa tem em vista o incentivo ao arrendamento de prédios ou de frações autónomas para residência permanente, mediante a concessão de uma subvenção mensal aos arrendatários, de acordo com os preceitos constantes do Capítulo III do citado diploma;
+
+Considerando que, de acordo com o disposto no n.º 1 do artigo 46.º do Decreto Legislativo Regional n.º 23/2009/A, de 16 de dezembro, a regulamentação desta matéria é aprovada por portaria conjunta dos membros do Governo Regional competentes em matéria de finanças e habitação;
+
+Considerando a Orgânica do XI Governo Regional dos Açores, aprovada pelo Decreto Regulamentar Regional n.º 24/2012/A, de 27 de novembro;
+
+Considerando o Regulamento do Regime de apoio à habitação pela via do arrendamento, designado por Programa Famílias com Futuro, constante da Portaria n.º 15/2010, de 11 de fevereiro.
+
+Considerando que da experiência acumulada, decorrente da implementação do programa, se revela suficiente e mais adequada a abertura de um único período de candidaturas;
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 46.º do Decreto Legislativo Regional n.º 23/2009/A, de 16 de dezembro, conjugados com a alínea a) do artigo 8.º e alínea b) do artigo
+
+9.º do Decreto Regulamentar Regional n.º 24/2012/A, de 27 de novembro, manda o Governo Regional, através do Vice-Presidente do Governo e da Secretária Regional da Solidariedade Social, o seguinte:
+
+1.O artigo 8.º do Regulamento do Regime de apoio à habitação pela via do arrendamento, designado por Programa Famílias com Futuro, constante do Anexo I da Portaria n.º 15/2010, de 11 de fevereiro passa a ter a seguinte redação:
+
+“Artigo 8.º
+
+(…)
+
+3 – Em cada ano civil é aberto um período para apresentação de candidatura, que decorre entre 1 de Agosto e 15 de Setembro.
+
+2.A presente portaria entra em vigor no dia imediato à sua publicação.
+
+Vice-Presidência do Governo, Emprego e Competitividade Empresarial e Secretaria Regional da Solidariedade Social.
+
+Assinada em 7 de março de 2013.
+
+O Vice-Presidente do Governo, Sérgio Humberto Rocha de Ávila. - A Secretária Regional da Solidariedade Social, Maria da Piedade Lima Lalanda Gonçalves Mano.

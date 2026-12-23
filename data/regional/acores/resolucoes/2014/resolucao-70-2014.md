@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '921'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-051-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/70-2014-31990462
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/70-2014-31990462
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3a5c40885df80f3f04230ec9ace9d33af73ee1eca47be29559d87fc0252196f1
+  source_sha256: 041b259fcd6c8988c8a79a930bb55bf0c8b9336b3cc7cd070c72d3ce7651092c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:18Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 70/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-051-S0.pdf)
+
+Considerando que pela Resolução do Conselho do Governo n.º 37/2014, de 24 de fevereiro, foi tomada a decisão de contratar a aquisição de serviços de comunicações de voz e dados para a Administração Regional dos Açores, mediante concurso público com publicidade internacional;
+
+Considerando que o n.º 4 da resolução anteriormente referida prevê que o prazo de vigência do contrato a celebrar não pode ser superior a três anos, incluindo quaisquer prorrogações expressas ou tácitas do prazo de execução das prestações que constituem o seu objeto;
+
+Considerando que se pretendia prever não o prazo máximo de vigência do contrato a celebrar, mas sim o prazo máximo da fase de exploração dos serviços de comunicações de voz e dados.
+
+Assim, nos termos do disposto nas alíneas a) e e) do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Alterar o n.º 4 da Resolução n.º 37/2014, de 24 de fevereiro, que passa a ter a seguinte redação:
+
+«4- O prazo da fase de exploração do contrato a celebrar não poderá ser superior a três anos, incluindo quaisquer prorrogações expressas ou tácitas desse prazo.»
+
+2- A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 14 de abril de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

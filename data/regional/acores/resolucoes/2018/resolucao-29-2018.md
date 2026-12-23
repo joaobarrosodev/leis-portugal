@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 914-914
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-036-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/29-2018-114836781
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/29-2018-114836781
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2e428680b1b0311449c7bf1073ba8a1499919ef40940158b6716e3b102d8c671
+  source_sha256: 17c53f5d2f336421a4ff0feb28b80f636d2ae7465054a8e1a2edceab7bed34d8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:12Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 29/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-036-S0.pdf)
+
+O Decreto Legislativo Regional n.º 30/2006/A, de 8 de agosto, prevê a celebração de contratos programa com associações sem fins lucrativos com vista à realização de projetos de interesse público nos domínios da promoção e animação turísticas, da criação de uma oferta estruturada de animação turística, da qualificação da oferta turística da Região e para o suporte de estudos, monitorização e acompanhamento da atividade turística nos Açores.
+
+De acordo com o disposto nos n.ºs 2 e 3 do artigo 10.º do referido decreto legislativo regional, compete ao Conselho do Governo Regional fixar o limite máximo do montante global das comparticipações financeiras a atribuir para as tipologias dos programas anteriormente mencionadas, bem como estabelecer as fases de candidatura.
+
+Assim, nos termos da alínea b) do n.º 1 do artigo 89.º e da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e dos n.ºs 2 e 3 do artigo 10.º do Decreto Legislativo Regional n.º 30/2006/A, de 8 de agosto, o Conselho do Governo resolve:
+
+1 - Fixar em € 4.207.161,00 (quatro milhões, duzentos e sete mil, cento e sessenta e um euros) o limite máximo global das comparticipações financeiras, a atribuir no ano 2018, para contratos-programa que se enquadrem no artigo 2.º do Decreto Legislativo Regional n.º 30/2006/A, de 8 de agosto.
+
+2 - Determinar que o início da fase de apresentação de candidaturas seja na data de entrada em vigor da presente resolução com o seu término vinte e cinco dias úteis após a respetiva publicação.
+
+3 - Determinar que a entrada das candidaturas, sob pena de exclusão, na Direção Regional do Turismo seja feita até ao termo do prazo fixado no número anterior.
+
+4 - Determinar que sejam elegíveis as candidaturas relativas a programas iniciados no corrente ano, antes da entrada em vigor da presente resolução.
+
+5 - Delegar na Secretária Regional da Energia, Ambiente e Turismo, com a faculdade de subdelegação, a competência para autorizar a realização das despesas decorrentes dos contratosprograma, aprovar as respetivas minutas e proceder à sua outorga, em nome e em representação da
+
+6 - Determinar que compete à Secretária Regional da Energia, Ambiente e Turismo definir, por despacho, o enquadramento orçamental com os encargos resultantes da celebração dos contratos programa, nos programas que lhe estão adstritos no respetivo Plano Regional Anual.
+
+7 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 2 de março de 2018. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

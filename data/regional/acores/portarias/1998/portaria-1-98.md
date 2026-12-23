@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '15'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-002-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1-1998-31010294
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1-1998-31010294
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a9dcb4595a74cf92467b13513b4898c3c0d72008e3f1b16dff5995e2dde36f99
+  source_sha256: d2789fbfbb88ea5c02639e1444202d8088ae28d04723440ead307e01e53fcbce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:02Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-002-S0.pdf)
+
+A Portaria n.º 41/92, de 13 de Agosto, submeteu os alimentos compostos para animais, no estádio de produção, ao regime de preços declarados, nos termos da Portaria n.º 76/191, de 19 de Dezembro.
+
+Considerando que este sector de actividade está sujeito a uma concorrência efectiva no mercado regional, que assegura, à priori, a evolução moderada dos preços daquele produto:
+
+Considerando, por outro lado, a necessidade de se efectuar um acompanhamento permanente da evolução do preço deste bem no mercado, pelo que importa submetê-lo ao regime de preços vigiados.
+
+Assim, ao abrigo do artigo 8.º da Região Legislativa Regional n.º 6/91/A, de 8 de Março, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Economia e da Agricultura, Pescas e Ambiente, o seguinte:
+
+1- É introduzido na lista anexa à Portaria n.º 75/91, de 19 de Dezembro, :o aditamento constante do anexo à presente portaria.
+
+2 - O bem constante do anexo à presente portaria é retirado do anexo à Portaria n.º 76/91, de 19 de Dezembro.
+
+3- É revogada a Portaria n.º 41/92, de 13 de Agosto.
+
+4- A presente portaria entra imediatamente em vigor.
+
+Secretarias Regionais da Economia e da Agricultura, Pescas e Ambiente.
+
+Assinada em 31 de Dezembro de 1997.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte. - O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.
+
+Anexo
+
+ia namaretr em
+
+Bens e Serviços
+
+- Alimentos compostos para animais.
+
+[terre

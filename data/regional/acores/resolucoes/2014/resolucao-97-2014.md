@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1123'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-063-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-063-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/97-2014-31999645
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/97-2014-31999645
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-063-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 39e78e97a05207c840d6a5fe96ed8b93b22cc4e79c9cd4ee5357cc0eb46f69de
+  source_sha256: 8fb8d8d4ed040af22b3a5e174b5925350a8fda266e5eca40e00eb671c8d75ea7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:21Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 97/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-063-S0.pdf)
+
+Considerando que o Estado Português cedeu, a título precário e gratuito, ao Sporting Club da Horta, em março de 1925, um terreno com a área de 1.441,90 m2, sito na Rua Eduardo Bulcão, freguesia da Matriz, concelho da Horta, inscrito na matriz predial no artigo 830.º, descrito na Conservatória do Registo Predial sob o n.º 1203/20140313 e inscrito a favor da Região Autónoma dos Açores pela Ap. N.º 516 de 2014/03/13, com o valor patrimonial de
+
+584.880,00;
+
+Considerando que, com a publicação do Estatuto Político-Administrativo da Região Autónoma dos Açores, passaram a integrar o domínio privado da Região os bens do domínio privado do Estado existentes no território regional, exceto os afetos a serviços do Estado não regionalizados, o terreno acima referido passou a integrar o património da Região;
+
+Considerando que, no referido terreno, o Sporting Club da Horta construiu a sua sede social;
+
+Considerando, finalmente, que o Sporting Club da Horta, solicitou a passagem da cedência precária a definitiva;
+
+Assim, no uso das competências que lhe são atribuídas pela alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores conjugado com os artigos
+
+6.º e 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, o Governo Regional resolve o seguinte:
+
+1- Autorizar, nos termos do artigo 6.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, a cedência, a título definitivo e gratuito, ao Sporting Club da Horta do prédio acima mencionado.
+
+2- À presente cedência são aplicáveis as restrições ao direito de propriedade previstas no artigo 8.º do Decreto Legislativo Regional n.º11/2008/A, de 19 de maio, ficando, no entanto, a cessionária autorizada a realizar, relativamente ao imóvel objeto da presente cedência, os atos de prestação de garantia real que se mostrem necessários ao desenvolvimento da atividade do Sporting Clube da Horta.
+
+3- O auto de cessão será elaborado pela Direção de Serviços do Património, o qual constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto, em 13 de maio de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

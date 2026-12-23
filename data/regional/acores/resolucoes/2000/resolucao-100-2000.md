@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '579'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2000-31073550
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2000-31073550
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8bd3c8c66d08c576dc50b924f19250475969af35c1342b5cd18058cb484a849e
+  source_sha256: b60b1ac0e420ec818937b9a4d27ea00b5a62b4ba67f02c917c2877e3c05ac166
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:06Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 100/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-022-S0.pdf)
+
+No uso das competências que lhe são atribuídas pelas alíneas b), z) e aa) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e nos termos do artigo 18.º da Lei n.º 79/98, de 29 de Novembro, em conjugação com o disposto na alínea e) do artigo 10.º do Decreto Legislativo Regional n.º 4/2000/A, de 18 de Janeiro de 2000, o Governo Regional resolve o seguinte:
+
+1. Autorizar o Secretário Regional da Educação e Assuntos Sociais a transferir para os orçamentos dos serviços e estabelecimentos de Saúde, incluindo o Instituto de Gestão Financeira da Saúde (IGFS), de acordo com o regime de duodécimos, a dotação de 28 940 500 0008, ou a que resultar de eventuais revisões, da rubrica “Serviço Regional de Saúde”, Departamento 05, Capítulo 08, Código 04.01.03, alínea
+
+a), do Orçamento para 2000, da Secretaria Regional da Educação e Assuntos Sociais — Serviço Regional de Saúde.
+
+2. À autorização referida no número anterior vale igualimente para o Subsecretário Regional Adjunto para a Saúde, no âmbito das competências que lhe foram delegadas.
+
+Aprovada em Conselho do Governo, Horta, 12 de Maio de 2000.- O Presidente do Governo, Cartos Manuel Martins do Vale César.

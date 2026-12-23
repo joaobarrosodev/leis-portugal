@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '980'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-051-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-051-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/72-1991-30945235
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/72-1991-30945235
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-051-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fc2a32a0d4d689a1ea25db919b0a6c8e4215ee399190d2b5a8d9ebfb21db1f28
+  source_sha256: a8c4ed098faf3966c81875a1a2d0fbaa964d207d7f8c922b27dae12fbd1db5a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:44Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 72/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-051-S1.pdf)
+
+O Decreto Legislativo Regional n.º 6/91/A, de 8 de Março, veio proceder à reformulação do ordenamento jurídico no que
+
+concerne à política de preços, estabelecendo o artigo 8.º do citado diploma que a sujeição dos bens e serviços aos diversos regimes de preços é efectuada mediante portaria do Secretário Regional da Economia e da tutela da respectiva actividade económica.
+
+No seguimento de tais disposições, e no sentido de clarificar o campo onde se movem os agentes económicos, manda 0 Governo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, ao abrigo do disposto no artigo 8.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de Março, o seguinte:
+
+1-Os bens e serviços sujeitos ao regime geral de preços estabelecido no n.º 7 da Portaria n.º 17/86, de 25 de Março, ficam sujeitos ao regime previsto no artigo 2.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de Março.
+
+2-São revogadas as Portarias n.º-17/86, de 25 de Março, 8 34/90, de 17 de Julho.
+
+Secretaria Regional da Economia.
+
+Assinada em 12 de Novembro de 1991.
+
+O Secretário Regional da Economia, Humberto Trindade Borges de Melo.

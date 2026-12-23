@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '911'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/74-2002-31098847
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/74-2002-31098847
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 619b7340b74d98a7300c8127bc865de25391f7b38a8e5101ca2daca4382cf9e0
+  source_sha256: 7cc0a911835b0a5a8a00aaae105840ab74d06886402b084e1a48bfc91e31d013
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:38Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 74/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf)
+
+O Decreto Legislativo Regional n.º 8/2000/A, de 9 de Maio, que adaptou à Região Autónoma dos Açores o Decreto-Lei n.º 297/99, de 4 de Agosto, consagra no seu artigo 3.º que o valor da taxa a cobrar pela instalação de dispositivos de alarme que possuam sirene deve ser fixado e actualizado anualmente por portaria conjunta dos Secretários Regionais da Presidência para as Finanças e Planeamento e Adjunto da Presidência.
+
+Considerando a necessidade de determinação de um critério uniforme e objectivo, a actualização do valor referido na Portaria n.º 70/2000, de 19 de Outubro, é, no presente ano, calculada em função do coeficiente de actualização aplicável ao regime geral das rendas habitacionais.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Presidência para as Finanças e Planeamento e Adjunto da Presidência ao abrigo do disposto no artigo 3.º do Decreto Legislativo Regional n.º 8/2000/A, de 9 de Maio, o seguinte:
+
+###### Artigo 1.º
+
+O valor da taxa a pagar aquando da comunicação ao Secretário Regional Adjunto da Presidência da instalação de um alarme sonoro com sirene é de € 5.793.
+
+###### Artigo 2.º
+
+O valor constante do artigo anterior vigora até 31 de Dezembro de 2002.
+
+###### Artigo 3.º
+
+O presente diploma produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Secretários Regionais da Presidência para as Finanças e Planeamento e Adjunto da Presidência.
+
+Assinada em 25 de Julho de 2002.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional Adjunto da Presidência, Francisco Manuel Coelho Lopes Cabral.

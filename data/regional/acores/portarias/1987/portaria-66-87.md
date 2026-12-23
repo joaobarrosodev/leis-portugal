@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '575'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/66-1987-30966324
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/66-1987-30966324
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1c0e459314301593dcda8e3e1464d4ff2416b16aeb79301243e41612e1f74a21
+  source_sha256: a03e96ab8cbaf771a93285187b999410dcdd4894c38544409b577e5d9a374a38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,47 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:54Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 66/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-042-S0.pdf)
+
+Considerando a necessidade de praticar valores uniformes nas rendas acordadas para Os contratos de arrendamento dos baldios administrados pela Região, manda o Governo Regional, pelo Secretário Regional da Agricultura e Pescas e ao abrigo do disposto no artigo 108. do Decreto Regional nº. 18/80/A, de 21 de Agosto, o seguinte:
+
+###### Artigo 1.º
+
+Os valores das rendas a praticar nos contratos de arrendamento a celebrar depois de 30 de Setembro do ano corrente e que tenham por objecto baldios administrados pela Região, situados nos concelhos da Praia da Vitória e Angra do Heroísmo, são os que constam da tabela seguinte:
+
+1.000$00
+
+800$00
+
+600$00
+
+400$00
+
+200$00
+
+###### Artigo 2.º
+
+Os valores das rendas, fixadas nos termos do artigo anterior, não incluem as despesas de adubação e limpeza dos baldios, que serão suportadas pelos arrendatários.
+
+###### Artigo 3.º
+
+Este diploma entra em vigor no dia 30 de Setembro do ano corrente.
+
+- 15 de Setembro de 1987 — O Secretário Regional da Agricultura e Pescas - Adolfo Ribeiro Lima.

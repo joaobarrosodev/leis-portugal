@@ -22,12 +22,13 @@ publication:
   series: II
   supplement: null
   pages: 197-197
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2015-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2015-009-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2015-66587483
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2015-66587483
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2015-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:20:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6536432023b46e894f7f76fca950696cbbd6b4a1b2ae48fae9b3ac42e780ca69
+  source_sha256: 88f82101c216703b54d9eb0eb6d3c06a3168304d43c0143e03257ef66b59d7b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:05Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 2/2015
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2015-009-S0.pdf)
+
+Nos termos dos n.ºs 1 e 2 do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, com as alterações do Decreto Legislativo Regional n.º 14/2007/A, de 25 de junho e no uso dos poderes que me foram delegados pelo Despacho n.º 1609/2014, de 26 de agosto, publicado na II Série do Jornal Oficial n.º 163, declara-se que o Despacho n.º 34/2015, de 9 de janeiro, que se encontra publicado na II Série do Jornal Oficial n.º 6 saiu com as seguintes inexatidões que, mediante declaração da entidade emitente, assim se retificam:
+
+Onde se lê:
+
+“…INSPEÇÃO REGIONAL DO TRABALHO
+
+Despacho n.º 34/2015 de 9 de janeiro de 2015;…”
+
+Deve ler-se:
+
+“…INSPEÇÃO REGIONAL DA ADMINITRAÇÃO PÚBLICA
+
+Despacho n.º 34/2015 de 9 de janeiro de 2015…”
+
+12 de janeiro de 2015. - A Chefe do Gabinete da Secretária Regional Adjunta da Presidência para os Assuntos Parlamentares, Rafaela Seabra Teixeira.

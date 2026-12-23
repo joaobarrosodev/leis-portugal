@@ -23,12 +23,13 @@ publication:
   series: II
   supplement: null
   pages: 94-95
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2013-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2013-005-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/19-2013-31940098
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/19-2013-31940098
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2013-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7fd311867398ff2c600afff2955c07947fa07d9dc1f26d8f7ee8412a6269a1dc
+  source_sha256: 527484240a132e32fcb5b8aa4a9c1be5f19182c97996f4fbc72b065b90abd64c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:06Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 19/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2013-005-S0.pdf)
+
+Considerando que pela Portaria n.º 69/2012, de 7 de fevereiro, foi estabelecido, para vigorar no ano 2012, uma redução do tarifário previsto para as inspeções e reinspeções obrigatórias de veículos que se realizassem na ilha das Flores;
+
+Considerando que ainda não foi possível superar todos os pressupostos que determinaram a redução daquele tarifário, não obstante o investimento realizado na rede viária regional da ilha das Flores.
+
+Assim, ao abrigo da alínea g) do n.º 1 do artigo 227.º da Constituição, e das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugados com a alínea b) do artigo 12.º do Decreto Regulamentar Regional n.º 24/2012/A, de 27 de novembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional do Turismo e Transportes, o seguinte:
+
+1 – Pelas inspeções e reinspeções obrigatórias de veículos que se realizem na ilha das Flores no ano 2013, a entidade autorizada a exercer atividade de inspeção de veículos nessa ilha cobrará apenas 90% do valor das tarifas em vigor na Região Autónoma dos Açores.
+
+2 – O diferencial de valor resultante da redução a que alude o número anterior será pago pelo Fundo Regional dos Transportes Terrestres, I.P.R.A., à entidade autorizada a exercer atividade de inspeção de veículos, mediante apresentação de nota de débito ou fatura, acompanhada dos documentos comprovativos das inspeções realizadas.
+
+3 – A presente portaria reporta os seus efeitos a 1 de janeiro de 2013.
+
+3 de janeiro de 2013. - O Secretário Regional do Turismo e Transportes, Vítor Manuel Ângelo de Fraga.

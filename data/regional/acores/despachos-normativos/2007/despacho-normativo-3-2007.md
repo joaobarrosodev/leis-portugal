@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '79'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-004-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2007-31379876
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2007-31379876
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8b839a06776bf01f1148f570adb150e880c4932e80c30ca5dc7de28f82182807
+  source_sha256: 67e9ead53947ea36041e26745f82114a21faa3bbbd6a05edfd3daac48abef825
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,169 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:13Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 3/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-004-S0.pdf)
+
+O Decreto Regulamentar Regional n.º 12/2002/A, de 21 de Maio, veio estabelecer as regras a seguir na certificação de percursos escolares e na emissão dos respectivos diplomas e certificados, unificando o sistema e criando um regime único de emissão de documentos.
+
+Na sequência do novo enquadramento legal do ensino, nomeadamente o respeitante ao ensino profissional, houve necessidade de alterar o diploma previsto na alínea d) do n.º 3 do Decreto Regulamentar Regional n.º 12/200/A, de 21 de Maio.
+
+Assim, determino a alteração do texto inscrito no diploma do ensino profissional passando a vigorar o texto em anexo a este despacho.
+
+É revogado o n.º 3 do Despacho Normativo n.º 50/2002, de 10 de Outubro no que diz respeito ao diploma do ensino profissional.
+
+17 de Janeiro de 2007. - O Secretário Regional da Educação e Ciência, José Gabriel da Álamo Meneses.
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+" # $ !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+$ !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+%$ # & !!!!!!!!!!! $ !!!!!!!!!!!!!!!!!!!!!!!!!! $ ' (
+
+!!!!!!!!!!!!!!) \* $
+
+\+ $ !!!!!!!!!!!!!!!!!!!!!!!!!!)% % " $ !!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+% % % & , - \*& \* % , !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+, - $ , \* .!!!!!!!#
+
+!!!!!!)
+
+$ !!!!!!! $ !!!!!!!!!!!!!!! % & % % /
+
+!!!!!!!!!!!!!!1- % / , $ 2
+
+- !!!!!! %
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!) % % " $ !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!) & !!!!! $ !!!!!!!!!!!!!!!!!! $ !!!!!!)
+
+% & % \* " !!!!!!! $ , %
+
+\*
+
+- - $ \* & $ % $
+
+!!!!!!!#
+
+!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!! $ !!!!!!!!!!!!!!!!!!!!!!!!! $ !!!!!!!!
+
+$ \*# %
+
+\* $ +
+
+/ $ \*
+
+/
+
+0 % % & 1
+
+, & , $ + $ \*
+
+.
+
+.
+
+$ % \* + & \* + .
+
+'
+
+\#
+
+\#
+
+0 $ 9
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+: % / $ $ \*$ )
+
+: % / $ - $ ,
+
+\*
+
+$
+
+/ )
+
+\* $ " )
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!)
+
+!!!!!!!!!!!! $ !!!!!!!!!!!!!!!!!!!!! $ !!!!!!!!!!
+
+, ;
+
+- $
+
+& \* \*
+
+- %
+
+\* $ +
+
+\<
+
+\+%
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+0 % % & 1 0 % % & 1

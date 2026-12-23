@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1290'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-043-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/85-2003-31161239
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/85-2003-31161239
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3e33cfc442a088d4491f56f3a5c9f69856c0b28ffa15f3874b5474d6a08b307a
+  source_sha256: 987c51f331ff246064d5339de0f04f189a0c89804a898680ca9382a7a6039d50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:49Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 85/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-043-S0.pdf)
+
+Considerando que, a nível do Serviço Nacional de Saúde, terminou o período de vigência do Protocolo de Colaboração celebrado entre o Ministério da Saúde e os demais parceiros, para a gestão integrada do Programa de Controlo da Diabetes Mellitus;
+
+Considerando que foi decidido por aqueles intervenientes entrar numa nova fase de enquadramento do programa e de normalização do circuito de distribuição e comercialização dos dispositivos médicos necessários à autovigilância da doença, que teve consagração legal na Portaria n.º 509-B//2003, de 30 de Junho, dos Ministérios da Economia e da Saúde;
+
+Considerando que o Serviço Regional de Saúde da Região Autónoma dos Açores tem objectivos coincidentes com os estabelecidos a nível nacional quanto à prevenção e controlo da diabetes e que tem vindo a seguir a mesma política quanto ao programa de controlo da mesma;
+
+Torna-se pertinente adoptar na Região Autónoma dos Açores os mesmos procedimentos consagrados na referida portaria.
+
+Assim, ao abrigo do disposto no artigo 8.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de Março, manda o Governo Regional pelos Secretários Regionais da Economia e dos Assuntos Sociais, o seguinte:
+
+1.º O disposto na Portaria n.º 509-B/2003, de 30 de Junho, dos Ministérios da Economia e da Saúde aplica-se na Região Autónoma dos Açores.
+
+2.º A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretarias Regionais da Economia e dos Assuntos Sociais.
+
+Assinada em 30 de Setembro de 2003.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte. - O Secretário Regional dos Assuntos Sociais, Francisco Manuel Coelho Lopes Cabral.

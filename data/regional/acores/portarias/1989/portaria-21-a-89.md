@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '174'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-019-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-019-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-a-1989-30940468
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-a-1989-30940468
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-019-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7d63857c96082d43d318da92aa64fec074fcce1ec49916e494956630ac1b0570
+  source_sha256: 7601f7745cf1f35cb8b594e11e38f279feeb83ceb3b1cefcf85be5bf95261f16
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:29Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 21-A/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-019-S1.pdf)
+
+Considerando a necessidade de prover o lugar de Director Regional de Estradas do quadro da Secretaria Regional da Habitação e Obras Públicas, anexo ao Decreto Regulamentar Regional nº. 6-A/89/A, de 2 de Março;
+
+Considerando a relevância do preenchimento do referido cargo para o normaleefectivo funcionamento da mesma Secretaria Regional;
+
+Considerando a carência de pessoal técnico superior naquele quadro, que impede o cumprimento do disposto no nº. 1 do artigo 2º. do Decreto Regional nº. 9/89/A, de 5 de Abril.
+
+Manda o Governo da Região Autónoma dos Açores, pelo seu Presidente, nos termos do nº. 4 do artigo
+
+2º. do Decreto Regional nº. 9/80/A, de 5 de Abril, em conjugação com o nº. 3 doartigo 4º. do Decreto Legislativo Regional nº. 36/88/A, de 28 de Novem-— bro, por proposta do Secretário Regional da Habitação e Obras Públicas e ouvido o Secretário Regional da Administração Interna, o seguinte:
+
+12. É dispensado o requisito de habilitação com licenciatura para o recrutamento do cargo de Director Regional de Estradas do quadro do pessoal da Secretaria Regional da Habitação e Obras Públicas, devendo o despacho de nomeação ser acompanhado, para publicação, de curriculum do nomeado.
+
+2º Esta portaria entra em vigor na data da sua publicação
+
+15 de Março de 1989. O Presidente do Governo, João Bosco Mota Amaral.

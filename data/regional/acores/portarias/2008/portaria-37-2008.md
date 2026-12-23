@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1590'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-088-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-088-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-2008-31523111
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-2008-31523111
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-088-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 772b9567a19294bb634b6e28e14244508002965f1f1c3d33d78336e982aeba2e
+  source_sha256: dcf4164bfa04be18a3ed14808dd48a7fec39cd08902fa7f4100b486bd9a92afb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:24Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 37/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-088-S0.pdf)
+
+Considerando que pelo Decreto Legislativo Regional n.º 14/2002/A, de 12 de Abril, foi aprovado o Regulamento do Sistema Tarifário dos Portos da Região Autónoma dos Açores;
+
+Considerando que pela Portaria n.º 35/2006, de 28 de Abril de 2005, com as alterações introduzidas pela Portaria n.º 77/2005, de 20 de Outubro foi aprovado o Regulamento de Tarifas Específicas dos Portos da Administração dos Portos de São Miguel e Santa Maria, S.A.
+
+Considerando que nos termos do disposto no artigo 7.º do Regulamento do Sistema Tarifário dos Portos da Região Autónoma dos Açores, aprovado Decreto Legislativo Regional n.º 14/2002/A, de 12 de Abril, as autoridades portuárias poderão cobrar taxas por outras prestações de serviços, fornecimentos de bens ou utilizações do domínio público não previstas no mencionado Regulamento e que as taxas devidas por outras prestações de serviços, fornecimentos de bens ou utilizações do domínio público serão fixadas em regulamentos específicos elaborados pela autoridade portuária e aprovados pelo secretário regional com competência em matéria relacionada com o sector portuário;
+
+Considerando que a Administração dos Portos de S. Miguel e Santa Maria, S.A., veio propor alterações à referida Portaria de forma a uniformizar as tarifas especificas praticadas pelas três administrações portuárias regionais.
+
+Assim, ao abrigo do disposto no artigo 7.º do Regulamento do Sistema Tarifário dos Portos da Região Autónoma dos Açores, aprovado Decreto Legislativo Regional n.º 14/2002/A, de 12 de Abril, manda o Governo Regional dos Açores, pelo Secretário Regional da Economia, o seguinte:
+
+1 - Alterar os artigos 5.º e 16.º do Regulamento de Tarifas da Administração dos Portos de São Miguel e Santa Maria, S.A., aprovado pela Portaria n.º 35/2006, de 28 de Abril de 2005,
+
+com as alterações introduzidas pela Portaria n.º 77/2005, de 20 de Outubro, nos seguintes termos:
+
+“Artigo 5.º
+
+Fornecimento de água
+
+1 - Pelo fornecimento de água em condições não previstas no Regulamento de Tarifas, nomeadamente a instalações localizadas no interior da área de jurisdição da APSM e fundeadouros, será cobrada uma taxa de € 1,4081 por cada tonelada ou metro cúbico ou fracção.
+
+2 - A taxa de disponibilidade mensal de abastecimento de água é de € 3,0000 por instalação.”.
+
+“Artigo 16º
+
+Serviços diversos
+
+A execução dos serviços adiante indicados está sujeita ao pagamento das taxas seguintes:
+
+1 – Pela passagem de certidões, por cada lauda .................................... € 5,6326
+
+2 – Por cada busca:
+
+a) com indicação do ano ..................................................................... € 5,6326
+
+b) sem indicação do ano ..................................................................... € 11,2110
+
+3 – Pela passagem de nova via de documento com ou sem alteração de
+
+conteúdo, a pedido do interessado........................................................... € 5,6326
+
+4 – Por cada fotocópia:
+
+a) em formato A4 ................................................................................ € 1,1373
+
+b) em formato A3 ................................................................................ € 1,6790
+
+5 – Emissão de fax, por página:
+
+a) para destinos nacionais..................................................................... € 1,6790
+
+b) para destinos exteriores.................................................................... € 2,8163
+
+2 - As alterações introduzidas pela presente Portaria entram em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Economia.
+
+Assinada em 18 de Abril de 2008. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

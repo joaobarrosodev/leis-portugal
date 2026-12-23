@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '791'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/113-1999-31021638
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/113-1999-31021638
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4d66f7d0dfcf6b4bd2b392b6baaba4b6a4ea710bd5fcbbccd6cb2d488c290fd8
+  source_sha256: 4b1e818de309768a9e9b613f05f77e8ee86890064e37361f2c7eab236d1e732c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:41Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 113/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-027-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores dispõe, no loteamento da freguesia e concelho de Povoação, lugar da Lomba do Carro, de oito lotes vagos;
+
+Considerando a inexistência de candidatos ao programa de auto-construção para os lotes em causa;
+
+Considerando a solicitação da Câmara Municipal de Povoação no sentido dos lotes em questão lhe serem cedidos para construção de uma zona de lazer pública, concretamente a construção de uma casa para o Espírito Santo, um coreto, praceta e parque de estacionamento;
+
+Considerando a falta de terrenos com as características necessárias à construção da zona de lazer pretendida;
+
+Assim, nos termos da atinea b) do artigo 60.º da Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Câmara Municipal de Povoação de 8 lotes, com os n.ºs9,10,11,12,13,14,15€ 16, sitos ao Loteamento da Região Autónoma dos Açores, na Lomba do Carro, freguesia e concelho de Povoação, destinados exclusivamente à construção de uma zona de lazer pública, que integra a construção de uma casa para O Espírito Santo, um coreto, praceta e parque de estacionamento.
+
+2. A cessionária terá de iniciar e concluir as obras nos prazos máximos dois e quatro anos, sob pena dos lotes ora cedidos reverterem para a Região Autónoma dos Açores.
+
+3. A reversão a que se refere o ponto anterior será efectuada por despacho conjunto dos Secretários Regionais da Presidência para as Finanças e Planeamento e da Habitação e Equipamentos.
+
+3. Delegar poderes no Director Regional da Habitação, Ricardo José Moniz da Silva, ou em quem ele designar, para outorgar em nome e representação da Região Autónoma dos Açores na respectiva cessão.
+
+Aprovada em Conselho do Governo, Velas, São Jorge, em 23 de Junho de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

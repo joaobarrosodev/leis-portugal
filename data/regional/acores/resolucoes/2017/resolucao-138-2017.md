@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 2602-2610
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/138-2017-114286891
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/138-2017-114286891
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1fcc60190160fd48716473c15f7a1f7417142c38b2908b80688b29eb06fd50f3
+  source_sha256: 81e6fbf1f01e9164a8fd4bc43bd81239f7ee79c438123e1d50d7790984ed7514
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:08Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 138/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-119-S0.pdf)
+
+Considerando que um dos objetivos do Programa do XII Governo Regional assenta na criação de medidas de incentivo à inserção no mercado de trabalho e ao fomento da empregabilidade;
+
+Considerando que a realização de um estágio profissionalizante permite complementar e aperfeiçoar as competências socioprofissionais dos seus participantes e facilita o recrutamento e sua a integração nas entidades promotoras;
+
+Considerando que a criação de um programa de estágios destinado a um público com menores condições de empregabilidade reforça a inserção profissional e social dos açorianos e consolida a estratégia de promoção do emprego nos Açores.
+
+Assim, no uso das competências que lhe são conferidas nos termos das alíneas ) e ) do n.º 1 do a d
+
+artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, da alínea ) do artigo 2. a
+
+º, alíneas ) e ) do artigo 3.º, e artigo 16.º, todos do Decreto Legislativo Regional n.º 24/2010/A, de 22 c h
+
+de julho, o Conselho do Governo resolve:
+
+1 - Criar o programa de estágios profissionalizantes, adiante designado por REATIVAR +, o qual tem por objetivo complementar e aperfeiçoar as competências sócio profissionais dos formandos, através da frequência de um estágio em situação real de trabalho.
+
+2 - São destinatários do REATIVAR +, formandos que tenham concluído o programa Reativar.
+
+3 - São entidades promotoras do presente programa empresas privadas e públicas, cooperativas, entidades sem fins lucrativos e a Administração Pública Central, Regional e Local.
+
+4 - Os encargos decorrentes do presente programa são suportados pelo Fundo Regional do Emprego, podendo ser cofinanciado por verbas comunitárias.
+
+5 - É aprovado o regulamento do programa REATIVAR +, o qual consta em anexo ao presente diploma.
+
+6 - A presente resolução produz efeitos a partir do dia 1 de janeiro de 2018.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 20 de novembro de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

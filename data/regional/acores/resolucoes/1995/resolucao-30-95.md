@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '132'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-007-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-007-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-1995-30927409
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-1995-30927409
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-007-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1a24e88524e0a22d81c47dcc671096d04063e6e8f5cb09c53fa09e6f3699ccfc
+  source_sha256: a54e7203e381ccfb8e72ee2db1b571b19ae3d065c194339a100725463bb00723
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:59Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 30/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-007-S1.pdf)
+
+Considerando que, pela Resolução n.º 125/93, de 11 de Novembro, foram criadas Medidas Especiais de Fomento do Emprego (MEFE), que, entre outros objectivos, possibilitam a ocupação de desempregados de longa duração e de jovens candidatos ao primeiro emprego, e que a participação naquele programa excedeu todas as expectativas, tornando-se, por isso, necessário reforçar os meios financeiros disponíveis;
+
+Considerando, ainda, que há necessidade de reforço, relativamente aos programas de apoio à criação e manutenção de postos de trabalho.
+
+Assim, ao abrigo da alínea o) do artigo 56.º do Estatuto Político Administrativo da Região Autónoma dos Açores e da alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 1/94/A, de 25 de Janeiro, o Governo resolve:
+
+1- Autorizar o Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia a transferir 300 000 000$ do orçamento privativo do Fundo Regional de Abastecimento para o orçamento privativo do Gabinete de Gestão Financeira do Emprego.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Horta, 25 de Janeiro de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

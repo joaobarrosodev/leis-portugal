@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '30'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-001-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-1994-30901611
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-1994-30901611
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cda0887a85fc53c4c15513d7c15fe598cfbc72d61a4fc4e9558cac9b3f3de1f4
+  source_sha256: b3db3ca0abf751dce4cbad30753b60d961410a5832326e53bf4050b15bc1a0b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,103 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:11Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 11/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-001-S0.pdf)
+
+Ao abrigo do disposto no n.2 2, do artigo 11.2, do Decreto Regulamentar Regional n2 16/93/A, de 3 de Setembro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferências de verbas no orçamento em vigor da Secretaria egional da Agricultura e Pescas:
+
+CON n e rm nc Um n anna armam anna nau nn me ana cms amaram mara
+
+nan mm mm mm ma jm et
+
+COMO nr anna nam
+
+DCD Ss = - REFORÇOS -
+
+CE. NA =. VESIGNAÇÕES = ANULAÇÕES +
+
+\= INSCRIÇÕESCI) “
+
+- - “
+
+\= = “
+
+\= SECRETARIA REGIONAL DA AGRICULTURA E PESCAS = " = = ”
+
+\= GABINETE DO SECRETARIO - -
+
+py = “
+
+\= CENTRO COMUM DO GABINETE DO SECRETARIO - “
+
+01.00.00 = DESPESAS COM O PESSOAL: = -
+
+01.03.00 = SEGURANÇA SOCIAL: = .
+
+01.03.05 = ACIDENTES EM SERVIÇO =1 4 "
+
+- 02.00.00 = AQUISIÇÃO DE BENS É SERVIÇOS CORPENTES: = -
+
+“ 02.01.00 = BENS DURADOUROS: - “
+
+- 02.01.04 = MATERIAL DE CULTURA = 100 \*
+
+- 02.02.00 = BENS NÃO DURADOUROS: = -
+
+“ 02.02.04 = ALIMENTAÇÃO = “.
+
+“ = OUTROS BENS NÃO DURADOUROS = 100 «
+
+“ = AQUISIÇÃO DE BENS DE CAPITAL: = «
+
+“ = INVESTIMENTOS: = -
+
+“ = MATERIAL DE INFORMATICA - 200 +
+
+” = MAQUINARIA E EQUIPAMENTO - z00 -
+
+- 03 = DIRECÇÃO REGIONAL DOS RECURSOS FLORESTAIS = ”
+
+- os = DIRECÇÃO DE SERVIÇOS FLORESTAIS DA HORTA -
+
+“ 91.00.00 = DESPESAS Con O PESSOAL: .
+
+” 01.02.00 = ABONOS VARIÁVEIS OU EVENTUAIS: = .
+
+“ 01.02.02 = HORAS EXTRADRDINARIAS = 130 »
+
+- 01.02.04 = AJUDAS DE CUSTO = 130 «
+
+“ 01.02.05 = OUTROS ABONOS EM NUMERARIO OU ESPECIE = “
+
+« B = REPRUNERAÇÃO COMPLEMENTAR = 6so -
+
+- 01.03.00 = SEGURANÇA SOCIAL: - “
+
+“ 01.03.04 = CONTRIBUIÇÕES PARA A SEGURANÇA SOCIAL - 6s0 »
+
+: E=nanne none ll A —
+
+. TOTAL DA ALTERAÇÃO NR. 069 = 1 084 1084 w
+
+mm do PERO RL RaCan aan mm am mm e dA mM a 0 0 qa
+
+30 de Novembro de 1993. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.
+
+|
+
+|

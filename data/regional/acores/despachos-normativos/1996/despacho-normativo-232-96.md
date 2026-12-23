@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '951'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/232-1996-30917699
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/232-1996-30917699
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 548d6aaa5279927da450552a898acba1492ca1231a38f8fb5351a2e1bee49ae7
+  source_sha256: 40f4aa42aa988840c93e94ac114aa0ac46dbd3a902b819d0903b8c842d3057fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:03Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 232/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-045-S0.pdf)
+
+Considerando a elevada densidade de coelho bravo na itha do Faial,
+
+Considerando a necessidade de se proceder à correcção da sua densidade populacional, tendo em vista a salvaguarda das culturas agricolas e silvícolas;
+
+Considerando que o calendário venatório, aprovado pela Portaria n.º 44/96, de 4 de Julho, se revela insuficiente para evitar aqueles prejuízos.
+
+Assim, ao abrigo do n.º 7 do artigo 13.º da Portaria n.º 8//94, de 21 de Abril, determino o seguinte:
+
+Fica permitida a caça ao coelho, entre 1 de Novembro e 31 de Dezembro do corrente ano, com utilização de candeio, sem limite de peças, em toda a zona compreendida entre a orla maritima e uma delimitação pelo interior formada pela ER n.º 1-2.º a partir do Largo Jaime Melo até à Ribeira do Cabo, seguindo pela ER n.º 1 - 1.º passando pelo Arieiro, Trupes, Praia do Norte, até à Ribeira Funda, derivando aí para a ER n.º 2 - 2.º passando no Cabouco Velho até ao ponto de partida.
+
+O presente despacho normativo entra imediatamente em vigor.
+
+18 de Outubro de 1996. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+Depósito legul 28190/89

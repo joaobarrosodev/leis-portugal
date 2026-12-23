@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '31'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-1989-30939783
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-1989-30939783
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b51542c21772361ea0148397c4c1cdece130cda916d0afe12dcdb668849251e2
+  source_sha256: 7a8b774d83591a2763f985b393b2183d64bf991900c9cc9cb7a9a06b3da84d4a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:50Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 2/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-005-S0.pdf)
+
+A nova lei orgânica do Governo dá ao Presidente a faculdade de delegar em qualquer membro do Governo a competência relativa aos organismos € serviços dependentes ou integrados na Presidência.
+
+tabelecendo a mesma orgânica a existência de um Subsecretário Regional da Comunicação Social, importa definir as suas competências.
+
+Assim, ao abrigo do artigo 14º. e do nº. 4 do artigo 4º. do Decreto Legislativo Regional nº.
+
+36/88/A, de 28 de Novembro, determino:
+
+1 - Delegar no Subsecretário Regional da Comuniçação Social o exercício das seguintes competências:
+
+a) Coordenação das acções à desenvolver pelo Governo em matéria de Comunicação Social;
+
+b) Implementação e gestão dos esquemas de apoio à Comunicação Social;
+
+c) Assegurar as relações entre o Governo e os Órgãos de Comunicação Social;
+
+d) Coordenação dos serviços de elaboração do Jornal Oficial, .
+
+2 - Delegar no Subsecretário Re,
+
+ção Social os poderes de orien
+
+relativos aos seguintes serviços:
+
+ional da Comunicao e superintendência
+
+a) Gabinete de Imprensa dos Açores (GIA), incluindo o Serviço de Telecomunicações e as Delegações do GIA em Angra do Heroísmo e na Horta;
+
+b) Secção de Apoio ao Jornal Oficial.
+
+3 - O presente Despacho Normativo entra em vigor na data da sua publicação e produz efeitos a partir do dia 30 de Novembro de 1988, altura em que O 1V Governo tomou posse.
+
+2 de Janeiro de 1989. O Presidente do Governo, João Bosco Mota Amaral.

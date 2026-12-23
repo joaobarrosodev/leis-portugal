@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '631'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/107-2000-31075743
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/107-2000-31075743
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 015167e5a0bbdff9e376c42bad936e47d3462cb072b7888e999a54ff569e49c2
+  source_sha256: 1a189c879fcabc55de5743a5c1a5495ced9c137388df2b764554d19191e7a6bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:09Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 107/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-027-S0.pdf)
+
+Pela Resolução n.º 64/84, de 30 de Abril, foi classificado, como Monumento Regional, o Palácio Jácome Correia, também conhecido por Palácio de Santana.
+
+No entanto, a classificação então feita, não abrange o parque anexo, repositório de variada flora, incluindo exemplares únicos na Região Autónoma dos Açores de grande interesse ambiental e histórico.
+
+Considerando, assim, o desenvolvimento urbanístico e a criação de várias vias na zona envolvente ao Palácio Jácome Correia, importa estender aquela classificação ao respectivo parque, alargando com segurança a zona de protecção.
+
+Assim, nos termos da alinea 2) do artigo 60.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores e dos n.ºs 1 e 4 do artigo 4.º e n.º 2 do artigo 5.º do Decreto Regional n.º 13//9/A, de 8 de Junho, o Governo Regional resolve o seguinte:
+
+1- O artigo 1.º da Resolução n.º 64/84, de 30 de Abril, passa a ter a seguinte redacção:
+
+“Artigo 1.º
+
+É classificado como Monumento Regional, na ilha de São Miguel, concelho de Ponta Delgada, o Palácio Jácome Correia e respectivo parque anexo.”.
+
+2 — À presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Vila do Corvo, 15 de Junho de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

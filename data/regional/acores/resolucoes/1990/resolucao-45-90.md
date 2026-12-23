@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '215'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/45-1990-30935310
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/45-1990-30935310
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f29e3a334cc35f67c2be122126a3536dbf6b9186153fbffa1a2fe4e9b7748605
+  source_sha256: aa02921fc843bc11718433ce1c5f5fea437025fe423bb9770eafdc91c67729c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:57Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 45/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S0.pdf)
+
+Dada a urgência em executar os trabalhos no Porto da Praia da Vitória, com vista a uma melhor operacionalidade da sua exploração, já iniciada nos fins de 1989, a saber:
+
+- Aumento da pavimentação das terraplenos já adjacentes aos cais Oeste numa superfície de astro - ximadamente 7 100 m2, estimados em 53 000 000$;
+
+- Modelação do terreno da zona industrial, a fim de implantar a zona de abertura e descarga dos contentores e implantação dos acessos principais, a que se referem uma escavação de 250 000 m3 e um aterro de 60 000 m3, estimados, pelo projectista, em!
+
+80 000 000%.
+
+Assim, ao abrigo do disposto no artigo 17.2, n.º 1, alínea g), do Decreto Regulamentar Regional n.º 3/90/A, de 30 de Janeiro, o Governo resolve autorizar o dispêndio de 133 000 000$, referentes a trabalhos a mais na obra do “Porto da Praia da Vitória - instalações de Apoio em Terra”.
+
+Aprovado em Conselho, Ponta Delgada, 8 de Março de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

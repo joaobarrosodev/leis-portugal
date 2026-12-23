@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '359'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-1993-30930469
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-1993-30930469
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4dca5a72cbd1912108a937286246ddf64e5aa4239069994361f7e7d8103f5036
+  source_sha256: a7be7ed29c215331a055c4e07ca95009f040e64f75af0dd5c57b17f2933e6f16
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:40Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 50/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-021-S0.pdf)
+
+O Poseima prevê uma ajuda comunitária específica, destinada a compensar o sobrecusto do abastecimento petrolífero dos Açores, decorrente do transporte marítimo dos produtos petrolíferos entre o Continente e a Região e inter-ilhas.
+
+Esta ajuda comunitária deverá ser destinada em, pelo menos, 50% a programas de incentivo ao investimento em matérias de economias de energia e de desenvolvimento de fontes de energia locais e renováveis, de modo a melhorar a situação da oferta e da procura energética.
+
+Por se enquadrar no objectivo de melhoria do abastecimento energético, mediante o aproveitamento de recursos endógenos, o Govemo, através da Resolução n.º 232/92, de 24 de Dezembro, entendeu apoiar, no âmbito do projecto geotérmico de São Miguel, a realização do terceiro furo geotérmico na zona de Cachaço-Lombadas.
+
+É conveniente que a comparticipação no financiamento do citado investimento seja efectuada através do Fundo Regional de Abastecimento, por ser este o organismo que tem a seu cargo a gestão da conta de combustíveis - com referência à qual está prevista a referida ajuda comunitária-, e tendo em atenção a influência do projecto geotérmico de São Miguel no abastecimento público de energia eléctrica e na formação dos respectivos preços - matérias que se enquadram no âmbito das atribuições do Fundo Regional de Abastecimento.
+
+Assim, tendo em conta o disposto no ponto 10.5. da Decisão 91/315/CEE, do Conselho, de 26 de Junho de 1991, na Decisão 92/435/CEE, da Comissão, de 29 de Julho de 1992, na alínea a) do artigo 2.º do Decreto Regional n.º 6/78//A, de 30 de Março, e na alinea 9) do nº 1 do artigo 18.º do Decreto Regulamentar Regional n.º 12/92/A, de 18 de Março, o Governo resolve:
+
+1- Encarregar o Fundo Regional de Abastecimento de, através do seu orçamento privativo, proceder ao pagamento da comparticipação no financiamento do furo geotérmico CL3, atribuida à Sociedade Geotérmica dos Açores (SOGEO), SA,
+
+nas condições previstas na Resolução n.º 232/92, de 24 de Dezembro.
+
+2- Revogar o n.23 da Resolução n.º 232/92, de 24 de Dezembro.
+
+Aprovada em Conselho, Angra do Heroismo, 11 de Maio de 1993. - O Presidente do Govemo, João Bosco Mota Amaral.

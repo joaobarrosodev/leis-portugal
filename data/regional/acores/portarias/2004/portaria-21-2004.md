@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '537'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-2004-31181265
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-2004-31181265
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 58d72b52e06ac6791acdc6fcff2849dcb0848f7e5f664edb69b344e6ee15dada
+  source_sha256: 7976e34d4d52f5565c1b8ca663f3a07737104a58567b206e72d3f058f66a11d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,73 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:53Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 21/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf)
+
+Considerando a Portaria n.º 7/2003, de 20 de Fevereiro, que estabelece o regime de ajudas a conceder para fazer face ao custo acrescido do adubo derivado dos encargos com o transporte marítimo para a Região Autónoma dos Açores;
+
+Considerando que a atribuição dessas ajudas está associada a regras tendentes a uma utilização racional de adubo, consentânea com a preservação do meio ambiente e defesa da saúde pública;
+
+Considerando que existem no mercado adubos mais vocacionados para a preservação do meio ambiente e a necessidade de incentivar os agricultores à utilização de produtos que potenciam a defesa do meio ambiente;
+
+Assim, ao abrigo do disposto na alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+São alterados os artigos 3.º, 5.º, 6.º e 10.º da Portaria n.º 7//2003, de 20 de Fevereiro, que passam a ter a seguinte redacção:
+
+“Artigo 3.º
+
+1 - A ajuda será atribuída, anualmente, por hectare e por cultura, de acordo com os valores constantes do anexo I a esta Portaria e que dela faz parte integrante, sem prejuízo do disposto no artigo seguinte.
+
+2 – No caso do candidato declarar que, no ano a que respeita a candidatura, 25% do adubo objecto de ajuda será adubo de “disponibilidade controlada”, terá uma majoração de 20% no montante da ajuda atribuída.
+
+3 – Aquando da comunicação do montante da ajuda atribuída, o beneficiário será informado da quantidade de adubo de “disponibilidade controlada” a utilizar, no caso de beneficiar da majoração prevista no número anterior.
+
+4 – Para efeitos do cálculo do encabeçamento, considera-se o total de animais existentes na exploração, utilizando a tabela de conversão dos bovinos, equídeos, ovinos e caprinos constante no anexo II a esta portaria e que dela faz parte integrante.
+
+Artigo 5.º
+
+1 – A área considerada para efeitos de atribuição da ajuda será a constante do parcelário.
+
+2 – Caso o candidato não possua parcelário, terá de apresentar os documentos comprovativos de posse da terra, comprometendo-se a efectuar o respectivo parcelário das áreas da sua exploração para a candidatura do ano seguinte, sob pena de entrar em incumprimento.
+
+Artigo 6.º
+
+1 – A formalização das candidaturas é efectuada, junto dos Serviços de Ilha da Direcção Regional do Desenvolvimento Agrário, em impresso a fornecer por esses serviços, durante o período em que decorrer as candidaturas à “Intervenção Indemnizações Compensatórias”.
+
+2 – As candidaturas deverão ser acompanhadas de todos os documentos indicados nas respectivas instruções.
+
+3 – Os candidatos que tenham beneficiado no ano anterior da majoração prevista no n.º 2 do artigo 3.º, deverão ainda apresentar os comprovativos da aquisição do adubo de “disponibilidade controlada”, sob pena de entrarem em incumprimento.
+
+4 – As candidaturas são anuais e reportam-se ao ano civil em curso.
+
+###### Artigo 10.º
+
+Em caso de incumprimento, as falsas declarações, bem como, qualquer irregularidade verificada, acarretam a perda do direito à ajuda ou a sua imediata devolução caso a mesma já tenha sido atribuída, acrescida de juros à taxa legal, desde o momento em que foi posta à sua disposição e determinam, para o beneficiário, a suspensão do direito de se candidatar no próximo período de candidaturas.”
+
+###### Artigo 2.º
+
+O presente diploma produz efeitos a 1 de Fevereiro de Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 10 de Março de 2004.
+
+O Secretário Regional da Agricultura e Pescas, Vasco Ilídio Alves Cordeiro.
+
+Montagem e Impressão

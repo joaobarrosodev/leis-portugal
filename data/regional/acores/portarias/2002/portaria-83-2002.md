@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '966'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/83-2002-31098864
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/83-2002-31098864
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 810aaf5a141d3bbaa852ad06c12bab466bbedd23705fd4c92b09bbc60ca63aac
+  source_sha256: 9c70f27e3c014163984bc70845a97c926ca13b0b7fef4607cf9e49a6b20a457e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:38Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 83/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf)
+
+A Portaria n.º 24/2002, de 14 de Março, aprovou o Regulamento de Aplicação da componente “Apoio a projectos de prestação de serviços agrícolas essenciais para o desenvolvimento da agricultura e das condições de vida e trabalho dos agricultores”, da vertente “Apoio à criação e desenvolvimento da prestação de outros serviços essenciais à agricultura”, da Sub-Acção 2.2.6.2 - Desenvolvimento de outros serviços à agricultura, da Acção 2.2.6 - Desenvolvimento
+
+de Serviços Agro-Rurais Especializados, da Medida 2.2 -
+
+- Incentivos à Modernização e Diversificação do Sector Agro--Florestal, do Programa Operacional para o Desenvolvimento Económico e Social dos Açores - PRODESA.
+
+Considerando que o prazo, para apresentação das candidaturas relativas aos Serviços essenciais à Agricultura específicos para o Sector Pecuário, previsto na alínea b) do artigo 29.º da referida Portaria, rectificado pela Declaração n.º 16/2002, de 9 de Maio revelou ser insuficiente, torna-se necessário proceder à sua prorrogação.
+
+Assim, ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 3 do artigo 2.º do Decreto Legislativo Regional n.º 10/2001/A, de 22 de Junho, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+Iocmitrot vo added ll
+
+1- Éalterada aalínea b) do artigo 29.º da Portaria n.º 24/12002, de 14 de Março, rectificada pela Declaração n.º 16/2002, de 9 de Maio, que passa a ter a seguinte redacção:
+
+“As candidaturas deverão ser entregues no SDA da respectiva ilha, até ao último dia útil do mês de Novembro, e devem contemplar a realização de
+
+acções elegíveis a que se referem os n.ºs 1e 2 do artigo 19.2”
+
+2- A presente portaria produz efeitos à data da entrada em vigor da Portaria n.º 24/2002, de 14 de Março.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 9 de Agosto de 2002.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

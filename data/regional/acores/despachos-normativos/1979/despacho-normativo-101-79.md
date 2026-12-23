@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '237'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/101-1979-31001498
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/101-1979-31001498
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9eeb4801c8907a80e4988ee20d8be1e79409114bbf6fb581710555fdf3b7db36
+  source_sha256: 13e9c892af1d47738598de4b37057dd2b675f21d05b7a57bde1b120491e815b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,243 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:58Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 101/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-028-S0.pdf)
+
+Ao abrigo da resolução n.º 93/79 do Governo Regional dos Açores, de 26 de Outubro de 1979, e nos termos do art.º 3.º do Decreto Regulamentar Regional n.º 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no Orçamento da Secretaria Regional da Agricultura e Pescas em vigor:
+
+REFORÇOS
+
+i OU. ANULAÇÕES
+
+RÚBRICAS INSCRIÇÕES L
+
+SECRETARIA REGIONAL DA AGRICULTURA E PESCAS SERVIÇOS AGRÍCOLAS DA ILHA DO CORVO
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Subsídios de férias e de Natal 5 000800 Alimentação e alojamento
+
+Subsídio de refeição 2 000800 SERVIÇOS AGRÍCOLAS DA ILHA DO FAIAL
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Gratificações certas e permanentes 10 000500
+
+Prestações directas-Previdência social
+
+Encargos com a saúde 10 000800 SERVIÇOS AGRÍCOLAS DA ILHA DO PICO
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Salários do pessoal eventual 260 000$00 Alimentação e alojamento
+
+Subsídios de refeição 10 000$00 SERVIÇOS AGRÍCOLAS DA ILHA DE SÃO JORGE
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Pessoal dos quadros aprovados por lei 45 000800 Alimentação e alojamento
+
+Subsídio de refeição 30 000$00 Prestações directas-Previdência social
+
+Abono de família 15 000800
+
+SERVIÇOS AGRÍCOLAS DA ILHA DE SÃO MIGUEL
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Salários do pessoal eventual. 125 000800 SERVIÇOS AGRÍCOLAS DA ILHA TERCEIRA |
+
+Despesas correntes
+
+Remunerações certas e permánentes
+
+Subsídios de férias e de Natal
+
+Alimentação e alojamento
+
+Subsídio de refeição
+
+SERVIÇOS VETERINÁRIOS DA ILHA DO CORVO
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Pessoal dos quadros aprovados por lei 20 000800 Salários do pessoal eventual 10 000$00 Alimentação e alojamento
+
+Subsídio de refeição 1 000$00 SERVIÇOS VETERINÁRIOS DA ILHA DO FAIAL
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Salários do pessoal eventual 80 000$00 Gratificações certas e permanentes 20 000800
+
+. REFORÇOS OU
+
+RÚBRICAS -
+
+INSCRIÇÕES
+
+SERVIÇOS VETERINÁRIOS DA ILHA DAS FLORES Despesas correntes
+
+Remunerações certas e permanentes Pessoal dos quadros aprovados por lei
+
+120 000800
+
+Salários do pessoal eventual 70 000800 Remunerações do pessoal diverso 10 000$00 Subsídios de férias e de Natal 30 000800 Alimentação e alojamento
+
+Subsídio de refeição S0 000$00
+
+SERVIÇOS VETERINÁRIOS DA ILHA GRACIOSA
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Pessoal dos quadros aprovados por lei
+
+Subsídios de férias e de Natal
+
+SERVIÇOS VETERINÁRIOS DA ILHA DO PICO Despesas correntes
+
+Remunerações certas e permanentes
+
+Subsídios de férias e de Natal
+
+SERVIÇOS VETERINÁRIOS DA ILHA DE SANTA MARIA
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Subsídios de férias e de Natal \* SERVIÇOS VETERINÁRIOS DA ILHA DE SÃO MIGUEL
+
+20 000$00
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Pessoal dos quadros aprovádos por lei
+
+Salários do pessoal eventual
+
+Remunerações do pessoal diverso
+
+SERVIÇOS VETERINÁRIOS DA ILHA TERCEIRA
+
+Despesas correntes
+
+Remunerações certas e permanentes Remunerações do pessoal diverso Alimentação e alojamento
+
+Subsídio de refeição
+
+DIRECÇÃO REGIONAL DAS PESCAS
+
+Despesas correntes
+
+Remunerações certas e permanentes Remunerações do pessoal diverso DIRECÇÃO REGIONAL DA EXTENSÃO
+
+150 000800
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Subsídios de férias e de Natal
+
+Alimentação e alojamento
+
+Subsídio de refeição
+
+DIRECÇÃO FLORESTAL DE PONTA DELGADA
+
+50 000800
+
+75 000800
+
+correntes
+
+Alimentação e alojamento
+
+Subsídio de refeição
+
+Abonos diversos-Numerário
+
+DIRECÇÃO FLORESTAL DA HORTA
+
+Despesas correntes
+
+Remunerações certas e permanentes Pessoal contratado não pertencente aos quadros Alimentação e'alojamento
+
+Subsídio de refeição ,
+
+SERVIÇOS FLORESTAIS DA ILHA DE SANTA MARIA Despesas correntes
+
+Remunerações certas e permanentes Pessoal dos quadros aprovados por lei
+
+ANULAÇÕES
+
+51 000800
+
+REFORÇOS OU
+
+INSCRIÇÕES
+
+Remunerações do pessoal diverso Alimentação e alojamento
+
+Subsídio de refeição
+
+SERVIÇOS FLORESTAIS DA ILHA DO PICO
+
+1 000$00
+
+Despesas correntes
+
+Remunerações certas e permanentes Pessoal dos quadros aprovados por lei Alimentação e alojamento
+
+Subsídio de reteição
+
+SERVIÇOS FLORESTAIS DA ILHA DAS FLORES
+
+300 UUOSUL
+
+100 000$00
+
+Despesas correntes
+
+Remunerações certas e pezmanentes Salários do pessoal eventual
+
+Subsídios de férias e de Natal
+
+192 UVUSUU
+
+4 162 000$00
+
+SECRETARIAS REGIONAIS DAS FINANÇAS E DA AGRICULTURA E PESCAS, 26 de Outubro de 1979. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional da Agricultura e Pescas, Ezequiel de Melo Moreira da Silva.

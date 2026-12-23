@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '867'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-047-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-2008-31489053
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-2008-31489053
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4c05ace48074a0e38d96a1366bad8758bcad5f2f9ac2fc6dce02f4d342e59440
+  source_sha256: 048aa188a0f22b9d7952443951a62806608c304785fb1d576fc15b1b79af6dc5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:51Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 37/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-047-S0.pdf)
+
+Considerando que existem ainda na Região Autónoma dos Açores casas de habitação em localidades isoladas e sem ligação à rede pública de electricidade;
+
+Considerando que os custos envolvidos com a electrificação destas casas são, em regra, elevados e a EDA – Electricidade dos Açores, S.A. não tem possibilidade de proceder aos investimentos necessários sem contribuição dos interessados, devido às condicionantes impostas pelo Regulamento das Relações Comerciais, em vigor a nível nacional e da responsabilidade da Entidade Reguladora dos Serviços Energéticos;
+
+Considerando que as Câmaras Municipais também beneficiam com a electrificação destas habitações através da valorização do património sujeito ao Imposto Municipal sobre Imóveis;
+
+Considerando que os proprietários das referidas habitações devem contribuir de uma forma razoável para o custo de electrificação das mesmas;
+
+Considerando que são atribuições do Fundo Regional de Apoio à Coesão e ao Desenvolvimento Económico, previstas no artigo 4º do Decreto Legislativo Regional n.º 17/2005/A, de 20 de Julho, entre outras, o apoio financeiro ao abastecimento de bens e fornecimento de serviços de carácter essencial à população das diferentes ilhas (alínea b) e a cooperação com outras entidades, designadamente sobre a forma de auxílio financeiro, na construção e recuperação de infra-estruturas de relevante interesse para o desenvolvimento e coesão económica (alínea K);
+
+Considerando o disposto no Decreto Legislativo Regional n.º 32/2002/A, de 8 de Agosto, que estabelece formas de colaboração entre a administração regional e local, designadamente sob a forma de contratos ARAAL de colaboração;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.° do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Proceder à celebração de contratos ARAAL de colaboração com as autarquias interessadas em aderir ao Regulamento para Apoio à Electrificação de Habitações em Locais Isolados e não abastecidas pela rede pública de electricidade, que se publica em anexo à presente Resolução, da qual faz parte integrante.
+
+2. Aprovar o referido Regulamento para Apoio à Electrificação de Habitações em Locais Isolados.
+
+3. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Madalena – Pico, em 12 de Fevereiro de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Regulamento para apoio à electrificação de habitações em locais isolados
+
+1.Os interessados deverão dirigir os pedidos de apoio financeiro para ligação à rede pública de electricidade às Câmaras Municipais.
+
+2. Os pedidos referidos no número anterior deverão ser subscritos por um mínimo de dez clientes cujas habitações tenham proximidade geográfica entre si, num raio máximo de 500 metros.
+
+3. O apoio é concedido mediante contrato ARAAL a outorgar entre o Vice-Presidente do Governo Regional, a Câmara Municipal e a EDA – Electricidade dos Açores, SA
+
+4. Ao custo total da ligação à rede pública é aplicado o disposto no Regulamento das Relações Comerciais, para definição da parcela do mesmo que cabe à EDA.
+
+5. Cada interessado deverá suportar os custos com a ligação á rede pública até ao montante de mil e quinhentos euros.
+
+6. O remanescente será suportado em partes iguais pelo Fundo Regional de Apoio à Coesão e ao Desenvolvimento Económico e pela Câmara Municipal respectiva.
+
+7. Em tudo o mais aplicam-se as disposições do Decreto Legislativo Regional n.º 32/2002/A, de 8 de Agosto.

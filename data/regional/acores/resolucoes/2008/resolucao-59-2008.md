@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1246'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-073-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-073-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-2008-31523087
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-2008-31523087
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-073-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e951040d744f12d47d2904054e7512ad5f7a32b24929f7a3aaa6c251d356122d
+  source_sha256: 44e00911d6ee67a3c4befade0ef4e9abbcfec0ec3e4e9721e150aa9d05bf14eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:53Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 59/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-073-S0.pdf)
+
+A Região Autónoma dos Açores é proprietária de um prédio urbano sito na Rua da Igreja Velha, nº. 24, freguesia da Ribeira Quente, concelho da Povoação, inscrito na matriz predial no artigo 185 e descrito na Conservatória do Registo Predial de Povoação sob o nº. 334/170698;
+
+Considerando que, através da Secretaria Regional da Habitação e Equipamentos e com o parecer favorável desta Secretaria Regional, a Junta de Freguesia da Ribeira Quente solicitou a cedência, a título definitivo e oneroso, de uma casa para construção da Casa Funerária da freguesia, equipamento indispensável aquele aglomerado populacional;
+
+Considerando, finalmente, que a Região Autónoma dos Açores não necessita do prédio urbano em questão.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 – Autorizar a cedência, a título definitivo e oneroso, à Junta de Freguesia da Ribeira Quente, sob o regime do Decreto-Lei n.º 97/70, de 13 de Março, conjugado com o n.º 3 do artigo 3.º Do Decreto Legislativo Regional n.º 30/2007/A, de 27 de Dezembro e ainda do n.º 1 do artigo 124.º do Decreto-Lei n.º 280/2007, de 7 de Agosto, de um prédio urbano sito na Rua da Igreja Velha, n.º 24, freguesia da Ribeira Quente, concelho da Povoação, inscrito na matriz predial no artigo 185, com o valor patrimonial de 811,00 euros e descrito na Conservatória do Registo Predial de Povoação sob o nº. 334/170698;
+
+2 – A cedência é feita pelo valor patrimonial do mencionado prédio urbano;
+
+3 – A cedência ora autorizada destina-se à construção de uma Casa Funerária, revertendo para o património da Região Autónoma dos Açores se não for utilizado para aquele fim;
+
+4 – O auto de cessão será elaborado pela Direcção de Serviços do Património, e constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 3 de Abril de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

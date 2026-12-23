@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '106'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-2001-31055627
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-2001-31055627
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f74b20fe979067b5749bb0c5139de2fc3a094662feda6989dc8bc0fad117d5dd
+  source_sha256: 7fcd902f65956e5b274f3e75b92a3973ce90dbdd06fd64db28e96eb0ad13a1ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:20Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-006-S0.pdf)
+
+” deBde Fevereiro
+
+A dinâmica de reconstrução nas ilhas do Faial e do Pico implica um permanente cuidado por parte do Governo Regional no sentido de assegurar a justiça comutativa na distribuição de apoios à normalização da situação de vida dos sinistrados 'do sismo de 1998.
+
+Considerando que no espaço de tempo que mediou entre a atribuição dos primeiros apoios e a presente data sucederam acontecimentos de vária ordem que tiveram como consequência palpável um processo inflacionário no ambiente das operações necessárias à edificação, reedificação e
+
+reparação de habitações, tal processo implica que, de acordo com o previsto, se efectua uma actualização dos valores máximos de referência dos apoios em causa.
+
+Assim, manda o Governo Regional dos Açores, através dos Secretários Regionais da Presidência para as Finanças e Planeamento e da Habitação e Equipamentos, nos termos do disposto na alínea a) do n.º 1 do artigo 8.º e alíneas a) e b) do artigo 10.º, ambos do Decreto Regulamentar Regional n.º 33/2000/A, de 11 de Novembro, e, ainda, do disposto n.º 2 do artigo10.º do Decreto Legislativo Regional n.º 15-A//98/A, de 25 de Setembro, conjugado com o disposto na Resolução n.º 230-A/98, de 19 de Novembro, o seguinte:
+
+###### Artigo 1.º
+
+Os valores referidos no n.º 1 do artigo10.º do Decreto Legislativo Regional n.º 15-A/98/A, de 25 de Setembro, são elevados para 90 000$, por metro quadrado.
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos a partir de 1 de Janeiro de 2001.
+
+Secretário Regional da Presidência para as Finanças e Planeamento e Secretaria Regional da Habitação e Equipamentos.
+
+Assinada em 1 de Janeiro de 2001.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.

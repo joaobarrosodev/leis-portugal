@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '140'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-2001-31055651
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-2001-31055651
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 87ffd2b91fdaf12b275ffe9f0ca4534ad877028d9265ffe3baec0c9c854642f6
+  source_sha256: 3c1c5759179bb42919043ae0260a4a707045523fdb03dd52e06c59901f70a8f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:44Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 24/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-008-S0.pdf)
+
+Considerando a solicitação da Hortheco-Cooperativa de
+
+Habitação Económica da Horta, no sentido de lhes ser feita a cedência de lotes de terreno que fazem parte integrante
+
+do plano de urbanização de pormenor da freguesia das Angústias — Horta, em número necessário à implementação do primeiro programa habitacional desta Cooperativa;
+
+Considerando que se encontra concluída a 4.º fase, do 1.º programa de construção da cooperativa Hortheco e que esta se propõe iniciar a quinta e última fase deste primeiro programa, que engloba os últimos trinta e seis lotes de terreno do plano de urbanização de pormenor da freguesia das Angústias — Horta;
+
+Considerando que a Região Autónoma dos Açores é titular de um prédio urbano sito à freguesia das Angústias, inscrito na respectiva matriz predial rústica com o artigo 566;
+
+Considerando, ainda, que a expansão e carências habitacionais da cidade da Horta justificam a cedência dos terrenos necessários à implementação da 5.º fase, do primeiro programa habitacional daquela cooperativa.
+
+Assim, nos termos do disposto nas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com o disposto na alinea b) do n.º 1 e n.º 4 do artigo 12.º do Decreto Legislativo Regional n.º 14/95/A, de 22 de Agosto, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Cooperativa Hortheco, de trinta e seis lotes de terreno com a área de 156 m?, cada um, destinados à construção de habitação que, fazendo parte integrante do plano de urbanização de pormenor da freguesia das Angústias — Horta, constituem o Alvará de Loteamento n.º 13/2000, emitido pela Secretaria Regional da Habitação e Equipamentos em 22 de Maio, propriedade da Região Autónoma dos Açores, descritos na Conservatória do Registo Predial da Horta com os n.ºs 00782/141293 e 01149/240101 a 01184/240101, omissos na respectiva matriz predial, mas participado pelo modelo 129, datado de 22 de Dezembro de 2000, nas seguintes condições:
+
+a) Acessionária terá de iniciar e concluir a construção nos prazos máximos de um a três anos,
+
+respectivamente, sob pena da área cedida
+
+reverter para a Região Autónoma dos Açores;
+
+b) Aoterreno a ceder não poderá ser dado fim diferente do que motivou a presente cessão, sob pena de reversão;
+
+c) A reversão a que se referem as alíneas anteriores será efectuada por despacho conjunto dos Secretários Regionais da Habitação e Equipamentos e da Presidência para as Finanças e Planeamento.
+
+2. Delegar no Delegado da Secretaria Regional da Habitação e Equipamentos na ilha do Faial, ou em quem este designar, poderes para outorgar no auto de cessão, em nome e representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 1 de Fevereiro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

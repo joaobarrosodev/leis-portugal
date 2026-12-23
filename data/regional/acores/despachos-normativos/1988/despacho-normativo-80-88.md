@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '519'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/80-1988-30932904
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/80-1988-30932904
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f70369fddc797ce2e24de6df03519ed6b3fd47f98c9d491587c55dc4fa34365a
+  source_sha256: 276a15ea75271d58096c0e0fa03f04595864bd4d1f0b6579314b599135200c64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:31Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 80/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf)
+
+De acordo com as normas em vigor da A.D.S.E., quando o beneficiário se desloca ao Continente ou inter-ilhas e necessita ser internado, não é devida comparticipação ao acompanhante, no que diz respeito à aposentadoria.
+
+onsiderando que se tem verificado, na prática, existirem beneficiários, sobretudo menores, que necessitam deslocar-se com certa frequência aos Hospitais do Continente ou de uma ilha para a outra;
+
+Considerando ser de inteira justiça quea A.D.S.E. comparticipe, dentro das normas em vigor, o acompanhante durante o internamento do doente.
+
+Assim, determina-se o seguinte:
+
+1 - Sempre que os beneficiários da A.D.S.E., funcionários da Administração Regional ou seus familiares se desloquem ao Continente ou inter-ilhas e necessitem ser internados, a A.D.S.E. comparticipará as despesas relativas ao acompanhante.
+
+2 - O presente despacho normativo entra em vigor no mês seguinte ao da data da sua publicação.
+
+21 de Junho de 1988. O Secretário Regional das Finanças, Raul Gomes dos Santos. O Secretário Regional da Administração Pública, António Manuel Goulart Lemos de Meneses.

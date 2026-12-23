@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '423'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-1993-30930452
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-1993-30930452
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e7d8a3a42de7d7c32c79bea4034825717c4156cf28b00c7c0417795208bc1fd
+  source_sha256: adcebf5e6ba54a4f7cd8aaa37d54b398a7330a2ded02fb8311f039f277060f1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:39Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 59/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf)
+
+Considerando o elevado número de projectos aprovados através do Programa de Apoio ao Jovem Empresário, no ano de 1992;
+
+Considerando, por outro lado, que os projectos aprovados inserem-se nos objectivos próprios do Fundo Regional de Abastecimento, que se traduzem na promoção do normal funcionamento do mercado regional.
+
+Assim, ao abrigo do disposto nas alíneas 0) do artigo 56.2 do Estatuto Politico-Administrativo da Região Autónoma dos Açores, e no Decreto Regional n.º 6/78/A, de 30 de Março, o Governo resolve:
+
+1- Designar o Fundo Regional de Abastecimento para efectuar o pagamento da participação da Administração Publica Regional no financiamento dos projectos aprovados no âmbito do Programa de Apoio ao Jovem Empresário, até ao montante de 64 850 0005.
+
+2- Revegar as alineas a) a o) do nº 7 da Resolução nº 92/92, de 11 de Junho.
+
+3- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroismo, 16 de Junho de 1993. - O Presidente do Governo, João Bosco Mota Amaral.

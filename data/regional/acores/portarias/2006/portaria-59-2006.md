@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '965'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-2006-31351293
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-2006-31351293
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e3a2df2443cc5a295d1eab343becf2416fd2d6a17cc6d0e24334c7eb8481ad29
+  source_sha256: 623741b48554afa4b919e505634e5e8e993dabedfb00f41b74761874fb759b69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,59 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:12Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 59/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf)
+
+Considerando que, no âmbito do ordenamento do espaço rural, a Portaria n.º 70/94, de 22 de Dezembro, veio criar o
+
+Considerando que se os projectos apresentados à referida Acção, forem executados pelos montantes propostos, estes esgotam a dotação orçamental existente para a referida Acção, inviabilizando assim o financiamento de novos projectos;
+
+Face a esta situação é aconselhável proceder à imediata suspensão de novas candidaturas à referida Acção, evitando criar insustentáveis esperanças aos seus proponentes;
+
+Assim, ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e na alínea a) do artigo 14.º do Decreto Regulamentar Regional n.º 38-A/2004/A, de 11 de Dezembro, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo 1.º
+
+Ficam suspensas as candidaturas às ajudas constantes na Portaria n.º 22/2005, de 7 de Abril, com as alterações introduzidas pela Portaria n.º 50/2005, de 7 de Abril.
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 12 de Junho de 2006.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Perímetro do Ordenamento Agrário da Serra do Cume//Agualva (Ilha Terceira), posteriormente alargado através da Portaria n.º 74/97, de 25 de Setembro;
+
+Considerando a necessidade de fazer face aos estrangulamentos estruturais e infra-estruturais que condicionam a actividade agrícola e as vantagens da sua modernização, equacionada num quadro integrado e articulado com as medidas técnicas em implementação no Perímetro de Ordenamento Agrário da Serra do Cume//Agualva (ilha Terceira);
+
+Assim, ao abrigo do disposto no artigo 16.º do Decreto Legislativo Regional n.º 7/86/A, de 25 de Fevereiro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+1. O Perímetro de Ordenamento Agrário da Serra do Cume/Agualva (ilha Terceira), criado pela Portaria n.º 70/94, de 22 de Dezembro, alargado pela Portaria n.º 74/97, de 25 de Setembro, passa a integrar uma área contígua de 734 ha ficando com uma área total de 4 009 ha, de acordo com a localização que consta da planta anexa a esta portaria e que dela faz parte integrante;
+
+2. Compete ao Instituto Regional do Ordenamento Agrário (IROA) promover o estudo definitivo e a elaboração de projectos da área agora considerada, com vista a assegurar, para a totalidade do Perímetro e de forma integrada, operações de emparcelamento rural bem como a instalação de infraestruturas físicas, nomeadamente caminhos, abastecimento de água e electrificação agrícola.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 12 de Junho de 2006.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
