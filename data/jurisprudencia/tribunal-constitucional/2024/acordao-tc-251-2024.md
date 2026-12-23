@@ -161,7 +161,7 @@ Com efeito, quer a Promoção, quer o Despacho, não permitiam antecipar ou adiv
 
 Seja como for, e como acima se deixou dito, não tendo o Tribunal Constitucional que pronunciar-se sobre tal irregularidade, nem, tão-pouco, se a mesma, quando arguida, já se encontrava sanada, cumpre referir que, perante a rejeição da arguição de irregularidade, o Reclamante, imediatamente, na referida sessão de julgamento, suscitou a inconstitucionalidade da interpretação da norma pelo Tribunal de julgamento:
 
-Os arguidos A., nos termos e para os efeitos dos artigos 123º n.º 1 do C.P.P, arguem a irregularidade da inquirição das testemunhas Fagner Leandro da Silva Abreu e Rómulo André Marques Conceição Villas Boas, por meio de comunicação à distância, através da plataforma webex, por entenderem que viola o artigo 23º n.º 2 da Lei 130/2015, artigo 318º n.º 8 do C.P.P e 502º do C.PC, aplicável ao processo penal por força do artigo 4º do C.P.P..
+Os arguidos A., nos termos e para os efeitos dos artigos 123º n.º 1 do C.P.P, arguem a irregularidade da inquirição das testemunhas [nome] e [nome], por meio de comunicação à distância, através da plataforma webex, por entenderem que viola o artigo 23º n.º 2 da Lei 130/2015, artigo 318º n.º 8 do C.P.P e 502º do C.PC, aplicável ao processo penal por força do artigo 4º do C.P.P..
 
 Arguição de inconstitucionalidade que repetiu em sede de Recurso.
 

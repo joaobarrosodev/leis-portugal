@@ -150,7 +150,7 @@ Com efeito, nesta fase processual, até onde o julgador apenas inquiriu aquela t
 
 Lembremos, pois, os principais factos objectivos indiciados:
 
-– Os assistentes, Gabriel e Ricardo, deram entrada no hospital e as lesões por eles apresentadas, segundo o perito médico, são compatíveis com ferida provocada por bala de arma (fls. 207, 208 e 209);
+– Os assistentes, [nome] e [nome], deram entrada no hospital e as lesões por eles apresentadas, segundo o perito médico, são compatíveis com ferida provocada por bala de arma (fls. 207, 208 e 209);
 
 – Tais ferimentos condizem com os constantes do Relatório do Perito Médico do Tribunal Português;
 

@@ -239,7 +239,7 @@ Desta forma, são inadmissíveis os meios de prova que constituem um ilícito su
 
 [...]
 
-Como resulta da motivação da decisão de facto, ajudou a formar a convicção do Tribunal as imagens captadas pelas câmaras de vigilância que se encontravam instaladas no armazém (oficina) do ofendido Nelson.
+Como resulta da motivação da decisão de facto, ajudou a formar a convicção do Tribunal as imagens captadas pelas câmaras de vigilância que se encontravam instaladas no armazém (oficina) do ofendido [nome].
 
 Estipula o artigo 125º do Código de Processo Penal que “são admissíveis as provas que não forem proibidas por lei”.
 
