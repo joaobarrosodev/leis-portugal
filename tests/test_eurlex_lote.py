@@ -165,6 +165,14 @@ def test_download_resumes_and_retries_only_the_failures(tmp_path):
     assert client.files == ["http://c/31973R0001/POR/html/DOC_1"]
 
 
+def test_download_pauses_when_most_of_a_group_fails(tmp_path):
+    client = FakeBatch(broken={"31973R0001", "31973R0002"})
+    items = [item for item in _list(client) if item["celex"] <= "31973R0002"]
+    waits: list[float] = []
+    summary = eurlex_lote.download(items, tmp_path, client_factory=lambda: client, sleep=waits.append)
+    assert (len(summary.failures), waits) == (2, [180])
+
+
 def test_an_answer_without_the_listed_language_is_a_failure(tmp_path):
     """A fonte às vezes responde incompleto: não se troca o português pelo inglês por causa disso."""
     client = FakeBatch()

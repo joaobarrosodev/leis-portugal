@@ -20,6 +20,8 @@ import re
 import shutil
 import subprocess
 import tempfile
+import threading
+import time
 from collections.abc import Callable, Iterable, Iterator
 from dataclasses import dataclass, field
 from datetime import date
@@ -306,12 +308,17 @@ def download(
     root: Path,
     *,
     limit_groups: int | None = None,
+    pause: float = 180,
+    sleep: Callable[[float], None] = time.sleep,
     client_factory: Callable[[], BatchCellarClient] = BatchCellarClient,
     workers: int = 1,
     progress: Progress = silent,
 ) -> DownloadSummary:
+    """Descarrega os grupos que faltam. Se metade de um grupo falhar, a fonte está em baixo: ninguém pede nada
+    durante `pause` segundos, em vez de se correr a lista toda a colecionar erros."""
     summary = DownloadSummary()
     groups = groups_of(items)[:limit_groups]
+    source_down = threading.Lock()
 
     def work(group: list[dict[str, Any]], client: BatchCellarClient) -> str:
         path = group_path(root, group)
@@ -320,6 +327,8 @@ def download(
         summary.skipped += len(group) - len(todo)
         if not todo:
             return f"{path.name}: já descarregado"
+        with source_down:
+            pass
         try:
             fetched = fetch_group(client, todo)
         except LeisPortugalError as exc:
@@ -333,6 +342,9 @@ def download(
         for entry in fetched:
             if "error" not in entry:
                 summary.languages[entry["language"]] = summary.languages.get(entry["language"], 0) + 1
+        if len(failed) * 2 > len(fetched) and len(fetched) > 1:
+            with source_down:
+                sleep(pause)
         return f"{path.name}: {len(fetched) - len(failed)} atos, {len(failed)} falhas"
 
     run_parallel(groups, work, context=client_factory, workers=workers, progress=progress)
