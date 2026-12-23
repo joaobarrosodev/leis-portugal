@@ -285,3 +285,13 @@ def test_expressoes_de_tabelas_que_parecem_nomes_ficam(text: str) -> None:
 def test_o_nome_da_linha_de_cima_nao_se_junta_ao_do_titular_do_cargo() -> None:
     text = "Voto de louvor - Zulmira Xarepe\nBelmiro Quintela, Presidente da Câmara Municipal de Beja, torna público."
     assert atos_com_pessoas.clean(text)[0] == text.replace("Zulmira Xarepe", "[nome]")
+
+
+def test_o_curriculo_pedido_numa_lista_de_documentos_nao_corta_o_resto_do_ato() -> None:
+    text = "2 - O pedido leva:\nCurriculum vitae;\nCertidão de habilitações.\n\nArtigo 3.º\n\nPrazo de dez dias."
+    assert atos_com_pessoas.clean(text)[0] == text
+
+
+def test_o_percurso_sai_ate_ao_anexo_seguinte() -> None:
+    text = "## ANEXO I — Nota curricular\n\nLicenciatura em Direito.\n\n## ANEXO II — Quadro\n\nValor da taxa."
+    assert atos_com_pessoas.clean(text)[0] == text.replace("Licenciatura em Direito.", "[…]")

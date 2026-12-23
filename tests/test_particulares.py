@@ -118,3 +118,7 @@ def test_repor_cortes_em_linhas_iguais_fora_das_marcas():
 def test_repor_cortes_procura_a_partir_do_sitio_onde_vai():
     servido = "a) Um critério\nJúri:\na) Zulmira Xarepe"
     assert repor_cortes(servido, "a) Um critério\nJúri:\na) [nome]") == "a) Um critério\nJúri:\na) [nome]"
+
+
+def test_um_corte_maior_por_cima_de_outro_fica():
+    assert repor_cortes("Nomeia.\n\n[…]\n", "Nomeia.\n\nNasceu a [data] e estudou.\n") == "Nomeia.\n\n[…]\n"

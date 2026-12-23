@@ -11,6 +11,7 @@ from __future__ import annotations
 import re
 from collections.abc import Collection
 from dataclasses import dataclass, field
+from itertools import chain
 
 from leis_portugal.domain.record import LegalRecord
 
@@ -278,6 +279,8 @@ def repor_cortes(served: str, clean: str) -> str | None:
     que se cortou."""
     if len(_CUT_CV.findall(clean)) > len(_CUT_CV.findall(served)):
         return None  # uma nota curricular cortada inteira: não há linha igual por onde a voltar a encontrar
+    if len(_CUT_CV.findall(served)) > len(_CUT_CV.findall(clean)):
+        return served  # não vem da fonte: a nota curricular foi cortada agora, com as marcas que tinha dentro
     if not _MARK.search(clean):
         return served
     if len(_MARK.findall(served)) >= len(_MARK.findall(clean)):
@@ -299,7 +302,7 @@ def repor_cortes(served: str, clean: str) -> str | None:
             continue
         if not _MARK.search(line) or line in where:
             continue
-        for index in (*range(position, len(lines)), *range(position)):
+        for index in chain(range(position, len(lines)), range(position)):
             values = None if index in used else _cut_like(lines[index], line)
             if values is not None:
                 lines[index] = line
@@ -310,8 +313,10 @@ def repor_cortes(served: str, clean: str) -> str | None:
         else:
             return None
     kept = set(clean_lines)
+    new = [index for index, line in enumerate(lines) if line not in kept]
     for value, mark in sorted(removed, key=lambda item: -len(item[0])):
-        if " " in value.strip() and not _MARK.search(value):
+        if new and " " in value.strip() and not _MARK.search(value):
             pattern = re.compile(rf"(?<!\w){re.escape(value.strip())}(?!\w)")
-            lines = [line if line in kept else pattern.sub(mark, line) for line in lines]
+            for index in new:
+                lines[index] = pattern.sub(mark, lines[index])
     return "\n".join(lines)
