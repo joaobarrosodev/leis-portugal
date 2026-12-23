@@ -138,6 +138,11 @@ def _has_owner(match: re.Match[str], holder: tuple[str, int] | None, first_names
     return holder is not None or re.match(r"(?i)(?:residente|domiciliad[oa]|moradora?|reside)\b", match[1]) is not None
 
 
+# «Fulano de Tal - Beltrano de Tal.», numa linha só: são os membros do Governo que assinam, e ficam.
+_SIGNER = r"[A-ZÀ-Þ][\wÀ-ÿ.'’]*(?:\s+(?:d[aeo]s?\s+|e\s+)?[A-ZÀ-Þ][\wÀ-ÿ.'’]*)+"
+_SIGNATURES = re.compile(rf"^[ *_]*{_SIGNER}[*_]*(?:\s+[-–—]\s+[*_]*{_SIGNER}[*_]*)+[.,;* _]*$", re.MULTILINE)
+
+
 def cortar_identificadores(texto: str, nomes_proprios: Collection[str], *, decisao: bool = False) -> Resultado:
     """`decisao` diz que é uma decisão de tribunal, onde a data de nascimento de quem já está por iniciais não identifica ninguém."""
     result = Resultado(texto)
@@ -206,7 +211,7 @@ def cortar_identificadores(texto: str, nomes_proprios: Collection[str], *, decis
         text, count = _pattern(name).subn(NOME, text)
         result.cortes += [("nome", name)] * bool(count)
     if private and not decisao and (len(texto) < _MAX_LENGTH or len(private) > 3):
-        for name in _left_over(text, nomes_proprios):
+        for name in _left_over(_SIGNATURES.sub("", text), nomes_proprios):
             text, count = _pattern(name).subn(NOME, text)
             result.cortes += [("nome", name)] * bool(count)
     text = _SURNAME_LEFT.sub(NOME, text) if private else text

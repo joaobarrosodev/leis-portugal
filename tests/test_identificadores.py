@@ -56,3 +56,12 @@ def test_o_que_nao_e_de_um_particular_fica(texto: str):
 def test_decisao_com_iniciais_corta_a_morada_e_deixa_a_data():
     texto = _corta("O arguido A., nascido em 04.05.1960, residente na Rua Inventada, n.º 7, Lisboa, veio recorrer.", decisao=True)
     assert texto == "O arguido A., nascido em 04.05.1960, residente na [morada], veio recorrer."
+
+
+def test_as_assinaturas_do_governo_ficam():
+    texto = _corta(
+        "a) A norte: Zulmira Xarepe Ventura, residente na Rua Inventada, 7, 9999-999 Lugar Nenhum;\n\nb) A sul: Jorge Xarepe Inventado.\n\n"
+        "Fulgêncio Exemplo Ministro - Jorge Exemplo Secretário."
+    )
+    assert texto.endswith("Fulgêncio Exemplo Ministro - Jorge Exemplo Secretário.")
+    assert "Zulmira" not in texto and "Rua Inventada" not in texto

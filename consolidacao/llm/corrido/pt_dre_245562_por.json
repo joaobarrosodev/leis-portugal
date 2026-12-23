@@ -4,14 +4,14 @@
     {
       "de": 8,
       "ate": 8,
-      "texto": "1.º Pela presente portaria a zona de caça turística de Vale do Freixo, processo n.º 1089-DGF, situada na freguesia e município de Penamacor, é transferida para Frederico José Oliveira Gaspar, entidade equiparada a pessoa colectiva, com o n.º 807712680, residente em Penha Garcia, Idanha-a-Nova.",
+      "texto": "1.º Pela presente portaria a zona de caça turística de Vale do Freixo, processo n.º 1089-DGF, situada na freguesia e município de Penamacor, é transferida para [nome], entidade equiparada a pessoa colectiva, com o n.º [número], residente em Penha Garcia, Idanha-a-Nova.",
       "alterador": 1
     }
   ],
   "insercoes": [],
   "nao_aplicavel": "Portaria n.º 1011/2007: transfere a zona de caça para a ALCOGADO, Comercialização de Gado, Lda., mas não dá nova redacção a nenhuma unidade do original; o n.º 1.º mantém o texto corrigido pela Portaria n.º 867/99.",
   "instrucoes": [
-    "Portaria 867/99: no n.º 1.º, onde se lê «é transferida para Francisco José Oliveira Gaspar» passa a ler-se «é transferida para Frederico José Oliveira Gaspar»: substituída a unidade 8 com a frase trocada.",
+    "Portaria 867/99: no n.º 1.º, onde se lê «é transferida para [nome]» passa a ler-se «é transferida para [nome]»: substituída a unidade 8 com a frase trocada.",
     "Portaria 1011/2007: nova transmissão da concessão sem redacção textual: em nao_aplicavel (reparo confirmado como dúvida, não aplicado)."
   ],
   "modelo": "claude-opus-5-5",

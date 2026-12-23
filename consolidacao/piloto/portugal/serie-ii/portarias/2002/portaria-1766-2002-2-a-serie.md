@@ -26,7 +26,7 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-Jacinto Amaro Nunes Pinto.
+[nome].
 
 José Augusto Marques.
 
