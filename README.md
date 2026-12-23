@@ -605,7 +605,7 @@ Medição às cegas, 1983–2015 (13/11/2026), com o mesmo método (outro modelo
 
 "Responde a" é a parte das perguntas com resposta a que o sistema responde; nas outras diz "não sei". Todas as medições usam a reescrita da pergunta em consulta jurídica (menos a de diplomas alterados) e foram feitas com sessões do Claude, não com a API.
 
-**Leitura.** Para a legislação portuguesa principal, a 1.ª Série está praticamente completa. As lacunas estão no texto (um quarto dos nacionais só em PDF), na 2.ª Série, no texto em vigor de metade dos diplomas alterados sem consolidação oficial e na vigência de muitos diplomas, que o DRE não indica. Na jurisprudência, só há os acórdãos do Tribunal Constitucional (os do STJ e do STA, não). A legislação local resume-se aos regulamentos, editais e deliberações municipais publicados na 2.ª Série do DR; dos que os municípios publicam no seu sítio, há 3.700 documentos de 58 câmaras em `data/municipios/`, à parte: não entram no índice de pesquisa nem nestas contagens, e alguns repetem diplomas do DR.
+**Leitura.** Para a legislação portuguesa principal, a 1.ª Série está praticamente completa. As lacunas estão no texto (um quarto dos nacionais só em PDF), na 2.ª Série, no texto em vigor de metade dos diplomas alterados sem consolidação oficial e na vigência de muitos diplomas, que o DRE não indica. Na jurisprudência, só há os acórdãos do Tribunal Constitucional (os do STJ e do STA, não). A legislação local resume-se aos regulamentos, editais e deliberações municipais publicados na 2.ª Série do DR; dos que os municípios publicam no seu sítio, há 4.520 documentos de 58 câmaras em `data/municipios/`, à parte: não entram no índice de pesquisa nem nestas contagens, e alguns repetem diplomas do DR.
 
 ## Qualidade e validação
 
