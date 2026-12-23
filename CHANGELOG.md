@@ -6,6 +6,10 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ## 2026-12-23
 
+### 2.ª Série do DR: índice por número do Diário
+- `collect dre-serie2 indice|contar|textos` (novo) lê o sumário de cada número da 2.ª Série e recolhe os textos por classe para `recolhas/dr-serie2/`, fora do git. Não escreve no `data/`.
+- O README deixa de usar os sitemaps do DRE como total da legislação portuguesa, porque não listam muitos atos da 2.ª Série (`reports/serie-ii-por-recolher.md`).
+
 ### Jornal Oficial dos Açores: texto dos números completos
 - `collect joacores --aplicar FICHEIRO` (novo) põe o texto do número completo do jornal nos registos em que o DRE não tem texto nem PDF. `publication.pdf_url`, `source.content_url` e `integrity.source_sha256` passam a ser os do PDF **do número inteiro**, e não só do ato.
 - Cada um destes registos diz de onde vem o texto, no corpo, em `notes` e em `validation.warnings`: «Texto obtido por OCR do PDF oficial» nos números digitalizados, «Texto tirado do PDF do número completo» nos outros.

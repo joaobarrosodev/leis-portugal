@@ -1,0 +1,147 @@
+"""Índice da 2.ª Série do DR: classificação pelo sumário, resposta do DRE, retoma e paragem."""
+
+from __future__ import annotations
+
+import json
+from datetime import date
+
+import pytest
+
+from leis_portugal.errors import FetchError
+from leis_portugal.sources.dre import serie2
+from leis_portugal.sources.dre.client import DreApiError, DreClient
+from leis_portugal.sources.recolha_local import JsonlStore
+
+
+@pytest.mark.parametrize(
+    ("summary", "expected"),
+    [
+        ("Aprova o Regulamento Municipal de Incentivo à Natalidade", serie2.RULES),
+        ("Alteração ao Plano de Pormenor de Tourinhas", serie2.RULES),
+        ("Aprova o tarifário mensal de água e de saneamento para 2024", serie2.RULES),
+        ("Regulamento Interno de Carreiras, Retribuições e Contratações de Pessoal, em Regime de Contrato de Trabalho", serie2.RULES),
+        ("Consulta pública do projeto de Regulamento da Feira", serie2.CONSULTATION),
+        ("Projeto de Regulamento de Utilização do Auditório Municipal", serie2.CONSULTATION),
+        ("Delegação de competências - Núcleo Jurídico", serie2.DELEGATION),
+        ("Alteração do plano de estudos do mestrado em Contabilidade", serie2.STUDIES),
+        ("Nomeação, em regime de substituição, no cargo de chefe de divisão", serie2.PEOPLE),
+        ("Procedimento concursal comum, nos termos do regulamento de recrutamento", serie2.PEOPLE),
+        ("Homologação da lista unitária de ordenação final", serie2.PEOPLE),
+        ("Autoriza o exercício de funções no regime de 4 dias semanais", serie2.PEOPLE),
+        ("Reconhece os donativos concedidos em 2015 (Estatuto dos Benefícios Fiscais)", serie2.OTHER),
+        ("Alteração ao alvará de loteamento n.º 16/87, lote 2", serie2.OTHER),
+        ("Regu\u00adlamento de taxas", serie2.RULES),
+        ("", serie2.NO_SUMMARY),
+        (None, serie2.NO_SUMMARY),
+    ],
+)
+def test_classe_pelo_sumario(summary, expected):
+    assert serie2.classify(summary) == expected
+
+
+class FakeSession:
+    def __init__(self, data):
+        self.data = data
+
+    def call(self, action, variables):
+        return self.data
+
+
+def _search(hits, total=None):
+    found = [{"_source": {"dbId": i, "numero": "48", "conteudoTitle": f"DR {i}"}} for i in hits]
+    return json.dumps({"timed_out": False, "hits": {"total": {"value": len(hits) if total is None else total}, "hits": found}})
+
+
+def test_numeros_do_dia_nas_duas_formas_de_resposta():
+    recent = {"DiarioByDiaList": {"List": [{"DiarioRepublicaId": "7", "Numero": "242", "Title": "DR 242"}]}, "Resultado": ""}
+    assert DreClient(FakeSession(recent)).series2_issues("2026-12-16") == [{"id": "7", "numero": "242", "titulo": "DR 242"}]
+    older = {"DiarioByDiaList": {"List": []}, "Resultado": _search([1, 2])}
+    assert [issue["id"] for issue in DreClient(FakeSession(older)).series2_issues("2015-03-10")] == ["1", "2"]
+    empty = {"DiarioByDiaList": {"List": []}, "Resultado": ""}
+    assert DreClient(FakeSession(empty)).series2_issues("2025-06-10") == []
+
+
+@pytest.mark.parametrize(
+    "data",
+    [
+        {},
+        {"DiarioByDiaList": {"List": []}, "ErrorMessage": "falhou"},
+        {"DiarioByDiaList": {"List": []}, "Resultado": _search([1], total=12)},
+        {"DiarioByDiaList": {"List": []}, "Resultado": "<html>"},
+    ],
+)
+def test_resposta_incompleta_nao_passa_por_dia_vazio(data):
+    with pytest.raises(DreApiError):
+        DreClient(FakeSession(data)).series2_issues("2015-03-10")
+
+
+def test_atos_do_numero_conferem_com_o_total():
+    acts = [{"LinkSitemap": "/dr/detalhe/aviso/1-2015-9"}]
+    assert DreClient(FakeSession({"DetalheConteudo": {"List": acts}, "Count": "1"})).issue_acts("7") == acts
+    with pytest.raises(DreApiError):
+        DreClient(FakeSession({"DetalheConteudo": {"List": acts}, "Count": "2"})).issue_acts("7")
+    with pytest.raises(DreApiError):
+        DreClient(FakeSession({})).issue_acts("7")
+
+
+class FakeClient:
+    def __init__(self, failing=()):
+        self.failing = set(failing)
+        self.asked: list[str] = []
+
+    def series2_issues(self, iso_date):
+        self.asked.append(iso_date)
+        if iso_date in self.failing:
+            raise FetchError("HTTP 503")
+        return [{"id": iso_date, "numero": "1", "titulo": f"DR de {iso_date}"}]
+
+    def issue_acts(self, issue_id):
+        number = issue_id.replace("-", "")
+        return [
+            {
+                "LinkSitemap": f"/dr/detalhe/aviso/1-2026-{number}1",
+                "TipoDiploma": "Aviso",
+                "Titulo": "Aviso n.º 1",
+                "Sumario": "Regulamento de taxas",
+            },
+            {
+                "LinkSitemap": f"/dr/detalhe/aviso/2-2026-{number}2",
+                "TipoDiploma": "Aviso",
+                "Titulo": "Aviso n.º 2",
+                "Sumario": "Nomeação de A",
+            },
+        ]
+
+
+def test_dias_uteis_e_fins_de_semana_completam_se():
+    start, end = date(2026, 12, 7), date(2026, 12, 13)
+    weekdays = list(serie2.publication_days(start, end))
+    weekend = list(serie2.publication_days(start, end, weekend=True))
+    assert weekdays[0] == date(2026, 12, 11) and len(weekdays) == 5
+    assert sorted(weekdays + weekend) == [date(2026, 12, day) for day in range(7, 14)]
+
+
+def test_indice_retoma_e_repete_o_dia_que_falhou(tmp_path):
+    store = JsonlStore(tmp_path, key="dia")
+    days = list(serie2.publication_days(date(2026, 12, 7), date(2026, 12, 9)))
+    first = serie2.collect_index(FakeClient(failing={"2026-12-08"}), store, days)
+    assert (first.saved, first.failed, first.acts, first.stopped) == (2, 1, 4, None)
+    client = FakeClient()
+    second = serie2.collect_index(client, store, days)
+    assert client.asked == ["2026-12-08"] and (second.saved, second.skipped) == (1, 2)
+    acts = list(serie2.read_index(store))
+    assert len(acts) == 6 and [act["classe"] for act in acts[:2]] == [serie2.RULES, serie2.PEOPLE]
+
+
+def test_indice_para_ao_fim_de_falhas_seguidas(tmp_path):
+    days = list(serie2.publication_days(date(2026, 1, 1), date(2026, 3, 1)))
+    client = FakeClient(failing={day.isoformat() for day in days})
+    summary = serie2.collect_index(client, JsonlStore(tmp_path, key="dia"), days)
+    assert summary.stopped and len(client.asked) == serie2.MAX_CONSECUTIVE_FAILURES
+
+
+def test_indice_para_quando_a_fonte_fica_lenta(tmp_path):
+    ticks = iter(range(0, 10_000_000, 1000))
+    days = list(serie2.publication_days(date(2026, 1, 1), date(2026, 6, 1)))
+    summary = serie2.collect_index(FakeClient(), JsonlStore(tmp_path, key="dia"), days, clock=lambda: next(ticks))
+    assert "lento" in summary.stopped and summary.saved == serie2.SLOW_WINDOW

@@ -185,6 +185,13 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
 - **Lacunas conferidas:** uma falha nova não tem `nota`, e a execução fica a vermelho até alguém abrir a página, confirmar que é a fonte e escrever a nota (`reports/*_failures.jsonl`). É de propósito.
 - **3 só existem no sitemap** (o Regulamento n.º 470-A/2015, uma Declaração de Rectificação n.º 7/2022 `…-180477395` e o Decreto n.º 2069-D/1916, que é o 2609-D): não se sabe se existem; ficam com nota.
 
+## 2.ª Série do DR: faltam mais atos do que os sitemaps dizem (23/12)
+
+- **O achado:** os sitemaps do DRE deixam de fora a maior parte dos avisos de 2000 a 2021 e muitos despachos de 2015 a 2021. Também faltam portarias e declarações de retificação da 2.ª Série. Números, amostra e ressalvas em `reports/serie-ii-por-recolher.md`.
+- **Âmbito:** todos os atos da 2.ª Série desde 1977. O índice (`collect dre-serie2 indice`) está feito quando cada dia, fins de semana incluídos, estiver lido ou tiver o motivo registado.
+- **Por fazer:** acabar o índice; medir a triagem pelo sumário em atos que não serviram para a desenhar; recolher os textos pela ordem do relatório, depois de acabar a descarga da 1.ª Série; limpar e medir os nomes antes de publicar.
+- **Por decidir (João):** o que fazer aos atos sobre pessoas.
+
 ## Numeração dos artigos
 
 - A recolha do DRE corrige as gralhas isoladas dos registos novos, mas não os números repetidos. Se um dos 34 repetidos (`reports/numeracao_artigos_corrigidos.jsonl`) voltar a ser recolhido, perde a correção: corre-se outra vez `scripts/corrigir_numeracao.py --repetidos --escrever`.
